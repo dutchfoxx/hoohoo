@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent } from "react";
 import bank from "@/data/questions.json";
+import { Library } from "@/components/library";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -29,7 +30,7 @@ const PRESETS: { label: string; min: number; max: number }[] = [
 
 const COUNTS = [5, 10, 15, 20, 30];
 
-type Screen = "start" | "play" | "results";
+type Screen = "start" | "play" | "results" | "library";
 
 type Mark = {
   question: Question;
@@ -134,6 +135,14 @@ function tone(status: Mark["status"]): string {
   if (status === "correct") return "text-moss";
   if (status === "close") return "text-brass-deep";
   return "text-claret";
+}
+
+function headerButton(current: boolean): string {
+  return `inline-flex min-h-10 items-center rounded-full border px-3.5 text-sm ${
+    current
+      ? "border-brass bg-brass/15 text-brass"
+      : "border-chalk/25 text-chalk/85 hover:border-brass hover:text-chalk"
+  }`;
 }
 
 export function Quiz() {
@@ -255,17 +264,57 @@ export function Quiz() {
     else grade(false);
   }
 
+  function goHome() {
+    setScreen("start");
+    window.scrollTo({ top: 0 });
+  }
+
+  function openLibrary() {
+    setScreen("library");
+    window.scrollTo({ top: 0 });
+  }
+
   return (
     <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col px-4 py-6 sm:px-6 sm:py-10">
-      <header className="mb-6 flex items-end justify-between gap-4">
+      <header className="mb-6 flex flex-wrap items-end justify-between gap-x-4 gap-y-3">
         <div>
           <p className="text-xs tracking-[0.28em] text-brass uppercase">Quiz night</p>
-          <h1 className="font-display text-4xl leading-none text-chalk sm:text-5xl">The Snug</h1>
+          {screen === "start" ? (
+            <h1 className="font-display text-4xl leading-none text-chalk sm:text-5xl">The Snug</h1>
+          ) : (
+            <button
+              type="button"
+              onClick={goHome}
+              className="font-display text-left text-4xl leading-none text-chalk sm:text-5xl"
+            >
+              The Snug
+            </button>
+          )}
         </div>
-        <p className="pb-1 text-right text-sm text-chalk/70">
-          {QUESTIONS.length.toLocaleString("en-GB")} questions
-          <span className="hidden sm:inline"> on the bar</span>
-        </p>
+        <div className="flex flex-col items-end gap-2">
+          <nav aria-label="Sections" className="flex flex-wrap justify-end gap-2">
+            <button
+              type="button"
+              onClick={goHome}
+              aria-current={screen === "start" ? "page" : undefined}
+              className={headerButton(screen === "start")}
+            >
+              Home
+            </button>
+            <button
+              type="button"
+              onClick={openLibrary}
+              aria-current={screen === "library" ? "page" : undefined}
+              className={headerButton(screen === "library")}
+            >
+              All questions
+            </button>
+          </nav>
+          <p className="text-right text-sm text-chalk/70">
+            {QUESTIONS.length.toLocaleString("en-GB")} questions
+            <span className="hidden sm:inline"> on the bar</span>
+          </p>
+        </div>
       </header>
 
       {screen === "start" ? (
@@ -275,8 +324,11 @@ export function Quiz() {
           onToggle={toggleCategory}
           onSettings={updateSettings}
           onStart={begin}
+          onBrowse={openLibrary}
         />
       ) : null}
+
+      {screen === "library" ? <Library questions={QUESTIONS} /> : null}
 
       {screen === "play" && question ? (
         <section className="paper rise rounded-2xl p-5 sm:p-8">
@@ -372,12 +424,14 @@ function Start({
   onToggle,
   onSettings,
   onStart,
+  onBrowse,
 }: {
   settings: RoundSettings;
   pool: number;
   onToggle: (category: Category) => void;
   onSettings: (next: RoundSettings | ((current: RoundSettings) => RoundSettings)) => void;
   onStart: () => void;
+  onBrowse: () => void;
 }) {
   const low = Math.min(settings.minDifficulty, settings.maxDifficulty);
   const high = Math.max(settings.minDifficulty, settings.maxDifficulty);
@@ -395,6 +449,13 @@ function Start({
           Type the answer. A slip of the spelling still scores, and a question with more than one
           fair answer will take any of them.
         </p>
+        <button
+          type="button"
+          onClick={onBrowse}
+          className="mt-4 text-sm text-brass underline-offset-4 hover:underline"
+        >
+          All questions, by subject
+        </button>
       </section>
 
       <section className="paper rounded-2xl p-5 sm:p-7">
