@@ -979,10 +979,12 @@ def main():
     import extras
     import more_culture
     import more_facts
+    import pub_breadth
 
     extras.contribute(add)
     more_culture.contribute(add)
     more_facts.contribute(add)
+    pub_breadth.contribute(add)
     load_tables()
     if len(QUESTIONS) < 5000:
         raise SystemExit(f"Only {len(QUESTIONS)} questions. Need at least 5000.")
