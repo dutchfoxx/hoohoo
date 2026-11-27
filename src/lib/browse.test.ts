@@ -80,6 +80,7 @@ describe("browse", () => {
 
   it("writes a question array as json and a quoted csv", () => {
     const json = questionsToJson(sample.slice(0, 1));
+    assert.ok(!json.includes("\n  "), "json download should be minified");
     const parsed = JSON.parse(json) as Question[];
     assert.equal(parsed[0]?.id, "b");
     assert.deepEqual(parsed[0]?.answers, ["Ada", "Lovelace"]);
