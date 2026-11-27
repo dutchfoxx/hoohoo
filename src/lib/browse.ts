@@ -109,7 +109,7 @@ export function questionsToCsv(questions: Question[]): string {
 }
 
 export function questionsToJson(questions: Question[]): string {
-  return `${JSON.stringify(questions, null, 2)}\n`;
+  return `${JSON.stringify(questions)}\n`;
 }
 
 function slug(value: string): string {
