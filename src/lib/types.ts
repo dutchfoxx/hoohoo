@@ -36,6 +36,8 @@ export type Question = {
   kind: AnswerKind;
   note?: string;
   family?: string;
+  /** Question shape, such as an ISO code or an atomic number. A round spends each shape once before repeating it. */
+  subtype?: string;
   /** When false, a bare surname does not pass. Default true for names. */
   surname?: boolean;
 };

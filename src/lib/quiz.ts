@@ -30,28 +30,40 @@ function shuffle<T>(items: T[], random: () => number): T[] {
   return copy;
 }
 
-/** Draw a round, preferring not to ask two questions that share a fact. */
+/**
+ * Draw a round. Prefer a question shape not yet used (one ISO code, one atomic
+ * number), and within that a fact not yet used. Repeat a shape only when the
+ * pool has nothing fresher left.
+ */
 export function dealRound(
   questions: Question[],
   settings: RoundSettings,
   random: () => number = Math.random,
 ): Question[] {
-  const shuffled = shuffle(poolFor(questions, settings), random);
+  const remaining = shuffle(poolFor(questions, settings), random);
   const picked: Question[] = [];
-  const seenFamilies = new Set<string>();
-  const deferred: Question[] = [];
-  for (const question of shuffled) {
-    if (question.family && seenFamilies.has(question.family)) {
-      deferred.push(question);
-      continue;
+  const families = new Map<string, number>();
+  const subtypes = new Map<string, number>();
+
+  while (picked.length < settings.count && remaining.length > 0) {
+    let best = 0;
+    let bestRank: [number, number] | null = null;
+    for (let index = 0; index < remaining.length; index++) {
+      const question = remaining[index];
+      const rank: [number, number] = [
+        question.subtype ? (subtypes.get(question.subtype) ?? 0) : 0,
+        question.family ? (families.get(question.family) ?? 0) : 0,
+      ];
+      if (bestRank === null || rank[0] < bestRank[0] || (rank[0] === bestRank[0] && rank[1] < bestRank[1])) {
+        best = index;
+        bestRank = rank;
+        if (rank[0] === 0 && rank[1] === 0) break;
+      }
     }
-    if (question.family) seenFamilies.add(question.family);
+    const question = remaining.splice(best, 1)[0];
+    if (question.subtype) subtypes.set(question.subtype, (subtypes.get(question.subtype) ?? 0) + 1);
+    if (question.family) families.set(question.family, (families.get(question.family) ?? 0) + 1);
     picked.push(question);
-    if (picked.length === settings.count) return picked;
-  }
-  for (const question of shuffle(deferred, random)) {
-    picked.push(question);
-    if (picked.length === settings.count) break;
   }
   return picked;
 }
