@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Slider } from "@/components/ui/slider";
-import { distinctAlternatives, matchAnswer } from "@/lib/match";
+import { matchAnswer } from "@/lib/match";
 import {
   dealRound,
   difficultyLabel,
@@ -124,11 +124,9 @@ function bandLabel(min: number, max: number): string {
 
 function verdictCopy(mark: Mark): string {
   if (mark.status === "passed") return "Passed.";
-  if (mark.status === "close") return "So nearly. No point.";
-  if (mark.status === "wrong") return "The card says otherwise.";
+  if (mark.status === "close") return "Close.";
+  if (mark.status === "wrong") return "No.";
   if (mark.via === "typo") return "Near enough.";
-  if (mark.via === "surname") return "The surname will do.";
-  if (mark.via === "alias" || mark.via === "contained") return "We'll take that.";
   return "Yes.";
 }
 
@@ -148,10 +146,44 @@ export function Quiz() {
   const [revealed, setRevealed] = useState<Mark | null>(null);
   const [missedOnly, setMissedOnly] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
+  const nextRef = useRef<HTMLButtonElement>(null);
 
   useEffect(() => {
-    if (screen === "play" && !revealed) inputRef.current?.focus();
+    if (screen !== "play") return;
+    if (!revealed) {
+      inputRef.current?.focus();
+      return;
+    }
+    if (document.activeElement !== inputRef.current) nextRef.current?.focus();
   }, [screen, index, revealed]);
+
+  useEffect(() => {
+    if (screen !== "play" || !revealed) return;
+    const mark = revealed;
+    const at = index;
+    const soFar = marks;
+    const total = round.length;
+    function onKey(event: KeyboardEvent) {
+      if (event.key !== "Enter" || event.repeat || event.isComposing) return;
+      if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+      const target = event.target;
+      if (target instanceof Element && target.closest("form")) return;
+      event.preventDefault();
+      const nextMarks = [...soFar, mark];
+      if (at + 1 >= total) {
+        setMarks(nextMarks);
+        setScreen("results");
+        setRevealed(null);
+        return;
+      }
+      setMarks(nextMarks);
+      setIndex(at + 1);
+      setDraft("");
+      setRevealed(null);
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [screen, revealed, index, marks, round.length]);
 
   const pool = useMemo(() => poolFor(QUESTIONS, settings), [settings]);
   const question = round[index];
@@ -231,7 +263,7 @@ export function Quiz() {
           <h1 className="font-display text-4xl leading-none text-chalk sm:text-5xl">The Snug</h1>
         </div>
         <p className="pb-1 text-right text-sm text-chalk/70">
-          {QUESTIONS.length.toLocaleString("en-GB")} cards
+          {QUESTIONS.length.toLocaleString("en-GB")} questions
           <span className="hidden sm:inline"> on the bar</span>
         </p>
       </header>
@@ -282,14 +314,14 @@ export function Quiz() {
               spellCheck={false}
               enterKeyHint={revealed ? "next" : "done"}
               placeholder="Type the answer"
-              disabled={revealed !== null}
+              readOnly={revealed !== null}
               onChange={(event) => setDraft(event.target.value)}
               className="h-12 bg-white/50 px-4 text-base md:text-base"
             />
             <div className="mt-3 flex flex-col gap-2 sm:flex-row">
               {revealed ? (
-                <Button type="submit" className="h-12 flex-1 text-base">
-                  {index + 1 >= round.length ? "See the scores" : "Next card"}
+                <Button ref={nextRef} type="submit" className="h-12 flex-1 text-base">
+                  {index + 1 >= round.length ? "See the scores" : "Next"}
                 </Button>
               ) : (
                 <>
@@ -357,7 +389,7 @@ function Start({
         <p className="font-display text-2xl leading-snug text-chalk sm:text-3xl">
           {pool === 0
             ? "Nothing in that mix."
-            : `${deal} card${deal === 1 ? "" : "s"}, ${bandLabel(low, high).toLowerCase()}.`}
+            : `${deal} question${deal === 1 ? "" : "s"}, ${bandLabel(low, high).toLowerCase()}.`}
         </p>
         <p className="mt-2 max-w-xl text-sm leading-relaxed text-chalk/75">
           Type the answer. A slip of the spelling still scores, and a question with more than one
@@ -511,7 +543,7 @@ function Start({
         </Button>
         {pool > 0 && pool < settings.count ? (
           <p className="mt-3 text-center text-sm text-ink-soft">
-            {pool.toLocaleString("en-GB")} cards match those subjects and that difficulty.
+            {pool.toLocaleString("en-GB")} questions match those subjects and that difficulty.
           </p>
         ) : null}
       </section>
@@ -520,38 +552,14 @@ function Start({
 }
 
 function Reveal({ mark }: { mark: Mark }) {
-  const extras = distinctAlternatives(mark.question.answers);
-  const shown = extras.slice(0, 4);
-  const more = extras.length - shown.length;
-  const canonical = mark.question.answers[0] ?? "";
-  const showedTheirs =
-    mark.status === "correct" &&
-    mark.matched &&
-    mark.matched.toLowerCase() !== canonical.toLowerCase();
+  const answer = mark.question.answers[0] ?? "";
 
   return (
     <div className="rise mt-6 border-t border-paper-edge pt-5" aria-live="polite">
       <p className={`font-display text-2xl ${tone(mark.status)}`}>{verdictCopy(mark)}</p>
-      <p className="mt-2 text-lg text-ink">
-        {showedTheirs ? (
-          <>
-            Accepted as <span className="font-medium">{mark.matched}</span>. The card has{" "}
-            <span className="font-medium">{canonical}</span>.
-          </>
-        ) : (
-          <>
-            The card has <span className="font-medium">{canonical}</span>.
-          </>
-        )}
-      </p>
+      <p className="mt-2 text-lg text-ink">{answer}</p>
       {mark.input && mark.status !== "correct" ? (
         <p className="mt-1 text-sm text-ink-soft">You wrote “{mark.input}”.</p>
-      ) : null}
-      {shown.length > 0 ? (
-        <p className="mt-2 text-sm text-ink-soft">
-          Also fair: {shown.join(", ")}
-          {more > 0 ? `, and ${more} more` : ""}.
-        </p>
       ) : null}
       {mark.question.note ? (
         <p className="mt-3 text-sm leading-relaxed text-ink-soft">{mark.question.note}</p>
@@ -589,14 +597,14 @@ function Results({
       <section className="paper rounded-2xl p-5 sm:p-7">
         <div className="flex flex-col gap-3 sm:flex-row">
           <Button type="button" className="h-12 flex-1 text-base" onClick={onAgain}>
-            Same settings, new cards
+            Same settings, new questions
           </Button>
           <Button type="button" variant="outline" className="h-12 text-base sm:w-40" onClick={onSetup}>
             Change the mix
           </Button>
         </div>
         <div className="mt-6 flex items-center justify-between gap-3">
-          <h2 className="font-display text-2xl text-ink">The cards</h2>
+          <h2 className="font-display text-2xl text-ink">Review</h2>
           <button
             type="button"
             aria-pressed={missedOnly}
@@ -612,7 +620,7 @@ function Results({
           <p className="mt-4 text-sm text-ink-soft">Nothing missed. The bar really is buying.</p>
         ) : (
           <ol className="mt-4 divide-y divide-paper-edge">
-            {visible.map((mark, position) => (
+            {visible.map((mark) => (
               <li key={mark.question.id} className="py-4">
                 <p className="text-xs tracking-[0.16em] text-brass-deep uppercase">
                   {mark.question.category} · {difficultyLabel(mark.question.difficulty)}
@@ -622,15 +630,13 @@ function Results({
                   {mark.status === "passed"
                     ? "Passed"
                     : mark.status === "correct"
-                      ? "Correct"
+                      ? "Yes"
                       : mark.status === "close"
                         ? "Close"
-                        : "Wrong"}
-                  {mark.input ? ` · you wrote “${mark.input}”` : ""}
-                  {" · "}
-                  {mark.question.answers[0]}
+                        : "No"}
+                  . {mark.question.answers[0]}
+                  {mark.input && mark.status !== "correct" ? ` You wrote “${mark.input}”.` : ""}
                 </p>
-                <span className="sr-only">Card {position + 1}</span>
               </li>
             ))}
           </ol>

@@ -57,7 +57,9 @@ def add(prompt, answers, difficulty, kind, category, note="", family="", surname
         cleaned.append(answer)
     if not cleaned or category not in CATEGORIES or kind not in KINDS:
         raise SystemExit(f"Bad question: {prompt!r} {category} {kind} {answers}")
-    difficulty = int(difficulty)
+    from rate import rate
+
+    difficulty = rate(prompt, cleaned, category, kind, int(difficulty))
     if not 1 <= difficulty <= 10:
         raise SystemExit(f"Bad difficulty {difficulty}: {prompt}")
     norm_prompt = prompt.casefold()
@@ -73,7 +75,11 @@ def add(prompt, answers, difficulty, kind, category, note="", family="", surname
         "kind": kind,
     }
     if note:
-        item["note"] = " ".join(str(note).split())
+        from rate import public_note
+
+        cleaned_note = public_note(" ".join(str(note).split()))
+        if cleaned_note:
+            item["note"] = cleaned_note
     if family:
         item["family"] = family
     if kind == "name" and surname is False:

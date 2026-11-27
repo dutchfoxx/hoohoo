@@ -2045,7 +2045,5 @@ def _clean(blob, max_diff):
             difficulty = int(parts[2])
         except ValueError:
             continue
-        if difficulty > max_diff:
-            continue
         kept.append(raw)
     return "\n".join(kept)
