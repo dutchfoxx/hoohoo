@@ -986,6 +986,9 @@ def main():
     more_facts.contribute(add)
     pub_breadth.contribute(add)
     load_tables()
+    from subtypes import assign_subtypes
+
+    assign_subtypes(QUESTIONS)
     if len(QUESTIONS) < 5000:
         raise SystemExit(f"Only {len(QUESTIONS)} questions. Need at least 5000.")
     OUT.parent.mkdir(parents=True, exist_ok=True)
@@ -994,7 +997,9 @@ def main():
 
     cats = Counter(q["category"] for q in QUESTIONS)
     diffs = Counter(q["difficulty"] for q in QUESTIONS)
+    subtypes = Counter(q.get("subtype") for q in QUESTIONS if q.get("subtype"))
     print(f"Wrote {len(QUESTIONS)} questions to {OUT}")
+    print(f"  subtypes: {len(subtypes)} shapes, {sum(subtypes.values())} tagged")
     for cat, count in cats.most_common():
         print(f"  {cat}: {count}")
     print("difficulty", dict(sorted(diffs.items())))

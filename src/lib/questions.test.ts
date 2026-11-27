@@ -78,4 +78,104 @@ describe("question bank", () => {
     }
     assert.ok(poolFor(questions, { ...settings, categories: ["Geography"] }).length > 100);
   });
+
+  it("spends each question shape once before repeating it", () => {
+    const iso = questions.filter((question) => question.subtype === "geo-iso");
+    const atomic = questions.filter((question) => question.subtype === "element-atomic");
+    const symbol = questions.filter((question) => question.subtype === "element-symbol");
+    assert.ok(iso.length > 20);
+    assert.ok(atomic.length > 20);
+    assert.ok(symbol.length > 20);
+
+    const rounds = (settings: {
+      categories: typeof CATEGORIES[number][];
+      count: number;
+      minDifficulty: number;
+      maxDifficulty: number;
+    }) => {
+      const repeats: string[] = [];
+      for (let seed = 1; seed <= 40; seed++) {
+        const round = dealRound(questions, settings, rng(seed));
+        assert.equal(round.length, settings.count);
+        const seen = new Map<string, number>();
+        for (const question of round) {
+          if (!question.subtype) continue;
+          seen.set(question.subtype, (seen.get(question.subtype) ?? 0) + 1);
+        }
+        for (const [subtype, count] of seen) {
+          if (count > 1) repeats.push(`${subtype} x${count}`);
+        }
+      }
+      return repeats;
+    };
+
+    const pub = {
+      categories: [...CATEGORIES],
+      count: 10,
+      minDifficulty: 2,
+      maxDifficulty: 6,
+    };
+    assert.deepEqual(rounds(pub), []);
+    assert.deepEqual(
+      rounds({ categories: ["Geography"], count: 10, minDifficulty: 1, maxDifficulty: 10 }),
+      [],
+    );
+    assert.deepEqual(
+      rounds({ categories: ["Science"], count: 10, minDifficulty: 2, maxDifficulty: 6 }),
+      [],
+    );
+    assert.deepEqual(
+      rounds({ categories: [...CATEGORIES], count: 10, minDifficulty: 1, maxDifficulty: 10 }),
+      [],
+    );
+
+    const mixed = { categories: ["General Knowledge" as const], count: 10, minDifficulty: 1, maxDifficulty: 10 };
+    const goldSymbol = card("gold-symbol", "element-symbol");
+    goldSymbol.family = "element:Au";
+    const goldAtomic = card("gold-atomic", "element-atomic");
+    goldAtomic.family = "element:Au";
+    const spread = dealRound(
+      [goldSymbol, goldAtomic, ...Array.from({ length: 5 }, (_, index) => card(`fresh-${index}`, `shape-${index}`))],
+      { ...mixed, count: 3 },
+      () => 0.1,
+    );
+    assert.equal(spread.filter((question) => question.family === "element:Au").length, 1);
+
+    const onlyIso = dealRound(
+      [
+        ...Array.from({ length: 8 }, (_, index) => card(`iso-${index}`, "geo-iso")),
+        ...Array.from({ length: 8 }, (_, index) => card(`other-${index}`)),
+      ],
+      mixed,
+      () => 0.2,
+    );
+    assert.equal(onlyIso.filter((question) => question.subtype === "geo-iso").length, 2);
+
+    const thin = dealRound(
+      Array.from({ length: 6 }, (_, index) => card(`only-${index}`, "element-atomic")),
+      { ...mixed, count: 6 },
+      () => 0.4,
+    );
+    assert.equal(thin.length, 6);
+  });
 });
+
+function card(id: string, subtype?: string): Question {
+  return {
+    id,
+    category: "General Knowledge",
+    difficulty: 4,
+    prompt: `${id}?`,
+    answers: ["x"],
+    kind: "text",
+    subtype,
+  };
+}
+
+function rng(seed: number): () => number {
+  let state = seed >>> 0;
+  return () => {
+    state = (Math.imul(1664525, state) + 1013904223) >>> 0;
+    return state / 4294967296;
+  };
+}
