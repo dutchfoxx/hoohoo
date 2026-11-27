@@ -1,0 +1,641 @@
+"use client";
+
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent } from "react";
+import bank from "@/data/questions.json";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
+import { Slider } from "@/components/ui/slider";
+import { distinctAlternatives, matchAnswer } from "@/lib/match";
+import {
+  dealRound,
+  difficultyLabel,
+  poolFor,
+  scoreLine,
+  type RoundSettings,
+} from "@/lib/quiz";
+import { CATEGORIES, type Category, type MatchVia, type Question } from "@/lib/types";
+
+const QUESTIONS = bank as Question[];
+const STORAGE_KEY = "the-snug-v1";
+
+const PRESETS: { label: string; min: number; max: number }[] = [
+  { label: "Gentle", min: 1, max: 3 },
+  { label: "Pub", min: 2, max: 6 },
+  { label: "Keen", min: 5, max: 8 },
+  { label: "Fiendish", min: 8, max: 10 },
+  { label: "The lot", min: 1, max: 10 },
+];
+
+const COUNTS = [5, 10, 15, 20, 30];
+
+type Screen = "start" | "play" | "results";
+
+type Mark = {
+  question: Question;
+  input: string;
+  status: "correct" | "close" | "wrong" | "passed";
+  via?: MatchVia;
+  matched?: string;
+};
+
+const DEFAULTS: RoundSettings = {
+  categories: [...CATEGORIES],
+  count: 10,
+  minDifficulty: 2,
+  maxDifficulty: 6,
+};
+
+function parseSettings(raw: string): RoundSettings | null {
+  try {
+    const value = JSON.parse(raw) as Partial<RoundSettings>;
+    const categories = (value.categories ?? []).filter((category): category is Category =>
+      (CATEGORIES as readonly string[]).includes(category),
+    );
+    const count = Number(value.count);
+    const minDifficulty = Number(value.minDifficulty);
+    const maxDifficulty = Number(value.maxDifficulty);
+    if (
+      categories.length === 0 ||
+      !Number.isInteger(count) ||
+      count < 1 ||
+      count > 50 ||
+      !Number.isInteger(minDifficulty) ||
+      !Number.isInteger(maxDifficulty) ||
+      minDifficulty < 1 ||
+      maxDifficulty > 10
+    ) {
+      return null;
+    }
+    return { categories, count, minDifficulty, maxDifficulty };
+  } catch {
+    return null;
+  }
+}
+
+let memory: RoundSettings = DEFAULTS;
+let loaded = false;
+
+function commitSettings(next: RoundSettings) {
+  memory = next;
+  loaded = true;
+  window.localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+  window.dispatchEvent(new Event("snug-settings"));
+}
+
+function subscribeSettings(callback: () => void) {
+  const onStorage = (event: StorageEvent) => {
+    if (event.key !== STORAGE_KEY) return;
+    memory = event.newValue ? (parseSettings(event.newValue) ?? DEFAULTS) : DEFAULTS;
+    loaded = true;
+    callback();
+  };
+  window.addEventListener("storage", onStorage);
+  window.addEventListener("snug-settings", callback);
+  return () => {
+    window.removeEventListener("storage", onStorage);
+    window.removeEventListener("snug-settings", callback);
+  };
+}
+
+function serverSettings(): RoundSettings {
+  return DEFAULTS;
+}
+
+function readSettings(): RoundSettings {
+  if (!loaded) {
+    loaded = true;
+    const saved = window.localStorage.getItem(STORAGE_KEY);
+    memory = saved ? (parseSettings(saved) ?? DEFAULTS) : DEFAULTS;
+  }
+  return memory;
+}
+
+function numbers(value: number | readonly number[]): number[] {
+  return typeof value === "number" ? [value] : [...value];
+}
+
+function bandLabel(min: number, max: number): string {
+  const low = Math.min(min, max);
+  const high = Math.max(min, max);
+  if (low === high) return `${difficultyLabel(low)} only`;
+  return `${difficultyLabel(low)} through ${difficultyLabel(high)}`;
+}
+
+function verdictCopy(mark: Mark): string {
+  if (mark.status === "passed") return "Passed.";
+  if (mark.status === "close") return "So nearly. No point.";
+  if (mark.status === "wrong") return "The card says otherwise.";
+  if (mark.via === "typo") return "Near enough.";
+  if (mark.via === "surname") return "The surname will do.";
+  if (mark.via === "alias" || mark.via === "contained") return "We'll take that.";
+  return "Yes.";
+}
+
+function tone(status: Mark["status"]): string {
+  if (status === "correct") return "text-moss";
+  if (status === "close") return "text-brass-deep";
+  return "text-claret";
+}
+
+export function Quiz() {
+  const settings = useSyncExternalStore(subscribeSettings, readSettings, serverSettings);
+  const [screen, setScreen] = useState<Screen>("start");
+  const [round, setRound] = useState<Question[]>([]);
+  const [index, setIndex] = useState(0);
+  const [draft, setDraft] = useState("");
+  const [marks, setMarks] = useState<Mark[]>([]);
+  const [revealed, setRevealed] = useState<Mark | null>(null);
+  const [missedOnly, setMissedOnly] = useState(false);
+  const inputRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    if (screen === "play" && !revealed) inputRef.current?.focus();
+  }, [screen, index, revealed]);
+
+  const pool = useMemo(() => poolFor(QUESTIONS, settings), [settings]);
+  const question = round[index];
+  const settled = revealed ? [...marks, revealed] : marks;
+  const correctCount = settled.filter((mark) => mark.status === "correct").length;
+  const streak = streakOf(settled);
+
+  function updateSettings(next: RoundSettings | ((current: RoundSettings) => RoundSettings)) {
+    commitSettings(typeof next === "function" ? next(settings) : next);
+  }
+
+  function toggleCategory(category: Category) {
+    updateSettings((current) => {
+      const has = current.categories.includes(category);
+      const categories = has
+        ? current.categories.filter((item) => item !== category)
+        : [...current.categories, category];
+      return { ...current, categories };
+    });
+  }
+
+  function begin() {
+    const dealt = dealRound(QUESTIONS, settings);
+    if (dealt.length === 0) return;
+    setRound(dealt);
+    setIndex(0);
+    setMarks([]);
+    setDraft("");
+    setRevealed(null);
+    setMissedOnly(false);
+    setScreen("play");
+  }
+
+  function grade(passed: boolean) {
+    if (!question || revealed) return;
+    const input = draft.trim();
+    if (!passed && !input) return;
+    const result = passed ? null : matchAnswer(input, question);
+    const mark: Mark = passed
+      ? { question, input: "", status: "passed" }
+      : {
+          question,
+          input,
+          status: result?.status ?? "wrong",
+          via: result?.via,
+          matched: result?.matched,
+        };
+    setRevealed(mark);
+  }
+
+  function advance() {
+    if (!revealed) return;
+    const nextMarks = [...marks, revealed];
+    if (index + 1 >= round.length) {
+      setMarks(nextMarks);
+      setScreen("results");
+      setRevealed(null);
+      return;
+    }
+    setMarks(nextMarks);
+    setIndex(index + 1);
+    setDraft("");
+    setRevealed(null);
+  }
+
+  function onSubmit(event: FormEvent) {
+    event.preventDefault();
+    if (revealed) advance();
+    else grade(false);
+  }
+
+  return (
+    <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col px-4 py-6 sm:px-6 sm:py-10">
+      <header className="mb-6 flex items-end justify-between gap-4">
+        <div>
+          <p className="text-xs tracking-[0.28em] text-brass uppercase">Quiz night</p>
+          <h1 className="font-display text-4xl leading-none text-chalk sm:text-5xl">The Snug</h1>
+        </div>
+        <p className="pb-1 text-right text-sm text-chalk/70">
+          {QUESTIONS.length.toLocaleString("en-GB")} cards
+          <span className="hidden sm:inline"> on the bar</span>
+        </p>
+      </header>
+
+      {screen === "start" ? (
+        <Start
+          settings={settings}
+          pool={pool.length}
+          onToggle={toggleCategory}
+          onSettings={updateSettings}
+          onStart={begin}
+        />
+      ) : null}
+
+      {screen === "play" && question ? (
+        <section className="paper rise rounded-2xl p-5 sm:p-8">
+          <div className="mb-5 flex items-center justify-between gap-3 text-sm text-ink-soft">
+            <p>
+              {index + 1} of {round.length}
+              {streak >= 2 ? <span className="text-moss"> · {streak} in a row</span> : null}
+            </p>
+            <p>
+              {correctCount} point{correctCount === 1 ? "" : "s"}
+            </p>
+          </div>
+          <div className="mb-6 h-1.5 overflow-hidden rounded-full bg-paper-edge">
+            <div
+              className="h-full rounded-full bg-brass-deep"
+              style={{ width: `${((index + (revealed ? 1 : 0)) / round.length) * 100}%` }}
+            />
+          </div>
+          <p className="text-xs tracking-[0.18em] text-brass-deep uppercase">
+            {question.category} · {difficultyLabel(question.difficulty)}
+          </p>
+          <h2 className="font-display mt-2 text-3xl leading-tight text-ink sm:text-4xl">
+            {question.prompt}
+          </h2>
+          <form onSubmit={onSubmit} className="mt-6">
+            <Label htmlFor="answer" className="sr-only">
+              Your answer
+            </Label>
+            <Input
+              ref={inputRef}
+              id="answer"
+              value={draft}
+              autoComplete="off"
+              autoCapitalize="off"
+              spellCheck={false}
+              enterKeyHint={revealed ? "next" : "done"}
+              placeholder="Type the answer"
+              disabled={revealed !== null}
+              onChange={(event) => setDraft(event.target.value)}
+              className="h-12 bg-white/50 px-4 text-base md:text-base"
+            />
+            <div className="mt-3 flex flex-col gap-2 sm:flex-row">
+              {revealed ? (
+                <Button type="submit" className="h-12 flex-1 text-base">
+                  {index + 1 >= round.length ? "See the scores" : "Next card"}
+                </Button>
+              ) : (
+                <>
+                  <Button type="submit" disabled={!draft.trim()} className="h-12 flex-1 text-base">
+                    Answer
+                  </Button>
+                  <Button
+                    type="button"
+                    variant="outline"
+                    className="h-12 text-base sm:w-36"
+                    onClick={() => grade(true)}
+                  >
+                    Pass
+                  </Button>
+                </>
+              )}
+            </div>
+          </form>
+          {revealed ? <Reveal mark={revealed} /> : null}
+        </section>
+      ) : null}
+
+      {screen === "results" ? (
+        <Results
+          marks={marks}
+          missedOnly={missedOnly}
+          onMissedOnly={setMissedOnly}
+          onAgain={begin}
+          onSetup={() => setScreen("start")}
+        />
+      ) : null}
+    </main>
+  );
+}
+
+function streakOf(marks: Mark[]): number {
+  let count = 0;
+  for (let index = marks.length - 1; index >= 0; index--) {
+    if (marks[index]?.status !== "correct") break;
+    count += 1;
+  }
+  return count;
+}
+
+function Start({
+  settings,
+  pool,
+  onToggle,
+  onSettings,
+  onStart,
+}: {
+  settings: RoundSettings;
+  pool: number;
+  onToggle: (category: Category) => void;
+  onSettings: (next: RoundSettings | ((current: RoundSettings) => RoundSettings)) => void;
+  onStart: () => void;
+}) {
+  const low = Math.min(settings.minDifficulty, settings.maxDifficulty);
+  const high = Math.max(settings.minDifficulty, settings.maxDifficulty);
+  const deal = Math.min(settings.count, pool);
+
+  return (
+    <div className="flex flex-col gap-4">
+      <section className="board rounded-sm px-5 py-6 sm:px-7">
+        <p className="font-display text-2xl leading-snug text-chalk sm:text-3xl">
+          {pool === 0
+            ? "Nothing in that mix."
+            : `${deal} card${deal === 1 ? "" : "s"}, ${bandLabel(low, high).toLowerCase()}.`}
+        </p>
+        <p className="mt-2 max-w-xl text-sm leading-relaxed text-chalk/75">
+          Type the answer. A slip of the spelling still scores, and a question with more than one
+          fair answer will take any of them.
+        </p>
+      </section>
+
+      <section className="paper rounded-2xl p-5 sm:p-7">
+        <div className="flex items-baseline justify-between gap-3">
+          <h2 className="font-display text-2xl text-ink">Subjects</h2>
+          <div className="flex gap-3 text-sm">
+            <button
+              type="button"
+              className="text-ink-soft underline-offset-4 hover:underline"
+              onClick={() => onSettings((current) => ({ ...current, categories: [...CATEGORIES] }))}
+            >
+              All
+            </button>
+            <button
+              type="button"
+              className="text-ink-soft underline-offset-4 hover:underline"
+              onClick={() => onSettings((current) => ({ ...current, categories: [] }))}
+            >
+              None
+            </button>
+          </div>
+        </div>
+        <div className="mt-4 flex flex-wrap gap-2">
+          {CATEGORIES.map((category) => {
+            const on = settings.categories.includes(category);
+            return (
+              <button
+                key={category}
+                type="button"
+                aria-pressed={on}
+                onClick={() => onToggle(category)}
+                className={`min-h-11 rounded-full border px-3.5 text-sm transition-colors ${
+                  on
+                    ? "border-ink bg-ink text-paper"
+                    : "border-paper-edge bg-white/40 text-ink-soft hover:border-brass-deep"
+                }`}
+              >
+                {category}
+              </button>
+            );
+          })}
+        </div>
+
+        <div className="mt-8">
+          <div className="flex items-baseline justify-between gap-3">
+            <Label htmlFor="count" className="font-display text-2xl text-ink">
+              How many
+            </Label>
+            <p className="text-sm text-ink-soft">{settings.count}</p>
+          </div>
+          <Slider
+            id="count"
+            min={1}
+            max={50}
+            step={1}
+            value={[settings.count]}
+            onValueChange={(value) => {
+              const [count] = numbers(value);
+              if (count) onSettings((current) => ({ ...current, count }));
+            }}
+            className="mt-4"
+            aria-label="Number of questions"
+          />
+          <div className="mt-4 flex flex-wrap gap-2">
+            {COUNTS.map((count) => (
+              <button
+                key={count}
+                type="button"
+                aria-pressed={settings.count === count}
+                onClick={() => onSettings((current) => ({ ...current, count }))}
+                className={`min-h-10 rounded-full border px-3 text-sm ${
+                  settings.count === count
+                    ? "border-ink bg-ink text-paper"
+                    : "border-paper-edge text-ink-soft"
+                }`}
+              >
+                {count}
+              </button>
+            ))}
+          </div>
+        </div>
+
+        <div className="mt-8">
+          <div className="flex items-baseline justify-between gap-3">
+            <Label className="font-display text-2xl text-ink">Difficulty</Label>
+            <p className="text-right text-sm text-ink-soft">
+              {low === high ? low : `${low}–${high}`} · {bandLabel(low, high)}
+            </p>
+          </div>
+          <Slider
+            min={1}
+            max={10}
+            step={1}
+            minStepsBetweenValues={0}
+            value={[low, high]}
+            onValueChange={(value) => {
+              const [minDifficulty, maxDifficulty] = numbers(value);
+              if (minDifficulty && maxDifficulty) {
+                onSettings((current) => ({ ...current, minDifficulty, maxDifficulty }));
+              }
+            }}
+            className="mt-4"
+            aria-label="Difficulty range"
+          />
+          <div className="mt-4 flex justify-between text-xs text-ink-soft">
+            <span>1 Opening</span>
+            <span>10 Wipeout</span>
+          </div>
+          <div className="mt-3 flex flex-wrap gap-2">
+            {PRESETS.map((preset) => {
+              const on = low === preset.min && high === preset.max;
+              return (
+                <button
+                  key={preset.label}
+                  type="button"
+                  aria-pressed={on}
+                  onClick={() =>
+                    onSettings((current) => ({
+                      ...current,
+                      minDifficulty: preset.min,
+                      maxDifficulty: preset.max,
+                    }))
+                  }
+                  className={`min-h-10 rounded-full border px-3 text-sm ${
+                    on ? "border-ink bg-ink text-paper" : "border-paper-edge text-ink-soft"
+                  }`}
+                >
+                  {preset.label}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        <Button
+          type="button"
+          className="mt-8 h-12 w-full text-base"
+          disabled={pool === 0}
+          onClick={onStart}
+        >
+          {pool === 0
+            ? "Widen the mix"
+            : pool < settings.count
+              ? `Start with the ${deal} we have`
+              : `Start ${deal} questions`}
+        </Button>
+        {pool > 0 && pool < settings.count ? (
+          <p className="mt-3 text-center text-sm text-ink-soft">
+            {pool.toLocaleString("en-GB")} cards match those subjects and that difficulty.
+          </p>
+        ) : null}
+      </section>
+    </div>
+  );
+}
+
+function Reveal({ mark }: { mark: Mark }) {
+  const extras = distinctAlternatives(mark.question.answers);
+  const shown = extras.slice(0, 4);
+  const more = extras.length - shown.length;
+  const canonical = mark.question.answers[0] ?? "";
+  const showedTheirs =
+    mark.status === "correct" &&
+    mark.matched &&
+    mark.matched.toLowerCase() !== canonical.toLowerCase();
+
+  return (
+    <div className="rise mt-6 border-t border-paper-edge pt-5" aria-live="polite">
+      <p className={`font-display text-2xl ${tone(mark.status)}`}>{verdictCopy(mark)}</p>
+      <p className="mt-2 text-lg text-ink">
+        {showedTheirs ? (
+          <>
+            Accepted as <span className="font-medium">{mark.matched}</span>. The card has{" "}
+            <span className="font-medium">{canonical}</span>.
+          </>
+        ) : (
+          <>
+            The card has <span className="font-medium">{canonical}</span>.
+          </>
+        )}
+      </p>
+      {mark.input && mark.status !== "correct" ? (
+        <p className="mt-1 text-sm text-ink-soft">You wrote “{mark.input}”.</p>
+      ) : null}
+      {shown.length > 0 ? (
+        <p className="mt-2 text-sm text-ink-soft">
+          Also fair: {shown.join(", ")}
+          {more > 0 ? `, and ${more} more` : ""}.
+        </p>
+      ) : null}
+      {mark.question.note ? (
+        <p className="mt-3 text-sm leading-relaxed text-ink-soft">{mark.question.note}</p>
+      ) : null}
+    </div>
+  );
+}
+
+function Results({
+  marks,
+  missedOnly,
+  onMissedOnly,
+  onAgain,
+  onSetup,
+}: {
+  marks: Mark[];
+  missedOnly: boolean;
+  onMissedOnly: (value: boolean) => void;
+  onAgain: () => void;
+  onSetup: () => void;
+}) {
+  const correct = marks.filter((mark) => mark.status === "correct").length;
+  const visible = missedOnly ? marks.filter((mark) => mark.status !== "correct") : marks;
+
+  return (
+    <div className="flex flex-col gap-4">
+      <section className="board rounded-sm px-5 py-7 text-center sm:px-8">
+        <p className="text-xs tracking-[0.28em] text-brass uppercase">The scores</p>
+        <p className="font-display mt-2 text-6xl text-chalk">
+          {correct}
+          <span className="text-3xl text-chalk/60"> / {marks.length}</span>
+        </p>
+        <p className="font-display mt-3 text-2xl text-chalk">{scoreLine(correct, marks.length)}</p>
+      </section>
+      <section className="paper rounded-2xl p-5 sm:p-7">
+        <div className="flex flex-col gap-3 sm:flex-row">
+          <Button type="button" className="h-12 flex-1 text-base" onClick={onAgain}>
+            Same settings, new cards
+          </Button>
+          <Button type="button" variant="outline" className="h-12 text-base sm:w-40" onClick={onSetup}>
+            Change the mix
+          </Button>
+        </div>
+        <div className="mt-6 flex items-center justify-between gap-3">
+          <h2 className="font-display text-2xl text-ink">The cards</h2>
+          <button
+            type="button"
+            aria-pressed={missedOnly}
+            onClick={() => onMissedOnly(!missedOnly)}
+            className={`min-h-10 rounded-full border px-3 text-sm ${
+              missedOnly ? "border-ink bg-ink text-paper" : "border-paper-edge text-ink-soft"
+            }`}
+          >
+            Missed only
+          </button>
+        </div>
+        {visible.length === 0 ? (
+          <p className="mt-4 text-sm text-ink-soft">Nothing missed. The bar really is buying.</p>
+        ) : (
+          <ol className="mt-4 divide-y divide-paper-edge">
+            {visible.map((mark, position) => (
+              <li key={mark.question.id} className="py-4">
+                <p className="text-xs tracking-[0.16em] text-brass-deep uppercase">
+                  {mark.question.category} · {difficultyLabel(mark.question.difficulty)}
+                </p>
+                <p className="mt-1 text-ink">{mark.question.prompt}</p>
+                <p className={`mt-1 text-sm ${tone(mark.status)}`}>
+                  {mark.status === "passed"
+                    ? "Passed"
+                    : mark.status === "correct"
+                      ? "Correct"
+                      : mark.status === "close"
+                        ? "Close"
+                        : "Wrong"}
+                  {mark.input ? ` · you wrote “${mark.input}”` : ""}
+                  {" · "}
+                  {mark.question.answers[0]}
+                </p>
+                <span className="sr-only">Card {position + 1}</span>
+              </li>
+            ))}
+          </ol>
+        )}
+      </section>
+    </div>
+  );
+}
