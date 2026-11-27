@@ -1,0 +1,266 @@
+[
+  {
+    "difficulty": 1,
+    "prompt": "How many degrees do the three interior angles of any flat triangle add up to?",
+    "answers": ["180"],
+    "kind": "number",
+    "note": "Draw a triangle on a curved globe instead, and its angles can add up to more than 180°—even 270° with three right angles.",
+    "family": "math:triangle-180"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is the name of the famous mathematical constant—roughly 3.14159—representing the ratio of a circle's circumference to its diameter?",
+    "answers": ["Pi"],
+    "kind": "text",
+    "note": "Welsh mathematician William Jones first used the Greek letter π for it in 1706, and Leonhard Euler made it famous.",
+    "family": "math:pi"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "How many sides does a regular hexagon have, like the wax cells in a honeycomb?",
+    "answers": ["6"],
+    "kind": "number",
+    "note": "Mathematicians proved in 1999 that hexagonal tiles pack the most area using the smallest total wall perimeter—just as bees worked out millions of years ago.",
+    "family": "math:hexagon"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is the only even prime number?",
+    "answers": ["2"],
+    "kind": "number",
+    "note": "Every other even integer is divisible by 2—and 1 is excluded from the primes so every number has a unique prime factorisation.",
+    "family": "math:even-prime"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is the longest side of a right-angled triangle—always sitting opposite the right angle—called?",
+    "answers": ["Hypotenuse", "The hypotenuse"],
+    "kind": "text",
+    "note": "Its name comes from Greek meaning 'stretching under', because ancient diagrams drew the right angle at the top.",
+    "family": "math:hypotenuse"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In Roman numerals, what number does the letter 'L' represent?",
+    "answers": ["50"],
+    "kind": "number",
+    "note": "Notice there is no Roman numeral for zero—Romans treated zero as an absence rather than a countable number.",
+    "family": "math:roman-l"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "If a standard fair six-sided die is sitting on a pub table showing 5 on top, what number is on the face touching the table?",
+    "answers": ["2"],
+    "kind": "number",
+    "note": "On every standard Western die, opposite faces always add up to 7.",
+    "family": "math:die-opposite"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is the famous number sequence starting 1, 1, 2, 3, 5, 8, 13, where each number is the sum of the two before it?",
+    "answers": ["Fibonacci sequence", "Fibonacci", "Fibonacci numbers"],
+    "kind": "text",
+    "note": "Leonardo of Pisa introduced it to Europe in 1202 via a thought experiment about breeding rabbits—though Indian poets had studied it centuries earlier.",
+    "family": "math:fibonacci"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "In a standard 52-card deck, how many cards belong to each of the four suits?",
+    "answers": ["13"],
+    "kind": "number",
+    "note": "Neat coincidence: 4 suits match the 4 seasons, 13 cards per suit match the 13 weeks per season, and 52 cards match the 52 weeks in a year.",
+    "family": "math:deck-13"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "How many individual single squares are there on a standard 8-by-8 chessboard?",
+    "answers": ["64"],
+    "kind": "number",
+    "note": "If you also count every larger 2×2, 3×3, up to 8×8 square hidden inside the grid, the total jumps all the way to 204.",
+    "family": "math:chessboard-64"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which ancient Greek mathematician allegedly leapt from his bath shouting 'Eureka!' after realising how to measure irregular volumes by water displacement?",
+    "answers": ["Archimedes"],
+    "kind": "name",
+    "note": "King Hiero II of Syracuse had asked him to check whether a goldsmith had secretly diluted a royal golden crown with cheap silver.",
+    "family": "math:archimedes"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is the name of the one-sided paper loop made by giving a strip a single half-twist before taping the ends together?",
+    "answers": ["Möbius strip", "Mobius strip", "Mobius band", "Möbius band"],
+    "kind": "text",
+    "note": "Try cutting one lengthwise down the middle—instead of two loops, you magically get one single loop twice as long.",
+    "family": "math:mobius"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is the whimsical name for the number 1 followed by 100 zeros, coined by a nine-year-old boy in 1920?",
+    "answers": ["Googol", "A googol"],
+    "kind": "text",
+    "note": "Mathematician Edward Kasner's nephew Milton Sirotta invented it—and an accidental misspelling later gave the search engine Google its name.",
+    "family": "math:googol"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "In geometry, what is the name of the famously pleasing proportion—approximately 1.618—denoted by the Greek letter phi (φ)?",
+    "answers": ["Golden ratio", "The golden ratio", "Golden mean", "Golden section"],
+    "kind": "text",
+    "note": "Divide consecutive Fibonacci numbers as they grow larger and the ratio creeps ever closer to φ.",
+    "family": "math:golden-ratio"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is the only number in English whose spelled-out name has the exact same number of letters as its numerical value?",
+    "answers": ["4", "Four"],
+    "kind": "number",
+    "note": "Count the letters in any English number, then count the letters in that result, and repeat—every single number in the language eventually gets trapped at 4.",
+    "family": "math:four-cosmic"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is the mathematical value of 0 factorial (written 0!)?",
+    "answers": ["1"],
+    "kind": "number",
+    "note": "There is exactly one way to arrange zero objects—do nothing—and defining 0! = 1 keeps almost every formula in combinatorics working cleanly.",
+    "family": "math:zero-factorial"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "In a room of randomly chosen people, what is the smallest group size needed before the odds exceed 50% that at least two people share a birthday?",
+    "answers": ["23"],
+    "kind": "number",
+    "note": "With 23 people there are 253 distinct pairs to compare—and by 70 people the probability passes 99.9%.",
+    "family": "math:birthday-paradox"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "In the famous 'Monty Hall' three-door game-show puzzle, after the host reveals a goat behind another door, should you stick with your first choice or switch to the remaining door?",
+    "answers": ["Switch", "Always switch", "Switch doors"],
+    "kind": "text",
+    "note": "Switching doubles your odds of winning the car from 1/3 to 2/3—a fact that prompted thousands of angry letters from PhDs when Marilyn vos Savant published it.",
+    "family": "math:monty-hall"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What geometric name is given to infinitely intricate self-similar shapes—like coastlines, ferns, and the Mandelbrot set—coined by Benoît Mandelbrot in 1975?",
+    "answers": ["Fractals", "Fractal"],
+    "kind": "text",
+    "note": "Taken from the Latin 'fractus' (broken), fractals can have fractional dimensions—a classic Koch snowflake sits at roughly 1.26 dimensions.",
+    "family": "math:fractal"
+  },
+  {
+    "difficulty": 6,
+    "prompt": "Which ancient Greek geometer wrote 'Elements', a 13-book textbook that remained the gold standard of mathematics for over two thousand years?",
+    "answers": ["Euclid"],
+    "kind": "name",
+    "note": "When King Ptolemy asked for an easier shortcut to learn geometry, Euclid famously replied: 'There is no royal road to geometry.'",
+    "family": "math:euclid"
+  },
+  {
+    "difficulty": 6,
+    "prompt": "What is the minimum number of colours needed to colour any flat map of regions so that no two bordering regions share the same colour?",
+    "answers": ["4"],
+    "kind": "number",
+    "note": "First conjectured in 1852, the Four Colour Theorem became the first major mathematical proof completed with the help of a computer in 1976.",
+    "family": "math:four-colour"
+  },
+  {
+    "difficulty": 6,
+    "prompt": "How many regular Platonic solids—3D shapes whose faces are all identical regular polygons—exist in three-dimensional space?",
+    "answers": ["5"],
+    "kind": "number",
+    "note": "They are the tetrahedron, cube, octahedron, dodecahedron, and icosahedron—the exact shapes used in tabletop role-playing dice sets.",
+    "family": "math:platonic-solids"
+  },
+  {
+    "difficulty": 6,
+    "prompt": "Which prestigious quadrennial award—restricted to mathematicians under age 40—is widely considered the Nobel Prize of mathematics?",
+    "answers": ["Fields Medal", "The Fields Medal"],
+    "kind": "text",
+    "note": "In 2014, Iranian mathematician Maryam Mirzakhani became the first woman to win it.",
+    "family": "math:fields-medal"
+  },
+  {
+    "difficulty": 7,
+    "prompt": "Which 17th-century French lawyer scribbled a tantalising claim in a book margin—insisting the margin was too narrow to hold his proof—leaving mathematicians stumped for 358 years?",
+    "answers": ["Pierre de Fermat", "Fermat"],
+    "kind": "name",
+    "note": "British mathematician Andrew Wiles finally proved Fermat's Last Theorem in 1994 after working on it in secrecy in his attic for seven years.",
+    "family": "math:fermat"
+  },
+  {
+    "difficulty": 7,
+    "prompt": "What is the name of the famous 3D topological curiosity—a cousin of the Möbius strip—that has no inside or outside and loops through itself to connect its neck to its base?",
+    "answers": ["Klein bottle", "A Klein bottle"],
+    "kind": "text",
+    "note": "In true 4D space it wouldn't even need to intersect itself; its name came from a pun on German 'Fläche' (surface) turning into 'Flasche' (bottle).",
+    "family": "math:klein-bottle"
+  },
+  {
+    "difficulty": 7,
+    "prompt": "What is the exact sum of all the whole numbers from 1 to 100?",
+    "answers": ["5050"],
+    "kind": "number",
+    "note": "Legend says a young Carl Friedrich Gauss solved it in seconds as a schoolboy by pairing 1+100, 2+99, and so on into fifty pairs of 101.",
+    "family": "math:gauss-5050"
+  },
+  {
+    "difficulty": 8,
+    "prompt": "Which prolific 18th-century Swiss mathematician—who kept publishing breakthroughs even after going completely blind—popularised 'e', 'i', and 'f(x)'?",
+    "answers": ["Leonhard Euler", "Euler"],
+    "kind": "name",
+    "note": "His celebrated identity e^(iπ) + 1 = 0 links five of mathematics' most fundamental constants in one tiny equation.",
+    "family": "math:euler"
+  },
+  {
+    "difficulty": 8,
+    "prompt": "What is the name of the classic 18th-century puzzle about trying to cross seven river bridges in a Prussian city without ever crossing the same bridge twice—which invented graph theory?",
+    "answers": ["Seven Bridges of Königsberg", "Bridges of Königsberg", "Bridges of Konigsberg", "Seven Bridges of Konigsberg"],
+    "kind": "text",
+    "note": "Leonhard Euler proved it was impossible in 1736 because all four landmasses had an odd number of bridges attached to them.",
+    "family": "math:konigsberg"
+  },
+  {
+    "difficulty": 8,
+    "prompt": "Mathematician G.H. Hardy once remarked that his taxi's number seemed dull—until Srinivasa Ramanujan instantly noted it is the smallest number expressible as the sum of two positive cubes in two different ways. What is that four-digit number?",
+    "answers": ["1729"],
+    "kind": "number",
+    "note": "1729 equals both 1³ + 12³ and 9³ + 10³, launching the entire family of 'taxicab numbers'.",
+    "family": "math:1729"
+  },
+  {
+    "difficulty": 9,
+    "prompt": "What is the name of the statistical law stating that in real-world datasets like river lengths and tax returns, roughly 30% of numbers begin with the digit 1 rather than an even 11%?",
+    "answers": ["Benford's law", "Benfords law", "Newcomb-Benford law"],
+    "kind": "text",
+    "note": "Forensic accountants actually use Benford's law to catch cooked books, because humans faking numbers tend to spread starting digits too evenly.",
+    "family": "math:benfords-law"
+  },
+  {
+    "difficulty": 9,
+    "prompt": "What is the name of the deceptively simple unsolved maths problem where you halve any even integer or compute 3n + 1 for any odd integer, asking whether every positive number eventually reaches 1?",
+    "answers": ["Collatz conjecture", "The Collatz conjecture", "3n + 1 problem"],
+    "kind": "text",
+    "note": "Paul Erdős famously remarked that 'mathematics may not be ready for such problems'—even starting at 27 shoots up to 9,232 before tumbling to 1.",
+    "family": "math:collatz"
+  },
+  {
+    "difficulty": 10,
+    "prompt": "Which eccentric Hungarian mathematician published over 1,500 papers while living out of a suitcase on friends' couches, inspiring a collaboration-distance score named after him?",
+    "answers": ["Paul Erdős", "Paul Erdos", "Erdos", "Erdős"],
+    "kind": "name",
+    "note": "Having co-authored a paper with him gives you an Erdős number of 1—and a select handful of people even hold a combined 'Erdős–Bacon number' with Kevin Bacon.",
+    "family": "math:erdos"
+  },
+  {
+    "difficulty": 10,
+    "prompt": "What is the name of the mind-bending 1924 theorem proving you can theoretically slice a solid sphere into five pieces and reassemble them—with no stretching—into TWO identical spheres of the original size?",
+    "answers": ["Banach-Tarski paradox", "Banach–Tarski paradox", "Banach Tarski paradox", "Banach-Tarski theorem"],
+    "kind": "text",
+    "note": "It works only by invoking the Axiom of Choice to cut infinitely jagged, non-measurable sets—so sadly you cannot use it to duplicate solid gold spheres.",
+    "family": "math:banach-tarski"
+  }
+]

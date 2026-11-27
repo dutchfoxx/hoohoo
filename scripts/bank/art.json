@@ -1,0 +1,266 @@
+[
+  {
+    "difficulty": 1,
+    "prompt": "Which Italian Renaissance polymath painted the enigmatic portrait 'Mona Lisa'?",
+    "answers": ["Leonardo da Vinci", "Leonardo", "Da Vinci"],
+    "kind": "name",
+    "note": "Its worldwide superstardom really exploded after an Italian handyman stole it from the Louvre in 1911 and hid it under his bed for two years.",
+    "family": "art:mona-lisa"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "In which famous Paris museum does the 'Mona Lisa' hang behind bulletproof glass?",
+    "answers": ["The Louvre", "Louvre", "Louvre Museum"],
+    "kind": "place",
+    "note": "Originally built as a medieval fortress and royal palace, it is the most visited art museum on Earth.",
+    "family": "art:louvre"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which Dutch Post-Impressionist painter created 'The Starry Night' and 'Sunflowers'?",
+    "answers": ["Vincent van Gogh", "Van Gogh"],
+    "kind": "name",
+    "note": "Despite painting over 2,000 artworks in a single decade, he sold almost nothing during his lifetime.",
+    "family": "art:van-gogh"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Renaissance master spent four years painting the frescoes on the ceiling of the Sistine Chapel in Vatican City?",
+    "answers": ["Michelangelo", "Michelangelo Buonarroti"],
+    "kind": "name",
+    "note": "Contrary to the Hollywood myth, he painted standing upright on specially built scaffolding—not lying flat on his back.",
+    "family": "art:michelangelo"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Spanish artist co-founded Cubism and painted the monumental anti-war canvas 'Guernica'?",
+    "answers": ["Pablo Picasso", "Picasso"],
+    "kind": "name",
+    "note": "His full baptismal name ran to 23 words, including Pablo Diego José Francisco de Paula Juan Nepomuceno.",
+    "family": "art:picasso"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which anonymous Bristol-born street artist became famous for stencilled works like 'Girl with Balloon'—one copy of which shredded itself live at auction?",
+    "answers": ["Banksy"],
+    "kind": "name",
+    "note": "After shredding itself at Sotheby's in 2018, the renamed piece 'Love is in the Bin' later resold for over £18 million.",
+    "family": "art:banksy"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is the name of the monumental limestone statue of a lion's body with a human head guarding the Giza plateau?",
+    "answers": ["Great Sphinx", "The Great Sphinx", "Sphinx", "Great Sphinx of Giza"],
+    "kind": "place",
+    "note": "Despite the popular legend, Napoleon's troops did not shoot off its nose—sketches show it was already missing decades earlier.",
+    "family": "art:sphinx"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Norwegian artist painted 'The Scream', inspired by a blood-red sunset over Oslo fjord?",
+    "answers": ["Edvard Munch", "Munch"],
+    "kind": "name",
+    "note": "He actually made four versions of it—and the figure isn't screaming so much as clapping its hands over its ears to block out a scream from nature.",
+    "family": "art:the-scream"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which surrealist painter with a famously upturned moustache painted melting pocket watches in 'The Persistence of Memory'?",
+    "answers": ["Salvador Dalí", "Salvador Dali", "Dali", "Dalí"],
+    "kind": "name",
+    "note": "Dalí said the soft watches came to him while staring at a warm wheel of Camembert cheese melting in the sun.",
+    "family": "art:dali"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which French Impressionist painter became obsessed with painting the water lilies in his garden at Giverny?",
+    "answers": ["Claude Monet", "Monet"],
+    "kind": "name",
+    "note": "He painted around 250 water-lily canvases, continuing even as cataracts altered how he perceived blues and yellows.",
+    "family": "art:monet"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which American Pop Art icon turned Campbell's soup cans and Marilyn Monroe prints into gallery legends?",
+    "answers": ["Andy Warhol", "Warhol"],
+    "kind": "name",
+    "note": "He said he painted Campbell's soup because he had eaten the exact same soup for lunch almost every day for twenty years.",
+    "family": "art:warhol"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Mexican painter is celebrated for her fiercely personal self-portraits featuring her unibrow, tropical animals, and traditional Tehuana dress?",
+    "answers": ["Frida Kahlo", "Kahlo"],
+    "kind": "name",
+    "note": "She began painting in earnest while immobilised in a full-body cast after a horrific bus accident at age 18.",
+    "family": "art:kahlo"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Dutch Golden Age master painted 'Girl with a Pearl Earring', sometimes nicknamed the 'Mona Lisa of the North'?",
+    "answers": ["Johannes Vermeer", "Vermeer", "Jan Vermeer"],
+    "kind": "name",
+    "note": "Only about 35 paintings by Vermeer are known to survive—and experts doubt the oversized pearl could even have been real.",
+    "family": "art:vermeer"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 19th-century Japanese woodblock print by Hokusai shows tiny fishermen facing a towering claw-like wave with Mount Fuji in the background?",
+    "answers": ["The Great Wave off Kanagawa", "Great Wave off Kanagawa", "The Great Wave"],
+    "kind": "text",
+    "note": "Its vivid Prussian blue pigment had only recently reached Japan from Europe, kicking off a printmaking craze.",
+    "family": "art:great-wave"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which French sculptor created 'The Thinker', originally conceived as a small figure sitting atop 'The Gates of Hell'?",
+    "answers": ["Auguste Rodin", "Rodin"],
+    "kind": "name",
+    "note": "The figure was initially intended to depict the poet Dante pondering the circles of Hell below him.",
+    "family": "art:rodin"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Austrian Symbolist painter draped lovers in dazzling gold leaf in his 1908 masterpiece 'The Kiss'?",
+    "answers": ["Gustav Klimt", "Klimt"],
+    "kind": "name",
+    "note": "Klimt's father was a gold engraver, which directly inspired his opulent 'Golden Phase' paintings.",
+    "family": "art:klimt"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Catalan architect designed Barcelona's still-unfinished basilica, the Sagrada Família?",
+    "answers": ["Antoni Gaudí", "Antoni Gaudi", "Gaudi", "Gaudí"],
+    "kind": "name",
+    "note": "Construction began in 1882; Gaudí quipped when asked about the slow pace, 'My client is not in a hurry.'",
+    "family": "art:gaudi"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Belgian Surrealist painted a bowler-hatted man with a green apple floating in front of his face in 'The Son of Man'?",
+    "answers": ["René Magritte", "Rene Magritte", "Magritte"],
+    "kind": "name",
+    "note": "He also painted a realistic pipe captioned 'Ceci n'est pas une pipe'—'This is not a pipe', because it is only a painting of one.",
+    "family": "art:magritte"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Italian Renaissance painter depicted the Roman goddess of love gliding ashore on a giant scallop shell in 'The Birth of Venus'?",
+    "answers": ["Sandro Botticelli", "Botticelli"],
+    "kind": "name",
+    "note": "Unlike most Renaissance works painted on wooden panels, Botticelli painted it on cheap canvas, probably for a Medici country villa.",
+    "family": "art:botticelli"
+  },
+  {
+    "difficulty": 6,
+    "prompt": "Which American Abstract Expressionist earned the nickname 'Jack the Dripper' for laying canvases on the floor and splattering house paint onto them?",
+    "answers": ["Jackson Pollock", "Pollock"],
+    "kind": "name",
+    "note": "He worked in a converted barn on Long Island, using sticks, trowels, and hardened brushes instead of touching canvas directly.",
+    "family": "art:pollock"
+  },
+  {
+    "difficulty": 6,
+    "prompt": "Which American realist painted the lonely late-night diner scene 'Nighthawks' in 1942?",
+    "answers": ["Edward Hopper", "Hopper"],
+    "kind": "name",
+    "note": "Look closely at the diner in the painting and you will notice something unsettling: there is no door to get in or out.",
+    "family": "art:nighthawks"
+  },
+  {
+    "difficulty": 6,
+    "prompt": "Which Dutch artist is celebrated for mind-bending lithographs of impossible staircases and interlocking birds and fish, such as 'Relativity'?",
+    "answers": ["M.C. Escher", "Escher", "Maurits Cornelis Escher"],
+    "kind": "name",
+    "note": "Though mathematicians adore his work, Escher had no formal maths training—he was inspired by the geometric tilework of Spain's Alhambra.",
+    "family": "art:escher"
+  },
+  {
+    "difficulty": 6,
+    "prompt": "Which Japanese contemporary artist is world-famous for her polka-dot pumpkins and glowing 'Infinity Mirror Rooms'?",
+    "answers": ["Yayoi Kusama", "Kusama"],
+    "kind": "name",
+    "note": "She has voluntarily lived in a psychiatric hospital in Tokyo since 1977, walking daily to her studio across the street.",
+    "family": "art:kusama"
+  },
+  {
+    "difficulty": 7,
+    "prompt": "Which 1917 Dada 'readymade' sculpture by Marcel Duchamp consisted simply of a porcelain urinal signed 'R. Mutt'?",
+    "answers": ["Fountain"],
+    "kind": "text",
+    "note": "The original urinal vanished soon after being rejected from a New York exhibition, surviving only through a photograph by Alfred Stieglitz.",
+    "family": "art:fountain"
+  },
+  {
+    "difficulty": 7,
+    "prompt": "Which influential German art and design school was founded by Walter Gropius in Weimar in 1919 before the Nazis shut it down in 1933?",
+    "answers": ["Bauhaus", "The Bauhaus"],
+    "kind": "text",
+    "note": "Its instructors included Wassily Kandinsky, Paul Klee, and Mies van der Rohe, shaping modern furniture, architecture, and typography.",
+    "family": "art:bauhaus"
+  },
+  {
+    "difficulty": 7,
+    "prompt": "Which 15th-century Dutch painter created the bizarre, teeming triptych 'The Garden of Earthly Delights'?",
+    "answers": ["Hieronymus Bosch", "Bosch"],
+    "kind": "name",
+    "note": "Look closely at the Hell panel and you'll even find musical notation painted across a sinner's backside—which modern musicians have recorded.",
+    "family": "art:bosch"
+  },
+  {
+    "difficulty": 8,
+    "prompt": "Which French art technique's name literally translates as 'deceive the eye', creating hyper-realistic optical illusions of 3D objects on flat surfaces?",
+    "answers": ["Trompe-l'oeil", "Trompe l'oeil", "Trompe-l'œil", "Trompe l'œil"],
+    "kind": "text",
+    "note": "Ancient Greek painter Zeuxis supposedly painted grapes so realistic that real birds flew down to peck at the canvas.",
+    "family": "art:trompe-loeil"
+  },
+  {
+    "difficulty": 8,
+    "prompt": "Which Italian Baroque master—famous for dramatic candlelit shadows called chiaroscuro—fled Rome in 1606 after killing a man in a sword brawl?",
+    "answers": ["Caravaggio", "Michelangelo Merisi da Caravaggio"],
+    "kind": "name",
+    "note": "He spent his final years painting masterpieces on the run in Naples, Malta, and Sicily before dying at 38.",
+    "family": "art:caravaggio"
+  },
+  {
+    "difficulty": 8,
+    "prompt": "In Hans Holbein's 1533 painting 'The Ambassadors', what eerie object is hidden as a stretched optical illusion across the bottom foreground?",
+    "answers": ["A skull", "Skull", "Human skull"],
+    "kind": "text",
+    "note": "It only snaps into proper proportion when you stand right up against the painting's right edge and look sideways across it.",
+    "family": "art:ambassadors-skull"
+  },
+  {
+    "difficulty": 9,
+    "prompt": "Which French artist patented his own dazzling synthetic shade of ultramarine blue in 1960 and used it to cover monochrome canvases, sponges, and sculptures?",
+    "answers": ["Yves Klein", "Klein"],
+    "kind": "name",
+    "note": "He called the pigment International Klein Blue (IKB), suspending raw ultramarine powder in a matte resin binder so it kept its electric glow.",
+    "family": "art:klein-blue"
+  },
+  {
+    "difficulty": 9,
+    "prompt": "What is the name of the prized deep blue pigment historically ground from semi-precious lapis lazuli stone—often worth more than gold in Renaissance workshops?",
+    "answers": ["Ultramarine", "True ultramarine"],
+    "kind": "text",
+    "note": "Its name literally means 'beyond the sea', because almost all of Europe's lapis lazuli had to be mined in Afghanistan and shipped west.",
+    "family": "art:ultramarine"
+  },
+  {
+    "difficulty": 10,
+    "prompt": "What Japanese woodblock print genre—literally meaning 'pictures of the floating world'—produced Hokusai's 'Great Wave' and Hiroshige's landscapes?",
+    "answers": ["Ukiyo-e", "Ukiyoe"],
+    "kind": "text",
+    "note": "Mass-produced cheaply in Edo-period Japan, these prints later blew the minds of French Impressionists when they arrived as wrapping paper for exported porcelain.",
+    "family": "art:ukiyo-e"
+  },
+  {
+    "difficulty": 10,
+    "prompt": "What art-historical term describes the visible trace of an earlier painted layer—such as an extra hand or moved doorway—showing through as oil paint turns more transparent with age?",
+    "answers": ["Pentimento", "Pentimenti"],
+    "kind": "text",
+    "note": "Taken from the Italian word for 'repentance', pentimenti let conservators catch old masters changing their minds mid-canvas.",
+    "family": "art:pentimento"
+  }
+]

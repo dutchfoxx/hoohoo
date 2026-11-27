@@ -1,0 +1,266 @@
+[
+  {
+    "difficulty": 1,
+    "prompt": "What word describes a word or phrase—like 'level', 'radar', or 'madam'—that reads the exact same forwards and backwards?",
+    "answers": ["Palindrome", "A palindrome"],
+    "kind": "text",
+    "note": "One of the finest full-sentence palindromes in English is 'A man, a plan, a canal: Panama!'",
+    "family": "lang:palindrome"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "How many letters are in the standard modern English alphabet?",
+    "answers": ["26"],
+    "kind": "number",
+    "note": "Until the early 19th century, British schoolchildren often recited the ampersand (&) at the end as an unofficial 27th character.",
+    "family": "lang:alphabet-26"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which punctuation mark is used at the end of a sentence to show strong excitement, surprise, or shouting?",
+    "answers": ["Exclamation mark", "Exclamation point"],
+    "kind": "text",
+    "note": "Printers used to call it a 'bang'—which is why '#!' in computing is still nicknamed a 'shebang'.",
+    "family": "lang:exclamation"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Romance language is the official language of Brazil?",
+    "answers": ["Portuguese"],
+    "kind": "text",
+    "note": "Because of the 1494 Treaty of Tordesillas, Brazil alone accounts for over three-quarters of all Portuguese speakers on Earth.",
+    "family": "lang:brazil-portuguese"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What word describes a word—such as 'buzz', 'hiss', or 'splash'—that phonetically imitates the sound it describes?",
+    "answers": ["Onomatopoeia"],
+    "kind": "text",
+    "note": "Even animal noises vary wildly by language: dogs say 'woof' in English, 'wan-wan' in Japanese, and 'gav-gav' in Russian.",
+    "family": "lang:onomatopoeia"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What do you call a word or phrase formed by rearranging the exact letters of another, such as turning 'listen' into 'silent'?",
+    "answers": ["Anagram", "An anagram"],
+    "kind": "text",
+    "note": "Galileo once hid his discovery of Saturn's rings in a Latin anagram so he could claim priority before publishing.",
+    "family": "lang:anagram"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which tiny three-letter word is the single most frequently used word in written English?",
+    "answers": ["The"],
+    "kind": "short",
+    "note": "It accounts for roughly 6% of every word printed in standard English prose—followed by 'be', 'to', 'of', and 'and'.",
+    "family": "lang:most-common-word"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is the most widely spoken native language in the world by number of first-language speakers?",
+    "answers": ["Mandarin", "Mandarin Chinese", "Chinese"],
+    "kind": "text",
+    "note": "More than 900 million people speak Mandarin as their mother tongue, ahead of Spanish and English.",
+    "family": "lang:mandarin"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "In the NATO phonetic alphabet used by pilots and radio operators, what word stands for the letter 'W'?",
+    "answers": ["Whiskey", "Whisky"],
+    "kind": "text",
+    "note": "The alphabet was carefully tested across accents so no two code words sound alike over a crackly radio.",
+    "family": "lang:nato-whiskey"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is the name of the famous three-line Japanese poetic form following a 5–7–5 syllable pattern?",
+    "answers": ["Haiku", "A haiku"],
+    "kind": "text",
+    "note": "Traditional Japanese haiku also include a 'kigo'—a subtle seasonal word like cherry blossoms or autumn frogs.",
+    "family": "lang:haiku"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which word describes a phrase like 'a red herring' or 'break a leg' whose figurative meaning cannot be deduced from the literal words alone?",
+    "answers": ["Idiom", "An idiom"],
+    "kind": "text",
+    "note": "In German, saying someone 'has tomatoes on their eyes' means they are completely oblivious to what's right in front of them.",
+    "family": "lang:idiom"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is the name of the symbol '&', originally a handwritten ligature of the Latin word 'et' meaning 'and'?",
+    "answers": ["Ampersand", "The ampersand"],
+    "kind": "text",
+    "note": "The word comes from slurring 'and, per se, and' at the end of alphabet recitations.",
+    "family": "lang:ampersand"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What do you call a sentence—such as 'The quick brown fox jumps over the lazy dog'—that contains every letter of the alphabet at least once?",
+    "answers": ["Pangram", "A pangram"],
+    "kind": "text",
+    "note": "Typographers love shorter ones like 'Sphinx of black quartz, judge my vow'—just 29 letters long.",
+    "family": "lang:pangram"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What linguistic term describes a blended word like 'brunch' (breakfast + lunch) or 'smog' (smoke + fog), popularised by Humpty Dumpty in Lewis Carroll?",
+    "answers": ["Portmanteau", "A portmanteau", "Portmanteau word"],
+    "kind": "text",
+    "note": "A portmanteau was originally a travelling suitcase that opened into two equal halves—packing two meanings into one word.",
+    "family": "lang:portmanteau"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which figure of speech combines two contradictory terms side by side, as in 'deafening silence' or 'jumbo shrimp'?",
+    "answers": ["Oxymoron", "An oxymoron"],
+    "kind": "text",
+    "note": "The word itself is an oxymoron in Ancient Greek: 'oxys' (sharp) plus 'moros' (dull or foolish).",
+    "family": "lang:oxymoron"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which German loanword—literally 'harm-joy'—describes taking guilty pleasure in someone else's misfortune?",
+    "answers": ["Schadenfreude"],
+    "kind": "text",
+    "note": "English actually had its own 19th-century word for it—'epicaricacy'—but German's version won the popularity contest hands down.",
+    "family": "lang:schadenfreude"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which famous English word—borrowed from the Japanese for 'empty orchestra'—describes singing along to backing tracks in a bar?",
+    "answers": ["Karaoke"],
+    "kind": "text",
+    "note": "Inventor Daisuke Inoue never patented his 1971 karaoke machine, famously missing out on hundreds of millions—though he did win an Ig Nobel Peace Prize.",
+    "family": "lang:karaoke"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What name is given to the comical slip of the tongue—like saying 'a well-boiled icicle' instead of 'a well-oiled bicycle'—named after an Oxford don?",
+    "answers": ["Spoonerism", "A spoonerism"],
+    "kind": "text",
+    "note": "Reverend William Archibald Spooner supposedly once toasted Queen Victoria as 'our queer old dean'.",
+    "family": "lang:spoonerism"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is the name of the curved symbol '~' placed over the letter 'n' in Spanish words like 'piñata' and 'mañana'?",
+    "answers": ["Tilde", "A tilde"],
+    "kind": "text",
+    "note": "Medieval scribes originally drew it as a tiny shortcut 'n' sitting on top of another 'n' to save expensive parchment.",
+    "family": "lang:tilde"
+  },
+  {
+    "difficulty": 6,
+    "prompt": "Which constructed international language—meaning 'one who hopes'—was published by Polish eye doctor L.L. Zamenhof in 1887?",
+    "answers": ["Esperanto"],
+    "kind": "text",
+    "note": "It has no irregular verbs at all, and an estimated one to two thousand people have been raised as native Esperanto speakers.",
+    "family": "lang:esperanto"
+  },
+  {
+    "difficulty": 6,
+    "prompt": "Which everyday English word for a regular wage comes from the Latin 'salarium'—literally an allowance for buying salt?",
+    "answers": ["Salary"],
+    "kind": "text",
+    "note": "That same ancient root is behind the expression 'not worth one's salt'.",
+    "family": "lang:salary"
+  },
+  {
+    "difficulty": 6,
+    "prompt": "Which European language—spoken in northern Spain and southwestern France—is a 'language isolate' completely unrelated to any other known language on Earth?",
+    "answers": ["Basque", "Euskara"],
+    "kind": "text",
+    "note": "It predates the arrival of Indo-European languages in Western Europe by thousands of years.",
+    "family": "lang:basque"
+  },
+  {
+    "difficulty": 6,
+    "prompt": "What is the name of the Korean alphabet, invented in the 1440s under King Sejong so ordinary people could learn to read in a single afternoon?",
+    "answers": ["Hangul", "Hangeul"],
+    "kind": "text",
+    "note": "Its consonant shapes were ingeniously designed to mirror the actual shape of the mouth and tongue when pronouncing each sound.",
+    "family": "lang:hangul"
+  },
+  {
+    "difficulty": 7,
+    "prompt": "What is the name of the punctuation mark '‽' that combines a question mark and an exclamation mark into a single glyph?",
+    "answers": ["Interrobang", "An interrobang"],
+    "kind": "text",
+    "note": "Advertising executive Martin Speckter invented it in 1962 for incredulous headlines like 'You call that a hat‽'",
+    "family": "lang:interrobang"
+  },
+  {
+    "difficulty": 7,
+    "prompt": "What is the charming six-letter name for the tiny dot placed above a lowercase letter 'i' or 'j'?",
+    "answers": ["Tittle", "A tittle"],
+    "kind": "text",
+    "note": "That is why the biblical phrase 'every jot and tittle' means down to the very smallest detail.",
+    "family": "lang:tittle"
+  },
+  {
+    "difficulty": 7,
+    "prompt": "Which word describes a word like 'dust' or 'cleave' that can mean two exact opposite things depending on context?",
+    "answers": ["Contronym", "Auto-antonym", "Janus word", "Antagonym"],
+    "kind": "text",
+    "note": "You can 'dust' a cake by adding sugar, or 'dust' a shelf by removing dust—and 'sanction' can mean either approve or penalise.",
+    "family": "lang:contronym"
+  },
+  {
+    "difficulty": 8,
+    "prompt": "What is the name of the still-undeciphered Bronze Age script of Minoan Crete, predecessor to the later Mycenaean Greek script cracked by Michael Ventris in 1952?",
+    "answers": ["Linear A"],
+    "kind": "text",
+    "note": "Architect Michael Ventris cracked Linear B in 1952 as an early form of Greek, but Linear A remains an unbroken puzzle.",
+    "family": "lang:linear-a"
+  },
+  {
+    "difficulty": 8,
+    "prompt": "Which vanished Old English letter 'þ' represented the 'th' sound—and explains why 'ye' in 'Ye Olde Pub' was actually pronounced 'the'?",
+    "answers": ["Thorn"],
+    "kind": "text",
+    "note": "Early printing presses imported from continental Europe lacked a thorn key, so printers substituted the closest-looking letter they had: 'y'.",
+    "family": "lang:thorn"
+  },
+  {
+    "difficulty": 8,
+    "prompt": "What is the name of the traditional whistled language still taught in schools on the Canary Island of La Gomera to carry messages across deep ravines?",
+    "answers": ["Silbo Gomero", "Silbo", "El Silbo"],
+    "kind": "text",
+    "note": "It translates spoken Spanish into whistles audible over three kilometres away and is listed as UNESCO Intangible Cultural Heritage.",
+    "family": "lang:silbo"
+  },
+  {
+    "difficulty": 9,
+    "prompt": "What delightfully strange term describes a deliberately fake entry—like 'esquivalience'—planted inside a dictionary or encyclopaedia to trap copyright plagiarists?",
+    "answers": ["Mountweazel", "A mountweazel", "Fictitious entry", "Nihilartikel"],
+    "kind": "text",
+    "note": "The name honours Lillian Virginia Mountweazel, a totally fictional fountain designer slipped into the 1975 New Columbia Encyclopedia.",
+    "family": "lang:mountweazel"
+  },
+  {
+    "difficulty": 9,
+    "prompt": "What linguistic term describes the boundary-shifting folk-etymology slip that turned 'a napron' into 'an apron' and 'an ekename' into 'a nickname'?",
+    "answers": ["Rebracketing", "Metanalysis", "Juncture loss"],
+    "kind": "text",
+    "note": "The exact same slip gave English 'an adder' (from 'a nadder') and 'a newt' (from 'an ewt').",
+    "family": "lang:rebracketing"
+  },
+  {
+    "difficulty": 10,
+    "prompt": "What Greek-derived scholarly term means a word—like 'honorificabilitudinitatibus' in Shakespeare—that appears only a single time in an entire author's works or language corpus?",
+    "answers": ["Hapax legomenon", "Hapax"],
+    "kind": "text",
+    "note": "Literally meaning 'said once', scholars count hundreds of hapax legomena across Homer and the Hebrew Bible.",
+    "family": "lang:hapax"
+  },
+  {
+    "difficulty": 10,
+    "prompt": "What is the name of the ancient writing style—literally 'as the ox turns'—in which alternating lines read left-to-right and then right-to-left like a ploughed field?",
+    "answers": ["Boustrophedon"],
+    "kind": "text",
+    "note": "Early Greek inscriptions and the Easter Island rongorongo script used this zigzag layout so readers' eyes never had to jump back across the tablet.",
+    "family": "lang:boustrophedon"
+  }
+]
