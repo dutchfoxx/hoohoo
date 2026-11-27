@@ -30,6 +30,27 @@ describe("question bank", () => {
     }
   });
 
+  it("keeps a pub round general and puts niche questions higher", () => {
+    const difficulty = new Map(questions.map((question) => [question.prompt, question.difficulty]));
+    const atLeast = (prompt: string, level: number) => {
+      assert.ok((difficulty.get(prompt) ?? 0) >= level, `${prompt} is ${difficulty.get(prompt)}`);
+    };
+    const atMost = (prompt: string, level: number) => {
+      assert.ok((difficulty.get(prompt) ?? 99) <= level, `${prompt} is ${difficulty.get(prompt)}`);
+    };
+    atLeast("Who recorded Drain You?", 7);
+    atLeast("Who wrote The Ambassadors?", 7);
+    atLeast("Who wrote Demons?", 7);
+    atLeast("In which year did Britain abolish slavery in most of the empire?", 7);
+    atLeast("What is the postal abbreviation for the US state of Oklahoma?", 7);
+    atLeast("What is the currency of Afghanistan?", 7);
+    atMost("What do you call a person from the Netherlands?", 3);
+    atMost("Who recorded Bohemian Rhapsody?", 2);
+    atMost("What is the capital of France?", 2);
+    const pub = questions.filter((question) => question.difficulty >= 2 && question.difficulty <= 6);
+    assert.ok(pub.length >= 1500);
+  });
+
   it("accepts every canonical answer and stored alternative", () => {
     const failures: string[] = [];
     for (const question of questions) {
