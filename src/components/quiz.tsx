@@ -166,8 +166,8 @@ export function Quiz() {
     function onKey(event: KeyboardEvent) {
       if (event.key !== "Enter" || event.repeat || event.isComposing) return;
       if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
-      const target = event.target;
-      if (target instanceof Element && target.closest("form")) return;
+      // The answer field stays focused and read-only after grading. Enter there
+      // does not submit the form, so catch it before the field sees the key.
       event.preventDefault();
       const nextMarks = [...soFar, mark];
       if (at + 1 >= total) {
@@ -181,8 +181,8 @@ export function Quiz() {
       setDraft("");
       setRevealed(null);
     }
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    window.addEventListener("keydown", onKey, true);
+    return () => window.removeEventListener("keydown", onKey, true);
   }, [screen, revealed, index, marks, round.length]);
 
   const pool = useMemo(() => poolFor(QUESTIONS, settings), [settings]);
