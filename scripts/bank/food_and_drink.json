@@ -1,0 +1,266 @@
+[
+  {
+    "difficulty": 1,
+    "prompt": "What green fruit is mashed to make the Mexican dip guacamole?",
+    "answers": ["Avocado", "Avocados"],
+    "kind": "text",
+    "note": "The name guacamole comes from the Nahuatl word 'āhuacamolli', literally meaning avocado sauce.",
+    "family": "food:guacamole"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which classic Italian pizza is topped with red tomato, white mozzarella, and green basil to mirror the colours of the Italian flag?",
+    "answers": ["Margherita", "Pizza Margherita", "Margherita pizza"],
+    "kind": "text",
+    "note": "Legend says Neapolitan pizzaiolo Raffaele Esposito created it in 1889 to honour Queen Margherita of Savoy.",
+    "family": "food:margherita"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which Japanese dish consists of vinegared rice paired with ingredients such as raw fish, vegetables, or nori seaweed?",
+    "answers": ["Sushi"],
+    "kind": "text",
+    "note": "Strictly speaking, 'sushi' refers to the seasoned rice rather than raw fish—plain sliced raw fish is sashimi.",
+    "family": "food:sushi"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which sparkling French wine can legally carry its famous name only when produced in a specific region northeast of Paris?",
+    "answers": ["Champagne"],
+    "kind": "text",
+    "note": "Early English winemakers actually helped perfect the fizz because their coal-fired furnaces made thicker glass bottles that didn't explode.",
+    "family": "food:champagne"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which famous dry Irish stout, brewed at St. James's Gate in Dublin since 1759, is famed for its velvety white head?",
+    "answers": ["Guinness"],
+    "kind": "text",
+    "note": "Arthur Guinness famously signed a 9,000-year lease on the Dublin brewery for £45 a year.",
+    "family": "food:guinness"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What legume is the primary ingredient in traditional Middle Eastern hummus?",
+    "answers": ["Chickpeas", "Chickpea", "Garbanzo beans", "Garbanzo bean"],
+    "kind": "text",
+    "note": "Blended with tahini, lemon juice, and garlic, the Arabic word 'ḥummuṣ' simply means chickpeas.",
+    "family": "food:hummus"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Italian coffee-flavoured dessert has a name that translates literally as 'pick me up'?",
+    "answers": ["Tiramisu", "Tiramisù"],
+    "kind": "text",
+    "note": "Made with espresso-soaked ladyfingers and mascarpone, it was popularised in Treviso in the late 1960s.",
+    "family": "food:tiramisu"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is the most expensive spice in the world by weight, harvested by hand from the delicate red stigmas of a crocus flower?",
+    "answers": ["Saffron"],
+    "kind": "text",
+    "note": "It takes roughly 150,000 individual crocus flowers to produce a single kilogram of dried saffron.",
+    "family": "food:saffron"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which traditional Greek dip combines strained yoghurt, cucumber, garlic, olive oil, and herbs?",
+    "answers": ["Tzatziki"],
+    "kind": "text",
+    "note": "Its name traces back through Turkish 'cacık' to the Persian word for herbs.",
+    "family": "food:tzatziki"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Mexican spirit is distilled exclusively from the fermented heart of the blue agave plant?",
+    "answers": ["Tequila"],
+    "kind": "text",
+    "note": "Like Champagne, true tequila can only be produced in designated Mexican regions—principally the state of Jalisco.",
+    "family": "food:tequila"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which famous British dark yeast-extract spread—whose slogan admits you either love it or hate it—was created in 1902 from leftover brewery yeast?",
+    "answers": ["Marmite"],
+    "kind": "text",
+    "note": "It began in Burton upon Trent, putting spare yeast from the Bass brewery to work instead of throwing it away.",
+    "family": "food:marmite"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which spicy green paste is traditionally served in tiny dabs beside sushi, though most restaurant versions outside Japan are actually dyed horseradish?",
+    "answers": ["Wasabi"],
+    "kind": "text",
+    "note": "True wasabi rhizomes are notoriously finicky to grow and lose their aromatic punch within 15 minutes of being freshly grated.",
+    "family": "food:wasabi"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which fragrant citrus fruit gives Earl Grey tea its signature floral aroma?",
+    "answers": ["Bergamot", "Bergamot orange"],
+    "kind": "text",
+    "note": "Most of the world's bergamot oil comes from a narrow strip of coastline in Calabria, southern Italy.",
+    "family": "food:earl-grey"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is the national dish of Canada, consisting of crispy fries smothered in cheese curds and warm gravy?",
+    "answers": ["Poutine"],
+    "kind": "text",
+    "note": "Born in rural Quebec diners in the late 1950s, fresh curds should squeak against your teeth when you bite them.",
+    "family": "food:poutine"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which fermented Korean side dish, most commonly made from napa cabbage and chilli paste, is served at almost every Korean meal?",
+    "answers": ["Kimchi"],
+    "kind": "text",
+    "note": "There are hundreds of regional varieties, and many Korean households keep a dedicated kimchi refrigerator.",
+    "family": "food:kimchi"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which savoury dark British condiment—fermented with anchovies, vinegar, molasses, and tamarind—was created in the 1830s by chemists John Wheeley Lea and William Henry Perrins?",
+    "answers": ["Worcestershire sauce", "Worcester sauce", "Lea & Perrins"],
+    "kind": "text",
+    "note": "Legend says their first experimental batch tasted so awful they left it to rot in a cellar—only to discover months later that fermentation had turned it delicious.",
+    "family": "food:worcestershire"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which bitter botanical—originally taken to ward off malaria in colonial India—gave tonic water its distinctive flavour and fluorescent glow under UV light?",
+    "answers": ["Quinine"],
+    "kind": "text",
+    "note": "British officers mixed it with gin, lime, and sugar to make the bitter medicine go down, inventing the gin and tonic.",
+    "family": "food:quinine"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which notorious Southeast Asian fruit is prized as the 'king of fruits' for its custardy flesh yet banned from hotels and subways for its pungent smell?",
+    "answers": ["Durian"],
+    "kind": "text",
+    "note": "Writers have described its aroma as a baffling cross between sweet vanilla custard, rotten onions, and gym socks.",
+    "family": "food:durian"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is the Japanese term for the savoury 'fifth taste' alongside sweet, sour, salty, and bitter?",
+    "answers": ["Umami"],
+    "kind": "text",
+    "note": "Chemist Kikunae Ikeda identified it in 1908 after wondering what gave his wife's kombu kelp broth such mouth-filling richness.",
+    "family": "food:umami"
+  },
+  {
+    "difficulty": 6,
+    "prompt": "Which classic Italian pasta shape's name translates literally as 'little worms'?",
+    "answers": ["Vermicelli"],
+    "kind": "text",
+    "note": "Italian pasta names are delightfully literal: farfalle means butterflies, orecchiette means little ears, and strozzapreti means priest-stranglers.",
+    "family": "food:vermicelli"
+  },
+  {
+    "difficulty": 6,
+    "prompt": "What is the name of the chemical reaction between amino acids and sugars that browns toasted bread, seared steaks, and roasted coffee beans?",
+    "answers": ["Maillard reaction", "The Maillard reaction"],
+    "kind": "text",
+    "note": "Named after French chemist Louis-Camille Maillard in 1912, it is separate from caramelisation and creates hundreds of savoury flavour compounds.",
+    "family": "food:maillard"
+  },
+  {
+    "difficulty": 6,
+    "prompt": "Which classic cocktail—equal parts gin, Campari, and sweet vermouth—was reportedly invented in Florence in 1919 when a count asked for a stronger Americano?",
+    "answers": ["Negroni", "A Negroni"],
+    "kind": "text",
+    "note": "Count Camillo Negroni asked bartender Fosco Scarselli to swap the soda water for gin and trade the lemon twist for orange peel.",
+    "family": "food:negroni"
+  },
+  {
+    "difficulty": 6,
+    "prompt": "Which delicacy from Japan—requiring a specially licensed chef to prepare safely—is sliced from a pufferfish whose organs contain lethal tetrodotoxin?",
+    "answers": ["Fugu"],
+    "kind": "text",
+    "note": "Apprentice fugu chefs train for years and must pass a strict practical exam that includes eating the fish they just prepared.",
+    "family": "food:fugu"
+  },
+  {
+    "difficulty": 7,
+    "prompt": "Which classic French cooking phrase refers to chopping, measuring, and laying out every ingredient neatly before turning on the stove?",
+    "answers": ["Mise en place"],
+    "kind": "text",
+    "note": "Literally 'putting in place', professional kitchens treat it as a religion rather than just a tidy habit.",
+    "family": "food:mise-en-place"
+  },
+  {
+    "difficulty": 7,
+    "prompt": "What French wine-making term describes the unique combination of soil, climate, and topography that gives a vineyard's grapes their unmistakable sense of place?",
+    "answers": ["Terroir"],
+    "kind": "text",
+    "note": "Taken from the French word 'terre' (land), winemakers insist two plots separated by a single stone wall can taste completely different.",
+    "family": "food:terroir"
+  },
+  {
+    "difficulty": 7,
+    "prompt": "Which ultra-rare Indonesian coffee is harvested from beans that have passed through the digestive tract of an Asian palm civet?",
+    "answers": ["Kopi luwak", "Civet coffee"],
+    "kind": "text",
+    "note": "Digestive enzymes reportedly smooth out the bean's bitterness, though animal-welfare concerns have led many chefs to boycott caged production.",
+    "family": "food:kopi-luwak"
+  },
+  {
+    "difficulty": 8,
+    "prompt": "Which infamous Sardinian sheep's milk cheese is deliberately fermented using live insect larvae?",
+    "answers": ["Casu marzu", "Casu martzu"],
+    "kind": "text",
+    "note": "Its name literally means 'rotten cheese', and diners are advised to shield their eyes because disturbed maggots can leap 15 centimetres.",
+    "family": "food:casu-marzu"
+  },
+  {
+    "difficulty": 8,
+    "prompt": "Which spongy, tangy Ethiopian sourdough flatbread made from teff flour traditionally doubles as both plate and cutlery?",
+    "answers": ["Injera"],
+    "kind": "text",
+    "note": "Diners tear off strips of injera with their right hand to scoop up spicy stews called wots.",
+    "family": "food:injera"
+  },
+  {
+    "difficulty": 8,
+    "prompt": "What is the French culinary name for the classic trio of diced onion, carrot, and celery that forms the aromatic base of countless soups and sauces?",
+    "answers": ["Mirepoix"],
+    "kind": "text",
+    "note": "Named after the 18th-century Duke of Lévis-Mirepoix whose chef popularised it, Louisiana's Cajun 'holy trinity' swaps carrot for green bell pepper.",
+    "family": "food:mirepoix"
+  },
+  {
+    "difficulty": 9,
+    "prompt": "Which 19th-century French chef—nicknamed 'the king of chefs and the chef of kings'—codified the five French 'mother sauces' and invented Peach Melba?",
+    "answers": ["Auguste Escoffier", "Georges Auguste Escoffier", "Escoffier"],
+    "kind": "name",
+    "note": "He also created the modern kitchen brigade system while running the kitchens at London's Savoy and Ritz hotels.",
+    "family": "food:escoffier"
+  },
+  {
+    "difficulty": 9,
+    "prompt": "What is the name of the pungent ancient Roman fermented fish sauce that was poured over almost everything like modern ketchup?",
+    "answers": ["Garum", "Liquamen"],
+    "kind": "text",
+    "note": "Factories around Pompeii produced it on an industrial scale—and modern Southeast Asian fish sauce is its closest living culinary relative.",
+    "family": "food:garum"
+  },
+  {
+    "difficulty": 10,
+    "prompt": "What is the name of the notorious Swedish tinned fermented Baltic herring—so pungent that tins bulge with gas and locals often open them outdoors underwater?",
+    "answers": ["Surströmming", "Surstromming"],
+    "kind": "text",
+    "note": "Several major European airlines have banned tins of surströmming from luggage over fears the pressurised cans could burst mid-flight.",
+    "family": "food:surstromming"
+  },
+  {
+    "difficulty": 10,
+    "prompt": "What Spanish word names the prized, crispy caramelised layer of toasted rice that forms on the very bottom of a well-made paella pan?",
+    "answers": ["Socarrat"],
+    "kind": "text",
+    "note": "Cooks listen closely for a gentle crackling sound at the end of cooking—crossing the razor-thin line between golden socarrat and burnt rice.",
+    "family": "food:socarrat"
+  }
+]

@@ -10,45 +10,66 @@ const questions = JSON.parse(
 ) as Question[];
 
 describe("question bank", () => {
-  it("has 5000 ranked questions across the categories", () => {
-    assert.ok(questions.length >= 5000);
+  it("has exactly 500 well-balanced, ranked questions across all categories", () => {
+    assert.equal(questions.length, 500);
     const ids = new Set(questions.map((question) => question.id));
     assert.equal(ids.size, questions.length);
     const prompts = new Set(questions.map((question) => question.prompt.toLowerCase()));
     assert.equal(prompts.size, questions.length);
+
     for (const question of questions) {
       assert.ok(CATEGORIES.includes(question.category), question.category);
       assert.ok(question.difficulty >= 1 && question.difficulty <= 10);
       assert.ok(question.answers.length > 0);
-      assert.ok(question.prompt.endsWith("?"));
+      assert.ok(question.prompt.endsWith("?"), question.prompt);
+      assert.ok(question.note && question.note.trim().length > 0, `missing note: ${question.prompt}`);
     }
-    for (const level of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) {
-      assert.ok(questions.some((question) => question.difficulty === level), `missing difficulty ${level}`);
-    }
+
     for (const category of CATEGORIES) {
-      assert.ok(questions.some((question) => question.category === category), category);
+      const inCategory = questions.filter((question) => question.category === category);
+      assert.ok(
+        inCategory.length >= 33 && inCategory.length <= 34,
+        `${category} has ${inCategory.length} questions`,
+      );
+      for (const level of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) {
+        const atLevel = inCategory.filter((question) => question.difficulty === level);
+        assert.ok(
+          atLevel.length >= 2,
+          `${category} has only ${atLevel.length} questions at difficulty ${level}`,
+        );
+      }
     }
   });
 
-  it("keeps a pub round general and puts niche questions higher", () => {
-    const difficulty = new Map(questions.map((question) => [question.prompt, question.difficulty]));
-    const atLeast = (prompt: string, level: number) => {
-      assert.ok((difficulty.get(prompt) ?? 0) >= level, `${prompt} is ${difficulty.get(prompt)}`);
+  it("calibrates easy warm-ups low and specialist wipeouts high across presets", () => {
+    const byFamily = new Map(questions.map((question) => [question.family, question.difficulty]));
+    const atMost = (family: string, level: number) => {
+      assert.ok((byFamily.get(family) ?? 99) <= level, `${family} is ${byFamily.get(family)}`);
     };
-    const atMost = (prompt: string, level: number) => {
-      assert.ok((difficulty.get(prompt) ?? 99) <= level, `${prompt} is ${difficulty.get(prompt)}`);
+    const atLeast = (family: string, level: number) => {
+      assert.ok((byFamily.get(family) ?? 0) >= level, `${family} is ${byFamily.get(family)}`);
     };
-    atLeast("Who recorded Drain You?", 7);
-    atLeast("Who wrote The Ambassadors?", 7);
-    atLeast("Who wrote Demons?", 7);
-    atLeast("In which year did Britain abolish slavery in most of the empire?", 7);
-    atLeast("What is the postal abbreviation for the US state of Oklahoma?", 7);
-    atLeast("What is the currency of Afghanistan?", 7);
-    atMost("What do you call a person from the Netherlands?", 3);
-    atMost("Who recorded Bohemian Rhapsody?", 2);
-    atMost("What is the capital of France?", 2);
-    const pub = questions.filter((question) => question.difficulty >= 2 && question.difficulty <= 6);
-    assert.ok(pub.length >= 1500);
+
+    atMost("geo:italy", 2);
+    atMost("sci:mars", 2);
+    atMost("lit:sherlock", 2);
+    atMost("mus:queen", 2);
+    atMost("food:guacamole", 2);
+
+    atLeast("geo:bir-tawil", 9);
+    atLeast("lang:hapax", 9);
+    atLeast("math:banach-tarski", 9);
+    atLeast("myth:ratatoskr", 9);
+    atLeast("gk:zarf", 9);
+
+    const gentle = questions.filter((q) => q.difficulty >= 1 && q.difficulty <= 3);
+    const pub = questions.filter((q) => q.difficulty >= 2 && q.difficulty <= 6);
+    const keen = questions.filter((q) => q.difficulty >= 5 && q.difficulty <= 8);
+    const fiendish = questions.filter((q) => q.difficulty >= 8 && q.difficulty <= 10);
+    assert.ok(gentle.length >= 150, `gentle pool too small: ${gentle.length}`);
+    assert.ok(pub.length >= 290, `pub pool too small: ${pub.length}`);
+    assert.ok(keen.length >= 200, `keen pool too small: ${keen.length}`);
+    assert.ok(fiendish.length >= 100, `fiendish pool too small: ${fiendish.length}`);
   });
 
   it("accepts every canonical answer and stored alternative", () => {
@@ -64,31 +85,28 @@ describe("question bank", () => {
     assert.deepEqual(failures, []);
   });
 
-  it("deals a round inside the chosen band", () => {
+  it("deals a round inside the chosen band and spreads across categories", () => {
     const settings = {
       categories: [...CATEGORIES],
       count: 10,
-      minDifficulty: 3,
+      minDifficulty: 2,
       maxDifficulty: 6,
     };
-    const round = dealRound(questions, settings, () => 0.3);
-    assert.equal(round.length, 10);
-    for (const question of round) {
-      assert.ok(question.difficulty >= 3 && question.difficulty <= 6);
+    for (let seed = 1; seed <= 30; seed++) {
+      const round = dealRound(questions, settings, rng(seed));
+      assert.equal(round.length, 10);
+      const uniqueCategories = new Set(round.map((q) => q.category));
+      assert.equal(uniqueCategories.size, 10, `expected 10 distinct categories, got ${uniqueCategories.size}`);
+      for (const question of round) {
+        assert.ok(question.difficulty >= 2 && question.difficulty <= 6);
+      }
     }
-    assert.ok(poolFor(questions, { ...settings, categories: ["Geography"] }).length > 100);
+    assert.ok(poolFor(questions, { ...settings, categories: ["Geography"] }).length >= 20);
   });
 
-  it("spends each question shape once before repeating it", () => {
-    const iso = questions.filter((question) => question.subtype === "geo-iso");
-    const atomic = questions.filter((question) => question.subtype === "element-atomic");
-    const symbol = questions.filter((question) => question.subtype === "element-symbol");
-    assert.ok(iso.length > 20);
-    assert.ok(atomic.length > 20);
-    assert.ok(symbol.length > 20);
-
+  it("spends each question shape and fact once before repeating it", () => {
     const rounds = (settings: {
-      categories: typeof CATEGORIES[number][];
+      categories: (typeof CATEGORIES)[number][];
       count: number;
       minDifficulty: number;
       maxDifficulty: number;
@@ -109,19 +127,8 @@ describe("question bank", () => {
       return repeats;
     };
 
-    const pub = {
-      categories: [...CATEGORIES],
-      count: 10,
-      minDifficulty: 2,
-      maxDifficulty: 6,
-    };
-    assert.deepEqual(rounds(pub), []);
     assert.deepEqual(
-      rounds({ categories: ["Geography"], count: 10, minDifficulty: 1, maxDifficulty: 10 }),
-      [],
-    );
-    assert.deepEqual(
-      rounds({ categories: ["Science"], count: 10, minDifficulty: 2, maxDifficulty: 6 }),
+      rounds({ categories: [...CATEGORIES], count: 10, minDifficulty: 2, maxDifficulty: 6 }),
       [],
     );
     assert.deepEqual(
@@ -129,13 +136,22 @@ describe("question bank", () => {
       [],
     );
 
-    const mixed = { categories: ["General Knowledge" as const], count: 10, minDifficulty: 1, maxDifficulty: 10 };
+    const mixed = {
+      categories: ["General Knowledge" as const],
+      count: 10,
+      minDifficulty: 1,
+      maxDifficulty: 10,
+    };
     const goldSymbol = card("gold-symbol", "element-symbol");
     goldSymbol.family = "element:Au";
     const goldAtomic = card("gold-atomic", "element-atomic");
     goldAtomic.family = "element:Au";
     const spread = dealRound(
-      [goldSymbol, goldAtomic, ...Array.from({ length: 5 }, (_, index) => card(`fresh-${index}`, `shape-${index}`))],
+      [
+        goldSymbol,
+        goldAtomic,
+        ...Array.from({ length: 5 }, (_, index) => card(`fresh-${index}`, `shape-${index}`)),
+      ],
       { ...mixed, count: 3 },
       () => 0.1,
     );
