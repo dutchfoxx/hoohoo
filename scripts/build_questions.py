@@ -744,24 +744,20 @@ def element_bank():
         family = f"element:{symbol}"
         add(f"What is the chemical symbol for {name.lower()}?", [symbol], diff, "short", "Science", "", family)
         add(f"Which element has the chemical symbol {symbol}?", names, diff, "text", "Science", "", family)
-        add(
-            f"What is the atomic number of {name.lower()}?",
-            [str(index)],
-            min(10, diff + 2),
-            "number",
-            "Science",
-            "",
-            f"element-z:{symbol}",
-        )
-        add(
-            f"Which element has atomic number {index}?",
-            names,
-            min(10, diff + 1),
-            "text",
-            "Science",
-            "",
-            f"element-z:{symbol}",
-        )
+        # One atomic-number card per element (same family as symbol cards so a round does not
+        # pile symbol + Z for the same element). Skip the heaviest 32: pub-quiz fare, not
+        # rote-memorise-through-the-table. No "element with atomic number N" reverses — they
+        # dominated Science and are miserable for large N.
+        if index <= 86:
+            add(
+                f"What is the atomic number of {name.lower()}?",
+                [str(index)],
+                min(10, diff + 2),
+                "number",
+                "Science",
+                "",
+                family,
+            )
 
 
 US_STATES = [
@@ -983,10 +979,12 @@ def main():
     import extras
     import more_culture
     import more_facts
+    import pub_breadth
 
     extras.contribute(add)
     more_culture.contribute(add)
     more_facts.contribute(add)
+    pub_breadth.contribute(add)
     load_tables()
     if len(QUESTIONS) < 5000:
         raise SystemExit(f"Only {len(QUESTIONS)} questions. Need at least 5000.")

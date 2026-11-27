@@ -564,9 +564,6 @@ Which element has the symbol Fe?|iron|2|Science|text|
 Which element has the symbol Au?|gold|1|Science|text|
 Which element has the symbol Pb?|lead|3|Science|text|
 What is the first element on the periodic table?|hydrogen|1|Science|text|
-What is the atomic number of carbon?|6|3|Science|number|
-What is the atomic number of oxygen?|8|3|Science|number|
-What is the atomic number of gold?|79|5|Science|number|
 In which city is the Spanish Steps?|Rome|3|Geography|place|
 In which city is the Trevi Fountain?|Rome|2|Geography|place|
 In which city is La Scala opera house?|Milan|3|Geography|place|
