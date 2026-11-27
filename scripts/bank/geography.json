@@ -5,7 +5,8 @@
     "answers": ["Italy"],
     "kind": "place",
     "note": "Sicily sits just off the toe, looking like a football about to be kicked.",
-    "family": "geo:italy"
+    "family": "geo:italy",
+    "choices": ["Italy", "Greece", "Portugal", "Croatia"]
   },
   {
     "difficulty": 1,
@@ -13,7 +14,8 @@
     "answers": ["Egypt"],
     "kind": "place",
     "note": "They stand on the Giza Plateau on the outskirts of Greater Cairo.",
-    "family": "geo:egypt"
+    "family": "geo:egypt",
+    "choices": ["Egypt", "Sudan", "Mexico", "Peru"]
   },
   {
     "difficulty": 1,
@@ -21,7 +23,8 @@
     "answers": ["The Himalayas", "Himalayas", "Himalaya"],
     "kind": "place",
     "note": "The name comes from Sanskrit meaning 'abode of snow'.",
-    "family": "geo:himalayas"
+    "family": "geo:himalayas",
+    "choices": ["The Himalayas", "The Karakoram", "The Hindu Kush", "The Kunlun"]
   },
   {
     "difficulty": 2,
@@ -29,7 +32,8 @@
     "answers": ["Brazil"],
     "kind": "place",
     "note": "Roughly 60% of the Amazon lies within Brazil's borders.",
-    "family": "geo:brazil-amazon"
+    "family": "geo:brazil-amazon",
+    "choices": ["Brazil", "Peru", "Colombia", "Venezuela"]
   },
   {
     "difficulty": 2,
@@ -37,7 +41,8 @@
     "answers": ["San Francisco"],
     "kind": "place",
     "note": "Despite the name, its official paint colour is 'International Orange'.",
-    "family": "geo:san-francisco"
+    "family": "geo:san-francisco",
+    "choices": ["San Francisco", "Oakland", "Sausalito", "San Jose"]
   },
   {
     "difficulty": 2,
@@ -45,7 +50,8 @@
     "answers": ["Japan"],
     "kind": "place",
     "note": "Fuji last erupted in 1707 and sits about 100 kilometres southwest of Tokyo.",
-    "family": "geo:japan-fuji"
+    "family": "geo:japan-fuji",
+    "choices": ["Japan", "Indonesia", "Taiwan", "Philippines"]
   },
   {
     "difficulty": 2,
@@ -53,7 +59,8 @@
     "answers": ["Pacific Ocean", "Pacific", "The Pacific"],
     "kind": "place",
     "note": "It covers more surface area than all of Earth's landmasses combined.",
-    "family": "geo:pacific"
+    "family": "geo:pacific",
+    "choices": ["Pacific Ocean", "Atlantic Ocean", "Indian Ocean", "Arctic Ocean"]
   },
   {
     "difficulty": 3,
@@ -62,7 +69,8 @@
     "kind": "place",
     "note": "Construction began in 1913 after an international design competition won by Walter and Marion Griffin.",
     "family": "geo:canberra",
-    "subtype": "capital"
+    "subtype": "capital",
+    "choices": ["Canberra", "Sydney", "Melbourne", "Brisbane"]
   },
   {
     "difficulty": 3,
@@ -70,7 +78,8 @@
     "answers": ["Strait of Gibraltar", "Gibraltar"],
     "kind": "place",
     "note": "At its narrowest point, Europe and Africa are only about 14 kilometres apart.",
-    "family": "geo:gibraltar"
+    "family": "geo:gibraltar",
+    "choices": ["Strait of Gibraltar", "Strait of Messina", "Strait of Hormuz", "Strait of Dover"]
   },
   {
     "difficulty": 3,
@@ -78,7 +87,8 @@
     "answers": ["Canada"],
     "kind": "place",
     "note": "Counting its tens of thousands of Arctic islands, it stretches over 200,000 kilometres.",
-    "family": "geo:canada-coast"
+    "family": "geo:canada-coast",
+    "choices": ["Canada", "Russia", "Norway", "Indonesia"]
   },
   {
     "difficulty": 3,
@@ -86,7 +96,8 @@
     "answers": ["Tanzania"],
     "kind": "place",
     "note": "It is a dormant volcano and the tallest free-standing mountain in the world.",
-    "family": "geo:kilimanjaro"
+    "family": "geo:kilimanjaro",
+    "choices": ["Tanzania", "Kenya", "Uganda", "Ethiopia"]
   },
   {
     "difficulty": 3,
@@ -94,7 +105,8 @@
     "answers": ["Istanbul"],
     "kind": "place",
     "note": "Previously known as Byzantium and Constantinople, it is Turkey's largest city—though Ankara is the capital.",
-    "family": "geo:istanbul"
+    "family": "geo:istanbul",
+    "choices": ["Istanbul", "Ankara", "Athens", "Cairo"]
   },
   {
     "difficulty": 4,
@@ -102,7 +114,8 @@
     "answers": ["Nepal"],
     "kind": "place",
     "note": "Its double-pennant crimson flag represents the Himalayas as well as Hinduism and Buddhism.",
-    "family": "geo:nepal-flag"
+    "family": "geo:nepal-flag",
+    "choices": ["Nepal", "Bhutan", "India", "Pakistan"]
   },
   {
     "difficulty": 4,
@@ -110,7 +123,8 @@
     "answers": ["France"],
     "kind": "place",
     "note": "Territories from French Polynesia to Réunion stretch French clocks all the way around the globe.",
-    "family": "geo:france-timezones"
+    "family": "geo:france-timezones",
+    "choices": ["France", "Russia", "United States", "United Kingdom"]
   },
   {
     "difficulty": 4,
@@ -118,7 +132,8 @@
     "answers": ["The Danube", "Danube", "Danube River"],
     "kind": "place",
     "note": "It also passes through four national capitals: Vienna, Bratislava, Budapest, and Belgrade.",
-    "family": "geo:danube"
+    "family": "geo:danube",
+    "choices": ["The Danube", "The Rhine", "The Elbe", "The Vistula"]
   },
   {
     "difficulty": 4,
@@ -126,7 +141,8 @@
     "answers": ["Vatican City", "The Vatican", "Holy See"],
     "kind": "place",
     "note": "At just 0.49 square kilometres, you can walk around its entire border in under an hour.",
-    "family": "geo:vatican"
+    "family": "geo:vatican",
+    "choices": ["Vatican City", "Monaco", "San Marino", "Nauru"]
   },
   {
     "difficulty": 5,
@@ -134,7 +150,8 @@
     "answers": ["Jordan"],
     "kind": "place",
     "note": "Built by the Nabataeans, Petra's Treasury facade famously stood in for the Canyon of the Crescent Moon in Indiana Jones.",
-    "family": "geo:petra"
+    "family": "geo:petra",
+    "choices": ["Jordan", "Israel", "Saudi Arabia", "Egypt"]
   },
   {
     "difficulty": 5,
@@ -142,7 +159,8 @@
     "answers": ["Sargasso Sea", "The Sargasso Sea", "Sargasso"],
     "kind": "place",
     "note": "It is named after the floating golden-brown Sargassum seaweed that blankets its calm waters.",
-    "family": "geo:sargasso"
+    "family": "geo:sargasso",
+    "choices": ["Sargasso Sea", "Labrador Sea", "Irminger Sea", "Celtic Sea"]
   },
   {
     "difficulty": 5,
@@ -150,7 +168,8 @@
     "answers": ["Lesotho"],
     "kind": "place",
     "note": "Every point in Lesotho sits at least 1,400 metres above sea level, earning it the nickname 'Kingdom in the Sky'.",
-    "family": "geo:lesotho"
+    "family": "geo:lesotho",
+    "choices": ["Lesotho", "Eswatini", "Botswana", "Namibia"]
   },
   {
     "difficulty": 5,
@@ -159,7 +178,8 @@
     "kind": "place",
     "note": "Urban planner Lúcio Costa and architect Oscar Niemeyer completed its core in just 41 months.",
     "family": "geo:brasilia",
-    "subtype": "capital"
+    "subtype": "capital",
+    "choices": ["Brasília", "Rio de Janeiro", "São Paulo", "Salvador"]
   },
   {
     "difficulty": 6,
@@ -167,7 +187,8 @@
     "answers": ["Siberia"],
     "kind": "place",
     "note": "It holds roughly a fifth of all unfrozen freshwater on the planet's surface.",
-    "family": "geo:baikal"
+    "family": "geo:baikal",
+    "choices": ["Siberia", "Kamchatka", "Yakutia", "Caucasus"]
   },
   {
     "difficulty": 6,
@@ -175,7 +196,8 @@
     "answers": ["Finland"],
     "kind": "place",
     "note": "Finnish belongs to the Uralic language family, making it a distant cousin of Hungarian and Estonian rather than Swedish.",
-    "family": "geo:finland-suomi"
+    "family": "geo:finland-suomi",
+    "choices": ["Finland", "Estonia", "Sweden", "Hungary"]
   },
   {
     "difficulty": 6,
@@ -183,7 +205,8 @@
     "answers": ["Alaska"],
     "kind": "place",
     "note": "Semisopochnoi Island lies in the Eastern Hemisphere, technically beating Maine for easternmost longitude.",
-    "family": "geo:alaska-meridian"
+    "family": "geo:alaska-meridian",
+    "choices": ["Alaska", "Hawaii", "Maine", "California"]
   },
   {
     "difficulty": 6,
@@ -191,7 +214,8 @@
     "answers": ["Lake Titicaca", "Titicaca"],
     "kind": "place",
     "note": "It sits at 3,812 metres above sea level, where the Uros people famously build floating islands from totora reeds.",
-    "family": "geo:titicaca"
+    "family": "geo:titicaca",
+    "choices": ["Lake Titicaca", "Lake Poopó", "Lake Junín", "Lake Chungará"]
   },
   {
     "difficulty": 7,
@@ -199,7 +223,8 @@
     "answers": ["Atacama Desert", "Atacama", "The Atacama"],
     "kind": "place",
     "note": "Some weather stations there have gone decades without recording a single drop of rain.",
-    "family": "geo:atacama"
+    "family": "geo:atacama",
+    "choices": ["Atacama Desert", "Namib Desert", "Sechura Desert", "Patagonian Desert"]
   },
   {
     "difficulty": 7,
@@ -207,7 +232,8 @@
     "answers": ["Uzbekistan"],
     "kind": "place",
     "note": "All five of its neighbours are themselves landlocked, though the Caspian Sea is technically an inland basin.",
-    "family": "geo:uzbekistan"
+    "family": "geo:uzbekistan",
+    "choices": ["Uzbekistan", "Kazakhstan", "Kyrgyzstan", "Tajikistan"]
   },
   {
     "difficulty": 7,
@@ -215,7 +241,8 @@
     "answers": ["Ecuador"],
     "kind": "place",
     "note": "Even though Everest is taller above sea level, Chimborazo's peak sticks out over two kilometres farther into space.",
-    "family": "geo:chimborazo"
+    "family": "geo:chimborazo",
+    "choices": ["Ecuador", "Peru", "Colombia", "Bolivia"]
   },
   {
     "difficulty": 8,
@@ -223,7 +250,8 @@
     "answers": ["Point Nemo"],
     "kind": "place",
     "note": "Named after Jules Verne's Captain Nemo, the nearest humans to it are often astronauts aboard the International Space Station.",
-    "family": "geo:point-nemo"
+    "family": "geo:point-nemo",
+    "choices": ["Point Nemo", "Null Island", "Cape Horn", "Point Barrow"]
   },
   {
     "difficulty": 8,
@@ -231,7 +259,8 @@
     "answers": ["Congo River", "The Congo", "Congo"],
     "kind": "place",
     "note": "It is also the deepest measured river on Earth, plunging over 220 metres in places.",
-    "family": "geo:congo-river"
+    "family": "geo:congo-river",
+    "choices": ["Congo River", "Nile River", "Niger River", "Zambezi River"]
   },
   {
     "difficulty": 8,
@@ -239,7 +268,8 @@
     "answers": ["Strait of Malacca", "Malacca Strait", "Malacca"],
     "kind": "place",
     "note": "Roughly a quarter of the world's traded goods pass through this narrow channel each year.",
-    "family": "geo:malacca"
+    "family": "geo:malacca",
+    "choices": ["Strait of Malacca", "Strait of Sunda", "Strait of Singapore", "Strait of Makassar"]
   },
   {
     "difficulty": 9,
@@ -247,7 +277,8 @@
     "answers": ["Turkmenistan"],
     "kind": "place",
     "note": "Soviet geologists reportedly lit the collapsing gas pocket expecting it to burn out in weeks.",
-    "family": "geo:turkmenistan-darvaza"
+    "family": "geo:turkmenistan-darvaza",
+    "choices": ["Turkmenistan", "Uzbekistan", "Kazakhstan", "Tajikistan"]
   },
   {
     "difficulty": 9,
@@ -255,7 +286,8 @@
     "answers": ["Svalbard", "Spitsbergen"],
     "kind": "place",
     "note": "Located on the island of Spitsbergen, the vault safeguards over a million backup crop seed samples.",
-    "family": "geo:svalbard"
+    "family": "geo:svalbard",
+    "choices": ["Svalbard", "Jan Mayen", "Lofoten", "Vesterålen"]
   },
   {
     "difficulty": 10,
@@ -263,7 +295,8 @@
     "answers": ["Bidasoa", "Bidasoa River", "The Bidasoa"],
     "kind": "place",
     "note": "It is the world's smallest condominium, changing hands quietly every February and August since 1659.",
-    "family": "geo:pheasant-island"
+    "family": "geo:pheasant-island",
+    "choices": ["Bidasoa", "Nivelle", "Adour", "Garonne"]
   },
   {
     "difficulty": 10,
@@ -271,6 +304,7 @@
     "answers": ["Bir Tawil"],
     "kind": "place",
     "note": "Claiming it would mean giving up the far larger, coastal Hala'ib Triangle—so both nations leave Bir Tawil unclaimed.",
-    "family": "geo:bir-tawil"
+    "family": "geo:bir-tawil",
+    "choices": ["Bir Tawil", "Hala'ib Triangle", "Ilemi Triangle", "Abyei Area"]
   }
 ]

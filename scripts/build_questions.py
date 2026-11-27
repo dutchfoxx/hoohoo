@@ -69,6 +69,18 @@ def validate_entry(category: str, index: int, entry: dict) -> dict:
     if not answers:
         raise SystemExit(f"{category}[{index}]: missing answers for {prompt!r}")
 
+    choices = clean_answers(entry.get("choices", []))
+    if len(choices) != 4:
+        raise SystemExit(f"{category}[{index}]: need exactly 4 choices for {prompt!r}")
+    if choices[0].casefold() != answers[0].casefold():
+        raise SystemExit(
+            f"{category}[{index}]: choices[0] must be the canonical answer {answers[0]!r}, got {choices[0]!r}"
+        )
+    accepted = {answer.casefold() for answer in answers}
+    for foil in choices[1:]:
+        if foil.casefold() in accepted:
+            raise SystemExit(f"{category}[{index}]: distractor {foil!r} is also an accepted answer")
+
     canonical = answers[0]
     if kind == "year" and not re.fullmatch(r"\d{3,4}", canonical):
         raise SystemExit(f"{category}[{index}]: year answer must be 3-4 digits: {canonical!r}")
@@ -86,6 +98,7 @@ def validate_entry(category: str, index: int, entry: dict) -> dict:
         "difficulty": difficulty,
         "prompt": prompt,
         "answers": answers,
+        "choices": choices,
         "kind": kind,
         "note": note,
     }

@@ -5,7 +5,8 @@
     "answers": ["Woody", "Sheriff Woody"],
     "kind": "name",
     "note": "His full canonical name is Woody Pride, named after western actor Woody Strode.",
-    "family": "film:woody"
+    "family": "film:woody",
+    "choices": ["Woody", "Jessie", "Lucky Luke", "Yosemite Sam"]
   },
   {
     "difficulty": 1,
@@ -13,7 +14,8 @@
     "answers": ["Scar"],
     "kind": "name",
     "note": "Jeremy Irons voiced him—and blew out his voice mid-way through recording 'Be Prepared', so Jim Cummings sang the final lines.",
-    "family": "film:scar"
+    "family": "film:scar",
+    "choices": ["Scar", "Jafar", "Gaston", "Hades"]
   },
   {
     "difficulty": 1,
@@ -21,7 +23,8 @@
     "answers": ["James Bond", "Bond"],
     "kind": "name",
     "note": "Ian Fleming pinched the name from the author of a real field guide titled 'Birds of the West Indies'.",
-    "family": "film:bond"
+    "family": "film:bond",
+    "choices": ["James Bond", "Jason Bourne", "Ethan Hunt", "Jack Ryan"]
   },
   {
     "difficulty": 2,
@@ -29,7 +32,8 @@
     "answers": ["DeLorean", "DeLorean DMC-12", "DMC-12"],
     "kind": "text",
     "note": "In an early draft of the script, the time machine was a refrigerator hauled to a nuclear test site.",
-    "family": "film:delorean"
+    "family": "film:delorean",
+    "choices": ["DeLorean", "Ferrari", "Porsche", "Lamborghini"]
   },
   {
     "difficulty": 2,
@@ -37,7 +41,8 @@
     "answers": ["The Simpsons", "Simpsons"],
     "kind": "text",
     "note": "Matt Groening named the characters after his own family—swapping his own name for Bart, an anagram of 'brat'.",
-    "family": "tv:simpsons"
+    "family": "tv:simpsons",
+    "choices": ["The Simpsons", "Family Guy", "King of the Hill", "The Flintstones"]
   },
   {
     "difficulty": 2,
@@ -45,7 +50,8 @@
     "answers": ["Jurassic Park"],
     "kind": "text",
     "note": "Despite the film's title, most of its star dinosaurs—including T. rex and Velociraptor—actually lived in the Cretaceous period.",
-    "family": "film:jurassic-park"
+    "family": "film:jurassic-park",
+    "choices": ["Jurassic Park", "Jurassic World", "The Lost World", "King Kong"]
   },
   {
     "difficulty": 2,
@@ -53,7 +59,8 @@
     "answers": ["Millennium Falcon", "The Millennium Falcon"],
     "kind": "text",
     "note": "Its saucer shape was supposedly inspired by George Lucas's lunch: a half-eaten hamburger with an olive on the side.",
-    "family": "film:millennium-falcon"
+    "family": "film:millennium-falcon",
+    "choices": ["Millennium Falcon", "Slave I", "Razor Crest", "Tantive IV"]
   },
   {
     "difficulty": 3,
@@ -61,7 +68,8 @@
     "answers": ["TARDIS", "The TARDIS"],
     "kind": "text",
     "note": "It stands for Time and Relative Dimension in Space—and it is stuck as a 1960s police box because its chameleon circuit broke.",
-    "family": "tv:tardis"
+    "family": "tv:tardis",
+    "choices": ["TARDIS", "DeLorean", "Time-Turner", "Phone Booth"]
   },
   {
     "difficulty": 3,
@@ -69,7 +77,8 @@
     "answers": ["Red", "Red pill", "The red pill"],
     "kind": "text",
     "note": "The falling green code in the Matrix was designed by scanning symbols from a Japanese sushi cookbook.",
-    "family": "film:matrix-pill"
+    "family": "film:matrix-pill",
+    "choices": ["Red", "Blue", "Green", "Yellow"]
   },
   {
     "difficulty": 3,
@@ -77,7 +86,8 @@
     "answers": ["Jaws"],
     "kind": "text",
     "note": "Because 'Bruce' the mechanical shark rarely worked, Spielberg hid him for most of the film—accidentally making it far scarier.",
-    "family": "film:jaws"
+    "family": "film:jaws",
+    "choices": ["Jaws", "Orca", "Piranha", "The Deep"]
   },
   {
     "difficulty": 3,
@@ -85,7 +95,8 @@
     "answers": ["Charlie Chaplin", "Charles Chaplin"],
     "kind": "name",
     "note": "Chaplin once supposedly entered a Charlie Chaplin look-alike contest—and didn't even make the finals.",
-    "family": "film:chaplin"
+    "family": "film:chaplin",
+    "choices": ["Charlie Chaplin", "Buster Keaton", "Harold Lloyd", "Stan Laurel"]
   },
   {
     "difficulty": 4,
@@ -93,7 +104,8 @@
     "answers": ["Heisenberg"],
     "kind": "name",
     "note": "He borrows the surname of German quantum physicist Werner Heisenberg, famed for the uncertainty principle.",
-    "family": "tv:breaking-bad"
+    "family": "tv:breaking-bad",
+    "choices": ["Heisenberg", "Schrödinger", "Oppenheimer", "Einstein"]
   },
   {
     "difficulty": 4,
@@ -101,7 +113,8 @@
     "answers": ["Central Perk"],
     "kind": "place",
     "note": "Their giant orange couch was found in the basement of the Warner Bros. prop studio.",
-    "family": "tv:central-perk"
+    "family": "tv:central-perk",
+    "choices": ["Central Perk", "Monk's Café", "Luke's Diner", "Café Nervosa"]
   },
   {
     "difficulty": 4,
@@ -109,7 +122,8 @@
     "answers": ["Studio Ghibli", "Ghibli"],
     "kind": "text",
     "note": "Hayao Miyazaki named it after an Italian reconnaissance plane, itself named for a hot Saharan wind.",
-    "family": "film:ghibli"
+    "family": "film:ghibli",
+    "choices": ["Studio Ghibli", "Studio Pierrot", "Studio Trigger", "Studio Bones"]
   },
   {
     "difficulty": 4,
@@ -117,7 +131,8 @@
     "answers": ["Parasite"],
     "kind": "text",
     "note": "Director Bong Joon-ho famously joked in his Golden Globes speech about overcoming 'the one-inch-tall barrier of subtitles'.",
-    "family": "film:parasite"
+    "family": "film:parasite",
+    "choices": ["Parasite", "Oldboy", "The Handmaiden", "Memories of Murder"]
   },
   {
     "difficulty": 5,
@@ -125,7 +140,8 @@
     "answers": ["Overlook Hotel", "The Overlook", "The Overlook Hotel"],
     "kind": "place",
     "note": "Stephen King was inspired after staying as the sole guest at the real Stanley Hotel right before it closed for winter.",
-    "family": "film:overlook"
+    "family": "film:overlook",
+    "choices": ["Overlook Hotel", "Stanley Hotel", "The Great Northern", "Hotel Cortez"]
   },
   {
     "difficulty": 5,
@@ -133,7 +149,8 @@
     "answers": ["A horse's head", "Horse's head", "Horse head", "Severed horse head"],
     "kind": "text",
     "note": "Director Francis Ford Coppola used a real horse's head from a dog-food factory without telling actor John Marley—so his scream was genuine.",
-    "family": "film:godfather-horse"
+    "family": "film:godfather-horse",
+    "choices": ["A horse's head", "A dead fish", "A severed ear", "A bloody hand"]
   },
   {
     "difficulty": 5,
@@ -141,7 +158,8 @@
     "answers": ["Citizen Kane"],
     "kind": "text",
     "note": "Welles directed, co-wrote, produced, and starred in it at just 25 years old.",
-    "family": "film:citizen-kane"
+    "family": "film:citizen-kane",
+    "choices": ["Citizen Kane", "The Magnificent Ambersons", "The Maltese Falcon", "How Green Was My Valley"]
   },
   {
     "difficulty": 5,
@@ -149,7 +167,8 @@
     "answers": ["A rug", "Rug", "His rug", "The rug"],
     "kind": "text",
     "note": "The Dude himself was loosely based on real-life Los Angeles film promoter Jeff Dowd.",
-    "family": "film:lebowski-rug"
+    "family": "film:lebowski-rug",
+    "choices": ["A rug", "A lamp", "A sofa", "A painting"]
   },
   {
     "difficulty": 6,
@@ -157,7 +176,8 @@
     "answers": ["Wilhelm scream", "The Wilhelm scream"],
     "kind": "text",
     "note": "First recorded for the 1951 western 'Distant Drums', sound designer Ben Burtt turned it into Hollywood's favourite inside joke.",
-    "family": "film:wilhelm-scream"
+    "family": "film:wilhelm-scream",
+    "choices": ["Wilhelm scream", "Howie scream", "Goofy holler", "Tarzan yell"]
   },
   {
     "difficulty": 6,
@@ -165,7 +185,8 @@
     "answers": ["Meryl Streep"],
     "kind": "name",
     "note": "She has won three Oscars—for 'Kramer vs. Kramer', 'Sophie's Choice', and 'The Iron Lady'.",
-    "family": "film:streep"
+    "family": "film:streep",
+    "choices": ["Meryl Streep", "Katharine Hepburn", "Jack Nicholson", "Bette Davis"]
   },
   {
     "difficulty": 6,
@@ -173,7 +194,8 @@
     "answers": ["Cherry pie", "Cherry"],
     "kind": "text",
     "note": "His exact verdict on the coffee: 'black as midnight on a moonless night'.",
-    "family": "tv:twin-peaks"
+    "family": "tv:twin-peaks",
+    "choices": ["Cherry pie", "Apple pie", "Blueberry pie", "Peach pie"]
   },
   {
     "difficulty": 6,
@@ -181,7 +203,8 @@
     "answers": ["Psycho"],
     "kind": "text",
     "note": "Hitchcock bought up copies of Robert Bloch's original novel before release so audiences wouldn't spoil the shower-scene twist.",
-    "family": "film:psycho"
+    "family": "film:psycho",
+    "choices": ["Psycho", "Vertigo", "Rear Window", "The Birds"]
   },
   {
     "difficulty": 6,
@@ -189,7 +212,8 @@
     "answers": ["Baltimore"],
     "kind": "place",
     "note": "Creator David Simon spent twelve years covering the city's crime beat for The Baltimore Sun.",
-    "family": "tv:the-wire"
+    "family": "tv:the-wire",
+    "choices": ["Baltimore", "Philadelphia", "Newark", "Detroit"]
   },
   {
     "difficulty": 7,
@@ -197,7 +221,8 @@
     "answers": ["Seven Samurai", "The Seven Samurai"],
     "kind": "text",
     "note": "It practically invented the 'assembling the team' montage used in action movies ever since.",
-    "family": "film:seven-samurai"
+    "family": "film:seven-samurai",
+    "choices": ["Seven Samurai", "Yojimbo", "Rashomon", "The Hidden Fortress"]
   },
   {
     "difficulty": 7,
@@ -205,7 +230,8 @@
     "answers": ["Metropolis"],
     "kind": "text",
     "note": "Its gleaming female robot Maria directly inspired the look of C-3PO fifty years later.",
-    "family": "film:metropolis"
+    "family": "film:metropolis",
+    "choices": ["Metropolis", "Nosferatu", "The Cabinet of Dr. Caligari", "Woman in the Moon"]
   },
   {
     "difficulty": 7,
@@ -213,7 +239,8 @@
     "answers": ["A Trip to the Moon", "Le Voyage dans la Lune"],
     "kind": "text",
     "note": "It ran only about 14 minutes and was hand-tinted frame by frame for luxury screenings.",
-    "family": "film:trip-to-moon"
+    "family": "film:trip-to-moon",
+    "choices": ["A Trip to the Moon", "The Impossible Voyage", "The Astronomer's Dream", "A Trip to Mars"]
   },
   {
     "difficulty": 8,
@@ -221,7 +248,8 @@
     "answers": ["Hays Code", "The Hays Code", "Production Code"],
     "kind": "text",
     "note": "Its rules banned open-mouthed kissing, double beds for married couples, and any crime going unpunished.",
-    "family": "film:hays-code"
+    "family": "film:hays-code",
+    "choices": ["Hays Code", "Comics Code", "MPAA Ratings", "Paramount Decree"]
   },
   {
     "difficulty": 8,
@@ -229,7 +257,8 @@
     "answers": ["Wings"],
     "kind": "text",
     "note": "Directed by William Wellman, its World War I aerial dogfights were filmed with cameras bolted directly onto real biplanes.",
-    "family": "film:wings"
+    "family": "film:wings",
+    "choices": ["Wings", "Sunrise", "The Jazz Singer", "The Broadway Melody"]
   },
   {
     "difficulty": 8,
@@ -238,7 +267,8 @@
     "kind": "name",
     "surname": false,
     "note": "The Directors Guild retired the pseudonym after the 1997 spoof 'An Alan Smithee Film: Burn Hollywood Burn' blew the secret wide open.",
-    "family": "film:alan-smithee"
+    "family": "film:alan-smithee",
+    "choices": ["Alan Smithee", "George Spelvin", "Robert Rich", "Roderick Jaynes"]
   },
   {
     "difficulty": 9,
@@ -246,7 +276,8 @@
     "answers": ["Kuleshov effect", "The Kuleshov effect"],
     "kind": "text",
     "note": "Lev Kuleshov cut the same deadpan close-up against a bowl of soup, a child in a coffin, and a woman on a couch—audiences praised the actor's subtle hunger, grief, and desire.",
-    "family": "film:kuleshov"
+    "family": "film:kuleshov",
+    "choices": ["Kuleshov effect", "Rashomon effect", "McGurk effect", "Mozart effect"]
   },
   {
     "difficulty": 9,
@@ -254,7 +285,8 @@
     "answers": ["A113"],
     "kind": "short",
     "note": "You can spot it on Andy's mum's licence plate in 'Toy Story', the courtroom in 'Up', and the diver's camera in 'Finding Nemo'.",
-    "family": "film:a113"
+    "family": "film:a113",
+    "choices": ["A113", "A112", "B113", "A123"]
   },
   {
     "difficulty": 10,
@@ -262,7 +294,8 @@
     "answers": ["Apple box", "Apple boxes"],
     "kind": "text",
     "note": "Early Hollywood grips literally grabbed empty wooden crates from California apple orchards to stand on, and the name stuck forever.",
-    "family": "film:apple-box"
+    "family": "film:apple-box",
+    "choices": ["Apple box", "Milk crate", "Orange crate", "Packing crate"]
   },
   {
     "difficulty": 10,
@@ -271,6 +304,7 @@
     "kind": "name",
     "surname": false,
     "note": "She experimented with colour tinting, synced sound, and special effects years before Hollywood even existed.",
-    "family": "film:alice-guy"
+    "family": "film:alice-guy",
+    "choices": ["Alice Guy-Blaché", "Lois Weber", "Dorothy Arzner", "Germaine Dulac"]
   }
 ]

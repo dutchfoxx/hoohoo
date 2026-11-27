@@ -5,7 +5,8 @@
     "answers": ["Sherlock Holmes", "Holmes"],
     "kind": "name",
     "note": "Curiously, Arthur Conan Doyle never actually had him say the exact phrase 'Elementary, my dear Watson' in any book.",
-    "family": "lit:sherlock"
+    "family": "lit:sherlock",
+    "choices": ["Sherlock Holmes", "Hercule Poirot", "Auguste Dupin", "Father Brown"]
   },
   {
     "difficulty": 1,
@@ -13,7 +14,8 @@
     "answers": ["William Shakespeare"],
     "kind": "name",
     "note": "He died on 23 April 1616—traditionally believed to be his 52nd birthday as well.",
-    "family": "lit:shakespeare"
+    "family": "lit:shakespeare",
+    "choices": ["William Shakespeare", "Christopher Marlowe", "Ben Jonson", "John Webster"]
   },
   {
     "difficulty": 1,
@@ -21,7 +23,8 @@
     "answers": ["Hogwarts", "Hogwarts School of Witchcraft and Wizardry"],
     "kind": "place",
     "note": "J.K. Rowling later said the name may have lodged in her memory from a plant called hogwort she saw at Kew Gardens.",
-    "family": "lit:hogwarts"
+    "family": "lit:hogwarts",
+    "choices": ["Hogwarts", "Beauxbatons", "Durmstrang", "Ilvermorny"]
   },
   {
     "difficulty": 2,
@@ -29,7 +32,8 @@
     "answers": ["White Rabbit", "The White Rabbit", "Rabbit"],
     "kind": "text",
     "note": "He is muttering 'Oh dear! Oh dear! I shall be late!' while checking his waistcoat pocket watch.",
-    "family": "lit:alice"
+    "family": "lit:alice",
+    "choices": ["White Rabbit", "Cheshire Cat", "March Hare", "Caterpillar"]
   },
   {
     "difficulty": 2,
@@ -37,7 +41,8 @@
     "answers": ["J.R.R. Tolkien", "Tolkien", "John Ronald Reuel Tolkien"],
     "kind": "name",
     "note": "He famously jotted 'In a hole in the ground there lived a hobbit' on a blank page while grading exam papers at Oxford.",
-    "family": "lit:tolkien"
+    "family": "lit:tolkien",
+    "choices": ["J.R.R. Tolkien", "C.S. Lewis", "George R.R. Martin", "Terry Pratchett"]
   },
   {
     "difficulty": 2,
@@ -45,7 +50,8 @@
     "answers": ["Charlie and the Chocolate Factory"],
     "kind": "text",
     "note": "Dahl drew on his schoolboy days at Repton, where Cadbury sent boxes of experimental chocolates for pupils to taste-test.",
-    "family": "lit:charlie-chocolate"
+    "family": "lit:charlie-chocolate",
+    "choices": ["Charlie and the Chocolate Factory", "James and the Giant Peach", "The BFG", "Matilda"]
   },
   {
     "difficulty": 2,
@@ -53,7 +59,8 @@
     "answers": ["Captain Ahab", "Ahab"],
     "kind": "name",
     "note": "The novel actually opens with the narrator's iconic line: 'Call me Ishmael.'",
-    "family": "lit:moby-dick"
+    "family": "lit:moby-dick",
+    "choices": ["Captain Ahab", "Captain Nemo", "Captain Hook", "Captain Flint"]
   },
   {
     "difficulty": 3,
@@ -61,7 +68,8 @@
     "answers": ["Count Dracula", "Dracula"],
     "kind": "name",
     "note": "Stoker never visited Transylvania in his life—he researched the region in London libraries.",
-    "family": "lit:dracula"
+    "family": "lit:dracula",
+    "choices": ["Count Dracula", "Count Orlok", "Lord Ruthven", "Carmilla"]
   },
   {
     "difficulty": 3,
@@ -70,7 +78,8 @@
     "kind": "name",
     "surname": false,
     "note": "Lord Byron proposed the contest at Villa Diodati in 1816, the 'Year Without a Summer' caused by Mount Tambora's eruption.",
-    "family": "lit:frankenstein"
+    "family": "lit:frankenstein",
+    "choices": ["Mary Shelley", "Percy Bysshe Shelley", "Lord Byron", "John Polidori"]
   },
   {
     "difficulty": 3,
@@ -78,7 +87,8 @@
     "answers": ["Jane Austen"],
     "kind": "name",
     "note": "Her novels were originally published anonymously—'Sense and Sensibility' simply read 'By a Lady'.",
-    "family": "lit:austen"
+    "family": "lit:austen",
+    "choices": ["Jane Austen", "Charlotte Brontë", "George Eliot", "Elizabeth Gaskell"]
   },
   {
     "difficulty": 3,
@@ -86,7 +96,8 @@
     "answers": ["Big Brother"],
     "kind": "text",
     "note": "Orwell wrote the novel while gravely ill with tuberculosis on the remote Scottish island of Jura.",
-    "family": "lit:1984"
+    "family": "lit:1984",
+    "choices": ["Big Brother", "Emmanuel Goldstein", "O'Brien", "Syme"]
   },
   {
     "difficulty": 4,
@@ -94,7 +105,8 @@
     "answers": ["Hercule Poirot", "Poirot"],
     "kind": "name",
     "note": "When Christie killed him off in 'Curtain' in 1975, The New York Times ran a front-page obituary for him.",
-    "family": "lit:poirot"
+    "family": "lit:poirot",
+    "choices": ["Hercule Poirot", "Miss Marple", "Jules Maigret", "Nero Wolfe"]
   },
   {
     "difficulty": 4,
@@ -102,7 +114,8 @@
     "answers": ["42"],
     "kind": "number",
     "note": "Douglas Adams insisted it was completely arbitrary—he stared out into his garden and thought '42 will do.'",
-    "family": "lit:hitchhiker-42"
+    "family": "lit:hitchhiker-42",
+    "choices": ["42", "24", "37", "54"]
   },
   {
     "difficulty": 4,
@@ -110,7 +123,8 @@
     "answers": ["To Kill a Mockingbird"],
     "kind": "text",
     "note": "It won the Pulitzer Prize in 1961 and remained her only published novel for more than half a century.",
-    "family": "lit:mockingbird"
+    "family": "lit:mockingbird",
+    "choices": ["To Kill a Mockingbird", "Of Mice and Men", "The Catcher in the Rye", "The Grapes of Wrath"]
   },
   {
     "difficulty": 4,
@@ -118,7 +132,8 @@
     "answers": ["Windmills", "Windmill"],
     "kind": "text",
     "note": "That single chapter gave English the idiom 'tilting at windmills' for fighting imaginary enemies.",
-    "family": "lit:quixote"
+    "family": "lit:quixote",
+    "choices": ["Windmills", "Watchtowers", "Aqueducts", "Bell towers"]
   },
   {
     "difficulty": 5,
@@ -126,7 +141,8 @@
     "answers": ["Frank Herbert"],
     "kind": "name",
     "note": "Over twenty publishers rejected the manuscript before Chilton—best known for car repair manuals—took a chance on it.",
-    "family": "lit:dune"
+    "family": "lit:dune",
+    "choices": ["Frank Herbert", "Isaac Asimov", "Arthur C. Clarke", "Robert A. Heinlein"]
   },
   {
     "difficulty": 5,
@@ -134,7 +150,8 @@
     "answers": ["Leo Tolstoy"],
     "kind": "name",
     "note": "His wife Sophia hand-copied the entire 1,200-page manuscript of 'War and Peace' seven separate times by candlelight.",
-    "family": "lit:tolstoy"
+    "family": "lit:tolstoy",
+    "choices": ["Leo Tolstoy", "Fyodor Dostoevsky", "Ivan Turgenev", "Nikolai Gogol"]
   },
   {
     "difficulty": 5,
@@ -142,7 +159,8 @@
     "answers": ["Green"],
     "kind": "text",
     "note": "F. Scott Fitzgerald's novel sold modestly during his lifetime; it became an American classic after 150,000 paperback copies were shipped to WWII troops.",
-    "family": "lit:gatsby-light"
+    "family": "lit:gatsby-light",
+    "choices": ["Green", "Yellow", "White", "Blue"]
   },
   {
     "difficulty": 5,
@@ -150,7 +168,8 @@
     "answers": ["Aldous Huxley"],
     "kind": "name",
     "note": "Huxley died on 22 November 1963—the exact same day as both C.S. Lewis and President John F. Kennedy.",
-    "family": "lit:brave-new-world"
+    "family": "lit:brave-new-world",
+    "choices": ["Aldous Huxley", "George Orwell", "Ray Bradbury", "Yevgeny Zamyatin"]
   },
   {
     "difficulty": 6,
@@ -158,7 +177,8 @@
     "answers": ["Samuel Beckett"],
     "kind": "name",
     "note": "Beckett originally wrote the play in French ('En attendant Godot') because he said it forced him to write 'without style'.",
-    "family": "lit:godot"
+    "family": "lit:godot",
+    "choices": ["Samuel Beckett", "Oscar Wilde", "Sean O'Casey", "J.M. Synge"]
   },
   {
     "difficulty": 6,
@@ -166,7 +186,8 @@
     "answers": ["Gabriel García Márquez", "Gabriel Garcia Marquez", "Garcia Marquez"],
     "kind": "name",
     "note": "To pay the postage for sending the finished manuscript to his publisher, he had to mail it in two halves—and sent the second half first by mistake.",
-    "family": "lit:macondo"
+    "family": "lit:macondo",
+    "choices": ["Gabriel García Márquez", "Mario Vargas Llosa", "Julio Cortázar", "Carlos Fuentes"]
   },
   {
     "difficulty": 6,
@@ -174,7 +195,8 @@
     "answers": ["Discworld", "The Discworld"],
     "kind": "text",
     "note": "The giant star turtle is named Great A'Tuin, and the series ran to 41 novels.",
-    "family": "lit:discworld"
+    "family": "lit:discworld",
+    "choices": ["Discworld", "Middle-earth", "Narnia", "Earthsea"]
   },
   {
     "difficulty": 6,
@@ -182,7 +204,8 @@
     "answers": ["Emily Dickinson"],
     "kind": "name",
     "note": "Almost all of her poems fit common hymn metre—meaning you can sing them to the tune of 'Amazing Grace' or 'The Yellow Rose of Texas'.",
-    "family": "lit:dickinson"
+    "family": "lit:dickinson",
+    "choices": ["Emily Dickinson", "Walt Whitman", "Edgar Allan Poe", "Henry Wadsworth Longfellow"]
   },
   {
     "difficulty": 7,
@@ -191,7 +214,8 @@
     "kind": "name",
     "surname": false,
     "note": "He picked 'George Orwell' in 1933 after King George V and the River Orwell in Suffolk.",
-    "family": "lit:orwell-realname"
+    "family": "lit:orwell-realname",
+    "choices": ["Eric Blair", "Samuel Clemens", "Charles Dodgson", "David Cornwell"]
   },
   {
     "difficulty": 7,
@@ -199,7 +223,8 @@
     "answers": ["Ulysses"],
     "kind": "text",
     "note": "Fans around the world celebrate 'Bloomsday' every 16 June—the date Joyce first went on a walk with his future wife, Nora Barnacle.",
-    "family": "lit:ulysses"
+    "family": "lit:ulysses",
+    "choices": ["Ulysses", "Finnegans Wake", "Mrs Dalloway", "To the Lighthouse"]
   },
   {
     "difficulty": 7,
@@ -207,7 +232,8 @@
     "answers": ["Epic of Gilgamesh", "The Epic of Gilgamesh", "Gilgamesh"],
     "kind": "text",
     "note": "Its eleventh tablet contains a striking flood myth closely resembling the biblical story of Noah's Ark.",
-    "family": "lit:gilgamesh"
+    "family": "lit:gilgamesh",
+    "choices": ["Epic of Gilgamesh", "Enuma Elish", "Epic of Atrahasis", "Descent of Inanna"]
   },
   {
     "difficulty": 8,
@@ -215,7 +241,8 @@
     "answers": ["R.U.R.", "RUR", "Rossum's Universal Robots"],
     "kind": "text",
     "note": "Karel's brother Josef actually coined the word from the Czech 'robota', meaning forced labour.",
-    "family": "lit:rur-robot"
+    "family": "lit:rur-robot",
+    "choices": ["R.U.R.", "The Insect Play", "The Makropulos Affair", "The White Plague"]
   },
   {
     "difficulty": 8,
@@ -224,7 +251,8 @@
     "kind": "name",
     "surname": false,
     "note": "Running over 1,000 pages in modern translations, it follows the courtly romances of Prince Genji.",
-    "family": "lit:genji"
+    "family": "lit:genji",
+    "choices": ["Murasaki Shikibu", "Sei Shōnagon", "Izumi Shikibu", "Michitsuna no Haha"]
   },
   {
     "difficulty": 8,
@@ -232,7 +260,8 @@
     "answers": ["Mikhail Bulgakov"],
     "kind": "name",
     "note": "Bulgakov burned an early draft in a stove before rewriting it; the novel was finally published 26 years after his death.",
-    "family": "lit:bulgakov"
+    "family": "lit:bulgakov",
+    "choices": ["Mikhail Bulgakov", "Boris Pasternak", "Isaac Babel", "Yevgeny Zamyatin"]
   },
   {
     "difficulty": 9,
@@ -240,7 +269,8 @@
     "answers": ["A Void", "La Disparition"],
     "kind": "text",
     "note": "Even more astonishingly, Gilbert Adair translated it into English in 1994—still without a single letter 'E'.",
-    "family": "lit:a-void"
+    "family": "lit:a-void",
+    "choices": ["A Void", "Gadsby", "Ella Minnow Pea", "Eunoia"]
   },
   {
     "difficulty": 9,
@@ -248,7 +278,8 @@
     "answers": ["Jorge Luis Borges", "Borges"],
     "kind": "name",
     "note": "He called the irony 'God's magnificent irony, giving me at once 800,000 books and darkness.'",
-    "family": "lit:borges"
+    "family": "lit:borges",
+    "choices": ["Jorge Luis Borges", "Julio Cortázar", "Adolfo Bioy Casares", "Juan Rulfo"]
   },
   {
     "difficulty": 10,
@@ -256,7 +287,8 @@
     "answers": ["Gadsby"],
     "kind": "text",
     "note": "Wright reportedly tied down the 'E' key on his typewriter so his fingers couldn't slip.",
-    "family": "lit:gadsby"
+    "family": "lit:gadsby",
+    "choices": ["Gadsby", "A Void", "Ella Minnow Pea", "Eunoia"]
   },
   {
     "difficulty": 10,
@@ -264,6 +296,7 @@
     "answers": ["Laurence Sterne", "Sterne"],
     "kind": "name",
     "note": "Tristram's digressions are so relentless that he does not even manage to get himself born until Volume III.",
-    "family": "lit:tristram-shandy"
+    "family": "lit:tristram-shandy",
+    "choices": ["Laurence Sterne", "Henry Fielding", "Tobias Smollett", "Oliver Goldsmith"]
   }
 ]

@@ -5,7 +5,8 @@
     "answers": ["180"],
     "kind": "number",
     "note": "Draw a triangle on a curved globe instead, and its angles can add up to more than 180°—even 270° with three right angles.",
-    "family": "math:triangle-180"
+    "family": "math:triangle-180",
+    "choices": ["180", "360", "90", "270"]
   },
   {
     "difficulty": 1,
@@ -13,7 +14,8 @@
     "answers": ["Pi"],
     "kind": "text",
     "note": "Welsh mathematician William Jones first used the Greek letter π for it in 1706, and Leonhard Euler made it famous.",
-    "family": "math:pi"
+    "family": "math:pi",
+    "choices": ["Pi", "Phi", "Tau", "e"]
   },
   {
     "difficulty": 1,
@@ -21,7 +23,8 @@
     "answers": ["6"],
     "kind": "number",
     "note": "Mathematicians proved in 1999 that hexagonal tiles pack the most area using the smallest total wall perimeter—just as bees worked out millions of years ago.",
-    "family": "math:hexagon"
+    "family": "math:hexagon",
+    "choices": ["6", "5", "8", "7"]
   },
   {
     "difficulty": 2,
@@ -29,7 +32,8 @@
     "answers": ["2"],
     "kind": "number",
     "note": "Every other even integer is divisible by 2—and 1 is excluded from the primes so every number has a unique prime factorisation.",
-    "family": "math:even-prime"
+    "family": "math:even-prime",
+    "choices": ["2", "1", "0", "4"]
   },
   {
     "difficulty": 2,
@@ -37,7 +41,8 @@
     "answers": ["Hypotenuse", "The hypotenuse"],
     "kind": "text",
     "note": "Its name comes from Greek meaning 'stretching under', because ancient diagrams drew the right angle at the top.",
-    "family": "math:hypotenuse"
+    "family": "math:hypotenuse",
+    "choices": ["Hypotenuse", "Adjacent", "Opposite", "Cathetus"]
   },
   {
     "difficulty": 2,
@@ -45,7 +50,8 @@
     "answers": ["50"],
     "kind": "number",
     "note": "Notice there is no Roman numeral for zero—Romans treated zero as an absence rather than a countable number.",
-    "family": "math:roman-l"
+    "family": "math:roman-l",
+    "choices": ["50", "100", "10", "500"]
   },
   {
     "difficulty": 2,
@@ -53,7 +59,8 @@
     "answers": ["2"],
     "kind": "number",
     "note": "On every standard Western die, opposite faces always add up to 7.",
-    "family": "math:die-opposite"
+    "family": "math:die-opposite",
+    "choices": ["2", "1", "6", "3"]
   },
   {
     "difficulty": 3,
@@ -61,7 +68,8 @@
     "answers": ["Fibonacci sequence", "Fibonacci", "Fibonacci numbers"],
     "kind": "text",
     "note": "Leonardo of Pisa introduced it to Europe in 1202 via a thought experiment about breeding rabbits—though Indian poets had studied it centuries earlier.",
-    "family": "math:fibonacci"
+    "family": "math:fibonacci",
+    "choices": ["Fibonacci sequence", "Lucas sequence", "Pell sequence", "Padovan sequence"]
   },
   {
     "difficulty": 3,
@@ -69,7 +77,8 @@
     "answers": ["13"],
     "kind": "number",
     "note": "Neat coincidence: 4 suits match the 4 seasons, 13 cards per suit match the 13 weeks per season, and 52 cards match the 52 weeks in a year.",
-    "family": "math:deck-13"
+    "family": "math:deck-13",
+    "choices": ["13", "12", "14", "10"]
   },
   {
     "difficulty": 3,
@@ -77,7 +86,8 @@
     "answers": ["64"],
     "kind": "number",
     "note": "If you also count every larger 2×2, 3×3, up to 8×8 square hidden inside the grid, the total jumps all the way to 204.",
-    "family": "math:chessboard-64"
+    "family": "math:chessboard-64",
+    "choices": ["64", "81", "49", "100"]
   },
   {
     "difficulty": 3,
@@ -85,7 +95,8 @@
     "answers": ["Archimedes"],
     "kind": "name",
     "note": "King Hiero II of Syracuse had asked him to check whether a goldsmith had secretly diluted a royal golden crown with cheap silver.",
-    "family": "math:archimedes"
+    "family": "math:archimedes",
+    "choices": ["Archimedes", "Pythagoras", "Euclid", "Thales"]
   },
   {
     "difficulty": 4,
@@ -93,7 +104,8 @@
     "answers": ["Möbius strip", "Mobius strip", "Mobius band", "Möbius band"],
     "kind": "text",
     "note": "Try cutting one lengthwise down the middle—instead of two loops, you magically get one single loop twice as long.",
-    "family": "math:mobius"
+    "family": "math:mobius",
+    "choices": ["Möbius strip", "Klein bottle", "Cross-cap", "Boy's surface"]
   },
   {
     "difficulty": 4,
@@ -101,7 +113,8 @@
     "answers": ["Googol", "A googol"],
     "kind": "text",
     "note": "Mathematician Edward Kasner's nephew Milton Sirotta invented it—and an accidental misspelling later gave the search engine Google its name.",
-    "family": "math:googol"
+    "family": "math:googol",
+    "choices": ["Googol", "Googolplex", "Centillion", "Vigintillion"]
   },
   {
     "difficulty": 4,
@@ -109,7 +122,8 @@
     "answers": ["Golden ratio", "The golden ratio", "Golden mean", "Golden section"],
     "kind": "text",
     "note": "Divide consecutive Fibonacci numbers as they grow larger and the ratio creeps ever closer to φ.",
-    "family": "math:golden-ratio"
+    "family": "math:golden-ratio",
+    "choices": ["Golden ratio", "Silver ratio", "Bronze ratio", "Supergolden ratio"]
   },
   {
     "difficulty": 4,
@@ -117,7 +131,8 @@
     "answers": ["4", "Four"],
     "kind": "number",
     "note": "Count the letters in any English number, then count the letters in that result, and repeat—every single number in the language eventually gets trapped at 4.",
-    "family": "math:four-cosmic"
+    "family": "math:four-cosmic",
+    "choices": ["4", "3", "5", "2"]
   },
   {
     "difficulty": 5,
@@ -125,7 +140,8 @@
     "answers": ["1"],
     "kind": "number",
     "note": "There is exactly one way to arrange zero objects—do nothing—and defining 0! = 1 keeps almost every formula in combinatorics working cleanly.",
-    "family": "math:zero-factorial"
+    "family": "math:zero-factorial",
+    "choices": ["1", "0", "2", "-1"]
   },
   {
     "difficulty": 5,
@@ -133,7 +149,8 @@
     "answers": ["23"],
     "kind": "number",
     "note": "With 23 people there are 253 distinct pairs to compare—and by 70 people the probability passes 99.9%.",
-    "family": "math:birthday-paradox"
+    "family": "math:birthday-paradox",
+    "choices": ["23", "183", "50", "30"]
   },
   {
     "difficulty": 5,
@@ -141,7 +158,8 @@
     "answers": ["Switch", "Always switch", "Switch doors"],
     "kind": "text",
     "note": "Switching doubles your odds of winning the car from 1/3 to 2/3—a fact that prompted thousands of angry letters from PhDs when Marilyn vos Savant published it.",
-    "family": "math:monty-hall"
+    "family": "math:monty-hall",
+    "choices": ["Switch", "Stick", "Randomise", "Either"]
   },
   {
     "difficulty": 5,
@@ -149,7 +167,8 @@
     "answers": ["Fractals", "Fractal"],
     "kind": "text",
     "note": "Taken from the Latin 'fractus' (broken), fractals can have fractional dimensions—a classic Koch snowflake sits at roughly 1.26 dimensions.",
-    "family": "math:fractal"
+    "family": "math:fractal",
+    "choices": ["Fractals", "Tessellations", "Polyhedra", "Manifolds"]
   },
   {
     "difficulty": 6,
@@ -157,7 +176,8 @@
     "answers": ["Euclid"],
     "kind": "name",
     "note": "When King Ptolemy asked for an easier shortcut to learn geometry, Euclid famously replied: 'There is no royal road to geometry.'",
-    "family": "math:euclid"
+    "family": "math:euclid",
+    "choices": ["Euclid", "Apollonius", "Ptolemy", "Diophantus"]
   },
   {
     "difficulty": 6,
@@ -165,7 +185,8 @@
     "answers": ["4"],
     "kind": "number",
     "note": "First conjectured in 1852, the Four Colour Theorem became the first major mathematical proof completed with the help of a computer in 1976.",
-    "family": "math:four-colour"
+    "family": "math:four-colour",
+    "choices": ["4", "3", "5", "7"]
   },
   {
     "difficulty": 6,
@@ -173,7 +194,8 @@
     "answers": ["5"],
     "kind": "number",
     "note": "They are the tetrahedron, cube, octahedron, dodecahedron, and icosahedron—the exact shapes used in tabletop role-playing dice sets.",
-    "family": "math:platonic-solids"
+    "family": "math:platonic-solids",
+    "choices": ["5", "13", "4", "6"]
   },
   {
     "difficulty": 6,
@@ -181,7 +203,8 @@
     "answers": ["Fields Medal", "The Fields Medal"],
     "kind": "text",
     "note": "In 2014, Iranian mathematician Maryam Mirzakhani became the first woman to win it.",
-    "family": "math:fields-medal"
+    "family": "math:fields-medal",
+    "choices": ["Fields Medal", "Abel Prize", "Wolf Prize", "Chern Medal"]
   },
   {
     "difficulty": 7,
@@ -189,7 +212,8 @@
     "answers": ["Pierre de Fermat", "Fermat"],
     "kind": "name",
     "note": "British mathematician Andrew Wiles finally proved Fermat's Last Theorem in 1994 after working on it in secrecy in his attic for seven years.",
-    "family": "math:fermat"
+    "family": "math:fermat",
+    "choices": ["Pierre de Fermat", "Blaise Pascal", "René Descartes", "Marin Mersenne"]
   },
   {
     "difficulty": 7,
@@ -197,7 +221,8 @@
     "answers": ["Klein bottle", "A Klein bottle"],
     "kind": "text",
     "note": "In true 4D space it wouldn't even need to intersect itself; its name came from a pun on German 'Fläche' (surface) turning into 'Flasche' (bottle).",
-    "family": "math:klein-bottle"
+    "family": "math:klein-bottle",
+    "choices": ["Klein bottle", "Möbius strip", "Boy's surface", "Roman surface"]
   },
   {
     "difficulty": 7,
@@ -205,7 +230,8 @@
     "answers": ["5050"],
     "kind": "number",
     "note": "Legend says a young Carl Friedrich Gauss solved it in seconds as a schoolboy by pairing 1+100, 2+99, and so on into fifty pairs of 101.",
-    "family": "math:gauss-5050"
+    "family": "math:gauss-5050",
+    "choices": ["5050", "10100", "5000", "4950"]
   },
   {
     "difficulty": 8,
@@ -213,7 +239,8 @@
     "answers": ["Leonhard Euler", "Euler"],
     "kind": "name",
     "note": "His celebrated identity e^(iπ) + 1 = 0 links five of mathematics' most fundamental constants in one tiny equation.",
-    "family": "math:euler"
+    "family": "math:euler",
+    "choices": ["Leonhard Euler", "Daniel Bernoulli", "Joseph-Louis Lagrange", "Pierre-Simon Laplace"]
   },
   {
     "difficulty": 8,
@@ -221,7 +248,8 @@
     "answers": ["Seven Bridges of Königsberg", "Bridges of Königsberg", "Bridges of Konigsberg", "Seven Bridges of Konigsberg"],
     "kind": "text",
     "note": "Leonhard Euler proved it was impossible in 1736 because all four landmasses had an odd number of bridges attached to them.",
-    "family": "math:konigsberg"
+    "family": "math:konigsberg",
+    "choices": ["Seven Bridges of Königsberg", "Three Utilities Problem", "Chinese Postman Problem", "Icosian Game"]
   },
   {
     "difficulty": 8,
@@ -229,7 +257,8 @@
     "answers": ["1729"],
     "kind": "number",
     "note": "1729 equals both 1³ + 12³ and 9³ + 10³, launching the entire family of 'taxicab numbers'.",
-    "family": "math:1729"
+    "family": "math:1729",
+    "choices": ["1729", "4104", "6174", "1089"]
   },
   {
     "difficulty": 9,
@@ -237,7 +266,8 @@
     "answers": ["Benford's law", "Benfords law", "Newcomb-Benford law"],
     "kind": "text",
     "note": "Forensic accountants actually use Benford's law to catch cooked books, because humans faking numbers tend to spread starting digits too evenly.",
-    "family": "math:benfords-law"
+    "family": "math:benfords-law",
+    "choices": ["Benford's law", "Zipf's law", "Lotka's law", "Heaps' law"]
   },
   {
     "difficulty": 9,
@@ -245,7 +275,8 @@
     "answers": ["Collatz conjecture", "The Collatz conjecture", "3n + 1 problem"],
     "kind": "text",
     "note": "Paul Erdős famously remarked that 'mathematics may not be ready for such problems'—even starting at 27 shoots up to 9,232 before tumbling to 1.",
-    "family": "math:collatz"
+    "family": "math:collatz",
+    "choices": ["Collatz conjecture", "Goldbach conjecture", "Twin prime conjecture", "Legendre's conjecture"]
   },
   {
     "difficulty": 10,
@@ -253,7 +284,8 @@
     "answers": ["Paul Erdős", "Paul Erdos", "Erdos", "Erdős"],
     "kind": "name",
     "note": "Having co-authored a paper with him gives you an Erdős number of 1—and a select handful of people even hold a combined 'Erdős–Bacon number' with Kevin Bacon.",
-    "family": "math:erdos"
+    "family": "math:erdos",
+    "choices": ["Paul Erdős", "George Pólya", "Gábor Szegő", "Alfréd Rényi"]
   },
   {
     "difficulty": 10,
@@ -261,6 +293,7 @@
     "answers": ["Banach-Tarski paradox", "Banach–Tarski paradox", "Banach Tarski paradox", "Banach-Tarski theorem"],
     "kind": "text",
     "note": "It works only by invoking the Axiom of Choice to cut infinitely jagged, non-measurable sets—so sadly you cannot use it to duplicate solid gold spheres.",
-    "family": "math:banach-tarski"
+    "family": "math:banach-tarski",
+    "choices": ["Banach-Tarski paradox", "Hausdorff paradox", "Skolem paradox", "Russell's paradox"]
   }
 ]

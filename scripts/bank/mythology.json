@@ -5,7 +5,8 @@
     "answers": ["Zeus"],
     "kind": "name",
     "note": "His Roman counterpart was Jupiter, which is why the largest planet in our Solar System shares his name.",
-    "family": "myth:zeus"
+    "family": "myth:zeus",
+    "choices": ["Zeus", "Poseidon", "Hades", "Apollo"]
   },
   {
     "difficulty": 1,
@@ -13,7 +14,8 @@
     "answers": ["Thor"],
     "kind": "name",
     "note": "Wednesday, Thursday, and Friday are all named after Norse and Germanic gods: Odin (Woden), Thor, and Frigg.",
-    "family": "myth:thor"
+    "family": "myth:thor",
+    "choices": ["Thor", "Odin", "Tyr", "Freyr"]
   },
   {
     "difficulty": 1,
@@ -21,7 +23,8 @@
     "answers": ["Pandora"],
     "kind": "name",
     "note": "Erasmus mistranslated the Greek 'pithos' (storage jar) as 'pyxis' (box) in the 16th century, and the mistake stuck forever.",
-    "family": "myth:pandora"
+    "family": "myth:pandora",
+    "choices": ["Pandora", "Psyche", "Europa", "Ariadne"]
   },
   {
     "difficulty": 2,
@@ -29,7 +32,8 @@
     "answers": ["Medusa"],
     "kind": "name",
     "note": "The hero Perseus defeated her by looking only at her reflection in his polished bronze shield.",
-    "family": "myth:medusa"
+    "family": "myth:medusa",
+    "choices": ["Medusa", "Lamia", "Echidna", "Scylla"]
   },
   {
     "difficulty": 2,
@@ -37,7 +41,8 @@
     "answers": ["Achilles"],
     "kind": "name",
     "note": "His mother Thetis dipped him into the River Styx for invulnerability, holding him tightly by that one dry heel.",
-    "family": "myth:achilles"
+    "family": "myth:achilles",
+    "choices": ["Achilles", "Hector", "Ajax", "Diomedes"]
   },
   {
     "difficulty": 2,
@@ -45,7 +50,8 @@
     "answers": ["Excalibur"],
     "kind": "text",
     "note": "Depending on the medieval retelling, he either pulled it from a stone or received it from the Lady of the Lake.",
-    "family": "myth:excalibur"
+    "family": "myth:excalibur",
+    "choices": ["Excalibur", "Clarent", "Arondight", "Galatine"]
   },
   {
     "difficulty": 2,
@@ -53,7 +59,8 @@
     "answers": ["Pegasus"],
     "kind": "name",
     "note": "Every time Pegasus struck Mount Helicon with a hoof, a sacred spring of poetic inspiration bubbled up.",
-    "family": "myth:pegasus"
+    "family": "myth:pegasus",
+    "choices": ["Pegasus", "Arion", "Balius", "Xanthus"]
   },
   {
     "difficulty": 3,
@@ -61,7 +68,8 @@
     "answers": ["Icarus"],
     "kind": "name",
     "note": "His father Daedalus had built both pairs of wings to escape King Minos's imprisonment on Crete.",
-    "family": "myth:icarus"
+    "family": "myth:icarus",
+    "choices": ["Icarus", "Phaethon", "Bellerophon", "Perseus"]
   },
   {
     "difficulty": 3,
@@ -69,7 +77,8 @@
     "answers": ["Minotaur", "The Minotaur"],
     "kind": "text",
     "note": "Theseus found his way back out of the maze using a ball of thread given to him by Princess Ariadne.",
-    "family": "myth:minotaur"
+    "family": "myth:minotaur",
+    "choices": ["Minotaur", "Centaur", "Satyr", "Sphinx"]
   },
   {
     "difficulty": 3,
@@ -77,7 +86,8 @@
     "answers": ["Anubis"],
     "kind": "name",
     "note": "If a soul's heart weighed heavier than the feather of truth (Ma'at), the crocodile-headed Ammit devoured it.",
-    "family": "myth:anubis"
+    "family": "myth:anubis",
+    "choices": ["Anubis", "Osiris", "Thoth", "Horus"]
   },
   {
     "difficulty": 3,
@@ -85,7 +95,8 @@
     "answers": ["Cerberus"],
     "kind": "name",
     "note": "Orpheus famously lulled him to sleep with his lyre, while Heracles simply wrestled him into submission for his twelfth labour.",
-    "family": "myth:cerberus"
+    "family": "myth:cerberus",
+    "choices": ["Cerberus", "Orthrus", "Hydra", "Chimera"]
   },
   {
     "difficulty": 4,
@@ -93,7 +104,8 @@
     "answers": ["Valhalla"],
     "kind": "place",
     "note": "Every day they fight each other to the death in the courtyard, wake up unharmed, and drink endless mead at night.",
-    "family": "myth:valhalla"
+    "family": "myth:valhalla",
+    "choices": ["Valhalla", "Folkvangr", "Gladsheim", "Sessrumnir"]
   },
   {
     "difficulty": 4,
@@ -101,7 +113,8 @@
     "answers": ["King Midas", "Midas"],
     "kind": "name",
     "note": "In another myth, Apollo also cursed Midas with donkey ears after he judged a music contest against the god.",
-    "family": "myth:midas"
+    "family": "myth:midas",
+    "choices": ["King Midas", "King Croesus", "King Minos", "King Priam"]
   },
   {
     "difficulty": 4,
@@ -109,7 +122,8 @@
     "answers": ["Prometheus"],
     "kind": "name",
     "note": "Mary Shelley's 'Frankenstein' even carries the subtitle 'The Modern Prometheus'.",
-    "family": "myth:prometheus"
+    "family": "myth:prometheus",
+    "choices": ["Prometheus", "Atlas", "Epimetheus", "Cronus"]
   },
   {
     "difficulty": 4,
@@ -117,7 +131,8 @@
     "answers": ["Sisyphus"],
     "kind": "name",
     "note": "He earned the punishment by cheating death twice—once even trapping Thanatos, the personification of Death, in his own chains.",
-    "family": "myth:sisyphus"
+    "family": "myth:sisyphus",
+    "choices": ["Sisyphus", "Tantalus", "Ixion", "Tityos"]
   },
   {
     "difficulty": 5,
@@ -125,7 +140,8 @@
     "answers": ["Mjölnir", "Mjolnir"],
     "kind": "text",
     "note": "Its handle came out unusually short because Loki disguised himself as a gadfly and bit the dwarf Brokkr on the eyelid while he worked the bellows.",
-    "family": "myth:mjolnir"
+    "family": "myth:mjolnir",
+    "choices": ["Mjölnir", "Gungnir", "Gram", "Tyrfing"]
   },
   {
     "difficulty": 5,
@@ -133,7 +149,8 @@
     "answers": ["Ganesha", "Ganesh"],
     "kind": "name",
     "note": "He is also the patron of writers—tradition says he broke off one of his own tusks to use as a pen while transcribing the Mahabharata.",
-    "family": "myth:ganesha"
+    "family": "myth:ganesha",
+    "choices": ["Ganesha", "Kartikeya", "Hanuman", "Narasimha"]
   },
   {
     "difficulty": 5,
@@ -141,7 +158,8 @@
     "answers": ["Narcissus"],
     "kind": "name",
     "note": "A white-and-gold daffodil—the narcissus flower—sprang up on the exact spot where he pined away.",
-    "family": "myth:narcissus"
+    "family": "myth:narcissus",
+    "choices": ["Narcissus", "Hyacinthus", "Adonis", "Endymion"]
   },
   {
     "difficulty": 5,
@@ -149,7 +167,8 @@
     "answers": ["Māui", "Maui"],
     "kind": "name",
     "note": "The Māori name for New Zealand's North Island is 'Te Ika-a-Māui'—literally 'the fish of Māui'.",
-    "family": "myth:maui"
+    "family": "myth:maui",
+    "choices": ["Māui", "Tāwhaki", "Rata", "Kupe"]
   },
   {
     "difficulty": 6,
@@ -157,7 +176,8 @@
     "answers": ["Charon"],
     "kind": "name",
     "note": "Ancient Greeks tucked an obol coin under a deceased person's tongue so they wouldn't be left wandering the riverbank for a century.",
-    "family": "myth:charon"
+    "family": "myth:charon",
+    "choices": ["Charon", "Thanatos", "Hermes", "Minos"]
   },
   {
     "difficulty": 6,
@@ -165,7 +185,8 @@
     "answers": ["Yggdrasil"],
     "kind": "text",
     "note": "Its branches stretch across the heavens while its three mighty roots reach into Asgard, Jotunheim, and Niflheim.",
-    "family": "myth:yggdrasil"
+    "family": "myth:yggdrasil",
+    "choices": ["Yggdrasil", "Mimameidr", "Laeradr", "Glasir"]
   },
   {
     "difficulty": 6,
@@ -173,7 +194,8 @@
     "answers": ["Persephone", "Kore"],
     "kind": "name",
     "note": "Her grieving mother Demeter's annual sorrow when Persephone descends explains the arrival of autumn and winter.",
-    "family": "myth:persephone"
+    "family": "myth:persephone",
+    "choices": ["Persephone", "Hecate", "Demeter", "Hestia"]
   },
   {
     "difficulty": 6,
@@ -181,7 +203,8 @@
     "answers": ["Janus"],
     "kind": "name",
     "note": "The month of January is named after him, looking back at the old year and ahead to the new one.",
-    "family": "myth:janus"
+    "family": "myth:janus",
+    "choices": ["Janus", "Portunus", "Terminus", "Saturn"]
   },
   {
     "difficulty": 7,
@@ -190,7 +213,8 @@
     "kind": "name",
     "surname": false,
     "note": "Rather than a broomstick, she steers with a pestle and sweeps away her tracks behind her with a silver birch broom.",
-    "family": "myth:baba-yaga"
+    "family": "myth:baba-yaga",
+    "choices": ["Baba Yaga", "Koschei", "Kikimora", "Likho"]
   },
   {
     "difficulty": 7,
@@ -198,7 +222,8 @@
     "answers": ["Cassandra"],
     "kind": "name",
     "note": "She warned the Trojans about the Wooden Horse right up to the moment they wheeled it through the gates.",
-    "family": "myth:cassandra"
+    "family": "myth:cassandra",
+    "choices": ["Cassandra", "Andromache", "Polyxena", "Hecuba"]
   },
   {
     "difficulty": 7,
@@ -206,7 +231,8 @@
     "answers": ["Tantalus"],
     "kind": "name",
     "note": "His eternal frustration directly gave English the word 'tantalise'.",
-    "family": "myth:tantalus"
+    "family": "myth:tantalus",
+    "choices": ["Tantalus", "Sisyphus", "Ixion", "Tityos"]
   },
   {
     "difficulty": 8,
@@ -214,7 +240,8 @@
     "answers": ["Quetzalcoatl"],
     "kind": "name",
     "note": "His name blends the green quetzal bird with 'coatl' (serpent), and the Maya worshipped his counterpart Kukulkan.",
-    "family": "myth:quetzalcoatl"
+    "family": "myth:quetzalcoatl",
+    "choices": ["Quetzalcoatl", "Tezcatlipoca", "Huitzilopochtli", "Tlaloc"]
   },
   {
     "difficulty": 8,
@@ -222,7 +249,8 @@
     "answers": ["Anansi", "Kwaku Anansi"],
     "kind": "name",
     "note": "Originating with the Akan people of Ghana, Anansi won all the world's stories from the sky god Nyame through sheer wit.",
-    "family": "myth:anansi"
+    "family": "myth:anansi",
+    "choices": ["Anansi", "Eshu", "Legba", "Ijapa"]
   },
   {
     "difficulty": 8,
@@ -230,7 +258,8 @@
     "answers": ["Kelpie", "A kelpie"],
     "kind": "text",
     "note": "Two towering 30-metre steel horse-head sculptures called The Kelpies now stand near Falkirk in honour of Scotland's working horses and myth.",
-    "family": "myth:kelpie"
+    "family": "myth:kelpie",
+    "choices": ["Kelpie", "Each-uisge", "Ceffyl Dŵr", "Nuggle"]
   },
   {
     "difficulty": 9,
@@ -238,7 +267,8 @@
     "answers": ["Amaterasu", "Amaterasu-ōmikami"],
     "kind": "name",
     "note": "The other gods coaxed her out by hanging a shiny bronze mirror outside the cave so she peered out curiously at her own radiance.",
-    "family": "myth:amaterasu"
+    "family": "myth:amaterasu",
+    "choices": ["Amaterasu", "Tsukuyomi", "Susanoo", "Izanami"]
   },
   {
     "difficulty": 9,
@@ -246,7 +276,8 @@
     "answers": ["Huginn", "Muninn", "Hugin", "Munin"],
     "kind": "name",
     "note": "Odin once remarked that he feared Huginn (Thought) might fail to return, yet feared even more for Muninn (Memory).",
-    "family": "myth:odin-ravens"
+    "family": "myth:odin-ravens",
+    "choices": ["Huginn", "Vedrfolnir", "Gullinkambi", "Fjalar"]
   },
   {
     "difficulty": 10,
@@ -254,7 +285,8 @@
     "answers": ["Talos"],
     "kind": "name",
     "note": "Often called history's first fictional robot, he had a single vein running down to a bronze nail in his ankle—which Medea tricked him into unplugging.",
-    "family": "myth:talos"
+    "family": "myth:talos",
+    "choices": ["Talos", "Orion", "Geryon", "Argus"]
   },
   {
     "difficulty": 10,
@@ -262,6 +294,7 @@
     "answers": ["Ratatoskr", "Ratatosk"],
     "kind": "name",
     "note": "His name roughly translates as 'drill-tooth' or 'bore-tooth', and his sole cosmic job is stirring up gossip between the two beasts.",
-    "family": "myth:ratatoskr"
+    "family": "myth:ratatoskr",
+    "choices": ["Ratatoskr", "Nidhogg", "Vedrfolnir", "Eikthyrnir"]
   }
 ]

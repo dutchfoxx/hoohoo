@@ -5,7 +5,8 @@
     "answers": ["Avocado", "Avocados"],
     "kind": "text",
     "note": "The name guacamole comes from the Nahuatl word 'āhuacamolli', literally meaning avocado sauce.",
-    "family": "food:guacamole"
+    "family": "food:guacamole",
+    "choices": ["Avocado", "Tomatillo", "Chayote", "Plantain"]
   },
   {
     "difficulty": 1,
@@ -13,7 +14,8 @@
     "answers": ["Margherita", "Pizza Margherita", "Margherita pizza"],
     "kind": "text",
     "note": "Legend says Neapolitan pizzaiolo Raffaele Esposito created it in 1889 to honour Queen Margherita of Savoy.",
-    "family": "food:margherita"
+    "family": "food:margherita",
+    "choices": ["Margherita", "Marinara", "Capricciosa", "Quattro Stagioni"]
   },
   {
     "difficulty": 1,
@@ -21,7 +23,8 @@
     "answers": ["Sushi"],
     "kind": "text",
     "note": "Strictly speaking, 'sushi' refers to the seasoned rice rather than raw fish—plain sliced raw fish is sashimi.",
-    "family": "food:sushi"
+    "family": "food:sushi",
+    "choices": ["Sushi", "Sashimi", "Onigiri", "Donburi"]
   },
   {
     "difficulty": 2,
@@ -29,7 +32,8 @@
     "answers": ["Champagne"],
     "kind": "text",
     "note": "Early English winemakers actually helped perfect the fizz because their coal-fired furnaces made thicker glass bottles that didn't explode.",
-    "family": "food:champagne"
+    "family": "food:champagne",
+    "choices": ["Champagne", "Prosecco", "Cava", "Crémant"]
   },
   {
     "difficulty": 2,
@@ -37,7 +41,8 @@
     "answers": ["Guinness"],
     "kind": "text",
     "note": "Arthur Guinness famously signed a 9,000-year lease on the Dublin brewery for £45 a year.",
-    "family": "food:guinness"
+    "family": "food:guinness",
+    "choices": ["Guinness", "Murphy's", "Beamish", "O'Hara's"]
   },
   {
     "difficulty": 2,
@@ -45,7 +50,8 @@
     "answers": ["Chickpeas", "Chickpea", "Garbanzo beans", "Garbanzo bean"],
     "kind": "text",
     "note": "Blended with tahini, lemon juice, and garlic, the Arabic word 'ḥummuṣ' simply means chickpeas.",
-    "family": "food:hummus"
+    "family": "food:hummus",
+    "choices": ["Chickpeas", "Fava beans", "Lentils", "Split peas"]
   },
   {
     "difficulty": 2,
@@ -53,7 +59,8 @@
     "answers": ["Tiramisu", "Tiramisù"],
     "kind": "text",
     "note": "Made with espresso-soaked ladyfingers and mascarpone, it was popularised in Treviso in the late 1960s.",
-    "family": "food:tiramisu"
+    "family": "food:tiramisu",
+    "choices": ["Tiramisu", "Affogato", "Zabaglione", "Panna cotta"]
   },
   {
     "difficulty": 3,
@@ -61,7 +68,8 @@
     "answers": ["Saffron"],
     "kind": "text",
     "note": "It takes roughly 150,000 individual crocus flowers to produce a single kilogram of dried saffron.",
-    "family": "food:saffron"
+    "family": "food:saffron",
+    "choices": ["Saffron", "Vanilla", "Cardamom", "Mace"]
   },
   {
     "difficulty": 3,
@@ -69,7 +77,8 @@
     "answers": ["Tzatziki"],
     "kind": "text",
     "note": "Its name traces back through Turkish 'cacık' to the Persian word for herbs.",
-    "family": "food:tzatziki"
+    "family": "food:tzatziki",
+    "choices": ["Tzatziki", "Taramasalata", "Skordalia", "Melitzanosalata"]
   },
   {
     "difficulty": 3,
@@ -77,7 +86,8 @@
     "answers": ["Tequila"],
     "kind": "text",
     "note": "Like Champagne, true tequila can only be produced in designated Mexican regions—principally the state of Jalisco.",
-    "family": "food:tequila"
+    "family": "food:tequila",
+    "choices": ["Tequila", "Mezcal", "Raicilla", "Bacanora"]
   },
   {
     "difficulty": 3,
@@ -85,7 +95,8 @@
     "answers": ["Marmite"],
     "kind": "text",
     "note": "It began in Burton upon Trent, putting spare yeast from the Bass brewery to work instead of throwing it away.",
-    "family": "food:marmite"
+    "family": "food:marmite",
+    "choices": ["Marmite", "Vegemite", "Promite", "Cenovis"]
   },
   {
     "difficulty": 4,
@@ -93,7 +104,8 @@
     "answers": ["Wasabi"],
     "kind": "text",
     "note": "True wasabi rhizomes are notoriously finicky to grow and lose their aromatic punch within 15 minutes of being freshly grated.",
-    "family": "food:wasabi"
+    "family": "food:wasabi",
+    "choices": ["Wasabi", "Karashi", "Yuzu kosho", "Gari"]
   },
   {
     "difficulty": 4,
@@ -101,7 +113,8 @@
     "answers": ["Bergamot", "Bergamot orange"],
     "kind": "text",
     "note": "Most of the world's bergamot oil comes from a narrow strip of coastline in Calabria, southern Italy.",
-    "family": "food:earl-grey"
+    "family": "food:earl-grey",
+    "choices": ["Bergamot", "Yuzu", "Seville orange", "Citron"]
   },
   {
     "difficulty": 4,
@@ -109,7 +122,8 @@
     "answers": ["Poutine"],
     "kind": "text",
     "note": "Born in rural Quebec diners in the late 1950s, fresh curds should squeak against your teeth when you bite them.",
-    "family": "food:poutine"
+    "family": "food:poutine",
+    "choices": ["Poutine", "Disco fries", "Salchipapas", "Chili cheese fries"]
   },
   {
     "difficulty": 4,
@@ -117,7 +131,8 @@
     "answers": ["Kimchi"],
     "kind": "text",
     "note": "There are hundreds of regional varieties, and many Korean households keep a dedicated kimchi refrigerator.",
-    "family": "food:kimchi"
+    "family": "food:kimchi",
+    "choices": ["Kimchi", "Jangajji", "Namul", "Jeotgal"]
   },
   {
     "difficulty": 5,
@@ -125,7 +140,8 @@
     "answers": ["Worcestershire sauce", "Worcester sauce", "Lea & Perrins"],
     "kind": "text",
     "note": "Legend says their first experimental batch tasted so awful they left it to rot in a cellar—only to discover months later that fermentation had turned it delicious.",
-    "family": "food:worcestershire"
+    "family": "food:worcestershire",
+    "choices": ["Worcestershire sauce", "HP Sauce", "Henderson's Relish", "A1 Sauce"]
   },
   {
     "difficulty": 5,
@@ -133,7 +149,8 @@
     "answers": ["Quinine"],
     "kind": "text",
     "note": "British officers mixed it with gin, lime, and sugar to make the bitter medicine go down, inventing the gin and tonic.",
-    "family": "food:quinine"
+    "family": "food:quinine",
+    "choices": ["Quinine", "Gentian", "Wormwood", "Quassia"]
   },
   {
     "difficulty": 5,
@@ -141,7 +158,8 @@
     "answers": ["Durian"],
     "kind": "text",
     "note": "Writers have described its aroma as a baffling cross between sweet vanilla custard, rotten onions, and gym socks.",
-    "family": "food:durian"
+    "family": "food:durian",
+    "choices": ["Durian", "Jackfruit", "Cempedak", "Mangosteen"]
   },
   {
     "difficulty": 5,
@@ -149,7 +167,8 @@
     "answers": ["Umami"],
     "kind": "text",
     "note": "Chemist Kikunae Ikeda identified it in 1908 after wondering what gave his wife's kombu kelp broth such mouth-filling richness.",
-    "family": "food:umami"
+    "family": "food:umami",
+    "choices": ["Umami", "Kokumi", "Piquancy", "Astringency"]
   },
   {
     "difficulty": 6,
@@ -157,7 +176,8 @@
     "answers": ["Vermicelli"],
     "kind": "text",
     "note": "Italian pasta names are delightfully literal: farfalle means butterflies, orecchiette means little ears, and strozzapreti means priest-stranglers.",
-    "family": "food:vermicelli"
+    "family": "food:vermicelli",
+    "choices": ["Vermicelli", "Capellini", "Spaghettini", "Fedelini"]
   },
   {
     "difficulty": 6,
@@ -165,7 +185,8 @@
     "answers": ["Maillard reaction", "The Maillard reaction"],
     "kind": "text",
     "note": "Named after French chemist Louis-Camille Maillard in 1912, it is separate from caramelisation and creates hundreds of savoury flavour compounds.",
-    "family": "food:maillard"
+    "family": "food:maillard",
+    "choices": ["Maillard reaction", "Caramelisation", "Enzymatic browning", "Strecker degradation"]
   },
   {
     "difficulty": 6,
@@ -173,7 +194,8 @@
     "answers": ["Negroni", "A Negroni"],
     "kind": "text",
     "note": "Count Camillo Negroni asked bartender Fosco Scarselli to swap the soda water for gin and trade the lemon twist for orange peel.",
-    "family": "food:negroni"
+    "family": "food:negroni",
+    "choices": ["Negroni", "Americano", "Boulevardier", "Negroni Sbagliato"]
   },
   {
     "difficulty": 6,
@@ -181,7 +203,8 @@
     "answers": ["Fugu"],
     "kind": "text",
     "note": "Apprentice fugu chefs train for years and must pass a strict practical exam that includes eating the fish they just prepared.",
-    "family": "food:fugu"
+    "family": "food:fugu",
+    "choices": ["Fugu", "Unagi", "Anago", "Hamo"]
   },
   {
     "difficulty": 7,
@@ -189,7 +212,8 @@
     "answers": ["Mise en place"],
     "kind": "text",
     "note": "Literally 'putting in place', professional kitchens treat it as a religion rather than just a tidy habit.",
-    "family": "food:mise-en-place"
+    "family": "food:mise-en-place",
+    "choices": ["Mise en place", "En papillote", "À la minute", "Brigade de cuisine"]
   },
   {
     "difficulty": 7,
@@ -197,7 +221,8 @@
     "answers": ["Terroir"],
     "kind": "text",
     "note": "Taken from the French word 'terre' (land), winemakers insist two plots separated by a single stone wall can taste completely different.",
-    "family": "food:terroir"
+    "family": "food:terroir",
+    "choices": ["Terroir", "Appellation", "Climat", "Cuvée"]
   },
   {
     "difficulty": 7,
@@ -205,7 +230,8 @@
     "answers": ["Kopi luwak", "Civet coffee"],
     "kind": "text",
     "note": "Digestive enzymes reportedly smooth out the bean's bitterness, though animal-welfare concerns have led many chefs to boycott caged production.",
-    "family": "food:kopi-luwak"
+    "family": "food:kopi-luwak",
+    "choices": ["Kopi luwak", "Black Ivory", "Jacu coffee", "Kopi Gayo"]
   },
   {
     "difficulty": 8,
@@ -213,7 +239,8 @@
     "answers": ["Casu marzu", "Casu martzu"],
     "kind": "text",
     "note": "Its name literally means 'rotten cheese', and diners are advised to shield their eyes because disturbed maggots can leap 15 centimetres.",
-    "family": "food:casu-marzu"
+    "family": "food:casu-marzu",
+    "choices": ["Casu marzu", "Milbenkäse", "Tuma persa", "Fiore Sardo"]
   },
   {
     "difficulty": 8,
@@ -221,7 +248,8 @@
     "answers": ["Injera"],
     "kind": "text",
     "note": "Diners tear off strips of injera with their right hand to scoop up spicy stews called wots.",
-    "family": "food:injera"
+    "family": "food:injera",
+    "choices": ["Injera", "Kisra", "Lahoh", "Ambasha"]
   },
   {
     "difficulty": 8,
@@ -229,7 +257,8 @@
     "answers": ["Mirepoix"],
     "kind": "text",
     "note": "Named after the 18th-century Duke of Lévis-Mirepoix whose chef popularised it, Louisiana's Cajun 'holy trinity' swaps carrot for green bell pepper.",
-    "family": "food:mirepoix"
+    "family": "food:mirepoix",
+    "choices": ["Mirepoix", "Sofrito", "Soffritto", "Matignon"]
   },
   {
     "difficulty": 9,
@@ -237,7 +266,8 @@
     "answers": ["Auguste Escoffier", "Georges Auguste Escoffier", "Escoffier"],
     "kind": "name",
     "note": "He also created the modern kitchen brigade system while running the kitchens at London's Savoy and Ritz hotels.",
-    "family": "food:escoffier"
+    "family": "food:escoffier",
+    "choices": ["Auguste Escoffier", "Marie-Antoine Carême", "Jules Gouffé", "Urbain Dubois"]
   },
   {
     "difficulty": 9,
@@ -245,7 +275,8 @@
     "answers": ["Garum", "Liquamen"],
     "kind": "text",
     "note": "Factories around Pompeii produced it on an industrial scale—and modern Southeast Asian fish sauce is its closest living culinary relative.",
-    "family": "food:garum"
+    "family": "food:garum",
+    "choices": ["Garum", "Allec", "Muria", "Defrutum"]
   },
   {
     "difficulty": 10,
@@ -253,7 +284,8 @@
     "answers": ["Surströmming", "Surstromming"],
     "kind": "text",
     "note": "Several major European airlines have banned tins of surströmming from luggage over fears the pressurised cans could burst mid-flight.",
-    "family": "food:surstromming"
+    "family": "food:surstromming",
+    "choices": ["Surströmming", "Hákarl", "Rakfisk", "Lutefisk"]
   },
   {
     "difficulty": 10,
@@ -261,6 +293,7 @@
     "answers": ["Socarrat"],
     "kind": "text",
     "note": "Cooks listen closely for a gentle crackling sound at the end of cooking—crossing the razor-thin line between golden socarrat and burnt rice.",
-    "family": "food:socarrat"
+    "family": "food:socarrat",
+    "choices": ["Socarrat", "Tahdig", "Guoba", "Nurungji"]
   }
 ]

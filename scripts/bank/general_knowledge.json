@@ -5,7 +5,8 @@
     "answers": ["GO", "Go square"],
     "kind": "short",
     "note": "The game was originally inspired by Elizabeth Magie's 1903 'The Landlord's Game', designed to warn people about the dangers of land monopolies.",
-    "family": "gk:monopoly-go"
+    "family": "gk:monopoly-go",
+    "choices": ["GO", "Jail", "Free Parking", "Go to Jail"]
   },
   {
     "difficulty": 1,
@@ -13,7 +14,8 @@
     "answers": ["Origami"],
     "kind": "text",
     "note": "Legend says folding one thousand paper cranes grants a wish—and engineers now use origami maths to fold giant space telescope mirrors into rockets.",
-    "family": "gk:origami"
+    "family": "gk:origami",
+    "choices": ["Origami", "Kirigami", "Kirie", "Origata"]
   },
   {
     "difficulty": 1,
@@ -21,7 +23,8 @@
     "answers": ["6"],
     "kind": "number",
     "note": "Hungarian architecture professor Ernő Rubik invented it in 1974 to help students visualise 3D movement—and it took him a full month to solve his own cube the first time.",
-    "family": "gk:rubiks-cube"
+    "family": "gk:rubiks-cube",
+    "choices": ["6", "8", "4", "12"]
   },
   {
     "difficulty": 2,
@@ -29,7 +32,8 @@
     "answers": ["LEGO", "Lego"],
     "kind": "text",
     "note": "By sheer volume of tiny rubber wheels produced each year, LEGO is technically the world's largest tyre manufacturer.",
-    "family": "gk:lego"
+    "family": "gk:lego",
+    "choices": ["LEGO", "Brio", "Playmobil", "Meccano"]
   },
   {
     "difficulty": 2,
@@ -37,7 +41,8 @@
     "answers": ["Red"],
     "kind": "text",
     "note": "The London General Omnibus Company painted its fleet bright red in 1907 simply to stand out from rival bus operators.",
-    "family": "gk:london-bus"
+    "family": "gk:london-bus",
+    "choices": ["Red", "Green", "Black", "Blue"]
   },
   {
     "difficulty": 2,
@@ -45,7 +50,8 @@
     "answers": ["SOS"],
     "kind": "short",
     "note": "Contrary to popular myth, it never stood for 'Save Our Souls' or 'Save Our Ship'—it was chosen purely because ···---··· is unmistakable in radio static.",
-    "family": "gk:sos"
+    "family": "gk:sos",
+    "choices": ["SOS", "CQD", "XXX", "TTT"]
   },
   {
     "difficulty": 2,
@@ -53,7 +59,8 @@
     "answers": ["Octagon", "An octagon", "Octagonal"],
     "kind": "text",
     "note": "Its unique eight-sided silhouette lets drivers recognise a stop sign immediately even from behind or when coated in snow.",
-    "family": "gk:stop-sign"
+    "family": "gk:stop-sign",
+    "choices": ["Octagon", "Hexagon", "Pentagon", "Heptagon"]
   },
   {
     "difficulty": 3,
@@ -61,7 +68,8 @@
     "answers": ["Elizabeth Tower", "The Elizabeth Tower"],
     "kind": "place",
     "note": "Originally just called the Clock Tower, it was renamed in 2012 to mark Queen Elizabeth II's Diamond Jubilee.",
-    "family": "gk:elizabeth-tower"
+    "family": "gk:elizabeth-tower",
+    "choices": ["Elizabeth Tower", "Victoria Tower", "St Stephen's Tower", "Clock Tower"]
   },
   {
     "difficulty": 3,
@@ -69,7 +77,8 @@
     "answers": ["10"],
     "kind": "number",
     "note": "Creator Alfred Mosher Butts calculated the tile frequencies in 1938 by patiently counting letters on the front page of The New York Times.",
-    "family": "gk:scrabble-10"
+    "family": "gk:scrabble-10",
+    "choices": ["10", "8", "12", "5"]
   },
   {
     "difficulty": 3,
@@ -77,7 +86,8 @@
     "answers": ["Silver"],
     "kind": "text",
     "note": "The last solid-gold Olympic medals were handed out at the 1912 Stockholm Games; modern ones are sterling silver plated with at least six grams of gold.",
-    "family": "gk:olympic-gold"
+    "family": "gk:olympic-gold",
+    "choices": ["Silver", "Gold", "Platinum", "Palladium"]
   },
   {
     "difficulty": 3,
@@ -85,7 +95,8 @@
     "answers": ["Statue of Liberty", "The Statue of Liberty"],
     "kind": "place",
     "note": "Its internal iron skeleton was engineered by Gustave Eiffel—the same man who built Paris's famous tower three years later.",
-    "family": "gk:statue-of-liberty"
+    "family": "gk:statue-of-liberty",
+    "choices": ["Statue of Liberty", "Lincoln Memorial", "Washington Monument", "Jefferson Memorial"]
   },
   {
     "difficulty": 4,
@@ -93,7 +104,8 @@
     "answers": ["Orange", "Bright orange", "International orange"],
     "kind": "text",
     "note": "Australian scientist David Warren invented the flight data recorder in 1953 after investigating crashes of the world's first commercial jetliner, the de Havilland Comet.",
-    "family": "gk:black-box"
+    "family": "gk:black-box",
+    "choices": ["Orange", "Yellow", "Red", "Green"]
   },
   {
     "difficulty": 4,
@@ -101,7 +113,8 @@
     "answers": ["Swiss Army knife", "Victorinox"],
     "kind": "text",
     "note": "Founder Karl Elsener named his company 'Victorinox' by blending his mother's name, Victoria, with 'inox' for stainless steel.",
-    "family": "gk:swiss-army-knife"
+    "family": "gk:swiss-army-knife",
+    "choices": ["Swiss Army knife", "Leatherman Wave", "Gerber Suspension", "SOG PowerLock"]
   },
   {
     "difficulty": 4,
@@ -109,7 +122,8 @@
     "answers": ["King of Hearts", "The King of Hearts"],
     "kind": "text",
     "note": "He is also the only king in the deck without a moustache—the result of centuries of careless woodblock copying from an earlier French axe-wielding king.",
-    "family": "gk:king-of-hearts"
+    "family": "gk:king-of-hearts",
+    "choices": ["King of Hearts", "King of Spades", "King of Diamonds", "King of Clubs"]
   },
   {
     "difficulty": 4,
@@ -117,7 +131,8 @@
     "answers": ["Nobel Prize", "Nobel Prizes", "The Nobel Prize"],
     "kind": "text",
     "note": "Legend says Alfred Nobel set them up after a French newspaper mistakenly ran his obituary early with the headline 'The Merchant of Death is Dead'.",
-    "family": "gk:nobel-prize"
+    "family": "gk:nobel-prize",
+    "choices": ["Nobel Prize", "Pulitzer Prize", "Templeton Prize", "Kyoto Prize"]
   },
   {
     "difficulty": 4,
@@ -125,7 +140,8 @@
     "answers": ["Post-it Note", "Post-it", "Post-it Notes", "Sticky note"],
     "kind": "text",
     "note": "His colleague Art Fry cracked the use case when paper bookmarks kept falling out of his church choir hymnal—and canary yellow was simply scrap paper from the lab next door.",
-    "family": "gk:post-it"
+    "family": "gk:post-it",
+    "choices": ["Post-it Note", "Scotch Tape", "Blu-Tack", "Pritt Stick"]
   },
   {
     "difficulty": 5,
@@ -133,7 +149,8 @@
     "answers": ["Michelin"],
     "kind": "text",
     "note": "One star originally meant 'a very good restaurant in its category', two meant 'worth a detour', and three meant 'worth a special journey'.",
-    "family": "gk:michelin"
+    "family": "gk:michelin",
+    "choices": ["Michelin", "Goodyear", "Pirelli", "Dunlop"]
   },
   {
     "difficulty": 5,
@@ -141,7 +158,8 @@
     "answers": ["Aglet", "An aglet"],
     "kind": "text",
     "note": "The word comes from the Old French 'aiguillette', meaning little needle—and an entire episode of 'Phineas and Ferb' taught a generation of kids its name.",
-    "family": "gk:aglet"
+    "family": "gk:aglet",
+    "choices": ["Aglet", "Ferrule", "Grommet", "Eyelet"]
   },
   {
     "difficulty": 5,
@@ -149,7 +167,8 @@
     "answers": ["Q"],
     "kind": "short",
     "note": "Meanwhile, J appears only once (New Jersey) and Z appears only once (Arizona).",
-    "family": "gk:us-states-q"
+    "family": "gk:us-states-q",
+    "choices": ["Q", "X", "Z", "J"]
   },
   {
     "difficulty": 5,
@@ -157,7 +176,8 @@
     "answers": ["Kintsugi", "Kintsukuroi"],
     "kind": "text",
     "note": "Rather than hiding cracks, kintsugi treats breakage and repair as an honest, beautiful chapter in an object's history.",
-    "family": "gk:kintsugi"
+    "family": "gk:kintsugi",
+    "choices": ["Kintsugi", "Maki-e", "Urushi", "Raku"]
   },
   {
     "difficulty": 6,
@@ -165,7 +185,8 @@
     "answers": ["Petrichor"],
     "kind": "text",
     "note": "Coined in 1964 by two Australian scientists from Greek 'petra' (stone) and 'ichor' (the fluid of the gods), much of it comes from a soil compound called geosmin.",
-    "family": "gk:petrichor"
+    "family": "gk:petrichor",
+    "choices": ["Petrichor", "Geosmin", "Psithurism", "Apricity"]
   },
   {
     "difficulty": 6,
@@ -173,7 +194,8 @@
     "answers": ["Knot", "Knots", "A knot"],
     "kind": "text",
     "note": "Sailors tossed a wooden board (the 'log') overboard and counted how many knots slipped through their fingers before a sandglass ran out.",
-    "family": "gk:knot"
+    "family": "gk:knot",
+    "choices": ["Knot", "Fathom", "League", "Cable"]
   },
   {
     "difficulty": 6,
@@ -181,7 +203,8 @@
     "answers": ["Rolex"],
     "kind": "text",
     "note": "Founder Hans Wilsdorf left his entire ownership stake to the Hans Wilsdorf Foundation upon his death in 1960.",
-    "family": "gk:rolex"
+    "family": "gk:rolex",
+    "choices": ["Rolex", "Omega", "Tudor", "Longines"]
   },
   {
     "difficulty": 6,
@@ -189,7 +212,8 @@
     "answers": ["Ig Nobel Prize", "Ig Nobel", "Ig Nobel Prizes"],
     "kind": "text",
     "note": "Physicist Andre Geim won an Ig Nobel in 2000 for magnetically levitating a live frog—and a real Nobel Prize in Physics ten years later for graphene.",
-    "family": "gk:ig-nobel"
+    "family": "gk:ig-nobel",
+    "choices": ["Ig Nobel Prize", "Darwin Awards", "Golden Raspberry", "Stella Awards"]
   },
   {
     "difficulty": 7,
@@ -197,7 +221,8 @@
     "answers": ["The Knowledge", "Knowledge"],
     "kind": "text",
     "note": "Neuroscientists scanning cabbies' brains discovered that passing 'The Knowledge' measurably enlarges the posterior hippocampus—the brain's spatial-memory hub.",
-    "family": "gk:the-knowledge"
+    "family": "gk:the-knowledge",
+    "choices": ["The Knowledge", "The Highway Code", "The Green Badge", "The Appearances"]
   },
   {
     "difficulty": 7,
@@ -205,7 +230,8 @@
     "answers": ["Voynich manuscript", "The Voynich manuscript", "Voynich"],
     "kind": "text",
     "note": "Radiocarbon dating placed its calfskin vellum between 1404 and 1438, and even WWII codebreakers failed to crack a single word.",
-    "family": "gk:voynich"
+    "family": "gk:voynich",
+    "choices": ["Voynich manuscript", "Rohonc Codex", "Codex Seraphinianus", "Book of Soyga"]
   },
   {
     "difficulty": 7,
@@ -213,7 +239,8 @@
     "answers": ["Baader-Meinhof phenomenon", "Frequency illusion", "Baader-Meinhof", "Baader Meinhof"],
     "kind": "text",
     "note": "It got its odd name in 1994 when a Minnesota newspaper reader wrote in saying he'd noticed the German militant group mentioned twice in 24 hours after first hearing of it.",
-    "family": "gk:baader-meinhof"
+    "family": "gk:baader-meinhof",
+    "choices": ["Baader-Meinhof phenomenon", "Mandela effect", "Tetris effect", "Spotlight effect"]
   },
   {
     "difficulty": 8,
@@ -221,7 +248,8 @@
     "answers": ["Tsundoku"],
     "kind": "text",
     "note": "Coined in the late 19th century, it playfully blends 'tsunde-oku' (piling things up) with 'dokusho' (reading books).",
-    "family": "gk:tsundoku"
+    "family": "gk:tsundoku",
+    "choices": ["Tsundoku", "Ikigai", "Mottainai", "Danshari"]
   },
   {
     "difficulty": 8,
@@ -229,7 +257,8 @@
     "answers": ["Folly", "A folly", "Follies"],
     "kind": "text",
     "note": "Some eccentric wealthy landowners even advertised for 'ornamental hermits' to live inside their garden grottos and look pensive for dinner guests.",
-    "family": "gk:folly"
+    "family": "gk:folly",
+    "choices": ["Folly", "Gazebo", "Belvedere", "Grotto"]
   },
   {
     "difficulty": 8,
@@ -237,7 +266,8 @@
     "answers": ["Punt", "A punt", "Kick-up"],
     "kind": "text",
     "note": "Originally a practical leftover from glassblowing pontil rods, it still helps strengthen champagne bottles against high pressure and catches sediment.",
-    "family": "gk:wine-punt"
+    "family": "gk:wine-punt",
+    "choices": ["Punt", "Ullage", "Bung", "Lees"]
   },
   {
     "difficulty": 9,
@@ -245,7 +275,8 @@
     "answers": ["John Harrison", "Harrison"],
     "kind": "name",
     "note": "His pocket-watch-sized H4 timepiece lost just five seconds across an 81-day Atlantic crossing to Jamaica in 1761.",
-    "family": "gk:john-harrison"
+    "family": "gk:john-harrison",
+    "choices": ["John Harrison", "Nevil Maskelyne", "Thomas Mudge", "John Arnold"]
   },
   {
     "difficulty": 9,
@@ -253,7 +284,8 @@
     "answers": ["Philtrum", "The philtrum"],
     "kind": "text",
     "note": "It marks the exact seam where the left and right sides of your face fused together while you were developing in the womb.",
-    "family": "gk:philtrum"
+    "family": "gk:philtrum",
+    "choices": ["Philtrum", "Glabella", "Frenulum", "Tragus"]
   },
   {
     "difficulty": 10,
@@ -261,7 +293,8 @@
     "answers": ["Phosphenes", "Phosphene"],
     "kind": "text",
     "note": "Mechanical pressure physically stimulates retinal cells into firing signals to your visual cortex even with zero light entering the eye.",
-    "family": "gk:phosphenes"
+    "family": "gk:phosphenes",
+    "choices": ["Phosphenes", "Photopsia", "Myodesopsia", "Teichopsia"]
   },
   {
     "difficulty": 10,
@@ -269,6 +302,7 @@
     "answers": ["Zarf", "A zarf"],
     "kind": "short",
     "note": "Originally ornate silver or brass holders for handleless Turkish coffee cups, patent lawyers revived the word for modern paper sleeves.",
-    "family": "gk:zarf"
+    "family": "gk:zarf",
+    "choices": ["Zarf", "Ewer", "Olpe", "Cruse"]
   }
 ]

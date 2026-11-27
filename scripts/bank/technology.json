@@ -5,7 +5,8 @@
     "answers": ["Apple", "Apple Inc"],
     "kind": "text",
     "note": "Its very first logo in 1976 was a detailed woodcut drawing of Isaac Newton sitting beneath an apple tree.",
-    "family": "tech:apple"
+    "family": "tech:apple",
+    "choices": ["Apple", "Microsoft", "Google", "Samsung"]
   },
   {
     "difficulty": 1,
@@ -13,7 +14,8 @@
     "answers": ["QWERTY"],
     "kind": "text",
     "note": "Christopher Latham Sholes arranged it in the 1870s partly to reduce mechanical typebar jams when typists hit adjacent keys rapidly.",
-    "family": "tech:qwerty"
+    "family": "tech:qwerty",
+    "choices": ["QWERTY", "AZERTY", "QWERTZ", "Dvorak"]
   },
   {
     "difficulty": 1,
@@ -21,7 +23,8 @@
     "answers": ["World Wide Web"],
     "kind": "text",
     "note": "Tim Berners-Lee invented it at CERN in 1989—and bizarrely, 'www' takes three times as many syllables to say out loud as 'World Wide Web'.",
-    "family": "tech:www"
+    "family": "tech:www",
+    "choices": ["World Wide Web", "World Wide Wait", "Wide World Web", "Wide Area Network"]
   },
   {
     "difficulty": 2,
@@ -29,7 +32,8 @@
     "answers": ["Nintendo"],
     "kind": "text",
     "note": "Long before video games, Nintendo was founded in Kyoto in 1889 as a manufacturer of handmade hanafuda playing cards.",
-    "family": "tech:nintendo"
+    "family": "tech:nintendo",
+    "choices": ["Nintendo", "Sega", "Sony", "Capcom"]
   },
   {
     "difficulty": 2,
@@ -37,7 +41,8 @@
     "answers": ["Bluetooth"],
     "kind": "text",
     "note": "King Harald 'Bluetooth' Gormsson united Denmark and Norway; the Bluetooth logo combines his Nordic runes H and B.",
-    "family": "tech:bluetooth"
+    "family": "tech:bluetooth",
+    "choices": ["Bluetooth", "Wi-Fi", "NFC", "Zigbee"]
   },
   {
     "difficulty": 2,
@@ -45,7 +50,8 @@
     "answers": ["8"],
     "kind": "number",
     "note": "A single 8-bit byte can represent 256 distinct values—from 0 to 255—and half a byte (4 bits) is affectionately called a nibble.",
-    "family": "tech:byte-8"
+    "family": "tech:byte-8",
+    "choices": ["8", "4", "16", "32"]
   },
   {
     "difficulty": 2,
@@ -53,7 +59,8 @@
     "answers": ["Wikipedia"],
     "kind": "text",
     "note": "Ward Cunningham borrowed 'wiki-wiki' from the Wiki Wiki Shuttle bus at Honolulu International Airport.",
-    "family": "tech:wikipedia"
+    "family": "tech:wikipedia",
+    "choices": ["Wikipedia", "Encarta", "Nupedia", "Citizendium"]
   },
   {
     "difficulty": 3,
@@ -61,7 +68,8 @@
     "answers": ["Tetris"],
     "kind": "text",
     "note": "He coined the name by blending the Greek prefix 'tetra-' (four) with his favourite sport, tennis.",
-    "family": "tech:tetris"
+    "family": "tech:tetris",
+    "choices": ["Tetris", "Columns", "Dr. Mario", "Puyo Puyo"]
   },
   {
     "difficulty": 3,
@@ -69,7 +77,8 @@
     "answers": ["GPS", "Global Positioning System"],
     "kind": "short",
     "note": "Its satellite clocks have to be adjusted for Einstein's theory of relativity—otherwise locations would drift by about 10 kilometres every day.",
-    "family": "tech:gps"
+    "family": "tech:gps",
+    "choices": ["GPS", "GIS", "INS", "BDS"]
   },
   {
     "difficulty": 3,
@@ -77,7 +86,8 @@
     "answers": ["Tim Berners-Lee", "Sir Tim Berners-Lee"],
     "kind": "name",
     "note": "During the 2012 London Olympics opening ceremony, he appeared live on stage and tweeted 'This is for everyone'.",
-    "family": "tech:berners-lee"
+    "family": "tech:berners-lee",
+    "choices": ["Tim Berners-Lee", "Vint Cerf", "Ted Nelson", "Marc Andreessen"]
   },
   {
     "difficulty": 3,
@@ -85,7 +95,8 @@
     "answers": ["404"],
     "kind": "number",
     "note": "A favourite internet legend blames room 404 at CERN, though no such room existed—the 4xx block simply groups client-side errors.",
-    "family": "tech:http-404"
+    "family": "tech:http-404",
+    "choices": ["404", "403", "401", "410"]
   },
   {
     "difficulty": 4,
@@ -93,7 +104,8 @@
     "answers": ["Python"],
     "kind": "text",
     "note": "Van Rossum was reading published scripts from 'Monty Python's Flying Circus' while designing the language in 1989.",
-    "family": "tech:python"
+    "family": "tech:python",
+    "choices": ["Python", "Perl", "Ruby", "Java"]
   },
   {
     "difficulty": 4,
@@ -101,7 +113,8 @@
     "answers": ["Microwave", "Microwave oven"],
     "kind": "text",
     "note": "To verify what had happened, he next aimed the radar tube at unpopped popcorn kernels—which promptly exploded across the lab.",
-    "family": "tech:microwave"
+    "family": "tech:microwave",
+    "choices": ["Microwave", "Toaster", "Blender", "Dishwasher"]
   },
   {
     "difficulty": 4,
@@ -109,7 +122,8 @@
     "answers": ["Linus Torvalds", "Torvalds"],
     "kind": "name",
     "note": "He originally wanted to call Linux 'Freax', until an FTP server administrator quietly renamed the folder 'Linux'.",
-    "family": "tech:torvalds"
+    "family": "tech:torvalds",
+    "choices": ["Linus Torvalds", "Richard Stallman", "Ken Thompson", "Andrew Tanenbaum"]
   },
   {
     "difficulty": 4,
@@ -117,7 +131,8 @@
     "answers": ["QR code", "Quick Response code", "QR"],
     "kind": "text",
     "note": "Masahiro Hara at Denso Wave took inspiration for the black-and-white grid from playing the board game Go on his lunch break.",
-    "family": "tech:qr-code"
+    "family": "tech:qr-code",
+    "choices": ["QR code", "Data Matrix", "PDF417", "Aztec Code"]
   },
   {
     "difficulty": 5,
@@ -125,7 +140,8 @@
     "answers": ["Deep Blue"],
     "kind": "text",
     "note": "Deep Blue could evaluate roughly 200 million chess positions every second.",
-    "family": "tech:deep-blue"
+    "family": "tech:deep-blue",
+    "choices": ["Deep Blue", "Deep Thought", "Watson", "AlphaGo"]
   },
   {
     "difficulty": 5,
@@ -133,7 +149,8 @@
     "answers": ["Ada Lovelace", "Augusta Ada King", "Lovelace"],
     "kind": "name",
     "note": "She foresaw that Charles Babbage's Analytical Engine could one day compose music and manipulate symbols far beyond mere numbers.",
-    "family": "tech:ada-lovelace"
+    "family": "tech:ada-lovelace",
+    "choices": ["Ada Lovelace", "Charles Babbage", "George Boole", "Mary Somerville"]
   },
   {
     "difficulty": 5,
@@ -141,7 +158,8 @@
     "answers": ["Debugging", "Bug", "Computer bug"],
     "kind": "text",
     "note": "They taped the moth right into the logbook with the caption 'First actual case of bug being found'—though engineers had used 'bug' for glitches since Edison's time.",
-    "family": "tech:computer-bug"
+    "family": "tech:computer-bug",
+    "choices": ["Debugging", "Patching", "Logging", "Compiling"]
   },
   {
     "difficulty": 5,
@@ -149,7 +167,8 @@
     "answers": ["Moore's Law", "Moores Law"],
     "kind": "text",
     "note": "Gordon Moore originally made it as a rough ten-year forecast for a magazine article, never expecting it to steer the semiconductor industry for half a century.",
-    "family": "tech:moores-law"
+    "family": "tech:moores-law",
+    "choices": ["Moore's Law", "Metcalfe's Law", "Amdahl's Law", "Kryder's Law"]
   },
   {
     "difficulty": 6,
@@ -157,7 +176,8 @@
     "answers": ["Public"],
     "kind": "text",
     "note": "It stands for 'Completely Automated Public Turing test to tell Computers and Humans Apart'.",
-    "family": "tech:captcha"
+    "family": "tech:captcha",
+    "choices": ["Public", "Private", "Personal", "Puzzle"]
   },
   {
     "difficulty": 6,
@@ -165,7 +185,8 @@
     "answers": ["Grace Hopper", "Hopper"],
     "kind": "name",
     "note": "She famously handed out foot-long pieces of wire in lectures to show audiences how far light travels in a single nanosecond.",
-    "family": "tech:grace-hopper"
+    "family": "tech:grace-hopper",
+    "choices": ["Grace Hopper", "Margaret Hamilton", "Jean Sammet", "Frances Allen"]
   },
   {
     "difficulty": 6,
@@ -173,7 +194,8 @@
     "answers": ["Hedy Lamarr", "Lamarr"],
     "kind": "name",
     "note": "She worked on the idea at her piano alongside avant-garde composer George Antheil, modelling the frequency jumps on player-piano rolls.",
-    "family": "tech:hedy-lamarr"
+    "family": "tech:hedy-lamarr",
+    "choices": ["Hedy Lamarr", "Ingrid Bergman", "Marlene Dietrich", "Greta Garbo"]
   },
   {
     "difficulty": 6,
@@ -181,7 +203,8 @@
     "answers": ["Lorem ipsum"],
     "kind": "text",
     "note": "It comes from 'dolorem ipsum' ('pain itself') in Cicero's 'De finibus bonorum et malorum', chopped up so viewers focus on page layout instead of reading.",
-    "family": "tech:lorem-ipsum"
+    "family": "tech:lorem-ipsum",
+    "choices": ["Lorem ipsum", "Carpe diem", "Mea culpa", "Ad nauseam"]
   },
   {
     "difficulty": 7,
@@ -189,7 +212,8 @@
     "answers": ["George de Mestral", "Georges de Mestral", "De Mestral"],
     "kind": "name",
     "note": "He coined the name by combining the French words 'velours' (velvet) and 'crochet' (hook).",
-    "family": "tech:velcro"
+    "family": "tech:velcro",
+    "choices": ["George de Mestral", "Whitcomb Judson", "Gideon Sundback", "Ladislas Biro"]
   },
   {
     "difficulty": 7,
@@ -197,7 +221,8 @@
     "answers": ["LOGIN", "LO", "Log in"],
     "kind": "short",
     "note": "UCLA student Charley Kline typed 'L' and 'O' to Stanford before the remote computer crashed, unintentionally making 'LO' the internet's prophetic first message.",
-    "family": "tech:arpanet-lo"
+    "family": "tech:arpanet-lo",
+    "choices": ["LOGIN", "LOGON", "HELLO", "START"]
   },
   {
     "difficulty": 7,
@@ -205,7 +230,8 @@
     "answers": ["Antikythera mechanism", "The Antikythera mechanism"],
     "kind": "text",
     "note": "Often called the world's oldest known analogue computer, it contained at least 30 precision interlocking bronze gears.",
-    "family": "tech:antikythera"
+    "family": "tech:antikythera",
+    "choices": ["Antikythera mechanism", "Astrolabe", "Armillary sphere", "Equatorium"]
   },
   {
     "difficulty": 8,
@@ -213,7 +239,8 @@
     "answers": ["I'm a teapot", "Im a teapot", "Teapot"],
     "kind": "text",
     "note": "Defined in RFC 2324 (Hyper Text Coffee Pot Control Protocol), it specifies that any attempt to brew coffee with a teapot should return 418.",
-    "family": "tech:http-418"
+    "family": "tech:http-418",
+    "choices": ["I'm a teapot", "Enhance Your Calm", "Payment Required", "No Response"]
   },
   {
     "difficulty": 8,
@@ -221,7 +248,8 @@
     "answers": ["Xerox PARC", "PARC", "Palo Alto Research Center"],
     "kind": "text",
     "note": "Steve Jobs famously visited PARC in 1979 and walked out dazzled by the Xerox Alto's overlapping windows and mouse pointer.",
-    "family": "tech:xerox-parc"
+    "family": "tech:xerox-parc",
+    "choices": ["Xerox PARC", "Bell Labs", "IBM Research", "SRI International"]
   },
   {
     "difficulty": 8,
@@ -229,7 +257,8 @@
     "answers": ["A coffee pot", "Coffee pot", "Coffee machine", "Trojan Room coffee pot"],
     "kind": "text",
     "note": "The Trojan Room Coffee Cam streamed grainy greyscale snapshots of the pot for ten years before finally being switched off in 2001.",
-    "family": "tech:coffee-cam"
+    "family": "tech:coffee-cam",
+    "choices": ["A coffee pot", "A kettle", "A printer", "A vending machine"]
   },
   {
     "difficulty": 9,
@@ -237,7 +266,8 @@
     "answers": ["Claude Shannon", "Shannon"],
     "kind": "name",
     "note": "He was also an eccentric tinkerer who rode a unicycle down Bell Labs hallways while juggling and built a mechanical 'useless box' that switched itself off.",
-    "family": "tech:claude-shannon"
+    "family": "tech:claude-shannon",
+    "choices": ["Claude Shannon", "John Tukey", "Norbert Wiener", "Harry Nyquist"]
   },
   {
     "difficulty": 9,
@@ -245,7 +275,8 @@
     "answers": ["Halting problem", "The halting problem"],
     "kind": "text",
     "note": "To prove it impossible, Turing invented the theoretical tape-reading device we now call a Turing machine.",
-    "family": "tech:halting-problem"
+    "family": "tech:halting-problem",
+    "choices": ["Halting problem", "Busy beaver problem", "Post correspondence problem", "Traveling salesman problem"]
   },
   {
     "difficulty": 10,
@@ -253,7 +284,8 @@
     "answers": ["ELIZA"],
     "kind": "text",
     "note": "Even Weizenbaum's own secretary reportedly asked him to leave the room so she could talk to ELIZA in private.",
-    "family": "tech:eliza"
+    "family": "tech:eliza",
+    "choices": ["ELIZA", "PARRY", "SHRDLU", "ALICE"]
   },
   {
     "difficulty": 10,
@@ -261,6 +293,7 @@
     "answers": ["Memex", "The Memex"],
     "kind": "text",
     "note": "Short for 'memory extender', the Memex inspired both Douglas Engelbart's mouse demo and Ted Nelson's invention of the word 'hypertext'.",
-    "family": "tech:memex"
+    "family": "tech:memex",
+    "choices": ["Memex", "Dynabook", "Project Xanadu", "Knowledge Navigator"]
   }
 ]
