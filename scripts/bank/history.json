@@ -730,5 +730,490 @@
       "Year of the Six Emperors",
       "Crisis of the Third Century"
     ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In which year did Japan attack the US naval base at Pearl Harbor, drawing America into the Second World War?",
+    "answers": [
+      "1941"
+    ],
+    "kind": "year",
+    "note": "The raid came on 7 December, a Sunday morning in Hawaii. Roosevelt called it a date which would live in infamy, and Germany declared war days later.",
+    "family": "hist:pearl-harbor",
+    "choices": [
+      "1941",
+      "1939",
+      "1942",
+      "1944"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which German monk nailed, or at least circulated, ninety-five theses against indulgences at Wittenberg in 1517, helping to start the Reformation?",
+    "answers": [
+      "Martin Luther",
+      "Luther"
+    ],
+    "kind": "name",
+    "note": "Whether he actually hammered them to the church door is debated; that he posted them and then refused to recant at Worms is not.",
+    "family": "hist:luther",
+    "choices": [
+      "Martin Luther",
+      "John Calvin",
+      "Huldrych Zwingli",
+      "Erasmus"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In which year is the French Revolution conventionally said to have begun, with the storming of the Bastille?",
+    "answers": [
+      "1789"
+    ],
+    "kind": "year",
+    "note": "The Estates-General had already opened that May. The Bastille held only a handful of prisoners, but as a royal symbol it was perfect kindling.",
+    "family": "hist:french-revolution",
+    "choices": [
+      "1789",
+      "1776",
+      "1793",
+      "1815"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What name is given to the great Spanish fleet sent against England in 1588, scattered by fireships, fighting, and storms?",
+    "answers": [
+      "Spanish Armada",
+      "the Armada",
+      "Invincible Armada"
+    ],
+    "kind": "text",
+    "note": "Philip II meant it to pick up a Parma army in the Low Countries. After Gravelines, surviving ships crawled home the long way around Scotland and Ireland.",
+    "family": "hist:spanish-armada",
+    "choices": [
+      "Spanish Armada",
+      "Golden Hind",
+      "Grande Armée",
+      "Spanish Treasure Fleet"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Egyptian boy-king's nearly intact tomb was opened by Howard Carter in 1922, sparking a global craze for all things pharaonic?",
+    "answers": [
+      "Tutankhamun",
+      "Tutankhamen",
+      "King Tut"
+    ],
+    "kind": "name",
+    "note": "He restored the old gods after Akhenaten's experiment and died around eighteen. The 'curse' sold newspapers; Carter himself lived until 1939.",
+    "family": "hist:tutankhamun",
+    "choices": [
+      "Tutankhamun",
+      "Ramesses II",
+      "Akhenaten",
+      "Thutmose III"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In which year did British India gain independence, splitting into India and Pakistan?",
+    "answers": [
+      "1947"
+    ],
+    "kind": "year",
+    "note": "Midnight on 14–15 August ended the Raj. Partition of Punjab and Bengal set off mass migration and violence that still shadows the subcontinent.",
+    "family": "hist:india-1947",
+    "choices": [
+      "1947",
+      "1945",
+      "1948",
+      "1950"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who was the first Roman emperor, the adopted heir of Julius Caesar who took the title Augustus in 27 BC?",
+    "answers": [
+      "Augustus",
+      "Octavian",
+      "Gaius Octavius",
+      "Octavianus"
+    ],
+    "kind": "name",
+    "note": "He kept the furniture of the Republic while holding all the levers. The month August and the title 'Kaiser' both descend from his brand.",
+    "family": "hist:augustus",
+    "choices": [
+      "Augustus",
+      "Tiberius",
+      "Julius Caesar",
+      "Nero"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "In which year did the Ottoman Empire capture Constantinople, ending the Byzantine Empire?",
+    "answers": [
+      "1453"
+    ],
+    "kind": "year",
+    "note": "Mehmed II hauled ships overland into the Golden Horn and used huge cannon on the Theodosian Walls. The city became Istanbul, though the old name lingered in the West.",
+    "family": "hist:constantinople-1453",
+    "choices": [
+      "1453",
+      "1071",
+      "1204",
+      "1520"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What name is given to the November 1917 uprising in Petrograd that brought Lenin's Bolsheviks to power?",
+    "answers": [
+      "October Revolution",
+      "Bolshevik Revolution",
+      "Great October Socialist Revolution"
+    ],
+    "kind": "text",
+    "note": "Russia still used the Julian calendar, so 7 November was 25 October. The Winter Palace fell with more theatre than bloodshed; the civil war did the killing later.",
+    "family": "hist:october-revolution",
+    "choices": [
+      "October Revolution",
+      "February Revolution",
+      "Kronstadt Rebellion",
+      "July Days"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Kurdish-born sultan of Egypt and Syria recaptured Jerusalem from the Crusaders in 1187 after the Battle of Hattin?",
+    "answers": [
+      "Saladin",
+      "Salah ad-Din",
+      "Salahuddin"
+    ],
+    "kind": "name",
+    "note": "Even his Frankish enemies praised his chivalry. Richard the Lionheart later failed to retake the city, and the two men ended up in a wary peace.",
+    "family": "hist:saladin",
+    "choices": [
+      "Saladin",
+      "Baibars",
+      "Nur ad-Din",
+      "Zengi"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Venezuelan general, nicknamed 'The Liberator', led independence wars that created Gran Colombia and freed much of northern South America from Spain?",
+    "answers": [
+      "Simón Bolívar",
+      "Simon Bolivar",
+      "Bolívar"
+    ],
+    "kind": "name",
+    "note": "Bolivia is named for him. He dreamed of a united Spanish America, then watched it fracture, and died in 1830 on his way to possible exile in Europe.",
+    "family": "hist:bolivar",
+    "choices": [
+      "Simón Bolívar",
+      "José de San Martín",
+      "Bernardo O'Higgins",
+      "Antonio José de Sucre"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What name is given to Japan's 1868 restoration of imperial rule, which toppled the Tokugawa shogunate and launched breakneck modernisation?",
+    "answers": [
+      "Meiji Restoration",
+      "Meiji Ishin",
+      "Meiji Revolution"
+    ],
+    "kind": "text",
+    "note": "The boy emperor moved from Kyoto to Edo, renamed Tokyo. Within a generation Japan had railways, a conscript army, and a constitution modelled on Germany's.",
+    "family": "hist:meiji",
+    "choices": [
+      "Meiji Restoration",
+      "Taika Reform",
+      "Boshin Restoration",
+      "Showa Restoration"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Caribbean revolution, led in its crucial years by Toussaint Louverture, created the first Black republic and the second independent state in the Americas?",
+    "answers": [
+      "Haitian Revolution",
+      "Haitian War of Independence"
+    ],
+    "kind": "text",
+    "note": "Enslaved people overthrew French rule on Saint-Domingue. Independence came in 1804 under Dessalines; France later billed Haiti for the 'property' it had lost.",
+    "family": "hist:haitian-revolution",
+    "choices": [
+      "Haitian Revolution",
+      "Cuban Revolution",
+      "Mexican Revolution",
+      "Carnation Revolution"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 16th-century Mughal emperor, grandson of Babur, is remembered for religious tolerance, a new syncretic court cult, and a huge Indian empire?",
+    "answers": [
+      "Akbar",
+      "Akbar the Great",
+      "Jalal-ud-din Muhammad Akbar"
+    ],
+    "kind": "name",
+    "note": "He abolished the jizya tax on non-Muslims for a time and held debates with Jesuits, Hindus, and Jains in the Ibadat Khana at Fatehpur Sikri.",
+    "family": "hist:akbar",
+    "choices": [
+      "Akbar",
+      "Aurangzeb",
+      "Shah Jahan",
+      "Humayun"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which German-born empress of Russia, who reigned from 1762 to 1796, expanded the empire to the Black Sea and corresponded with Enlightenment philosophes?",
+    "answers": [
+      "Catherine the Great",
+      "Catherine II",
+      "Catherine II of Russia"
+    ],
+    "kind": "name",
+    "note": "She came to power after a coup against her husband Peter III. The Pugachev revolt and the partitions of Poland sat alongside her glittering St Petersburg court.",
+    "family": "hist:catherine-great",
+    "choices": [
+      "Catherine the Great",
+      "Elizabeth of Russia",
+      "Anna Ivanovna",
+      "Maria Theresa"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "In which year did the Black Death first reach Italy, beginning the plague's catastrophic sweep across Europe?",
+    "answers": [
+      "1347"
+    ],
+    "kind": "year",
+    "note": "Genoese ships from the Crimean port of Kaffa are the usual suspects. Within a few years perhaps a third of Europe was dead, and labour suddenly had bargaining power.",
+    "family": "hist:black-death",
+    "choices": [
+      "1347",
+      "1340",
+      "1351",
+      "1665"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "In which year did Britain, France, and Israel attack Egypt after Nasser nationalised the Suez Canal, only to be forced to withdraw by US and Soviet pressure?",
+    "answers": [
+      "1956"
+    ],
+    "kind": "year",
+    "note": "The crisis ended Britain's lingering great-power illusion. Nasser emerged stronger, and the Eisenhower administration made clear that empire-by-ultimatum was over.",
+    "family": "hist:suez-crisis",
+    "choices": [
+      "1956",
+      "1948",
+      "1952",
+      "1967"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which warlord won the Battle of Sekigahara in 1600 and founded the shogunate that ran Japan until 1868?",
+    "answers": [
+      "Tokugawa Ieyasu",
+      "Ieyasu",
+      "Tokugawa"
+    ],
+    "kind": "name",
+    "note": "He had been an ally of Oda Nobunaga and a rival of Toyotomi Hideyoshi. The bakufu he built kept the emperor as a figurehead in Kyoto and the daimyo on a tight leash.",
+    "family": "hist:tokugawa",
+    "choices": [
+      "Tokugawa Ieyasu",
+      "Oda Nobunaga",
+      "Toyotomi Hideyoshi",
+      "Minamoto Yoritomo"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which king of Qin unified China in 221 BC, standardised writing and weights, and was buried with the Terracotta Army near modern Xi'an?",
+    "answers": [
+      "Qin Shi Huang",
+      "Qin Shi Huangdi",
+      "First Emperor of Qin"
+    ],
+    "kind": "name",
+    "note": "He linked earlier walls into an ancestor of the Great Wall and burned books that challenged Legalist rule. The dynasty he named lasted only a few years after his death.",
+    "family": "hist:qin-shi-huang",
+    "choices": [
+      "Qin Shi Huang",
+      "Han Gaozu",
+      "Wudi",
+      "Confucius"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "In which year did the Catholic Monarchs capture Granada, ending centuries of Muslim rule in Iberia?",
+    "answers": [
+      "1492"
+    ],
+    "kind": "year",
+    "note": "The Nasrid emirate was the last Islamic state in Spain. Columbus sailed the same year, and the Alhambra decree soon expelled practising Jews.",
+    "family": "hist:granada-1492",
+    "choices": [
+      "1492",
+      "1212",
+      "1498",
+      "1588"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Mauryan emperor of India, after the bloody Kalinga war, converted to Buddhism and spread edicts of dhamma on rocks and pillars across the subcontinent?",
+    "answers": [
+      "Ashoka",
+      "Ashoka the Great",
+      "Asoka"
+    ],
+    "kind": "name",
+    "note": "His lion capital at Sarnath is now India's national emblem. Later Buddhist tradition made him the model of a repentant world-conqueror turned patron of the sangha.",
+    "family": "hist:ashoka",
+    "choices": [
+      "Ashoka",
+      "Chandragupta Maurya",
+      "Harsha",
+      "Kanishka"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 16th-century Ottoman sultan, known in the West as 'the Magnificent' and in Turkey as 'the Lawgiver', presided over the empire's territorial peak?",
+    "answers": [
+      "Suleiman the Magnificent",
+      "Suleiman I",
+      "Süleyman",
+      "Suleiman the Lawgiver"
+    ],
+    "kind": "name",
+    "note": "He besieged Vienna in 1529, rebuilt Jerusalem's walls, and married the former slave Hürrem Sultan, who became a political force in her own right.",
+    "family": "hist:suleiman",
+    "choices": [
+      "Suleiman the Magnificent",
+      "Mehmed II",
+      "Selim I",
+      "Osman I"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1571 naval battle in the Gulf of Patras saw a Holy League fleet under Don John of Austria halt Ottoman expansion in the western Mediterranean?",
+    "answers": [
+      "Battle of Lepanto",
+      "Lepanto"
+    ],
+    "kind": "text",
+    "note": "Cervantes fought there and lost the use of a hand. The victory was celebrated as Christendom's great sea-win, even though the Ottomans rebuilt their fleet within a year.",
+    "family": "hist:lepanto",
+    "choices": [
+      "Battle of Lepanto",
+      "Battle of Preveza",
+      "Battle of Navarino",
+      "Battle of Zonchio"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which mid-19th-century Chinese civil war, led by the self-styled brother of Jesus Hong Xiuquan, was one of the deadliest conflicts in human history?",
+    "answers": [
+      "Taiping Rebellion",
+      "Taiping Civil War",
+      "Taiping Revolution"
+    ],
+    "kind": "text",
+    "note": "The Heavenly Kingdom seized Nanjing and preached a stern, syncretic Christianity. Estimates of the dead run into the tens of millions before Qing and foreign forces crushed it.",
+    "family": "hist:taiping",
+    "choices": [
+      "Taiping Rebellion",
+      "Boxer Rebellion",
+      "An Lushan Rebellion",
+      "Nian Rebellion"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Spanish conquistador seized the Inca emperor Atahualpa at Cajamarca in 1532 and went on to topple the Inca Empire?",
+    "answers": [
+      "Francisco Pizarro",
+      "Pizarro"
+    ],
+    "kind": "name",
+    "note": "A few hundred men, steel, horses, and a civil war among the Inca did the work. Pizarro was later murdered in Lima by supporters of his rival Diego de Almagro's son.",
+    "family": "hist:pizarro",
+    "choices": [
+      "Francisco Pizarro",
+      "Hernán Cortés",
+      "Diego de Almagro",
+      "Pedro de Valdivia"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "In which year did Charles Martel's Frankish army defeat an Umayyad force near Poitiers, in the battle often called Tours?",
+    "answers": [
+      "732"
+    ],
+    "kind": "year",
+    "note": "Nineteenth-century writers cast it as the salvation of Christian Europe. Modern historians are drier: it was a serious raid, not the last chance for the whole continent.",
+    "family": "hist:tours",
+    "choices": [
+      "732",
+      "711",
+      "778",
+      "800"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Who was the first prime minister and later president of independent Ghana, a leading voice of pan-Africanism deposed in 1966?",
+    "answers": [
+      "Kwame Nkrumah",
+      "Nkrumah"
+    ],
+    "kind": "name",
+    "note": "He led the Gold Coast to independence in 1957, the first in sub-Saharan Africa, and coined slogans of continental unity before the army packed him off while he was in Asia.",
+    "family": "hist:nkrumah",
+    "choices": [
+      "Kwame Nkrumah",
+      "Jomo Kenyatta",
+      "Julius Nyerere",
+      "Patrice Lumumba"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Mongol ruler, grandson of Genghis Khan, founded the Yuan dynasty and completed the conquest of China, with his court later described by Marco Polo?",
+    "answers": [
+      "Kublai Khan",
+      "Khubilai Khan",
+      "Kublai"
+    ],
+    "kind": "name",
+    "note": "He moved the capital to Khanbaliq, today's Beijing, and failed twice to invade Japan when storms wrecked his fleets—the kamikaze of later legend.",
+    "family": "hist:kublai",
+    "choices": [
+      "Kublai Khan",
+      "Ögedei Khan",
+      "Möngke Khan",
+      "Timur"
+    ]
   }
 ]
