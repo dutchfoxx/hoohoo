@@ -32,7 +32,7 @@ import {
 import { CATEGORY_ICONS, MAP_TOPIC_ICONS } from "@/lib/subject-icons";
 
 const QUESTIONS = bank as Question[];
-const STORAGE_KEY = "the-snug-v2";
+const STORAGE_KEY = "the-snug-v3";
 
 const PRESETS: { label: string; min: number; max: number }[] = [
   { label: "Gentle", min: 1, max: 2 },
@@ -695,7 +695,7 @@ function Start({
             ? "Widen the mix"
             : pool < settings.count
               ? `Start with the ${deal} we have`
-              : `Start ${deal} questions`}
+              : `Start ${deal} question${deal === 1 ? "" : "s"}`}
         </Button>
         {pool > 0 && pool < settings.count ? (
           <p className="mt-3 text-center text-sm text-ink-soft">

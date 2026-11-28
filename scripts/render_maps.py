@@ -15,21 +15,31 @@ OUT = ROOT / "public" / "maps"
 
 FILES = {
     "countries": (
-        "ne_110m_admin_0_countries.geojson",
-        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson",
+        "ne_50m_admin_0_countries.geojson",
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson",
     ),
     "rivers": (
         "ne_50m_rivers_lake_centerlines.geojson",
         "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_rivers_lake_centerlines.geojson",
     ),
     "lakes": (
-        "ne_110m_lakes.geojson",
-        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_lakes.geojson",
+        "ne_50m_lakes.geojson",
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_lakes.geojson",
     ),
     "places": (
-        "ne_110m_populated_places.geojson",
-        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_populated_places.geojson",
+        "ne_50m_populated_places.geojson",
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_populated_places.geojson",
     ),
+}
+
+# Lon/lat boxes that read as a continent, not a tight country crop.
+CONTINENT_BOUNDS = {
+    "Africa": (-19.0, -35.5, 52.0, 38.0),
+    "Europe": (-25.0, 34.0, 42.0, 72.0),
+    "Asia": (32.0, -11.0, 150.0, 56.0),
+    "North America": (-168.0, 5.0, -50.0, 72.0),
+    "South America": (-82.0, -56.0, -34.0, 13.0),
+    "Oceania": (110.0, -48.0, 180.0, 2.0),
 }
 
 PAPER = "#f3ead8"
@@ -168,10 +178,20 @@ def find_rivers(rivers: list[dict], names: list[str]) -> list[dict]:
 
 def find_lake(lakes: list[dict], name: str) -> dict:
     key = name.casefold()
+    exact: dict | None = None
+    fuzzy: dict | None = None
     for feature in lakes:
         names = [(feature["properties"].get("name") or ""), (feature["properties"].get("name_en") or "")]
-        if any(key == value.casefold() or key in value.casefold() for value in names):
-            return feature
+        folded = [value.casefold() for value in names if value]
+        if key in folded:
+            exact = feature
+            break
+        if fuzzy is None and any(key in value or value in key for value in folded):
+            fuzzy = feature
+    if exact:
+        return exact
+    if fuzzy:
+        return fuzzy
     raise SystemExit(f"Unknown lake {name}")
 
 
@@ -185,10 +205,14 @@ def find_place(places: list[dict], name: str) -> dict:
     raise SystemExit(f"Unknown place {name}")
 
 
-def find_capital(places: list[dict], code: str) -> dict:
-    for feature in places:
-        if feature["properties"].get("ADM0_A3") == code and feature["properties"].get("FEATURECLA") == "Admin-0 capital":
-            return feature
+def find_capital(places: list[dict], code: str, also: list[str] | None = None) -> dict:
+    codes = {code, *(also or [])}
+    codes.discard("")
+    codes.discard("-99")
+    for wanted in ("Admin-0 capital", "Admin-0 capital alt", "Admin-0 region capital"):
+        for feature in places:
+            if feature["properties"].get("ADM0_A3") in codes and feature["properties"].get("FEATURECLA") == wanted:
+                return feature
     raise SystemExit(f"No Admin-0 capital for {code}")
 
 
@@ -403,13 +427,45 @@ def render_silhouette(countries: list[dict], code: str, pad: float) -> str:
     )
 
 
+def continent_view(
+    feature: dict,
+    polys: list[list[list[list[float]]]],
+    min_frac: float = 0.045,
+) -> tuple[float, float, float, float]:
+    """Frame a country on its continent, zooming in only when the highlight would vanish."""
+    fbox = union_bbox([poly_bbox(poly) for poly in polys])
+    continent = str(feature["properties"].get("CONTINENT") or "")
+    canned = CONTINENT_BOUNDS.get(continent)
+    if canned is None:
+        return context_box(fbox, 22)
+    west, south, east, north = canned
+    pad = 6.0
+    west = min(west, fbox[0] - pad)
+    south = min(south, fbox[1] - pad)
+    east = max(east, fbox[2] + pad)
+    north = max(north, fbox[3] + pad)
+    vw = max(east - west, 0.5)
+    vh = max(north - south, 0.5)
+    fw = max(fbox[2] - fbox[0], 0.25)
+    fh = max(fbox[3] - fbox[1], 0.25)
+    frac = min(fw / vw, fh / vh)
+    if frac < min_frac:
+        target_w = min(vw, max(fw / min_frac, fw * 6))
+        target_h = min(vh, max(fh / min_frac, fh * 6))
+        cx = (fbox[0] + fbox[2]) / 2
+        cy = (fbox[1] + fbox[3]) / 2
+        west, east = cx - target_w / 2, cx + target_w / 2
+        south, north = cy - target_h / 2, cy + target_h / 2
+    return west, south, east, north
+
+
 def render_highlight(countries: list[dict], code: str, pad: float) -> str:
     feature = find_country(countries, code)
     polys = keep_nearby(feature, pad)
-    box = expand(union_bbox([poly_bbox(poly) for poly in polys]), 4)
+    box = continent_view(feature, polys)
     proj = Projector(box)
     body = land_path(countries, box, proj)
-    d = path_polygons(polys, proj)
+    d = path_polygons(polys, proj, clip=expand(box, 1))
     body += (
         f'<path fill="{FOCUS}" stroke="{FOCUS_EDGE}" stroke-width="2.2" stroke-linejoin="round" '
         f'fill-rule="evenodd" d="{d}"/>'
@@ -454,12 +510,18 @@ def render_lake(countries: list[dict], lakes: list[dict], name: str) -> str:
     return svg(body)
 
 
-def render_city(countries: list[dict], places: list[dict], name: str | None = None, code: str | None = None) -> str:
-    place = find_capital(places, code) if code else find_place(places, name or "")
+def render_city(
+    countries: list[dict],
+    places: list[dict],
+    name: str | None = None,
+    code: str | None = None,
+    also: list[str] | None = None,
+) -> str:
+    place = find_capital(places, code, also) if code else find_place(places, name or "")
     lon = float(place["properties"]["LONGITUDE"])
     lat = float(place["properties"]["LATITUDE"])
-    code = place["properties"].get("ADM0_A3") or code or ""
-    feature = find_country(countries, code)
+    polygon_code = code or place["properties"].get("ADM0_A3") or ""
+    feature = find_country(countries, polygon_code)
     polys = keep_nearby(feature, 6)
     box = expand(union_bbox([poly_bbox(poly) for poly in polys]), 1.5)
     proj = Projector(box)
@@ -493,6 +555,7 @@ def render_spec(spec: dict, layers: dict[str, list[dict]]) -> str:
             layers["places"],
             name=spec.get("name"),
             code=spec.get("country"),
+            also=spec.get("also") or [],
         )
     raise SystemExit(f"Unknown map type {kind}")
 

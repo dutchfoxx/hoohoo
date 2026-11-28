@@ -1,6 +1,6 @@
 # The Snug
 
-A pub quiz you answer by typing. There are 500 hand-curated general questions plus a Maps bank of unlabelled Natural Earth pictures — countries, capitals, rivers, and lakes — ranked from 1 (opening) to 5 (wipeout). General covers fifteen subjects: geography, history, science, nature, literature, film and television, music, art, sports, food and drink, language, mythology, technology, mathematics, and general knowledge. Maps sit in their own section on the start page, with a chip for each topic.
+A pub quiz you answer by typing. There are 500 hand-curated general questions plus a Maps bank of unlabelled Natural Earth pictures — countries on their continent, country outlines, capitals, rivers, and lakes — ranked from 1 (opening) to 5 (wipeout). General covers fifteen subjects: geography, history, science, nature, literature, film and television, music, art, sports, food and drink, language, mythology, technology, mathematics, and general knowledge. Maps sit in their own section on the start page, with a chip for each topic.
 
 On the start page you pick Maps topics, general subjects, how many questions (up to 50), and a difficulty range from 1 to 5. A round spreads across subjects and map topics and avoids repeating question shapes or facts when it can. If the mix you chose has fewer cards than you asked for, the round uses what is there.
 

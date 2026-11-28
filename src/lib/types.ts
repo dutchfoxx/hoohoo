@@ -16,7 +16,7 @@ export const GENERAL_CATEGORIES = [
   "General Knowledge",
 ] as const;
 
-export const MAP_TOPICS = ["Countries", "Capitals", "Rivers", "Lakes"] as const;
+export const MAP_TOPICS = ["Countries", "Outlines", "Capitals", "Rivers", "Lakes"] as const;
 
 export const CATEGORIES = [...GENERAL_CATEGORIES, "Maps"] as const;
 
@@ -48,7 +48,7 @@ export type Question = {
   family?: string;
   /** Question shape, such as an ISO code or an atomic number. A round spends each shape once before repeating it. */
   subtype?: string;
-  /** Maps subsection: countries, capitals, rivers, or lakes. */
+  /** Maps subsection: countries, outlines, capitals, rivers, or lakes. */
   topic?: MapTopic;
   /** When false, a bare surname does not pass. Default true for names. */
   surname?: boolean;

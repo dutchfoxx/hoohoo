@@ -35,10 +35,10 @@ CATEGORY_FILES: list[tuple[str, str]] = [
 ]
 
 KINDS = {"text", "name", "place", "year", "number", "formula", "short"}
-MAP_TOPICS = {"Countries", "Capitals", "Rivers", "Lakes"}
+MAP_TOPICS = {"Countries", "Outlines", "Capitals", "Rivers", "Lakes"}
 MAX_DIFFICULTY = 5
 GENERAL_TOTAL = 500
-MAPS_MINIMUM = 120
+MAPS_MINIMUM = 400
 
 
 def clean_answers(raw: list[str]) -> list[str]:

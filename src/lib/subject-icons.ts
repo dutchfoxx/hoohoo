@@ -15,6 +15,7 @@ import {
   Lightbulb,
   Map,
   Palette,
+  SquareDashed,
   ScrollText,
   Sparkles,
   Trophy,
@@ -26,6 +27,7 @@ import type { GeneralCategory, MapTopic } from "./types.ts";
 
 export const MAP_TOPIC_ICONS: Record<MapTopic, LucideIcon> = {
   Countries: Globe,
+  Outlines: SquareDashed,
   Capitals: Landmark,
   Rivers: WavesHorizontal,
   Lakes: Droplets,

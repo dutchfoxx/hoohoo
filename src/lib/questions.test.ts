@@ -17,7 +17,7 @@ describe("question bank", () => {
     const general = questions.filter((question) => question.category !== "Maps");
     const maps = questions.filter((question) => question.category === "Maps");
     assert.equal(general.length, 500);
-    assert.ok(maps.length >= 120, `Maps has only ${maps.length} questions`);
+    assert.ok(maps.length >= 400, `Maps has only ${maps.length} questions`);
     const ids = new Set(questions.map((question) => question.id));
     assert.equal(ids.size, questions.length);
     const prompts = new Set(general.map((question) => question.prompt.toLowerCase()));
@@ -81,14 +81,16 @@ describe("question bank", () => {
     atMost("mus:queen", 1);
     atMost("food:guacamole", 1);
     atMost("maps:country:ita", 1);
+    atMost("maps:outline:ita", 1);
 
     atLeast("geo:bir-tawil", 5);
     atLeast("lang:hapax", 5);
     atLeast("math:banach-tarski", 5);
     atLeast("myth:ratatoskr", 5);
     atLeast("gk:zarf", 5);
-    atLeast("maps:country:btn", 5);
-    atLeast("maps:country:lso", 5);
+    atLeast("maps:country:btn", 4);
+    atLeast("maps:country:lso", 4);
+    atLeast("maps:outline:btn", 4);
 
     const gentle = questions.filter((q) => q.difficulty >= 1 && q.difficulty <= 2);
     const pub = questions.filter((q) => q.difficulty >= 2 && q.difficulty <= 3);
