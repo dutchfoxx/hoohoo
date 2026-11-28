@@ -101,6 +101,12 @@ export function DifficultyNote({
   }
 
   function pickLevel(level: number) {
+    if (level === question.difficulty) {
+      notes = notes.filter((item) => item.id !== question.id);
+      emit();
+      if (mistakeOpen) setOpen(false);
+      return;
+    }
     remember({
       ...baseNote(question),
       kind: kindForSuggested(question.difficulty, level),
@@ -128,9 +134,11 @@ export function DifficultyNote({
     return () => onOpenChangeRef.current?.(false);
   }, []);
 
-  const levels = Array.from({ length: MAX_DIFFICULTY }, (_, index) => index + 1).filter(
-    (level) => level !== question.difficulty,
-  );
+  const current = Math.min(MAX_DIFFICULTY, Math.max(1, Math.round(question.difficulty)));
+  const levels = Array.from({ length: MAX_DIFFICULTY }, (_, index) => index + 1);
+  const override =
+    saved?.kind !== "mistake" && saved?.suggested != null ? saved.suggested : null;
+  const selectedLevel = override ?? current;
 
   return (
     <div className="flex flex-col items-center">
@@ -157,16 +165,30 @@ export function DifficultyNote({
           </button>
         </form>
       ) : null}
-      <div className="flex flex-wrap items-center justify-center gap-1.5" role="group" aria-label="What level should this have been">
+      <p className="mb-1 text-center text-[0.6rem] font-medium tracking-[0.12em] text-ink-soft uppercase">
+        This question was level {current}
+      </p>
+      <div
+        className="flex flex-wrap items-center justify-center gap-1.5"
+        role="group"
+        aria-label={`This question was level ${current}. Tap another level if it should have been different.`}
+      >
         {levels.map((level) => {
-          const on = saved?.kind !== "mistake" && saved?.suggested === level;
+          const active = level === selectedLevel && saved?.kind !== "mistake";
+          const prefill = level === current && override === null;
+          const state = active ? (prefill ? "is-prefill" : "is-on") : "";
           return (
             <button
               key={level}
               type="button"
-              aria-pressed={on}
-              aria-label={`Should have been level ${level}`}
-              className={`level-dot ${on ? "is-on" : ""}`}
+              aria-pressed={active}
+              aria-current={prefill && active ? "true" : undefined}
+              aria-label={
+                level === current
+                  ? `Level ${level}, as dealt`
+                  : `Should have been level ${level}`
+              }
+              className={`level-dot ${state}`}
               onClick={() => pickLevel(level)}
             >
               {level}

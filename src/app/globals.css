@@ -557,6 +557,12 @@
   color: #2f6b4f;
 }
 
+.level-dot.is-prefill {
+  border-color: #8a6a32;
+  background: color-mix(in srgb, #e2c48a 28%, #f3ead8);
+  color: #6b4e1e;
+}
+
 .answer-veil {
   animation: answer-veil 0.22s ease both;
 }
