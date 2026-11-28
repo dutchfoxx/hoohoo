@@ -723,5 +723,970 @@
       "Alcaeus",
       "Anacreon"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which Danish author wrote fairy tales including 'The Little Mermaid' and 'The Ugly Duckling'?",
+    "answers": [
+      "Hans Christian Andersen",
+      "Andersen",
+      "H. C. Andersen"
+    ],
+    "kind": "name",
+    "note": "Born in Odense, he was as thin-skinned as his duckling and never quite believed the city of Copenhagen loved him back.",
+    "family": "lit:andersen",
+    "choices": [
+      "Hans Christian Andersen",
+      "Charles Perrault",
+      "Brothers Grimm",
+      "Oscar Wilde"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who wrote 'Oliver Twist', 'Great Expectations', and 'David Copperfield'?",
+    "answers": [
+      "Charles Dickens",
+      "Dickens"
+    ],
+    "kind": "name",
+    "note": "He killed Nancy so brutally on his reading tours that friends begged him to drop the scene before he dropped dead.",
+    "family": "lit:dickens",
+    "choices": [
+      "Charles Dickens",
+      "William Thackeray",
+      "Wilkie Collins",
+      "Anthony Trollope"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who created Winnie-the-Pooh, the bear of very little brain in Hundred Acre Wood?",
+    "answers": [
+      "A. A. Milne",
+      "Alan Alexander Milne",
+      "A.A. Milne"
+    ],
+    "kind": "name",
+    "note": "The real Christopher Robin later grew to resent the fame. The bear was named after a London Zoo resident, Winnipeg.",
+    "family": "lit:milne",
+    "choices": [
+      "A. A. Milne",
+      "Beatrix Potter",
+      "Kenneth Grahame",
+      "Lewis Carroll"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Robert Louis Stevenson pirate adventure features Long John Silver and a map to buried gold?",
+    "answers": [
+      "Treasure Island"
+    ],
+    "kind": "text",
+    "note": "Silver was partly modelled on the one-legged poet William Henley, which is a rude way to thank a friend.",
+    "family": "lit:treasure-island",
+    "choices": [
+      "Treasure Island",
+      "Kidnapped",
+      "Robinson Crusoe",
+      "The Coral Island"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which French novelist wrote 'Les Misérables' and spent years in exile on Guernsey after opposing Napoleon III?",
+    "answers": [
+      "Victor Hugo",
+      "Hugo"
+    ],
+    "kind": "name",
+    "note": "The Waterloo chapters are so long that even devoted readers have been known to skip a battle they already know the ending of.",
+    "family": "lit:victor-hugo",
+    "choices": [
+      "Victor Hugo",
+      "Alexandre Dumas",
+      "Honoré de Balzac",
+      "Émile Zola"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Edgar Allan Poe poem features a talking bird that answers every question with 'Nevermore'?",
+    "answers": [
+      "The Raven",
+      "Raven"
+    ],
+    "kind": "text",
+    "note": "Poe claimed he wrote it backwards from the refrain. He was paid nine dollars, which even in 1845 was a gloomy fee.",
+    "family": "lit:the-raven",
+    "choices": [
+      "The Raven",
+      "The Bells",
+      "Annabel Lee",
+      "Ulalume"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who wrote 'Adventures of Huckleberry Finn', set on a raft down the Mississippi with the enslaved Jim?",
+    "answers": [
+      "Mark Twain",
+      "Samuel Clemens",
+      "Samuel Langhorne Clemens"
+    ],
+    "kind": "name",
+    "note": "Twain was a steamboat pilot's pen name. Hemingway later said all modern American literature comes from this one book.",
+    "family": "lit:mark-twain",
+    "choices": [
+      "Mark Twain",
+      "Bret Harte",
+      "Jack London",
+      "Stephen Crane"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which French novelist sent Phileas Fogg around the globe in eighty days with a bet and a valet named Passepartout?",
+    "answers": [
+      "Jules Verne",
+      "Verne"
+    ],
+    "kind": "name",
+    "note": "Fogg's real-life imitators kept beating the deadline as steamships and railways improved on Verne's timetable.",
+    "family": "lit:jules-verne",
+    "choices": [
+      "Jules Verne",
+      "H. G. Wells",
+      "Alexandre Dumas",
+      "Camille Flammarion"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Oscar Wilde novel concerns a man whose portrait ages in an attic while he stays beautiful and rotten?",
+    "answers": [
+      "The Picture of Dorian Gray",
+      "Dorian Gray"
+    ],
+    "kind": "text",
+    "note": "Reviewers called it poisonous. Wilde replied that the books the world calls immoral are books that show the world its own shame.",
+    "family": "lit:dorian-gray",
+    "choices": [
+      "The Picture of Dorian Gray",
+      "The Strange Case of Dr Jekyll and Mr Hyde",
+      "The Island of Dr Moreau",
+      "The Turn of the Screw"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which J. M. Barrie boy refuses to grow up and lives in Neverland with the Lost Boys and Tinker Bell?",
+    "answers": [
+      "Peter Pan",
+      "Peter"
+    ],
+    "kind": "name",
+    "note": "Barrie gifted the rights to Great Ormond Street Hospital, so a children's hospital still collects whenever Peter flies.",
+    "family": "lit:peter-pan",
+    "choices": [
+      "Peter Pan",
+      "Wendy Darling",
+      "Puck",
+      "Mowgli"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "How many lines does a traditional English or Italian sonnet have?",
+    "answers": [
+      "14",
+      "fourteen"
+    ],
+    "kind": "number",
+    "note": "The extra two after a dozen are where the turn, or volta, usually lands, which is why poets count on their fingers.",
+    "family": "lit:sonnet-lines",
+    "choices": [
+      "14",
+      "12",
+      "16",
+      "10"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Rudyard Kipling collection follows Mowgli, a boy raised by wolves in the Indian jungle?",
+    "answers": [
+      "The Jungle Book",
+      "Jungle Book"
+    ],
+    "kind": "text",
+    "note": "Kipling wrote it in Vermont, far from any wolf, and later supplied imperial hymns he would spend a century being rowed for.",
+    "family": "lit:jungle-book",
+    "choices": [
+      "The Jungle Book",
+      "Kim",
+      "Just So Stories",
+      "The Second Jungle Book"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who wrote 'The Catcher in the Rye', narrated by the expelled teenager Holden Caulfield?",
+    "answers": [
+      "J. D. Salinger",
+      "Jerome David Salinger",
+      "JD Salinger"
+    ],
+    "kind": "name",
+    "note": "Salinger spent the next half-century in New Hampshire refusing almost every interview, which only made Holden louder.",
+    "family": "lit:salinger",
+    "choices": [
+      "J. D. Salinger",
+      "John Updike",
+      "Philip Roth",
+      "Jack Kerouac"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Antoine de Saint-Exupéry novella follows a boy from asteroid B-612 who tames a fox and tends a rose?",
+    "answers": [
+      "The Little Prince",
+      "Le Petit Prince",
+      "Little Prince"
+    ],
+    "kind": "text",
+    "note": "The aviator-author disappeared over the Mediterranean in 1944. The prince's drawing of a sheep still fits in a hat.",
+    "family": "lit:little-prince",
+    "choices": [
+      "The Little Prince",
+      "The Alchemist",
+      "Peter Pan",
+      "The Wind in the Willows"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Chinua Achebe novel, a foundation stone of modern African literature, follows Okonkwo in an Igbo village?",
+    "answers": [
+      "Things Fall Apart"
+    ],
+    "kind": "text",
+    "note": "The title is borrowed from Yeats. Achebe wrote it in English to talk back to colonial novels that could not hear Igbo voices.",
+    "family": "lit:things-fall-apart",
+    "choices": [
+      "Things Fall Apart",
+      "Arrow of God",
+      "No Longer at Ease",
+      "Petals of Blood"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Alexandre Dumas novel follows Edmond Dantès's long revenge after he is betrayed into the Château d'If?",
+    "answers": [
+      "The Count of Monte Cristo",
+      "Count of Monte Cristo"
+    ],
+    "kind": "text",
+    "note": "Dumas padded the newspaper serial with so much treasure-hunting that readers forgave the padding for the pay-off.",
+    "family": "lit:monte-cristo",
+    "choices": [
+      "The Count of Monte Cristo",
+      "The Three Musketeers",
+      "Ivanhoe",
+      "The Man in the Iron Mask"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Fyodor Dostoevsky novel follows the impoverished student Raskolnikov after he murders a pawnbroker?",
+    "answers": [
+      "Crime and Punishment",
+      "Prestupleniye i nakazaniye"
+    ],
+    "kind": "text",
+    "note": "Dostoevsky dictated much of it against a publisher's deadline after gambling away the advance in Wiesbaden.",
+    "family": "lit:crime-and-punishment",
+    "choices": [
+      "Crime and Punishment",
+      "The Brothers Karamazov",
+      "The Idiot",
+      "Demons"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Gustave Flaubert novel about a provincial doctor's wife and her disastrous affairs caused an obscenity trial in 1857?",
+    "answers": [
+      "Madame Bovary"
+    ],
+    "kind": "text",
+    "note": "Flaubert said 'Madame Bovary, c'est moi,' which did not stop him polishing commas for years until the trial made her famous.",
+    "family": "lit:madame-bovary",
+    "choices": [
+      "Madame Bovary",
+      "Anna Karenina",
+      "The Awakening",
+      "Thérèse Raquin"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Homeric epic of the Trojan War opens with the rage of Achilles and the quarrel over Briseis?",
+    "answers": [
+      "The Iliad",
+      "Iliad",
+      "Homer's Iliad"
+    ],
+    "kind": "text",
+    "note": "The poem ends not with the wooden horse but with Hector's funeral, a hush after ten years of shouting.",
+    "family": "lit:iliad",
+    "choices": [
+      "The Iliad",
+      "The Odyssey",
+      "The Aeneid",
+      "The Argonautica"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Latin epic by Virgil follows the Trojan Aeneas from burning Troy to the founding destiny of Rome?",
+    "answers": [
+      "The Aeneid",
+      "Aeneid"
+    ],
+    "kind": "text",
+    "note": "Virgil wanted it burned unfinished. Augustus refused, which is how schoolchildren inherited the phrase 'arms and the man'.",
+    "family": "lit:aeneid",
+    "choices": [
+      "The Aeneid",
+      "The Iliad",
+      "Metamorphoses",
+      "Pharsalia"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Geoffrey Chaucer collection sends pilgrims from the Tabard Inn toward Canterbury telling tales on the road?",
+    "answers": [
+      "The Canterbury Tales",
+      "Canterbury Tales"
+    ],
+    "kind": "text",
+    "note": "The pilgrims never actually arrive. Chaucer died first, leaving a pile of portraits and a very long to-do list.",
+    "family": "lit:canterbury-tales",
+    "choices": [
+      "The Canterbury Tales",
+      "Piers Plowman",
+      "The Decameron",
+      "Gawain and the Green Knight"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which John Milton epic poem recounts Satan's rebellion and the fall of Adam and Eve in blank verse?",
+    "answers": [
+      "Paradise Lost"
+    ],
+    "kind": "text",
+    "note": "Milton dictated it after going blind. Satan gets all the best lines, which has worried pious readers ever since.",
+    "family": "lit:paradise-lost",
+    "choices": [
+      "Paradise Lost",
+      "Paradise Regained",
+      "The Divine Comedy",
+      "Jerusalem Delivered"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Goethe tragic play in two parts sells Faust's soul to Mephistopheles in exchange for experience?",
+    "answers": [
+      "Faust",
+      "Goethe's Faust"
+    ],
+    "kind": "text",
+    "note": "Part Two took decades and includes a homunculus, Helen of Troy, and paper money, because Goethe refused to stop.",
+    "family": "lit:faust",
+    "choices": [
+      "Faust",
+      "Doctor Faustus",
+      "The Sorrows of Young Werther",
+      "Egmont"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Emily Brontë novel sets Cathy Earnshaw and Heathcliff raging across the Yorkshire moors?",
+    "answers": [
+      "Wuthering Heights"
+    ],
+    "kind": "text",
+    "note": "Early reviewers found it coarse and confused. Later readers decided the weather was the point.",
+    "family": "lit:wuthering-heights",
+    "choices": [
+      "Wuthering Heights",
+      "Jane Eyre",
+      "The Tenant of Wildfell Hall",
+      "Agnes Grey"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Margaret Atwood dystopia, later a television series, follows Offred in the theocratic Republic of Gilead?",
+    "answers": [
+      "The Handmaid's Tale",
+      "Handmaid's Tale"
+    ],
+    "kind": "text",
+    "note": "Atwood insisted she invented no atrocity: every indignity had a historical receipt, which is the scariest author's note.",
+    "family": "lit:handmaids-tale",
+    "choices": [
+      "The Handmaid's Tale",
+      "Oryx and Crake",
+      "The Testaments",
+      "Brave New World"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Toni Morrison novel is haunted by a baby ghost named Beloved after Sethe's escape from slavery?",
+    "answers": [
+      "Beloved"
+    ],
+    "kind": "text",
+    "note": "Morrison based it on Margaret Garner, who killed her child rather than see her re-enslaved, a history the novel refuses to soothe.",
+    "family": "lit:beloved",
+    "choices": [
+      "Beloved",
+      "Song of Solomon",
+      "The Bluest Eye",
+      "Sula"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Salman Rushdie Booker Prize novel follows children born at the stroke of India's independence?",
+    "answers": [
+      "Midnight's Children"
+    ],
+    "kind": "text",
+    "note": "Saleem Sinai's nose is a radio for a thousand telepaths. A later fatwa made Rushdie more famous than any prize could.",
+    "family": "lit:midnights-children",
+    "choices": [
+      "Midnight's Children",
+      "Shame",
+      "The Satanic Verses",
+      "The Moor's Last Sigh"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Ernest Hemingway novella follows the Cuban fisherman Santiago and a giant marlin?",
+    "answers": [
+      "The Old Man and the Sea"
+    ],
+    "kind": "text",
+    "note": "It won Hemingway the Pulitzer and helped the Nobel. The marlin is eaten by sharks, because the sea does not do tidy endings.",
+    "family": "lit:old-man-and-sea",
+    "choices": [
+      "The Old Man and the Sea",
+      "To Have and Have Not",
+      "Islands in the Stream",
+      "The Sun Also Rises"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Ray Bradbury novel imagines firemen whose job is to burn books, not put out fires?",
+    "answers": [
+      "Fahrenheit 451"
+    ],
+    "kind": "text",
+    "note": "451 degrees Fahrenheit is roughly where paper ignites. Bradbury wrote the first draft on a library pay typewriter.",
+    "family": "lit:fahrenheit-451",
+    "choices": [
+      "Fahrenheit 451",
+      "The Martian Chronicles",
+      "Something Wicked This Way Comes",
+      "Nineteen Eighty-Four"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which William Golding novel strands schoolboys on an island where the conch and the beast cannot save them?",
+    "answers": [
+      "Lord of the Flies"
+    ],
+    "kind": "text",
+    "note": "Golding, a schoolmaster, suspected choirboys would not stay choirboys. A later real wreck of schoolboys in Tonga proved him half wrong.",
+    "family": "lit:lord-of-the-flies",
+    "choices": [
+      "Lord of the Flies",
+      "The Coral Island",
+      "Robinson Crusoe",
+      "A High Wind in Jamaica"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Joseph Conrad novella sends Marlow up a Congo river in search of the ivory agent Kurtz?",
+    "answers": [
+      "Heart of Darkness"
+    ],
+    "kind": "text",
+    "note": "Its adjectives have been argued over for a century. Chinua Achebe called it racist; the river still pulls readers in.",
+    "family": "lit:heart-of-darkness",
+    "choices": [
+      "Heart of Darkness",
+      "Lord Jim",
+      "Nostromo",
+      "The Secret Agent"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Albert Camus novel opens with Meursault attending his mother's funeral without performing the expected grief?",
+    "answers": [
+      "The Stranger",
+      "L'Étranger",
+      "The Outsider"
+    ],
+    "kind": "text",
+    "note": "Meursault later shoots a man 'because of the sun.' Camus said the novel was the study of a man condemned for not crying.",
+    "family": "lit:the-stranger",
+    "choices": [
+      "The Stranger",
+      "The Plague",
+      "The Fall",
+      "Nausea"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Haruki Murakami novel, named after a Beatles song, follows Toru Watanabe's student loves in 1960s Tokyo?",
+    "answers": [
+      "Norwegian Wood"
+    ],
+    "kind": "text",
+    "note": "It made Murakami a pop star in Japan, a fate he fled by writing stranger books with talking cats and disappearing wells.",
+    "family": "lit:norwegian-wood",
+    "choices": [
+      "Norwegian Wood",
+      "Kafka on the Shore",
+      "The Wind-Up Bird Chronicle",
+      "1Q84"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Aleksandr Solzhenitsyn novella describes a single day in a Soviet labour camp through the prisoner Ivan Denisovich?",
+    "answers": [
+      "One Day in the Life of Ivan Denisovich",
+      "Ivan Denisovich"
+    ],
+    "kind": "text",
+    "note": "Khrushchev allowed its 1962 publication. The thaw did not last, but the day in the camp became impossible to unread.",
+    "family": "lit:ivan-denisovich",
+    "choices": [
+      "One Day in the Life of Ivan Denisovich",
+      "The Gulag Archipelago",
+      "Cancer Ward",
+      "The First Circle"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Umberto Eco medieval mystery is set in an abbey whose labyrinthine library hides a forbidden book?",
+    "answers": [
+      "The Name of the Rose"
+    ],
+    "kind": "text",
+    "note": "Eco packed it with semiotics and Aristotle on comedy. A monk's poisoned pages are the least complicated trap in the building.",
+    "family": "lit:name-of-the-rose",
+    "choices": [
+      "The Name of the Rose",
+      "Foucault's Pendulum",
+      "Baudolino",
+      "The Prague Cemetery"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which George Eliot novel follows Dorothea Brooke's unhappy marriage and the interlocking lives of a Midlands town?",
+    "answers": [
+      "Middlemarch"
+    ],
+    "kind": "text",
+    "note": "Virginia Woolf called it one of the few English novels written for grown-up people, which is both compliment and warning.",
+    "family": "lit:middlemarch",
+    "choices": [
+      "Middlemarch",
+      "The Mill on the Floss",
+      "Daniel Deronda",
+      "Adam Bede"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Sanskrit epic, among the world's longest poems, includes the Bhagavad Gita spoken on a battlefield?",
+    "answers": [
+      "Mahabharata",
+      "The Mahabharata"
+    ],
+    "kind": "text",
+    "note": "Tradition says Vyasa dictated it to Ganesha, who broke a tusk for a pen when the ink ran out mid-war.",
+    "family": "lit:mahabharata",
+    "choices": [
+      "Mahabharata",
+      "Ramayana",
+      "Panchatantra",
+      "Vedas"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 18th-century Chinese novel by Cao Xueqin follows the decline of the Jia family and the stone that became a boy?",
+    "answers": [
+      "Dream of the Red Chamber",
+      "The Story of the Stone",
+      "Honglou Meng",
+      "A Dream of Red Mansions"
+    ],
+    "kind": "text",
+    "note": "Cao died leaving it unfinished; later editors supplied an ending that readers have been arguing with ever since.",
+    "family": "lit:dream-of-red-chamber",
+    "choices": [
+      "Dream of the Red Chamber",
+      "Journey to the West",
+      "Romance of the Three Kingdoms",
+      "Water Margin"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Chinese novel follows the monk Xuanzang and the Monkey King Sun Wukong on a pilgrimage for Buddhist scriptures?",
+    "answers": [
+      "Journey to the West",
+      "Monkey",
+      "Xi You Ji"
+    ],
+    "kind": "text",
+    "note": "Arthur Waley's abridgement 'Monkey' made Wukong a global trickster. The full novel is a hundred chapters of heavenly bureaucracy.",
+    "family": "lit:journey-to-the-west",
+    "choices": [
+      "Journey to the West",
+      "Investiture of the Gods",
+      "Romance of the Three Kingdoms",
+      "Water Margin"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Finnish national epic, compiled by Elias Lönnrot from Karelian runes, stars the singer Väinämöinen?",
+    "answers": [
+      "Kalevala",
+      "The Kalevala"
+    ],
+    "kind": "text",
+    "note": "It gave Tolkien a taste for invented tongues and Finland a 19th-century epic just when nation-building needed one.",
+    "family": "lit:kalevala",
+    "choices": [
+      "Kalevala",
+      "Edda",
+      "Nibelungenlied",
+      "Beowulf"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which K'iche' Maya creation book, preserved in a colonial-era manuscript, tells of Hero Twins in the underworld Xibalba?",
+    "answers": [
+      "Popol Vuh",
+      "Popol Wuj"
+    ],
+    "kind": "text",
+    "note": "The twins defeat death with a ballgame and a lot of trickery, which is one way to found a people after the gods bungle humans.",
+    "family": "lit:popol-vuh",
+    "choices": [
+      "Popol Vuh",
+      "Chilam Balam",
+      "Dresden Codex",
+      "Florentine Codex"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Giovanni Boccaccio collection has ten young people fleeing plague-stricken Florence and telling a hundred tales?",
+    "answers": [
+      "The Decameron",
+      "Decameron"
+    ],
+    "kind": "text",
+    "note": "The stories range from pious to filthy. Chaucer borrowed several, which is how the plague still talks in English verse.",
+    "family": "lit:decameron",
+    "choices": [
+      "The Decameron",
+      "The Canterbury Tales",
+      "Heptameron",
+      "The Arabian Nights"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Thomas Mann novel sends Hans Castorp to a Swiss sanatorium for a visit that lasts seven years?",
+    "answers": [
+      "The Magic Mountain",
+      "Der Zauberberg"
+    ],
+    "kind": "text",
+    "note": "Time stretches with the fever charts. The First World War finally comes down the mountain and drafts the patient.",
+    "family": "lit:magic-mountain",
+    "choices": [
+      "The Magic Mountain",
+      "Death in Venice",
+      "Buddenbrooks",
+      "Doctor Faustus"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Vladimir Nabokov novel is a 999-line poem by John Shade with deranged commentary by the exile Charles Kinbote?",
+    "answers": [
+      "Pale Fire"
+    ],
+    "kind": "text",
+    "note": "You can read the poem alone, or drown in the notes. Kinbote may be a king, a madman, or both, which is the joke.",
+    "family": "lit:pale-fire",
+    "choices": [
+      "Pale Fire",
+      "Lolita",
+      "Ada",
+      "Pnin"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Italo Calvino novel is a sequence of city descriptions told by Marco Polo to Kublai Khan?",
+    "answers": [
+      "Invisible Cities",
+      "Le città invisibili"
+    ],
+    "kind": "text",
+    "note": "Every city is Venice in disguise. Calvino built a crystal of memory, desire, and signs instead of a plot.",
+    "family": "lit:invisible-cities",
+    "choices": [
+      "Invisible Cities",
+      "If on a winter's night a traveler",
+      "The Baron in the Trees",
+      "Mr Palomar"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Juan Rulfo novel, a cornerstone of Mexican literature, is set in the ghost town of Comala where Pedro Páramo once ruled?",
+    "answers": [
+      "Pedro Páramo"
+    ],
+    "kind": "text",
+    "note": "Juan Preciado goes looking for his father and finds only murmurs. A thin book that invented a thick afterlife.",
+    "family": "lit:pedro-paramo",
+    "choices": [
+      "Pedro Páramo",
+      "The Death of Artemio Cruz",
+      "The Underdogs",
+      "Aura"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Tayeb Salih novel, a classic of Arabic literature, returns a Sudanese student from England to a Nile village?",
+    "answers": [
+      "Season of Migration to the North",
+      "Mawsim al-Hijra ila al-Shamal"
+    ],
+    "kind": "text",
+    "note": "Mustafa Sa'eed's English years reverse 'Heart of Darkness'. The Nile keeps its secrets and the narrator nearly drowns in them.",
+    "family": "lit:season-of-migration",
+    "choices": [
+      "Season of Migration to the North",
+      "Palace Walk",
+      "The Cairo Trilogy",
+      "Woman at Point Zero"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Heian courtier wrote 'The Pillow Book', a miscellany of lists, gossip, and sharp observations of palace life?",
+    "answers": [
+      "Sei Shōnagon",
+      "Sei Shonagon"
+    ],
+    "kind": "name",
+    "note": "She rated things that were splendid or hateful with lethal taste. Rival Murasaki Shikibu left a catty diary entry about her.",
+    "family": "lit:pillow-book",
+    "choices": [
+      "Sei Shōnagon",
+      "Murasaki Shikibu",
+      "Izumi Shikibu",
+      "Lady Ise"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Alexander Pushkin verse novel follows a bored St Petersburg dandy who kills a friend in a duel and loses Tatyana?",
+    "answers": [
+      "Eugene Onegin",
+      "Yevgeny Onegin"
+    ],
+    "kind": "text",
+    "note": "Tchaikovsky later set it as opera. Pushkin himself died in a duel, which is the sort of footnote the novel did not need.",
+    "family": "lit:eugene-onegin",
+    "choices": [
+      "Eugene Onegin",
+      "A Hero of Our Time",
+      "Dead Souls",
+      "Oblomov"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which T. S. Eliot poem of 1922 begins 'April is the cruellest month' and ends with 'Shantih shantih shantih'?",
+    "answers": [
+      "The Waste Land"
+    ],
+    "kind": "text",
+    "note": "Eliot's notes cite the Grail, Sanskrit, and a tarot pack. Ezra Pound cut it until the fragments could shore against ruins.",
+    "family": "lit:waste-land",
+    "choices": [
+      "The Waste Land",
+      "Four Quartets",
+      "The Love Song of J. Alfred Prufrock",
+      "Ash-Wednesday"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Thomas Pynchon novel follows Tyrone Slothrop through a wartime Europe mapped by V-2 rocket strikes?",
+    "answers": [
+      "Gravity's Rainbow"
+    ],
+    "kind": "text",
+    "note": "It shared a 1974 National Book Award that Pynchon did not collect. The banana breakfasts are the easy part.",
+    "family": "lit:gravitys-rainbow",
+    "choices": [
+      "Gravity's Rainbow",
+      "V.",
+      "The Crying of Lot 49",
+      "Mason & Dixon"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Yevgeny Zamyatin dystopia, a precursor of '1984' and 'Brave New World', is set in a glass city of One State?",
+    "answers": [
+      "We",
+      "My"
+    ],
+    "kind": "text",
+    "note": "It was banned in the USSR. Zamyatin was allowed to leave, and D-503's square-root-of-minus-one still leaks through the glass.",
+    "family": "lit:zamyatin-we",
+    "choices": [
+      "We",
+      "1984",
+      "Brave New World",
+      "Invitation to a Beheading"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which West African epic recounts the rise of Sundiata, founder of the Mali Empire, as still sung by griots?",
+    "answers": [
+      "Epic of Sundiata",
+      "Sundiata",
+      "Sunjata",
+      "Sundiata Keita"
+    ],
+    "kind": "text",
+    "note": "The prince walks after years of lameness and takes back his kingdom. Oral versions still disagree on the good bits, on purpose.",
+    "family": "lit:sundiata",
+    "choices": [
+      "Epic of Sundiata",
+      "Mwindo epic",
+      "Epic of Askia Mohammed",
+      "Kebra Nagast"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which unfinished book of fragments by Fernando Pessoa, attributed to Bernardo Soares, is a Lisbon bookkeeper's inner weather?",
+    "answers": [
+      "The Book of Disquiet",
+      "Livro do Desassossego"
+    ],
+    "kind": "text",
+    "note": "Pessoa left a trunk of typed scraps. Editors have been shuffling Soares's melancholy into book-shaped piles ever since.",
+    "family": "lit:book-of-disquiet",
+    "choices": [
+      "The Book of Disquiet",
+      "The Year of the Death of Ricardo Reis",
+      "Message",
+      "The Education of the Stoic"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Sadegh Hedayat novella, a landmark of modern Persian prose, is a fever-dream of a painter, an opium pipe, and a dead bride?",
+    "answers": [
+      "The Blind Owl",
+      "Boof-e koor",
+      "Buf-i Kur"
+    ],
+    "kind": "text",
+    "note": "Hedayat's narrator cannot tell whether he is repeating a murder or a painting. The book was long banned in Iran.",
+    "family": "lit:blind-owl",
+    "choices": [
+      "The Blind Owl",
+      "Savushun",
+      "The Patient Stone",
+      "By the Pen"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 12th-century Georgian epic by Shota Rustaveli sends a knight in a panther skin on a quest of friendship and love?",
+    "answers": [
+      "The Knight in the Panther's Skin",
+      "Vepkhistqaosani",
+      "The Knight in the Tiger's Skin"
+    ],
+    "kind": "text",
+    "note": "It is Georgia's national poem. Queens, oaths, and a panther (or tiger, depending on the translator) hold the plot together.",
+    "family": "lit:rustaveli",
+    "choices": [
+      "The Knight in the Panther's Skin",
+      "Shahnameh",
+      "Layla and Majnun",
+      "David of Sassoun"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which unfinished Robert Musil novel of Kakania follows the mathematician Ulrich through the last years of Austria-Hungary?",
+    "answers": [
+      "The Man Without Qualities",
+      "Der Mann ohne Eigenschaften"
+    ],
+    "kind": "text",
+    "note": "Musil spent decades not finishing it. Ulrich has every talent except a reason to use one, which is the empire's problem too.",
+    "family": "lit:man-without-qualities",
+    "choices": [
+      "The Man Without Qualities",
+      "The Sleepwalkers",
+      "The Radetzky March",
+      "Young Törless"
+    ]
   }
 ]

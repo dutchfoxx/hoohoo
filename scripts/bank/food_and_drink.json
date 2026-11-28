@@ -708,5 +708,941 @@
       "Salted duck egg",
       "Balut"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which flaky French breakfast pastry is rolled into a crescent from laminated butter dough?",
+    "answers": [
+      "Croissant"
+    ],
+    "kind": "text",
+    "note": "Vienna's kipferl is the ancestor; Paris bakers turned it into a laminated icon of the breakfast table.",
+    "family": "food:croissant-laminated",
+    "choices": [
+      "Croissant",
+      "Brioche",
+      "Pain au chocolat",
+      "Kouign-amann"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which layered Middle Eastern pastry of phyllo, chopped nuts and syrup is cut into diamonds or squares?",
+    "answers": [
+      "Baklava"
+    ],
+    "kind": "text",
+    "note": "Ottoman court kitchens made it famous; pistachio, walnut and honey versions still start arguments from Athens to Gaziantep.",
+    "family": "food:baklava-phyllo",
+    "choices": [
+      "Baklava",
+      "Knafeh",
+      "Revani",
+      "Strudel"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which northern Italian rice dish is stirred with stock until the grains turn creamy, often finished with butter and Parmesan?",
+    "answers": [
+      "Risotto"
+    ],
+    "kind": "text",
+    "note": "Arborio, carnaroli or vialone nano rice is toasted first; Milanese versions take saffron, while seafood ones skip the cheese.",
+    "family": "food:risotto-stirred",
+    "choices": [
+      "Risotto",
+      "Paella",
+      "Pilaf",
+      "Orzotto"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Genoese sauce pounds basil with pine nuts, garlic, hard cheese and olive oil?",
+    "answers": [
+      "Pesto",
+      "Pesto alla genovese"
+    ],
+    "kind": "text",
+    "note": "The name comes from pestare, to pound; Ligurian PDO pesto insists on a marble mortar and a wooden pestle.",
+    "family": "food:pesto-genoa",
+    "choices": [
+      "Pesto",
+      "Pistou",
+      "Salsa verde",
+      "Romesco"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Japanese noodle soup serves wheat noodles in a hot broth, often topped with chashu pork and a marinated egg?",
+    "answers": [
+      "Ramen"
+    ],
+    "kind": "text",
+    "note": "It grew from Chinese wheat-noodle shops in Japan; regional styles run from Sapporo miso to Hakata tonkotsu.",
+    "family": "food:ramen-bowl",
+    "choices": [
+      "Ramen",
+      "Udon",
+      "Soba",
+      "Pho"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Vietnamese soup of rice noodles in aromatic broth is typically eaten with herbs, lime and sliced beef or chicken?",
+    "answers": [
+      "Pho",
+      "Phở"
+    ],
+    "kind": "text",
+    "note": "Hanoi and Saigon argue over sweetness and garnish; the broth is simmered for hours with charred onion and spices.",
+    "family": "food:pho-vietnam",
+    "choices": [
+      "Pho",
+      "Ramen",
+      "Bun bo Hue",
+      "Laksa"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which baked Italian pasta dish stacks sheets with ragù and béchamel, especially in the Bolognese version?",
+    "answers": [
+      "Lasagne",
+      "Lasagna"
+    ],
+    "kind": "text",
+    "note": "Bologna's classic uses spinach pasta, meat ragù and nutmeg-scented béchamel; the American cheese-heavy tray is a cousin.",
+    "family": "food:lasagne-layers",
+    "choices": [
+      "Lasagne",
+      "Cannelloni",
+      "Baked ziti",
+      "Moussaka"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which ring-shaped bread of Polish Jewish origin is boiled before it is baked, giving a chewy crust?",
+    "answers": [
+      "Bagel"
+    ],
+    "kind": "text",
+    "note": "Montreal and New York still feud over malt, eggs and whether to salt the water; the hole made street hawkers' stacking easy.",
+    "family": "food:bagel-boiled",
+    "choices": [
+      "Bagel",
+      "Pretzel",
+      "Bialy",
+      "Crumpet"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Italian coffee drink tops espresso with steamed milk and a cap of foam, named for a brown monastic hood?",
+    "answers": [
+      "Cappuccino"
+    ],
+    "kind": "text",
+    "note": "The Capuchin friars' habits suggested the colour; in Italy it is a morning drink, not an after-dinner one.",
+    "family": "food:cappuccino-foam",
+    "choices": [
+      "Cappuccino",
+      "Latte",
+      "Macchiato",
+      "Flat white"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Japanese rice brew is made with koji mould and is served hot or cold in ceramic flasks?",
+    "answers": [
+      "Sake",
+      "Nihonshu"
+    ],
+    "kind": "text",
+    "note": "It is brewed, not distilled; polishing the rice until the grain is mostly starch is how ginjo grades are born.",
+    "family": "food:sake-brew",
+    "choices": [
+      "Sake",
+      "Shochu",
+      "Soju",
+      "Mirin"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which clear spirit must be flavoured with juniper berries and began as Dutch jenever?",
+    "answers": [
+      "Gin"
+    ],
+    "kind": "text",
+    "note": "London dry became the global style; tonic water later made it a colonial sundowner and a G&T pub default.",
+    "family": "food:gin-juniper",
+    "choices": [
+      "Gin",
+      "Vodka",
+      "Aquavit",
+      "White rum"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Italian fresh cheese is stretched as pasta filata and is the classic topping for a Neapolitan pizza?",
+    "answers": [
+      "Mozzarella"
+    ],
+    "kind": "text",
+    "note": "Campania's buffalo version is mozzarella di bufala; cow's-milk fior di latte is the weekday workhorse.",
+    "family": "food:mozzarella-stretched",
+    "choices": [
+      "Mozzarella",
+      "Ricotta",
+      "Provolone",
+      "Burrata"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which sweet syrup, boiled down from the sap of maple trees, is a breakfast staple in Canada and New England?",
+    "answers": [
+      "Maple syrup"
+    ],
+    "kind": "text",
+    "note": "It takes tens of litres of sap to make one litre of syrup; Quebec still produces most of the world's supply.",
+    "family": "food:maple-syrup-sap",
+    "choices": [
+      "Maple syrup",
+      "Golden syrup",
+      "Agave nectar",
+      "Birch syrup"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Mexican street food folds a tortilla around a filling such as grilled meat, salsa and onion?",
+    "answers": [
+      "Taco"
+    ],
+    "kind": "text",
+    "note": "Corn tortillas are the older form; the hard-shell supermarket version is a north-of-the-border invention.",
+    "family": "food:taco-folded",
+    "choices": [
+      "Taco",
+      "Burrito",
+      "Quesadilla",
+      "Enchilada"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which dark Italian vinegar, traditionally from Modena, is made from cooked grape must aged in wooden casks?",
+    "answers": [
+      "Balsamic vinegar",
+      "Balsamic",
+      "Aceto balsamico"
+    ],
+    "kind": "text",
+    "note": "Traditional PDO balsamic ages for years in shrinking barrels; the cheap supermarket glaze is a younger cousin.",
+    "family": "food:balsamic-modena",
+    "choices": [
+      "Balsamic vinegar",
+      "Sherry vinegar",
+      "Red wine vinegar",
+      "Rice vinegar"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which leavened South Asian flatbread is traditionally slapped onto the wall of a tandoor to puff?",
+    "answers": [
+      "Naan"
+    ],
+    "kind": "text",
+    "note": "Yoghurt and a hot clay oven give the characteristic bubbles; it is not the same as unleavened chapati.",
+    "family": "food:naan-tandoor",
+    "choices": [
+      "Naan",
+      "Chapati",
+      "Paratha",
+      "Roti"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which French emulsion of egg yolk, melted butter and lemon juice is one of Escoffier's five mother sauces?",
+    "answers": [
+      "Hollandaise"
+    ],
+    "kind": "text",
+    "note": "It is the parent of béarnaise; brunch eggs Benedict would collapse without its warm, lemony shine.",
+    "family": "food:hollandaise-emulsion",
+    "choices": [
+      "Hollandaise",
+      "Béchamel",
+      "Velouté",
+      "Mayonnaise"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which white French mother sauce is milk thickened with a pale roux of butter and flour?",
+    "answers": [
+      "Béchamel",
+      "Bechamel"
+    ],
+    "kind": "text",
+    "note": "It underpins lasagne, croque monsieur and many gratins; nutmeg is the classic whisper of seasoning.",
+    "family": "food:bechamel-roux",
+    "choices": [
+      "Béchamel",
+      "Velouté",
+      "Espagnole",
+      "Hollandaise"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Latin American dish 'cooks' raw fish or seafood in citrus juice, typically lime, with chilli and onion?",
+    "answers": [
+      "Ceviche",
+      "Cebiche"
+    ],
+    "kind": "text",
+    "note": "Peru claims it as a national dish; the acid denatures the proteins so the fish turns opaque without heat.",
+    "family": "food:ceviche-citrus",
+    "choices": [
+      "Ceviche",
+      "Tartare",
+      "Poke",
+      "Crudo"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Mexican sauce family, especially the Puebla classic, blends chilli with spices and often a little chocolate?",
+    "answers": [
+      "Mole",
+      "Mole poblano"
+    ],
+    "kind": "text",
+    "note": "Mole poblano is the fiesta version; Oaxaca's seven moles are a separate, equally serious argument.",
+    "family": "food:mole-poblano",
+    "choices": [
+      "Mole",
+      "Adobo",
+      "Pipián",
+      "Salsa roja"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Japanese stock is typically simmered from kombu kelp and shaved katsuobushi, forming the base of miso soup?",
+    "answers": [
+      "Dashi"
+    ],
+    "kind": "text",
+    "note": "It is the liquid form of umami; vegetarian versions skip the bonito and lean on kombu and dried shiitake.",
+    "family": "food:dashi-stock",
+    "choices": [
+      "Dashi",
+      "Tonkotsu",
+      "Court bouillon",
+      "Master stock"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Italian dumplings are most often made from potato and flour, then boiled and finished in sauce?",
+    "answers": [
+      "Gnocchi"
+    ],
+    "kind": "text",
+    "note": "Too much flour makes them bullets; Roman gnocchi alla romana are a Semolina cousin baked in a tray.",
+    "family": "food:gnocchi-potato",
+    "choices": [
+      "Gnocchi",
+      "Gnudi",
+      "Spaetzle",
+      "Malfatti"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which cold Andalusian soup of blended tomato, pepper, cucumber, garlic and olive oil is served chilled?",
+    "answers": [
+      "Gazpacho"
+    ],
+    "kind": "text",
+    "note": "Salmorejo is its thicker Córdoba cousin; both are summer food, not a cooked tomato soup served cold.",
+    "family": "food:gazpacho-cold",
+    "choices": [
+      "Gazpacho",
+      "Salmorejo",
+      "Vichyssoise",
+      "Borscht"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which dessert of rich custard is finished with a lid of sugar blasted into glass-hard caramel?",
+    "answers": [
+      "Crème brûlée",
+      "Creme brulee"
+    ],
+    "kind": "text",
+    "note": "The name is French for burnt cream; a blowtorch at the table is theatre, but a salamander grill also works.",
+    "family": "food:creme-brulee-torch",
+    "choices": [
+      "Crème brûlée",
+      "Crème caramel",
+      "Pot de crème",
+      "Catalan cream"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which meringue dessert topped with cream and fruit is named after a Russian ballerina and claimed by both Australia and New Zealand?",
+    "answers": [
+      "Pavlova"
+    ],
+    "kind": "text",
+    "note": "Anna Pavlova toured both countries in the 1920s; the crisp shell and marshmallow middle are the judging criteria.",
+    "family": "food:pavlova-meringue",
+    "choices": [
+      "Pavlova",
+      "Eton mess",
+      "Pavlova cake",
+      "Schaumrolle"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which American whiskey must be made from at least 51 percent corn and aged in new charred oak barrels?",
+    "answers": [
+      "Bourbon"
+    ],
+    "kind": "text",
+    "note": "It need not come from Bourbon County, but it must be made in the United States; Kentucky still distils most of it.",
+    "family": "food:bourbon-corn",
+    "choices": [
+      "Bourbon",
+      "Rye whiskey",
+      "Tennessee whiskey",
+      "Scotch"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which French brandy must be distilled in the Cognac region, typically from ugni blanc grapes, and aged in oak?",
+    "answers": [
+      "Cognac"
+    ],
+    "kind": "text",
+    "note": "It is double-distilled in copper pot stills; VS, VSOP and XO mark minimum years in cask.",
+    "family": "food:cognac-brandy",
+    "choices": [
+      "Cognac",
+      "Armagnac",
+      "Calvados",
+      "Brandy de Jerez"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Mexican agave spirit is often smoky from roasting hearts in earthen pits, and includes tequila as a legally narrower style?",
+    "answers": [
+      "Mezcal"
+    ],
+    "kind": "text",
+    "note": "Espadín is the workhorse agave; a worm in the bottle is a marketing gimmick, not a traditional Oaxacan rule.",
+    "family": "food:mezcal-agave",
+    "choices": [
+      "Mezcal",
+      "Tequila",
+      "Raicilla",
+      "Sotol"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which paste of ground sesame seeds is the nutty backbone of hummus and halva?",
+    "answers": [
+      "Tahini",
+      "Tahina"
+    ],
+    "kind": "text",
+    "note": "Levantine kitchens thin it with lemon and garlic; Ethiopian sesame pastes are cousins with their own names.",
+    "family": "food:tahini-sesame",
+    "choices": [
+      "Tahini",
+      "Peanut butter",
+      "Almond butter",
+      "Gomasio"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Indian subcontinent cooking fat is butter simmered until the milk solids brown and the water cooks off?",
+    "answers": [
+      "Ghee"
+    ],
+    "kind": "text",
+    "note": "The high smoke point and nutty solids make it a temple offering as well as a frying medium; clarified butter is the closer European cousin.",
+    "family": "food:ghee-clarified",
+    "choices": [
+      "Ghee",
+      "Butter",
+      "Niter kibbeh",
+      "Schmaltz"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which slow-cooked Languedoc casserole of white beans, pork and duck confit is named for its traditional pot?",
+    "answers": [
+      "Cassoulet"
+    ],
+    "kind": "text",
+    "note": "Castelnaudary, Carcassonne and Toulouse fight over sausages and partridge; breadcrumbs on top are optional heresy.",
+    "family": "food:cassoulet-beans",
+    "choices": [
+      "Cassoulet",
+      "Fabada",
+      "Cholent",
+      "Feijoada"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Provençal fish stew from Marseille is traditionally made with rockfish, saffron and a rouille-smeared crouton?",
+    "answers": [
+      "Bouillabaisse"
+    ],
+    "kind": "text",
+    "note": "A true version is a two-stage broth and fish service; tourist bowls of mixed seafood are only cousins.",
+    "family": "food:bouillabaisse-marseille",
+    "choices": [
+      "Bouillabaisse",
+      "Bourride",
+      "Cioppino",
+      "Waterzooi"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which bright-orange Italian aperitivo, mixed with prosecco and soda in a spritz, was first made in Padua in 1919?",
+    "answers": [
+      "Aperol"
+    ],
+    "kind": "text",
+    "note": "The Barbieri brothers launched it as a milder bitter; Campari is the deeper-red, more adult sibling.",
+    "family": "food:aperol-spritz",
+    "choices": [
+      "Aperol",
+      "Campari",
+      "Select",
+      "Cynar"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which hard Italian cheese, protected as Parmigiano-Reggiano, must be made in a small zone around Parma and Reggio Emilia?",
+    "answers": [
+      "Parmesan",
+      "Parmigiano-Reggiano"
+    ],
+    "kind": "text",
+    "note": "Wheels age for at least a year and are stamped on the rind; the generic supermarket powder is a distant relation.",
+    "family": "food:parmesan-pdo",
+    "choices": [
+      "Parmesan",
+      "Grana Padano",
+      "Pecorino Romano",
+      "Asiago"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Korean fermented chilli paste, thick and sweet-hot, flavours tteokbokki, stews and many marinades?",
+    "answers": [
+      "Gochujang"
+    ],
+    "kind": "text",
+    "note": "It is made from chilli, glutinous rice, fermented soybeans and salt, traditionally matured in earthen onggi jars.",
+    "family": "food:gochujang-paste",
+    "choices": [
+      "Gochujang",
+      "Doenjang",
+      "Ssamjang",
+      "Sriracha"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which English blue cheese, protected by PDO, may be made only in Derbyshire, Leicestershire and Nottinghamshire?",
+    "answers": [
+      "Stilton"
+    ],
+    "kind": "text",
+    "note": "The village of Stilton in Cambridgeshire cannot legally make it; a good wheel is creamy, not crumbly-dry.",
+    "family": "food:stilton-blue",
+    "choices": [
+      "Stilton",
+      "Roquefort",
+      "Gorgonzola",
+      "Dorset Blue Vinney"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which rock-hard Japanese skipjack tuna is smoked, fermented and dried, then shaved into flakes for dashi?",
+    "answers": [
+      "Katsuobushi",
+      "Bonito flakes"
+    ],
+    "kind": "text",
+    "note": "Repeated smoking and sun-drying make it one of the world's hardest foods; a katsuobushi kezuriki is the specialist plane.",
+    "family": "food:katsuobushi-flakes",
+    "choices": [
+      "Katsuobushi",
+      "Niboshi",
+      "Surimi",
+      "Shiokara"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which sweet Japanese rice wine, lower in alcohol than sake, is used to glaze teriyaki and round out simmered dishes?",
+    "answers": [
+      "Mirin"
+    ],
+    "kind": "text",
+    "note": "Hon mirin is naturally brewed; cheap aji-mirin is syrup with barely any fermentation, which cooks quite differently.",
+    "family": "food:mirin-rice-wine",
+    "choices": [
+      "Mirin",
+      "Sake",
+      "Shaoxing wine",
+      "Mirin-fu chomiryo"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which knobbly East Asian citrus, prized in Japan and Korea, is used for its aromatic zest more than for eating out of hand?",
+    "answers": [
+      "Yuzu"
+    ],
+    "kind": "text",
+    "note": "The juice is tart and the peel is floral; yuzu kosho paste with chilli is a Kyushu condiment with a cult following.",
+    "family": "food:yuzu-citrus",
+    "choices": [
+      "Yuzu",
+      "Sudachi",
+      "Kabosu",
+      "Bergamot"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Indonesian fermented soybean cake, bound by Rhizopus mould, is sliced and fried as a protein staple?",
+    "answers": [
+      "Tempeh",
+      "Tempe"
+    ],
+    "kind": "text",
+    "note": "It originated in Java; unlike tofu it keeps the whole bean, so the texture is nutty and the nutrition denser.",
+    "family": "food:tempeh-rhizopus",
+    "choices": [
+      "Tempeh",
+      "Tofu",
+      "Natto",
+      "Oncom"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which spreadable spicy Calabrian salami, soft enough to spoon, is made with plenty of chilli and pork fat?",
+    "answers": [
+      "'Nduja",
+      "Nduja"
+    ],
+    "kind": "text",
+    "note": "Spilinga claims it; the heat and smear make it a pizza topping, a pasta sauce and a croissant filling in ambitious kitchens.",
+    "family": "food:nduja-calabria",
+    "choices": [
+      "'Nduja",
+      "Sobrasada",
+      "Coppa",
+      "Bresaola"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which salted, cured fish roe, often grey mullet or tuna, is sliced thin as a Mediterranean delicacy?",
+    "answers": [
+      "Bottarga"
+    ],
+    "kind": "text",
+    "note": "Sardinia and Sicily both age it; grated over spaghetti with olive oil it is sometimes called poor man's caviar.",
+    "family": "food:bottarga-roe",
+    "choices": [
+      "Bottarga",
+      "Caviar",
+      "Taramosalata",
+      "Karasumi"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which herbal liqueur, still made by Carthusian monks near Grenoble, comes in green and yellow strengths from a secret recipe of plants?",
+    "answers": [
+      "Chartreuse"
+    ],
+    "kind": "text",
+    "note": "The green is stronger and more herbal; the monks' 1605 manuscript is the origin myth, and production is still monastic.",
+    "family": "food:chartreuse-monks",
+    "choices": [
+      "Chartreuse",
+      "Bénédictine",
+      "Genepy",
+      "Danziger Goldwasser"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which rustic French brandy from Gascony is often distilled once in a column still, unlike its twice-distilled Cognac neighbour?",
+    "answers": [
+      "Armagnac"
+    ],
+    "kind": "text",
+    "note": "It can be more fiery and grape-forward; Blanche Armagnac is the unaged white, while hors d'age has slept for a decade.",
+    "family": "food:armagnac-gascony",
+    "choices": [
+      "Armagnac",
+      "Cognac",
+      "Calvados",
+      "Marc"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Belgian beer style of the Pajottenland is fermented spontaneously with wild yeast, often in a coolship?",
+    "answers": [
+      "Lambic"
+    ],
+    "kind": "text",
+    "note": "Gueuze is a blend of old and young lambic; kriek soaks cherries in it. Brettanomyces is a feature, not a fault.",
+    "family": "food:lambic-wild",
+    "choices": [
+      "Lambic",
+      "Saison",
+      "Dubbel",
+      "Berliner Weisse"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which grape brandy of the Andes is claimed by both Peru and Chile, and is the spirit in a pisco sour?",
+    "answers": [
+      "Pisco"
+    ],
+    "kind": "text",
+    "note": "Peru forbids barrel colouring and Chile often ages in wood; the cocktail's egg white and bitters are the usual pub tell.",
+    "family": "food:pisco-andes",
+    "choices": [
+      "Pisco",
+      "Singani",
+      "Grappa",
+      "Aguardiente"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Argentine and Uruguayan herb sauce of parsley, garlic, oil and vinegar is spooned over grilled beef?",
+    "answers": [
+      "Chimichurri"
+    ],
+    "kind": "text",
+    "note": "Oregano and chilli flakes usually join the parsley; it is not pesto, and it is rarely cooked.",
+    "family": "food:chimichurri-parsley",
+    "choices": [
+      "Chimichurri",
+      "Salsa verde",
+      "Pebre",
+      "Gremolata"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which French steak sauce is essentially hollandaise with tarragon, shallot and a reduction of vinegar or wine?",
+    "answers": [
+      "Béarnaise",
+      "Bearnaise"
+    ],
+    "kind": "text",
+    "note": "It is named for the Béarn region, not for a bear; chervil often joins the tarragon in the classic finish.",
+    "family": "food:bearnaise-tarragon",
+    "choices": [
+      "Béarnaise",
+      "Hollandaise",
+      "Choron",
+      "Paloise"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Levantine dessert layers shredded pastry or semolina with cheese or cream and soaks the lot in sugar syrup?",
+    "answers": [
+      "Knafeh",
+      "Kunafa",
+      "Kanafeh"
+    ],
+    "kind": "text",
+    "note": "Nablus is famous for a version with Nabulsi cheese; the orange pastry is often tinted with a special dye.",
+    "family": "food:knafeh-cheese",
+    "choices": [
+      "Knafeh",
+      "Baklava",
+      "Basbousa",
+      "Halva"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Yunnan tea is fermented and often aged in cakes, with raw sheng and ripe shou styles?",
+    "answers": [
+      "Pu-erh",
+      "Puerh",
+      "Pu'er"
+    ],
+    "kind": "text",
+    "note": "Microbes do work that oolong leaves to oxidation; collectors age cakes the way others age Bordeaux.",
+    "family": "food:puerh-yunnan",
+    "choices": [
+      "Pu-erh",
+      "Lapsang souchong",
+      "Keemun",
+      "Anxi tieguanyin"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Chinese grain spirit, often distilled from sorghum, is the world's most drunk spirit by volume?",
+    "answers": [
+      "Baijiu"
+    ],
+    "kind": "text",
+    "note": "Flavour categories include sauce-aroma Moutai and strong-aroma Wuliangye; the ABV is typically fierce.",
+    "family": "food:baijiu-sorghum",
+    "choices": [
+      "Baijiu",
+      "Soju",
+      "Shochu",
+      "Kaoliang"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Japanese mould, Aspergillus oryzae, is grown on rice, barley or soy to start sake, miso and soy sauce?",
+    "answers": [
+      "Koji",
+      "Aspergillus oryzae"
+    ],
+    "kind": "text",
+    "note": "It is Japan's national mould; the enzymes unlock starch and protein that yeast and bacteria then ferment.",
+    "family": "food:koji-aspergillus",
+    "choices": [
+      "Koji",
+      "Rhizopus",
+      "Bacillus subtilis",
+      "Penicillium roqueforti"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Brazilian spirit distilled from fresh sugarcane juice is the base of a caipirinha?",
+    "answers": [
+      "Cachaça",
+      "Cachaca"
+    ],
+    "kind": "text",
+    "note": "Unlike most rum it is usually made from juice, not molasses; the lime-and-sugar cocktail is Brazil's national highball.",
+    "family": "food:cachaca-cane",
+    "choices": [
+      "Cachaça",
+      "Rum",
+      "Rhum agricole",
+      "Aguardiente"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Icelandic dish of Greenland shark is buried, then hung to dry, until it smells of ammonia and is safe to eat?",
+    "answers": [
+      "Hákarl",
+      "Hakarl"
+    ],
+    "kind": "text",
+    "note": "Fresh Greenland shark is toxic with trimethylamine oxide; fermentation makes it edible and a dare at Þorrablót feasts.",
+    "family": "food:hakarl-shark",
+    "choices": [
+      "Hákarl",
+      "Surströmming",
+      "Lutefisk",
+      "Rakfisk"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Swiss semi-hard cheese from Bellelay is traditionally shaved into rosettes with a cranked knife called a girolle?",
+    "answers": [
+      "Tête de Moine",
+      "Tete de Moine"
+    ],
+    "kind": "text",
+    "note": "The name means monk's head; scraping, rather than slicing, is said to release the aroma of the Bellelay abbey's cheese.",
+    "family": "food:tete-de-moine",
+    "choices": [
+      "Tête de Moine",
+      "Appenzeller",
+      "Vacherin Mont-d'Or",
+      "Sbrinz"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which fining agent, a collagen from sturgeon swim bladders, is used to clarify traditional cask ale and some wines?",
+    "answers": [
+      "Isinglass"
+    ],
+    "kind": "text",
+    "note": "It drops yeast out of beer so the pint is bright; vegetarian cask ale skips it, which is why some real-ale lists now flag the difference.",
+    "family": "food:isinglass-fining",
+    "choices": [
+      "Isinglass",
+      "Bentonite",
+      "Irish moss",
+      "Gelatin"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which traditional Norwegian farmhouse yeast ferments cleanly at surprisingly high temperatures and is often dried on wooden rings?",
+    "answers": [
+      "Kveik"
+    ],
+    "kind": "text",
+    "note": "The word simply means yeast in some western Norwegian dialects; commercial labs now sell strains that finish an ale in a couple of days.",
+    "family": "food:kveik-yeast",
+    "choices": [
+      "Kveik",
+      "Brettanomyces",
+      "Sahti",
+      "Kombucha scoby"
+    ]
   }
 ]

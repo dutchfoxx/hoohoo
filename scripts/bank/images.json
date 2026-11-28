@@ -686,7 +686,7 @@
       "Emmy Noether",
       "Sophie Germain",
       "Sofia Kovalevskaya",
-      "Amalie Emmy"
+      "Maryam Mirzakhani"
     ],
     "image": "/images/people/emmy-noether.webp",
     "imageAlt": "Portrait of Emmy Noether",
@@ -890,6 +890,1391 @@
     "image": "/images/people/hypatia.webp",
     "imageAlt": "Portrait of Hypatia",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Napoleon",
+      "Napoleon Bonaparte",
+      "Napoleon I"
+    ],
+    "kind": "name",
+    "note": "The Corsican artillery officer crowned himself emperor in 1804 and redrew the map of Europe before Waterloo.",
+    "family": "img:person:napoleon",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Napoleon",
+      "Pablo Picasso",
+      "Simón Bolívar",
+      "Vincent van Gogh"
+    ],
+    "image": "/images/people/napoleon.webp",
+    "imageAlt": "Picture of Napoleon",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Napoleon"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Queen Victoria",
+      "Victoria"
+    ],
+    "kind": "name",
+    "note": "She gave her name to an age, reigning from 1837 to 1901 as the British Empire reached its widest extent.",
+    "family": "img:person:queen-victoria",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Queen Victoria",
+      "Confucius",
+      "Cleopatra",
+      "Galileo Galilei"
+    ],
+    "image": "/images/people/queen-victoria.webp",
+    "imageAlt": "Picture of Queen Victoria",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Queen Victoria"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Wolfgang Amadeus Mozart",
+      "Mozart"
+    ],
+    "kind": "name",
+    "note": "The Salzburg prodigy wrote more than forty symphonies and operas including The Magic Flute before dying at thirty-five.",
+    "family": "img:person:wolfgang-amadeus-mozart",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Wolfgang Amadeus Mozart",
+      "Julius Caesar",
+      "Euclid",
+      "Grigori Rasputin"
+    ],
+    "image": "/images/people/wolfgang-amadeus-mozart.webp",
+    "imageAlt": "Picture of Wolfgang Amadeus Mozart",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Wolfgang Amadeus Mozart"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Ludwig van Beethoven",
+      "Beethoven"
+    ],
+    "kind": "name",
+    "note": "He wrote the symphonies that bridge the classical and romantic eras, including the Ninth, after he had gone deaf.",
+    "family": "img:person:ludwig-van-beethoven",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Ludwig van Beethoven",
+      "Barack Obama",
+      "Winston Churchill",
+      "Virginia Woolf"
+    ],
+    "image": "/images/people/ludwig-van-beethoven.webp",
+    "imageAlt": "Picture of Ludwig van Beethoven",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Ludwig van Beethoven"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "William Shakespeare",
+      "Shakespeare"
+    ],
+    "kind": "name",
+    "note": "The Stratford playwright's plays, from Hamlet to the comedies, are the most performed body of work in English.",
+    "family": "img:person:william-shakespeare",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "William Shakespeare",
+      "Frida Kahlo",
+      "Julius Caesar",
+      "Angela Merkel"
+    ],
+    "image": "/images/people/william-shakespeare.webp",
+    "imageAlt": "Picture of William Shakespeare",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "William Shakespeare"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Pablo Picasso",
+      "Picasso"
+    ],
+    "kind": "name",
+    "note": "The Spanish painter co-founded Cubism and kept reinventing himself from the Blue Period through Guernica.",
+    "family": "img:person:pablo-picasso",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Pablo Picasso",
+      "Grigori Rasputin",
+      "Wolfgang Amadeus Mozart",
+      "Anne Frank"
+    ],
+    "image": "/images/people/pablo-picasso.webp",
+    "imageAlt": "Picture of Pablo Picasso",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Pablo Picasso"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Vincent van Gogh",
+      "Van Gogh"
+    ],
+    "kind": "name",
+    "note": "The Dutch painter sold almost nothing in his lifetime; the sunflowers and starry skies made him famous afterwards.",
+    "family": "img:person:vincent-van-gogh",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Vincent van Gogh",
+      "Albert Einstein",
+      "Vladimir Lenin",
+      "Winston Churchill"
+    ],
+    "image": "/images/people/vincent-van-gogh.webp",
+    "imageAlt": "Picture of Vincent van Gogh",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Vincent van Gogh"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Barack Obama",
+      "Obama"
+    ],
+    "kind": "name",
+    "note": "He was the 44th president of the United States and the first Black person elected to the office, serving from 2009 to 2017.",
+    "family": "img:person:barack-obama",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Barack Obama",
+      "Amelia Earhart",
+      "Winston Churchill",
+      "Hatshepsut"
+    ],
+    "image": "/images/people/barack-obama.webp",
+    "imageAlt": "Picture of Barack Obama",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Barack Obama"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Diana, Princess of Wales",
+      "Princess Diana",
+      "Diana"
+    ],
+    "kind": "name",
+    "note": "The Princess of Wales became the most photographed woman of the 1980s and campaigned against landmines before her death in 1997.",
+    "family": "img:person:diana-princess-of-wales",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Diana, Princess of Wales",
+      "Alexander the Great",
+      "Marco Polo",
+      "Catherine the Great"
+    ],
+    "image": "/images/people/diana-princess-of-wales.webp",
+    "imageAlt": "Picture of Diana, Princess of Wales",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Diana, Princess of Wales"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Michael Jackson",
+      "Jackson"
+    ],
+    "kind": "name",
+    "note": "The King of Pop turned the music video into an event with Thriller and kept the moonwalk as his signature step.",
+    "family": "img:person:michael-jackson",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Michael Jackson",
+      "Pelé",
+      "Diana, Princess of Wales",
+      "Sappho"
+    ],
+    "image": "/images/people/michael-jackson.webp",
+    "imageAlt": "Picture of Michael Jackson",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Michael Jackson"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Walt Disney",
+      "Disney"
+    ],
+    "kind": "name",
+    "note": "He built an animation studio on a mouse and then a theme park, and his name is still on both.",
+    "family": "img:person:walt-disney",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Walt Disney",
+      "Charles de Gaulle",
+      "Grigori Rasputin",
+      "Cleopatra"
+    ],
+    "image": "/images/people/walt-disney.webp",
+    "imageAlt": "Picture of Walt Disney",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Walt Disney"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Pelé",
+      "Pele",
+      "Edson Arantes do Nascimento"
+    ],
+    "kind": "name",
+    "note": "The Brazilian forward won three World Cups and is still the name people reach for when they mean the greatest footballer.",
+    "family": "img:person:pelé",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Pelé",
+      "Wolfgang Amadeus Mozart",
+      "Diana, Princess of Wales",
+      "Al-Khwarizmi"
+    ],
+    "image": "/images/people/pelé.webp",
+    "imageAlt": "Picture of Pelé",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Pelé"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Leonardo da Vinci",
+      "Leonardo"
+    ],
+    "kind": "name",
+    "note": "The Renaissance polymath painted the Mona Lisa and the Last Supper and filled notebooks with machines that the age could not yet build.",
+    "family": "img:person:leonardo-da-vinci",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Leonardo da Vinci",
+      "Florence Nightingale",
+      "Marco Polo",
+      "Sappho"
+    ],
+    "image": "/images/people/leonardo-da-vinci.webp",
+    "imageAlt": "Picture of Leonardo da Vinci",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Leonardo da Vinci"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Isaac Newton",
+      "Newton"
+    ],
+    "kind": "name",
+    "note": "The Cambridge mathematician set out gravity and the laws of motion and shares credit for calculus with Leibniz.",
+    "family": "img:person:isaac-newton",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Isaac Newton",
+      "Marie Curie",
+      "Ludwig van Beethoven",
+      "Barack Obama"
+    ],
+    "image": "/images/people/isaac-newton.webp",
+    "imageAlt": "Picture of Isaac Newton",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Isaac Newton"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "John F. Kennedy",
+      "JFK",
+      "Kennedy"
+    ],
+    "kind": "name",
+    "note": "The 35th US president faced the Cuban missile crisis and was assassinated in Dallas in November 1963.",
+    "family": "img:person:john-f-kennedy",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "John F. Kennedy",
+      "Rumi",
+      "Genghis Khan",
+      "Jane Austen"
+    ],
+    "image": "/images/people/john-f-kennedy.webp",
+    "imageAlt": "Picture of John F. Kennedy",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "John F. Kennedy"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Freddie Mercury",
+      "Mercury",
+      "Farrokh Bulsara"
+    ],
+    "kind": "name",
+    "note": "Queen's singer, born Farrokh Bulsara in Zanzibar, had a four-octave voice and wrote Bohemian Rhapsody.",
+    "family": "img:person:freddie-mercury",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Freddie Mercury",
+      "Nelson Mandela",
+      "Ludwig van Beethoven",
+      "Queen Victoria"
+    ],
+    "image": "/images/people/freddie-mercury.webp",
+    "imageAlt": "Picture of Freddie Mercury",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Freddie Mercury"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "David Bowie",
+      "Bowie",
+      "David Jones"
+    ],
+    "kind": "name",
+    "note": "Born David Jones, he invented Ziggy Stardust and spent five decades changing costume, voice, and style.",
+    "family": "img:person:david-bowie",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "David Bowie",
+      "Christine de Pizan",
+      "Michael Jackson",
+      "Joan of Arc"
+    ],
+    "image": "/images/people/david-bowie.webp",
+    "imageAlt": "Picture of David Bowie",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "David Bowie"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Usain Bolt",
+      "Bolt"
+    ],
+    "kind": "name",
+    "note": "The Jamaican sprinter won Olympic 100 m and 200 m gold three times and still holds both world records.",
+    "family": "img:person:usain-bolt",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Usain Bolt",
+      "Archimedes",
+      "Pythagoras",
+      "Ludwig van Beethoven"
+    ],
+    "image": "/images/people/usain-bolt.webp",
+    "imageAlt": "Picture of Usain Bolt",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Usain Bolt"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Margaret Thatcher",
+      "Thatcher"
+    ],
+    "kind": "name",
+    "note": "Britain's first woman prime minister, the Iron Lady led the Conservatives from 1979 to 1990.",
+    "family": "img:person:margaret-thatcher",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Margaret Thatcher",
+      "Euclid",
+      "Anne Frank",
+      "David Bowie"
+    ],
+    "image": "/images/people/margaret-thatcher.webp",
+    "imageAlt": "Picture of Margaret Thatcher",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Margaret Thatcher"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Angela Merkel",
+      "Merkel"
+    ],
+    "kind": "name",
+    "note": "The physicist-turned-chancellor led Germany for sixteen years and was the central figure of European politics in that time.",
+    "family": "img:person:angela-merkel",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Angela Merkel",
+      "Winston Churchill",
+      "Amelia Earhart",
+      "Queen Victoria"
+    ],
+    "image": "/images/people/angela-merkel.webp",
+    "imageAlt": "Picture of Angela Merkel",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Angela Merkel"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Charles de Gaulle",
+      "de Gaulle"
+    ],
+    "kind": "name",
+    "note": "He led Free France from London and later founded the Fifth Republic, serving as its first president.",
+    "family": "img:person:charles-de-gaulle",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Charles de Gaulle",
+      "Mark Twain",
+      "Angela Merkel",
+      "Amelia Earhart"
+    ],
+    "image": "/images/people/charles-de-gaulle.webp",
+    "imageAlt": "Picture of Charles de Gaulle",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Charles de Gaulle"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Cleopatra",
+      "Cleopatra VII"
+    ],
+    "kind": "name",
+    "note": "The last active ruler of the Ptolemaic kingdom allied with Caesar and Antony before Egypt fell to Rome.",
+    "family": "img:person:cleopatra",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Cleopatra",
+      "Sitting Bull",
+      "Grigori Rasputin",
+      "Albert Einstein"
+    ],
+    "image": "/images/people/cleopatra.webp",
+    "imageAlt": "Picture of Cleopatra",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Cleopatra"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Julius Caesar",
+      "Caesar"
+    ],
+    "kind": "name",
+    "note": "The Roman general crossed the Rubicon, ended the Republic in all but name, and was stabbed on the Ides of March.",
+    "family": "img:person:julius-caesar",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Julius Caesar",
+      "George Orwell",
+      "Walt Disney",
+      "Simón Bolívar"
+    ],
+    "image": "/images/people/julius-caesar.webp",
+    "imageAlt": "Picture of Julius Caesar",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Julius Caesar"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Galileo Galilei",
+      "Galileo"
+    ],
+    "kind": "name",
+    "note": "He turned a telescope on Jupiter's moons and was tried by the Inquisition for saying the Earth moves around the Sun.",
+    "family": "img:person:galileo-galilei",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Galileo Galilei",
+      "Emmeline Pankhurst",
+      "Ludwig van Beethoven",
+      "Horatio Nelson"
+    ],
+    "image": "/images/people/galileo-galilei.webp",
+    "imageAlt": "Picture of Galileo Galilei",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Galileo Galilei"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Anne Frank",
+      "Frank"
+    ],
+    "kind": "name",
+    "note": "Her diary, written in a hidden Amsterdam annex, is the most widely read document of a child's life under Nazi occupation.",
+    "family": "img:person:anne-frank",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Anne Frank",
+      "Emmeline Pankhurst",
+      "Amelia Earhart",
+      "Marie Curie"
+    ],
+    "image": "/images/people/anne-frank.webp",
+    "imageAlt": "Picture of Anne Frank",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Anne Frank"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Amelia Earhart",
+      "Earhart"
+    ],
+    "kind": "name",
+    "note": "She was the first woman to fly the Atlantic solo and vanished over the Pacific in 1937 while attempting a circumnavigation.",
+    "family": "img:person:amelia-earhart",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Amelia Earhart",
+      "Rumi",
+      "Sitting Bull",
+      "Julius Caesar"
+    ],
+    "image": "/images/people/amelia-earhart.webp",
+    "imageAlt": "Picture of Amelia Earhart",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Amelia Earhart"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Jane Austen",
+      "Austen"
+    ],
+    "kind": "name",
+    "note": "The Hampshire novelist of Pride and Prejudice wrote six novels that still define the comedy of manners.",
+    "family": "img:person:jane-austen",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Jane Austen",
+      "Freddie Mercury",
+      "Sappho",
+      "Oscar Wilde"
+    ],
+    "image": "/images/people/jane-austen.webp",
+    "imageAlt": "Picture of Jane Austen",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Jane Austen"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Oscar Wilde",
+      "Wilde"
+    ],
+    "kind": "name",
+    "note": "The Irish wit of The Importance of Being Earnest was imprisoned for gross indecency and died in Paris in 1900.",
+    "family": "img:person:oscar-wilde",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Oscar Wilde",
+      "Hatshepsut",
+      "Leonardo da Vinci",
+      "Margaret Thatcher"
+    ],
+    "image": "/images/people/oscar-wilde.webp",
+    "imageAlt": "Picture of Oscar Wilde",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Oscar Wilde"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Alexander the Great",
+      "Alexander"
+    ],
+    "kind": "name",
+    "note": "The Macedonian king carried Greek armies to Egypt and India and died at thirty-two with no heir ready.",
+    "family": "img:person:alexander-the-great",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Alexander the Great",
+      "George Orwell",
+      "Freddie Mercury",
+      "Nelson Mandela"
+    ],
+    "image": "/images/people/alexander-the-great.webp",
+    "imageAlt": "Picture of Alexander the Great",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Alexander the Great"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Joan of Arc",
+      "Jeanne d'Arc"
+    ],
+    "kind": "name",
+    "note": "The peasant teenager who heard voices led a French army at Orléans and was burned at Rouen in 1431.",
+    "family": "img:person:joan-of-arc",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Joan of Arc",
+      "Winston Churchill",
+      "Julius Caesar",
+      "William Shakespeare"
+    ],
+    "image": "/images/people/joan-of-arc.webp",
+    "imageAlt": "Picture of Joan of Arc",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Joan of Arc"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Florence Nightingale",
+      "Nightingale"
+    ],
+    "kind": "name",
+    "note": "The Lady with the Lamp reformed British military nursing in the Crimea and made statistics part of hospital reform.",
+    "family": "img:person:florence-nightingale",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Florence Nightingale",
+      "Isaac Newton",
+      "Wolfgang Amadeus Mozart",
+      "Vladimir Lenin"
+    ],
+    "image": "/images/people/florence-nightingale.webp",
+    "imageAlt": "Picture of Florence Nightingale",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Florence Nightingale"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Marie Antoinette"
+    ],
+    "kind": "name",
+    "note": "The Austrian-born queen of France was guillotined in 1793; the line about cake was never reliably hers.",
+    "family": "img:person:marie-antoinette",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Marie Antoinette",
+      "Winston Churchill",
+      "Michael Jackson",
+      "Amelia Earhart"
+    ],
+    "image": "/images/people/marie-antoinette.webp",
+    "imageAlt": "Picture of Marie Antoinette",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Marie Antoinette"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Nefertiti"
+    ],
+    "kind": "name",
+    "note": "The painted limestone bust in Berlin is the face everyone means by Nefertiti, Great Royal Wife of Akhenaten.",
+    "family": "img:person:nefertiti",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Nefertiti",
+      "Winston Churchill",
+      "Marie Antoinette",
+      "Emmeline Pankhurst"
+    ],
+    "image": "/images/people/nefertiti.webp",
+    "imageAlt": "Picture of Nefertiti",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Nefertiti"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Otto von Bismarck",
+      "Bismarck"
+    ],
+    "kind": "name",
+    "note": "The Iron Chancellor unified Germany under Prussia and ran European diplomacy until Wilhelm II dismissed him.",
+    "family": "img:person:otto-von-bismarck",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Otto von Bismarck",
+      "Simón Bolívar",
+      "Anne Frank",
+      "Euclid"
+    ],
+    "image": "/images/people/otto-von-bismarck.webp",
+    "imageAlt": "Picture of Otto von Bismarck",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Otto von Bismarck"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Horatio Nelson",
+      "Nelson"
+    ],
+    "kind": "name",
+    "note": "The one-armed admiral died on the deck of Victory at Trafalgar in 1805, having already lost an eye years earlier.",
+    "family": "img:person:horatio-nelson",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Horatio Nelson",
+      "Genghis Khan",
+      "Winston Churchill",
+      "Angela Merkel"
+    ],
+    "image": "/images/people/horatio-nelson.webp",
+    "imageAlt": "Picture of Horatio Nelson",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Horatio Nelson, 1st Viscount Nelson"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Vladimir Lenin",
+      "Lenin"
+    ],
+    "kind": "name",
+    "note": "He led the Bolsheviks in 1917 and founded the Soviet state; his embalmed body is still on Red Square.",
+    "family": "img:person:vladimir-lenin",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Vladimir Lenin",
+      "Alexander the Great",
+      "Pythagoras",
+      "Queen Victoria"
+    ],
+    "image": "/images/people/vladimir-lenin.webp",
+    "imageAlt": "Picture of Vladimir Lenin",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Vladimir Lenin"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "Harriet Tubman",
+      "Tubman"
+    ],
+    "kind": "name",
+    "note": "Born into slavery, she escaped and then returned south again and again as a conductor on the Underground Railroad.",
+    "family": "img:person:harriet-tubman",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Harriet Tubman",
+      "Marilyn Monroe",
+      "Amelia Earhart",
+      "Mark Twain"
+    ],
+    "image": "/images/people/harriet-tubman.webp",
+    "imageAlt": "Picture of Harriet Tubman",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Harriet Tubman"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "Sitting Bull",
+      "Tatanka Iyotake"
+    ],
+    "kind": "name",
+    "note": "The Hunkpapa Lakota leader defeated Custer at the Little Bighorn and later toured with Buffalo Bill's show.",
+    "family": "img:person:sitting-bull",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Sitting Bull",
+      "Ibn Battuta",
+      "Angela Merkel",
+      "Sappho"
+    ],
+    "image": "/images/people/sitting-bull.webp",
+    "imageAlt": "Picture of Sitting Bull",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Sitting Bull"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "Catherine the Great",
+      "Catherine II"
+    ],
+    "kind": "name",
+    "note": "The German princess who became empress of Russia expanded the empire and corresponded with Voltaire and Diderot.",
+    "family": "img:person:catherine-the-great",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Catherine the Great",
+      "Otto von Bismarck",
+      "Hatshepsut",
+      "Sappho"
+    ],
+    "image": "/images/people/catherine-the-great.webp",
+    "imageAlt": "Picture of Catherine the Great",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Catherine the Great"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "Simón Bolívar",
+      "Simon Bolivar",
+      "Bolívar",
+      "Bolivar"
+    ],
+    "kind": "name",
+    "note": "The Liberator led independence wars across northern South America and gave his name to Bolivia.",
+    "family": "img:person:simón-bolívar",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Simón Bolívar",
+      "Marco Polo",
+      "Winston Churchill",
+      "Usain Bolt"
+    ],
+    "image": "/images/people/simón-bolívar.webp",
+    "imageAlt": "Picture of Simón Bolívar",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Simón Bolívar"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "Genghis Khan",
+      "Chinggis Khan",
+      "Temüjin"
+    ],
+    "kind": "name",
+    "note": "Born Temüjin, he united the Mongol tribes and built an empire that reached from China to the edge of Europe.",
+    "family": "img:person:genghis-khan",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Genghis Khan",
+      "Freddie Mercury",
+      "Horatio Nelson",
+      "Florence Nightingale"
+    ],
+    "image": "/images/people/genghis-khan.webp",
+    "imageAlt": "Picture of Genghis Khan",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Genghis Khan"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "Confucius",
+      "Kong Fuzi",
+      "Kongzi"
+    ],
+    "kind": "name",
+    "note": "The Chinese teacher of the Analects argued that good government starts with ritual, family, and the moral example of rulers.",
+    "family": "img:person:confucius",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Confucius",
+      "Oscar Wilde",
+      "Ibn Battuta",
+      "Margaret Thatcher"
+    ],
+    "image": "/images/people/confucius.webp",
+    "imageAlt": "Picture of Confucius",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Confucius"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "Marco Polo",
+      "Polo"
+    ],
+    "kind": "name",
+    "note": "The Venetian merchant dictated a book of his years at Kublai Khan's court that Europe read as marvel and guidebook.",
+    "family": "img:person:marco-polo",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Marco Polo",
+      "Horatio Nelson",
+      "Michael Jackson",
+      "Nefertiti"
+    ],
+    "image": "/images/people/marco-polo.webp",
+    "imageAlt": "Picture of Marco Polo",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Marco Polo"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "Emmeline Pankhurst",
+      "Pankhurst"
+    ],
+    "kind": "name",
+    "note": "She led the suffragettes of the WSPU, arguing that deeds, not words, would win women the vote.",
+    "family": "img:person:emmeline-pankhurst",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Emmeline Pankhurst",
+      "John F. Kennedy",
+      "Sappho",
+      "Vladimir Lenin"
+    ],
+    "image": "/images/people/emmeline-pankhurst.webp",
+    "imageAlt": "Picture of Emmeline Pankhurst",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Emmeline Pankhurst"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "Virginia Woolf",
+      "Woolf"
+    ],
+    "kind": "name",
+    "note": "The Bloomsbury novelist of Mrs Dalloway and To the Lighthouse also argued, in A Room of One's Own, for money and privacy.",
+    "family": "img:person:virginia-woolf",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Virginia Woolf",
+      "Diana, Princess of Wales",
+      "William Shakespeare",
+      "Galileo Galilei"
+    ],
+    "image": "/images/people/virginia-woolf.webp",
+    "imageAlt": "Picture of Virginia Woolf",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Virginia Woolf"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "George Orwell",
+      "Orwell",
+      "Eric Blair"
+    ],
+    "kind": "name",
+    "note": "Eric Blair took the name Orwell and wrote Animal Farm and Nineteen Eighty-Four as warnings about political language and power.",
+    "family": "img:person:george-orwell",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "George Orwell",
+      "Emmeline Pankhurst",
+      "Catherine the Great",
+      "Barack Obama"
+    ],
+    "image": "/images/people/george-orwell.webp",
+    "imageAlt": "Picture of George Orwell",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "George Orwell"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "Mark Twain",
+      "Twain",
+      "Samuel Clemens"
+    ],
+    "kind": "name",
+    "note": "Samuel Clemens, the river pilot turned humorist, wrote Adventures of Huckleberry Finn and took his pen name from a leadsman's call.",
+    "family": "img:person:mark-twain",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Mark Twain",
+      "Cleopatra",
+      "Sappho",
+      "Euclid"
+    ],
+    "image": "/images/people/mark-twain.webp",
+    "imageAlt": "Picture of Mark Twain",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Mark Twain"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "Grigori Rasputin",
+      "Rasputin"
+    ],
+    "kind": "name",
+    "note": "The Siberian mystic gained influence at the court of Nicholas II and proved remarkably hard to kill in 1916.",
+    "family": "img:person:grigori-rasputin",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Grigori Rasputin",
+      "Marie Curie",
+      "Isaac Newton",
+      "Walt Disney"
+    ],
+    "image": "/images/people/grigori-rasputin.webp",
+    "imageAlt": "Picture of Grigori Rasputin",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Grigori Rasputin"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Who is this?",
+    "answers": [
+      "Hatshepsut"
+    ],
+    "kind": "name",
+    "note": "She ruled Egypt as pharaoh, not only as regent, and built the terraced temple at Deir el-Bahri before later kings tried to erase her.",
+    "family": "img:person:hatshepsut",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Hatshepsut",
+      "Pythagoras",
+      "Oscar Wilde",
+      "Mary Wollstonecraft"
+    ],
+    "image": "/images/people/hatshepsut.webp",
+    "imageAlt": "Picture of Hatshepsut",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Hatshepsut"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Who is this?",
+    "answers": [
+      "Mansa Musa",
+      "Musa I"
+    ],
+    "kind": "name",
+    "note": "The emperor of Mali's 1324 pilgrimage to Mecca, with so much gold that Cairo's prices shook, put his kingdom on European maps.",
+    "family": "img:person:mansa-musa",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Mansa Musa",
+      "Otto von Bismarck",
+      "Amelia Earhart",
+      "Harriet Tubman"
+    ],
+    "image": "/images/people/mansa-musa.webp",
+    "imageAlt": "Picture of Mansa Musa",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Mansa Musa"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Who is this?",
+    "answers": [
+      "Ibn Battuta",
+      "Battuta"
+    ],
+    "kind": "name",
+    "note": "The Moroccan traveller spent nearly thirty years on the road, from West Africa to China, and dictated a rihla of the journey.",
+    "family": "img:person:ibn-battuta",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Ibn Battuta",
+      "Walt Disney",
+      "Marco Polo",
+      "Usain Bolt"
+    ],
+    "image": "/images/people/ibn-battuta.webp",
+    "imageAlt": "Picture of Ibn Battuta",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Ibn Battuta"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Who is this?",
+    "answers": [
+      "Rumi",
+      "Jalal al-Din Rumi",
+      "Jalāl ad-Dīn Rūmī"
+    ],
+    "kind": "name",
+    "note": "The thirteenth-century Persian poet of the Masnavi is the best-selling poet in modern America, usually in very free translation.",
+    "family": "img:person:rumi",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Rumi",
+      "Vladimir Lenin",
+      "William Shakespeare",
+      "Mary Wollstonecraft"
+    ],
+    "image": "/images/people/rumi.webp",
+    "imageAlt": "Picture of Rumi",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Rumi"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Who is this?",
+    "answers": [
+      "Al-Khwarizmi",
+      "Khwarizmi"
+    ],
+    "kind": "name",
+    "note": "The Persian mathematician working in Baghdad gave his name to algebra and to the word algorithm.",
+    "family": "img:person:al-khwarizmi",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Al-Khwarizmi",
+      "Vincent van Gogh",
+      "Christine de Pizan",
+      "Isaac Newton"
+    ],
+    "image": "/images/people/al-khwarizmi.webp",
+    "imageAlt": "Picture of Al-Khwarizmi",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Muhammad ibn Musa al-Khwarizmi"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Who is this?",
+    "answers": [
+      "Euclid"
+    ],
+    "kind": "name",
+    "note": "The Alexandrian geometer's Elements was the textbook of geometry for two thousand years, from axioms to the Pythagorean theorem.",
+    "family": "img:person:euclid",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Euclid",
+      "Catherine the Great",
+      "Diana, Princess of Wales",
+      "Rumi"
+    ],
+    "image": "/images/people/euclid.webp",
+    "imageAlt": "Picture of Euclid",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Euclid"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Who is this?",
+    "answers": [
+      "Archimedes"
+    ],
+    "kind": "name",
+    "note": "The Syracusan mathematician shouted eureka over displacement and was killed when the Romans took the city, still drawing in the sand.",
+    "family": "img:person:archimedes",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Archimedes",
+      "Horatio Nelson",
+      "Mark Twain",
+      "Michael Jackson"
+    ],
+    "image": "/images/people/archimedes.webp",
+    "imageAlt": "Picture of Archimedes",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Archimedes"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Who is this?",
+    "answers": [
+      "Pythagoras"
+    ],
+    "kind": "name",
+    "note": "The Samian philosopher's name sits on the right-triangle theorem, though the Babylonians knew the relation long before his school.",
+    "family": "img:person:pythagoras",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Pythagoras",
+      "Pelé",
+      "Freddie Mercury",
+      "Marie Curie"
+    ],
+    "image": "/images/people/pythagoras.webp",
+    "imageAlt": "Picture of Pythagoras",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Pythagoras"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Who is this?",
+    "answers": [
+      "Homer"
+    ],
+    "kind": "name",
+    "note": "The name attached to the Iliad and the Odyssey may be one poet or a tradition; antiquity pictured him as a blind singer.",
+    "family": "img:person:homer",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Homer",
+      "Jane Austen",
+      "Otto von Bismarck",
+      "Nelson Mandela"
+    ],
+    "image": "/images/people/homer.webp",
+    "imageAlt": "Picture of Homer",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Homer"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Who is this?",
+    "answers": [
+      "Mary Wollstonecraft",
+      "Wollstonecraft"
+    ],
+    "kind": "name",
+    "note": "Her 1792 Vindication of the Rights of Woman argued that girls should be educated as rational beings, not ornaments.",
+    "family": "img:person:mary-wollstonecraft",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Mary Wollstonecraft",
+      "Leonardo da Vinci",
+      "Frida Kahlo",
+      "Rumi"
+    ],
+    "image": "/images/people/mary-wollstonecraft.webp",
+    "imageAlt": "Picture of Mary Wollstonecraft",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Mary Wollstonecraft"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Who is this?",
+    "answers": [
+      "Sappho"
+    ],
+    "kind": "name",
+    "note": "The poet of Lesbos was called the tenth Muse in antiquity; almost all of her work survives only in fragments.",
+    "family": "img:person:sappho",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Sappho",
+      "Al-Khwarizmi",
+      "Archimedes",
+      "William Shakespeare"
+    ],
+    "image": "/images/people/sappho.webp",
+    "imageAlt": "Picture of Sappho",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Sappho"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Who is this?",
+    "answers": [
+      "Christine de Pizan",
+      "Christine de Pisan"
+    ],
+    "kind": "name",
+    "note": "A professional writer at the French court, she answered the Romance of the Rose with The Book of the City of Ladies.",
+    "family": "img:person:christine-de-pizan",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Christine de Pizan",
+      "Pelé",
+      "Angela Merkel",
+      "Horatio Nelson"
+    ],
+    "image": "/images/people/christine-de-pizan.webp",
+    "imageAlt": "Picture of Christine de Pizan",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Christine de Pizan"
   },
   {
     "difficulty": 1,
@@ -1771,6 +3156,1381 @@
     "imageCredit": "Wikimedia Commons"
   },
   {
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Leaning Tower of Pisa",
+      "Tower of Pisa",
+      "Leaning Tower"
+    ],
+    "kind": "place",
+    "note": "The bell tower of Pisa cathedral began to lean during construction in the twelfth century because the ground would not hold it.",
+    "family": "img:landmark:leaning-tower-of-pisa",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Leaning Tower of Pisa",
+      "Machu Picchu",
+      "Matterhorn",
+      "Bagan"
+    ],
+    "image": "/images/landmarks/leaning-tower-of-pisa.webp",
+    "imageAlt": "Picture of Leaning Tower of Pisa",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Leaning Tower of Pisa"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Notre-Dame",
+      "Notre Dame",
+      "Notre-Dame de Paris"
+    ],
+    "kind": "place",
+    "note": "The Gothic cathedral on the Île de la Cité lost its spire in the 2019 fire and has since been rebuilt.",
+    "family": "img:landmark:notre-dame",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Notre-Dame",
+      "Victoria Falls",
+      "Tikal",
+      "Bagan"
+    ],
+    "image": "/images/landmarks/notre-dame.webp",
+    "imageAlt": "Picture of Notre-Dame",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Notre-Dame de Paris"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Arc de Triomphe",
+      "Arc de Triomphe de l'Étoile"
+    ],
+    "kind": "place",
+    "note": "Napoleon ordered the arch at the top of the Champs-Élysées; the unknown soldier lies beneath it.",
+    "family": "img:landmark:arc-de-triomphe",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Arc de Triomphe",
+      "Forbidden City",
+      "Itsukushima Shrine",
+      "Ephesus"
+    ],
+    "image": "/images/landmarks/arc-de-triomphe.webp",
+    "imageAlt": "Picture of Arc de Triomphe",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Arc de Triomphe"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Buckingham Palace"
+    ],
+    "kind": "place",
+    "note": "The London palace has been the monarch's official residence since Victoria, and the flag tells you whether they are home.",
+    "family": "img:landmark:buckingham-palace",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Buckingham Palace",
+      "Tikal",
+      "Palmyra",
+      "Hollywood Sign"
+    ],
+    "image": "/images/landmarks/buckingham-palace.webp",
+    "imageAlt": "Picture of Buckingham Palace",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Buckingham Palace"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "White House",
+      "The White House"
+    ],
+    "kind": "place",
+    "note": "The president's house in Washington was burned by British troops in 1814 and painted white in the rebuilding.",
+    "family": "img:landmark:white-house",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "White House",
+      "Forbidden City",
+      "Persepolis",
+      "Taj Mahal"
+    ],
+    "image": "/images/landmarks/white-house.webp",
+    "imageAlt": "Picture of White House",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "White House"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Empire State Building"
+    ],
+    "kind": "place",
+    "note": "The Art Deco tower on Fifth Avenue was the world's tallest building when it opened in 1931, in the depth of the Depression.",
+    "family": "img:landmark:empire-state-building",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Empire State Building",
+      "Terracotta Army",
+      "Dubrovnik",
+      "Burj Khalifa"
+    ],
+    "image": "/images/landmarks/empire-state-building.webp",
+    "imageAlt": "Picture of Empire State Building",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Empire State Building"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Mount Everest",
+      "Everest",
+      "Sagarmatha",
+      "Chomolungma"
+    ],
+    "kind": "place",
+    "note": "The highest point on Earth stands on the Nepal-China border; Hillary and Tenzing reached the summit in 1953.",
+    "family": "img:landmark:mount-everest",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Mount Everest",
+      "Empire State Building",
+      "Timgad",
+      "Giant's Causeway"
+    ],
+    "image": "/images/landmarks/mount-everest.webp",
+    "imageAlt": "Picture of Mount Everest",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Mount Everest"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Niagara Falls",
+      "Niagara"
+    ],
+    "kind": "place",
+    "note": "The falls on the US-Canada border are three cascades; most of the water goes over the Canadian Horseshoe.",
+    "family": "img:landmark:niagara-falls",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Niagara Falls",
+      "CN Tower",
+      "Palmyra",
+      "Stonehenge"
+    ],
+    "image": "/images/landmarks/niagara-falls.webp",
+    "imageAlt": "Picture of Niagara Falls",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Niagara Falls"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Grand Canyon",
+      "The Grand Canyon"
+    ],
+    "kind": "place",
+    "note": "The Colorado River cut this gorge in Arizona over millions of years, exposing nearly two billion years of rock.",
+    "family": "img:landmark:grand-canyon",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Grand Canyon",
+      "Wat Arun",
+      "Stonehenge",
+      "Palmyra"
+    ],
+    "image": "/images/landmarks/grand-canyon.webp",
+    "imageAlt": "Picture of Grand Canyon",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Grand Canyon"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Great Sphinx",
+      "The Sphinx",
+      "Sphinx",
+      "Great Sphinx of Giza"
+    ],
+    "kind": "place",
+    "note": "The limestone lion with a human head guards the Giza plateau and is usually linked to the pharaoh Khafre.",
+    "family": "img:landmark:great-sphinx",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Great Sphinx",
+      "Berlin Wall",
+      "Tower Bridge",
+      "Mount Rushmore"
+    ],
+    "image": "/images/landmarks/great-sphinx.webp",
+    "imageAlt": "Picture of Great Sphinx",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Great Sphinx of Giza"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Tower Bridge"
+    ],
+    "kind": "place",
+    "note": "The Victorian bascule bridge next to the Tower of London opens for tall ships and is often mistaken for London Bridge.",
+    "family": "img:landmark:tower-bridge",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Tower Bridge",
+      "Shore Temple",
+      "Fushimi Inari",
+      "Himeji Castle"
+    ],
+    "image": "/images/landmarks/tower-bridge.webp",
+    "imageAlt": "Picture of Tower Bridge",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Tower Bridge"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Brandenburg Gate"
+    ],
+    "kind": "place",
+    "note": "The neoclassical gate in Berlin stood in the no-man's-land of the Wall and became the symbol of the city reunited.",
+    "family": "img:landmark:brandenburg-gate",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Brandenburg Gate",
+      "Taj Mahal",
+      "CN Tower",
+      "Tower of London"
+    ],
+    "image": "/images/landmarks/brandenburg-gate.webp",
+    "imageAlt": "Picture of Brandenburg Gate",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Brandenburg Gate"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Louvre",
+      "The Louvre",
+      "Louvre Museum"
+    ],
+    "kind": "place",
+    "note": "The former royal palace in Paris is the world's most visited museum, with the glass pyramid in the courtyard.",
+    "family": "img:landmark:louvre",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Louvre",
+      "Itsukushima Shrine",
+      "Sydney Opera House",
+      "Shore Temple"
+    ],
+    "image": "/images/landmarks/louvre.webp",
+    "imageAlt": "Picture of Louvre",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Louvre"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Palace of Versailles",
+      "Versailles"
+    ],
+    "kind": "place",
+    "note": "Louis XIV turned a hunting lodge into the palace that set the pattern for absolute monarchy, gardens and all.",
+    "family": "img:landmark:palace-of-versailles",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Palace of Versailles",
+      "Kilimanjaro",
+      "Ephesus",
+      "Itsukushima Shrine"
+    ],
+    "image": "/images/landmarks/palace-of-versailles.webp",
+    "imageAlt": "Picture of Palace of Versailles",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Palace of Versailles"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Moscow Kremlin",
+      "Kremlin",
+      "The Kremlin"
+    ],
+    "kind": "place",
+    "note": "The fortified complex on the Moskva is both a medieval citadel and the seat of the Russian government.",
+    "family": "img:landmark:moscow-kremlin",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Moscow Kremlin",
+      "Terracotta Army",
+      "Alcatraz",
+      "Himeji Castle"
+    ],
+    "image": "/images/landmarks/moscow-kremlin.webp",
+    "imageAlt": "Picture of Moscow Kremlin",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Moscow Kremlin"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Forbidden City",
+      "The Forbidden City"
+    ],
+    "kind": "place",
+    "note": "The Ming and Qing imperial palace in Beijing is a walled city of halls; ordinary people were kept out.",
+    "family": "img:landmark:forbidden-city",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Forbidden City",
+      "Karnak",
+      "Itsukushima Shrine",
+      "Palace of Versailles"
+    ],
+    "image": "/images/landmarks/forbidden-city.webp",
+    "imageAlt": "Picture of Forbidden City",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Forbidden City"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Hollywood Sign",
+      "Hollywood"
+    ],
+    "kind": "place",
+    "note": "The white letters in the Hollywood Hills began in 1923 as a real-estate advertisement that read Hollywoodland.",
+    "family": "img:landmark:hollywood-sign",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Hollywood Sign",
+      "Teotihuacan",
+      "Victoria Falls",
+      "Schönbrunn Palace"
+    ],
+    "image": "/images/landmarks/hollywood-sign.webp",
+    "imageAlt": "Picture of Hollywood Sign",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Hollywood Sign"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Burj Khalifa"
+    ],
+    "kind": "place",
+    "note": "The Dubai tower has been the world's tallest building since 2010, and it opens onto the desert sky rather than a skyline of rivals.",
+    "family": "img:landmark:burj-khalifa",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Burj Khalifa",
+      "Mount Rushmore",
+      "Moscow Kremlin",
+      "Persepolis"
+    ],
+    "image": "/images/landmarks/burj-khalifa.webp",
+    "imageAlt": "Picture of Burj Khalifa",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Burj Khalifa"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "CN Tower"
+    ],
+    "kind": "place",
+    "note": "Toronto's concrete communications tower was the world's tallest free-standing structure for more than thirty years.",
+    "family": "img:landmark:cn-tower",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "CN Tower",
+      "Palmyra",
+      "Fushimi Inari",
+      "Louvre"
+    ],
+    "image": "/images/landmarks/cn-tower.webp",
+    "imageAlt": "Picture of CN Tower",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "CN Tower"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Kilimanjaro",
+      "Mount Kilimanjaro"
+    ],
+    "kind": "place",
+    "note": "Africa's highest mountain is a dormant volcano in Tanzania, with glaciers on the summit above the savannah.",
+    "family": "img:landmark:kilimanjaro",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Kilimanjaro",
+      "Bagan",
+      "Niagara Falls",
+      "Brandenburg Gate"
+    ],
+    "image": "/images/landmarks/kilimanjaro.webp",
+    "imageAlt": "Picture of Kilimanjaro",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Mount Kilimanjaro"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Matterhorn",
+      "Mont Cervin"
+    ],
+    "kind": "place",
+    "note": "The pyramid peak on the Swiss-Italian border became the archetype of an Alpine summit after it was climbed in 1865.",
+    "family": "img:landmark:matterhorn",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Matterhorn",
+      "Prambanan",
+      "Pompeii",
+      "Sydney Opera House"
+    ],
+    "image": "/images/landmarks/matterhorn.webp",
+    "imageAlt": "Picture of Matterhorn",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Matterhorn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Table Mountain"
+    ],
+    "kind": "place",
+    "note": "The flat-topped sandstone mountain above Cape Town is often covered by a 'tablecloth' of cloud spilling over the edge.",
+    "family": "img:landmark:table-mountain",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Table Mountain",
+      "Palace of Versailles",
+      "Colosseum",
+      "Schönbrunn Palace"
+    ],
+    "image": "/images/landmarks/table-mountain.webp",
+    "imageAlt": "Picture of Table Mountain",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Table Mountain"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Victoria Falls",
+      "Mosi-oa-Tunya"
+    ],
+    "kind": "place",
+    "note": "The Zambezi drops into a narrow gorge on the Zambia-Zimbabwe border; the local name means 'the smoke that thunders'.",
+    "family": "img:landmark:victoria-falls",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Victoria Falls",
+      "Empire State Building",
+      "Sydney Opera House",
+      "Dubrovnik"
+    ],
+    "image": "/images/landmarks/victoria-falls.webp",
+    "imageAlt": "Picture of Victoria Falls",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Victoria Falls"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "St. Peter's Basilica",
+      "Saint Peter's Basilica",
+      "St Peter's"
+    ],
+    "kind": "place",
+    "note": "The Renaissance church in the Vatican, with Michelangelo's dome, stands over the traditional tomb of Saint Peter.",
+    "family": "img:landmark:st-peter-s-basilica",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "St. Peter's Basilica",
+      "Tower of London",
+      "Leaning Tower of Pisa",
+      "Brandenburg Gate"
+    ],
+    "image": "/images/landmarks/st-peter-s-basilica.webp",
+    "imageAlt": "Picture of St. Peter's Basilica",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "St. Peter's Basilica"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Blue Mosque",
+      "Sultan Ahmed Mosque"
+    ],
+    "kind": "place",
+    "note": "Sultan Ahmed's mosque in Istanbul is famous for the blue Iznik tiles inside and for facing Hagia Sophia across the square.",
+    "family": "img:landmark:blue-mosque",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Blue Mosque",
+      "Matterhorn",
+      "Shore Temple",
+      "Brandenburg Gate"
+    ],
+    "image": "/images/landmarks/blue-mosque.webp",
+    "imageAlt": "Picture of Blue Mosque",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Sultan Ahmed Mosque"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Mont-Saint-Michel",
+      "Mont Saint-Michel"
+    ],
+    "kind": "place",
+    "note": "The abbey on a tidal island off Normandy is cut off at high tide and has been a pilgrimage site since the Middle Ages.",
+    "family": "img:landmark:mont-saint-michel",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Mont-Saint-Michel",
+      "Schönbrunn Palace",
+      "Notre-Dame",
+      "Forbidden City"
+    ],
+    "image": "/images/landmarks/mont-saint-michel.webp",
+    "imageAlt": "Picture of Mont-Saint-Michel",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Mont-Saint-Michel"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Château de Chambord",
+      "Chambord",
+      "Chateau de Chambord"
+    ],
+    "kind": "place",
+    "note": "Francis I's hunting palace on the Loire is a French Renaissance fantasy of towers, possibly with Leonardo's hand in the staircase.",
+    "family": "img:landmark:château-de-chambord",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Château de Chambord",
+      "Table Mountain",
+      "Burj Khalifa",
+      "Mount Rushmore"
+    ],
+    "image": "/images/landmarks/château-de-chambord.webp",
+    "imageAlt": "Picture of Château de Chambord",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Château de Chambord"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Mount Rushmore",
+      "Rushmore"
+    ],
+    "kind": "place",
+    "note": "Gutzon Borglum carved Washington, Jefferson, Theodore Roosevelt, and Lincoln into a granite cliff in South Dakota.",
+    "family": "img:landmark:mount-rushmore",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Mount Rushmore",
+      "Sydney Opera House",
+      "Tower Bridge",
+      "Dubrovnik"
+    ],
+    "image": "/images/landmarks/mount-rushmore.webp",
+    "imageAlt": "Picture of Mount Rushmore",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Mount Rushmore"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Iguazu Falls",
+      "Iguaçu Falls",
+      "Iguazu",
+      "Iguaçu"
+    ],
+    "kind": "place",
+    "note": "Hundreds of cascades drop on the Argentina-Brazil border where the Iguazu river meets a basalt edge.",
+    "family": "img:landmark:iguazu-falls",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Iguazu Falls",
+      "Great Sphinx",
+      "Leptis Magna",
+      "Dubrovnik"
+    ],
+    "image": "/images/landmarks/iguazu-falls.webp",
+    "imageAlt": "Picture of Iguazu Falls",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Iguazu Falls"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Tower of London",
+      "The Tower"
+    ],
+    "kind": "place",
+    "note": "William the Conqueror's fortress on the Thames has been a palace, a prison, and the home of the Crown Jewels.",
+    "family": "img:landmark:tower-of-london",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Tower of London",
+      "Berlin Wall",
+      "Persepolis",
+      "Abu Simbel"
+    ],
+    "image": "/images/landmarks/tower-of-london.webp",
+    "imageAlt": "Picture of Tower of London",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Tower of London"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Edinburgh Castle"
+    ],
+    "kind": "place",
+    "note": "The fortress on the plug of volcanic rock has dominated the Scottish capital since the Middle Ages and still fires the one o'clock gun.",
+    "family": "img:landmark:edinburgh-castle",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Edinburgh Castle",
+      "Mont-Saint-Michel",
+      "Charles Bridge",
+      "Itsukushima Shrine"
+    ],
+    "image": "/images/landmarks/edinburgh-castle.webp",
+    "imageAlt": "Picture of Edinburgh Castle",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Edinburgh Castle"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Charles Bridge",
+      "Karlův most"
+    ],
+    "kind": "place",
+    "note": "The stone bridge Charles IV ordered across the Vltava is lined with statues and has been the pedestrian spine of Prague for centuries.",
+    "family": "img:landmark:charles-bridge",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Charles Bridge",
+      "Machu Picchu",
+      "Schönbrunn Palace",
+      "Mount Everest"
+    ],
+    "image": "/images/landmarks/charles-bridge.webp",
+    "imageAlt": "Picture of Charles Bridge",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Charles Bridge"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Berlin Wall",
+      "The Wall"
+    ],
+    "kind": "place",
+    "note": "The concrete barrier divided the city from 1961 until 1989; stretches of painted concrete are all that stand of it now.",
+    "family": "img:landmark:berlin-wall",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Berlin Wall",
+      "Iguazu Falls",
+      "Winter Palace",
+      "Louvre"
+    ],
+    "image": "/images/landmarks/berlin-wall.webp",
+    "imageAlt": "Picture of Berlin Wall",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Berlin Wall"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Pompeii"
+    ],
+    "kind": "place",
+    "note": "The Roman city was buried by Vesuvius in 79 CE and excavated as a street plan of everyday life, down to the bakeries.",
+    "family": "img:landmark:pompeii",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Pompeii",
+      "CN Tower",
+      "Teotihuacan",
+      "Mount Everest"
+    ],
+    "image": "/images/landmarks/pompeii.webp",
+    "imageAlt": "Picture of Pompeii",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Pompeii"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Terracotta Army",
+      "Terracotta Warriors"
+    ],
+    "kind": "place",
+    "note": "Thousands of life-size clay soldiers were buried with China's first emperor, Qin Shi Huang, and found by well-diggers in 1974.",
+    "family": "img:landmark:terracotta-army",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Terracotta Army",
+      "Hollywood Sign",
+      "Colosseum",
+      "Winter Palace"
+    ],
+    "image": "/images/landmarks/terracotta-army.webp",
+    "imageAlt": "Picture of Terracotta Army",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Terracotta Army"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Ephesus"
+    ],
+    "kind": "place",
+    "note": "The ancient Greek and Roman city on the Turkish coast still has the Library of Celsus and the theatre where Paul is said to have preached.",
+    "family": "img:landmark:ephesus",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Ephesus",
+      "Mount Everest",
+      "Leptis Magna",
+      "Iguazu Falls"
+    ],
+    "image": "/images/landmarks/ephesus.webp",
+    "imageAlt": "Picture of Ephesus",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Ephesus"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Himeji Castle",
+      "Himeji"
+    ],
+    "kind": "place",
+    "note": "Japan's white Heron Castle is the finest surviving example of feudal castle architecture, never burned or bombed flat.",
+    "family": "img:landmark:himeji-castle",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Himeji Castle",
+      "Mont-Saint-Michel",
+      "Sydney Opera House",
+      "Notre-Dame"
+    ],
+    "image": "/images/landmarks/himeji-castle.webp",
+    "imageAlt": "Picture of Himeji Castle",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Himeji Castle"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Schönbrunn Palace",
+      "Schönbrunn",
+      "Schonbrunn"
+    ],
+    "kind": "place",
+    "note": "The Habsburg summer palace in Vienna, yellow and vast, was Maria Theresa's court and the childhood home of Marie Antoinette.",
+    "family": "img:landmark:schönbrunn-palace",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Schönbrunn Palace",
+      "Eiffel Tower",
+      "Fushimi Inari",
+      "Niagara Falls"
+    ],
+    "image": "/images/landmarks/schönbrunn-palace.webp",
+    "imageAlt": "Picture of Schönbrunn Palace",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Schönbrunn Palace"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Winter Palace"
+    ],
+    "kind": "place",
+    "note": "The green-and-white Baroque palace on the Neva was the Romanov residence and is now part of the Hermitage Museum.",
+    "family": "img:landmark:winter-palace",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Winter Palace",
+      "Mont-Saint-Michel",
+      "Sydney Opera House",
+      "Kilimanjaro"
+    ],
+    "image": "/images/landmarks/winter-palace.webp",
+    "imageAlt": "Picture of Winter Palace",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Winter Palace"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Alcatraz",
+      "Alcatraz Island"
+    ],
+    "kind": "place",
+    "note": "The island in San Francisco Bay was a military fort and then a federal prison so close to the city that escape meant the cold current.",
+    "family": "img:landmark:alcatraz",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Alcatraz",
+      "Prambanan",
+      "Brandenburg Gate",
+      "Palace of Versailles"
+    ],
+    "image": "/images/landmarks/alcatraz.webp",
+    "imageAlt": "Picture of Alcatraz",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Alcatraz Island"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Cliffs of Moher"
+    ],
+    "kind": "place",
+    "note": "The sheer shale and sandstone cliffs on the Atlantic edge of County Clare rise more than two hundred metres.",
+    "family": "img:landmark:cliffs-of-moher",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Cliffs of Moher",
+      "Leaning Tower of Pisa",
+      "White House",
+      "Schönbrunn Palace"
+    ],
+    "image": "/images/landmarks/cliffs-of-moher.webp",
+    "imageAlt": "Picture of Cliffs of Moher",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Cliffs of Moher"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Giant's Causeway",
+      "Giants Causeway"
+    ],
+    "kind": "place",
+    "note": "About forty thousand basalt columns step into the sea in County Antrim, a cooling lava flow that myth credits to a giant.",
+    "family": "img:landmark:giant-s-causeway",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Giant's Causeway",
+      "Charles Bridge",
+      "Teotihuacan",
+      "Leaning Tower of Pisa"
+    ],
+    "image": "/images/landmarks/giant-s-causeway.webp",
+    "imageAlt": "Picture of Giant's Causeway",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Giant's Causeway"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Dubrovnik"
+    ],
+    "kind": "place",
+    "note": "The walled city on the Adriatic, once the republic of Ragusa, is a limestone circuit of walls above the sea.",
+    "family": "img:landmark:dubrovnik",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Dubrovnik",
+      "Shwedagon Pagoda",
+      "Winter Palace",
+      "Stonehenge"
+    ],
+    "image": "/images/landmarks/dubrovnik.webp",
+    "imageAlt": "Picture of Dubrovnik",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Dubrovnik"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Stari Most",
+      "Mostar Bridge"
+    ],
+    "kind": "place",
+    "note": "The Ottoman stone arch in Mostar was destroyed in the Bosnian war and rebuilt, stone by stone, in 2004.",
+    "family": "img:landmark:stari-most",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Stari Most",
+      "Fushimi Inari",
+      "Giant's Causeway",
+      "Blue Mosque"
+    ],
+    "image": "/images/landmarks/stari-most.webp",
+    "imageAlt": "Picture of Stari Most",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Stari Most"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Teotihuacan",
+      "Teotihuacán"
+    ],
+    "kind": "place",
+    "note": "The Avenue of the Dead and the Pyramids of the Sun and Moon belong to a city that was already a ruin when the Aztecs found it.",
+    "family": "img:landmark:teotihuacan",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Teotihuacan",
+      "Empire State Building",
+      "Dubrovnik",
+      "Buckingham Palace"
+    ],
+    "image": "/images/landmarks/teotihuacan.webp",
+    "imageAlt": "Picture of Teotihuacan",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Teotihuacan"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Tikal"
+    ],
+    "kind": "place",
+    "note": "The Maya city's temples rise out of the Guatemalan rainforest, once a rival of Calakmul for control of the lowlands.",
+    "family": "img:landmark:tikal",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Tikal",
+      "Abu Simbel",
+      "Niagara Falls",
+      "Leptis Magna"
+    ],
+    "image": "/images/landmarks/tikal.webp",
+    "imageAlt": "Picture of Tikal",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Tikal"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Bagan",
+      "Pagan"
+    ],
+    "kind": "place",
+    "note": "Thousands of Buddhist temples cover the plain in Myanmar, mostly built in a burst of construction between the eleventh and thirteenth centuries.",
+    "family": "img:landmark:bagan",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Bagan",
+      "Palmyra",
+      "Iguazu Falls",
+      "Stonehenge"
+    ],
+    "image": "/images/landmarks/bagan.webp",
+    "imageAlt": "Picture of Bagan",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Bagan"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Prambanan"
+    ],
+    "kind": "place",
+    "note": "The Hindu temple compound on Java is a forest of shrines to Brahma, Vishnu, and Shiva, raised in the ninth century.",
+    "family": "img:landmark:prambanan",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Prambanan",
+      "Itsukushima Shrine",
+      "Ephesus",
+      "Terracotta Army"
+    ],
+    "image": "/images/landmarks/prambanan.webp",
+    "imageAlt": "Picture of Prambanan",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Prambanan"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Persepolis"
+    ],
+    "kind": "place",
+    "note": "The ceremonial capital of the Achaemenid empire, near Shiraz, was burned by Alexander and still shows the stairways of tribute-bearers.",
+    "family": "img:landmark:persepolis",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Persepolis",
+      "Bagan",
+      "Prambanan",
+      "Tikal"
+    ],
+    "image": "/images/landmarks/persepolis.webp",
+    "imageAlt": "Picture of Persepolis",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Persepolis"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Abu Simbel"
+    ],
+    "kind": "place",
+    "note": "Ramesses II's rock-cut temples were moved in the 1960s, block by block, to save them from the rising waters of Lake Nasser.",
+    "family": "img:landmark:abu-simbel",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Abu Simbel",
+      "Wat Arun",
+      "Mount Rushmore",
+      "Karnak"
+    ],
+    "image": "/images/landmarks/abu-simbel.webp",
+    "imageAlt": "Picture of Abu Simbel",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Abu Simbel"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Karnak",
+      "Karnak Temple"
+    ],
+    "kind": "place",
+    "note": "The temple complex at Luxor grew for two thousand years; the great hypostyle hall is a forest of columns.",
+    "family": "img:landmark:karnak",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Karnak",
+      "Abu Simbel",
+      "Blue Mosque",
+      "Ajanta Caves"
+    ],
+    "image": "/images/landmarks/karnak.webp",
+    "imageAlt": "Picture of Karnak",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Karnak"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Ajanta Caves",
+      "Ajanta"
+    ],
+    "kind": "place",
+    "note": "Buddhist monks cut these caves into a horseshoe gorge in Maharashtra, and the murals inside are among India's oldest paintings.",
+    "family": "img:landmark:ajanta-caves",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Ajanta Caves",
+      "Bagan",
+      "Eiffel Tower",
+      "Palace of Versailles"
+    ],
+    "image": "/images/landmarks/ajanta-caves.webp",
+    "imageAlt": "Picture of Ajanta Caves",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Ajanta Caves"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Shore Temple",
+      "Mahabalipuram"
+    ],
+    "kind": "place",
+    "note": "The eighth-century granite temple at Mahabalipuram stands on the Bay of Bengal, one of the last Pallava monuments.",
+    "family": "img:landmark:shore-temple",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Shore Temple",
+      "Cliffs of Moher",
+      "Bagan",
+      "Victoria Falls"
+    ],
+    "image": "/images/landmarks/shore-temple.webp",
+    "imageAlt": "Picture of Shore Temple",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Shore Temple"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Wat Arun"
+    ],
+    "kind": "place",
+    "note": "The Temple of Dawn on the Thonburi bank of the Chao Phraya is a Khmer-style prang covered in broken Chinese porcelain.",
+    "family": "img:landmark:wat-arun",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Wat Arun",
+      "Timgad",
+      "Pompeii",
+      "Tower Bridge"
+    ],
+    "image": "/images/landmarks/wat-arun.webp",
+    "imageAlt": "Picture of Wat Arun",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Wat Arun"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Shwedagon Pagoda",
+      "Shwedagon"
+    ],
+    "kind": "place",
+    "note": "The gilded stupa in Yangon is Myanmar's most sacred Buddhist site, said to hold relics of four Buddhas.",
+    "family": "img:landmark:shwedagon-pagoda",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Shwedagon Pagoda",
+      "Tower of London",
+      "Winter Palace",
+      "Stari Most"
+    ],
+    "image": "/images/landmarks/shwedagon-pagoda.webp",
+    "imageAlt": "Picture of Shwedagon Pagoda",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Shwedagon Pagoda"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Fushimi Inari",
+      "Fushimi Inari-taisha"
+    ],
+    "kind": "place",
+    "note": "Thousands of vermilion torii gates tunnel up the mountain behind the shrine in southern Kyoto.",
+    "family": "img:landmark:fushimi-inari",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Fushimi Inari",
+      "Bagan",
+      "Schönbrunn Palace",
+      "Shwedagon Pagoda"
+    ],
+    "image": "/images/landmarks/fushimi-inari.webp",
+    "imageAlt": "Picture of Fushimi Inari",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Fushimi Inari-taisha"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Itsukushima Shrine",
+      "Itsukushima",
+      "Miyajima"
+    ],
+    "kind": "place",
+    "note": "The vermilion torii of Miyajima appears to float at high tide, marking a shrine that commoners were once forbidden to approach by land.",
+    "family": "img:landmark:itsukushima-shrine",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Itsukushima Shrine",
+      "Hollywood Sign",
+      "Edinburgh Castle",
+      "Prambanan"
+    ],
+    "image": "/images/landmarks/itsukushima-shrine.webp",
+    "imageAlt": "Picture of Itsukushima Shrine",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Itsukushima Shrine"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Leptis Magna",
+      "Leptis"
+    ],
+    "kind": "place",
+    "note": "The Roman city on the Libyan coast, birthplace of Septimius Severus, is one of the best-preserved urban plans of the empire.",
+    "family": "img:landmark:leptis-magna",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Leptis Magna",
+      "Niagara Falls",
+      "Stonehenge",
+      "Mont-Saint-Michel"
+    ],
+    "image": "/images/landmarks/leptis-magna.webp",
+    "imageAlt": "Picture of Leptis Magna",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Leptis Magna"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Palmyra",
+      "Tadmur"
+    ],
+    "kind": "place",
+    "note": "The caravan city in the Syrian desert, queen Zenobia's capital, is a colonnade of Roman and local gods in the oasis.",
+    "family": "img:landmark:palmyra",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Palmyra",
+      "Himeji Castle",
+      "Fushimi Inari",
+      "Mont-Saint-Michel"
+    ],
+    "image": "/images/landmarks/palmyra.webp",
+    "imageAlt": "Picture of Palmyra",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Palmyra"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Timgad"
+    ],
+    "kind": "place",
+    "note": "Trajan's colony in Algeria was laid out as a perfect Roman grid and then abandoned to the sand, theatre and all.",
+    "family": "img:landmark:timgad",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Timgad",
+      "White House",
+      "Schönbrunn Palace",
+      "Machu Picchu"
+    ],
+    "image": "/images/landmarks/timgad.webp",
+    "imageAlt": "Picture of Timgad",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Timgad"
+  },
+  {
     "difficulty": 5,
     "prompt": "Which country is this flag?",
     "answers": [
@@ -2498,9 +5258,9 @@
     "topic": "Flags",
     "choices": [
       "Chile",
-      "Mozambique",
-      "Suriname",
-      "Belarus"
+      "Cuba",
+      "Liberia",
+      "Somalia"
     ],
     "image": "/images/flags/cl.webp",
     "imageAlt": "Flag of Chile",
@@ -6797,6 +9557,1351 @@
   },
   {
     "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Last Supper"
+    ],
+    "kind": "text",
+    "note": "Leonardo painted the mural in the refectory of Santa Maria delle Grazie in Milan; it began to flake almost at once.",
+    "family": "img:art:the-last-supper",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Last Supper",
+      "Primavera",
+      "The Starry Night",
+      "The Hunters in the Snow"
+    ],
+    "image": "/images/art/the-last-supper.webp",
+    "imageAlt": "Picture of The Last Supper",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Last Supper (Leonardo)"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Sunflowers",
+      "Sunflower"
+    ],
+    "kind": "text",
+    "note": "Van Gogh painted the sunflower still lifes in Arles to decorate the room he hoped Gauguin would take.",
+    "family": "img:art:sunflowers",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Sunflowers",
+      "The Starry Night",
+      "Guernica",
+      "Woman with a Parasol"
+    ],
+    "image": "/images/art/sunflowers.webp",
+    "imageAlt": "Picture of Sunflowers",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Sunflowers (Van Gogh series)"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Café Terrace at Night",
+      "Cafe Terrace at Night"
+    ],
+    "kind": "text",
+    "note": "Van Gogh painted the yellow café in the Place du Forum in Arles in 1888, one of his first night scenes.",
+    "family": "img:art:café-terrace-at-night",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Café Terrace at Night",
+      "The Potato Eaters",
+      "Mona Lisa",
+      "The Starry Night"
+    ],
+    "image": "/images/art/café-terrace-at-night.webp",
+    "imageAlt": "Picture of Café Terrace at Night",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Café Terrace at Night"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Napoleon Crossing the Alps"
+    ],
+    "kind": "text",
+    "note": "David's portrait shows Bonaparte calm on a rearing horse; the real crossing was made on a mule in bad weather.",
+    "family": "img:art:napoleon-crossing-the-alps",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Napoleon Crossing the Alps",
+      "Guernica",
+      "The Lovers",
+      "Salisbury Cathedral from the Meadows"
+    ],
+    "image": "/images/art/napoleon-crossing-the-alps.webp",
+    "imageAlt": "Picture of Napoleon Crossing the Alps",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Napoleon Crossing the Alps"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Wanderer above the Sea of Fog",
+      "Wanderer above the Mist"
+    ],
+    "kind": "text",
+    "note": "Friedrich's man in a dark coat, back to us, looks out over a German peak and became the postcard of Romanticism.",
+    "family": "img:art:wanderer-above-the-sea-of-fog",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Wanderer above the Sea of Fog",
+      "Almond Blossom",
+      "Venus of Urbino",
+      "The Third of May 1808"
+    ],
+    "image": "/images/art/wanderer-above-the-sea-of-fog.webp",
+    "imageAlt": "Picture of Wanderer above the Sea of Fog",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Wanderer above the Sea of Fog"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Bal du moulin de la Galette",
+      "Dance at Le Moulin de la Galette",
+      "Moulin de la Galette"
+    ],
+    "kind": "text",
+    "note": "Renoir painted the Sunday dance in Montmartre in 1876, all dappled light and straw hats.",
+    "family": "img:art:bal-du-moulin-de-la-galette",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Bal du moulin de la Galette",
+      "Marilyn Diptych",
+      "Dance",
+      "Le Déjeuner sur l'herbe"
+    ],
+    "image": "/images/art/bal-du-moulin-de-la-galette.webp",
+    "imageAlt": "Picture of Bal du moulin de la Galette",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Bal du moulin de la Galette"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Primavera"
+    ],
+    "kind": "text",
+    "note": "Botticelli's allegory of spring, painted for the Medici, lines Venus, the Graces, and Flora across an orange grove.",
+    "family": "img:art:primavera",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Primavera",
+      "View of Toledo",
+      "The Lovers",
+      "Venus of Urbino"
+    ],
+    "image": "/images/art/primavera.webp",
+    "imageAlt": "Picture of Primavera",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Primavera (Botticelli)"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Irises"
+    ],
+    "kind": "text",
+    "note": "Van Gogh painted the irises in the garden of the asylum at Saint-Rémy in 1889, the year of The Starry Night.",
+    "family": "img:art:irises",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Irises",
+      "The Milkmaid",
+      "Le Déjeuner sur l'herbe",
+      "Saturn Devouring His Son"
+    ],
+    "image": "/images/art/irises.webp",
+    "imageAlt": "Picture of Irises",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Irises (painting)"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Almond Blossom",
+      "Almond Blossoms"
+    ],
+    "kind": "text",
+    "note": "Van Gogh painted the flowering branches in 1890 for the birth of his nephew, who was named after him.",
+    "family": "img:art:almond-blossom",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Almond Blossom",
+      "Water Lilies",
+      "Starry Night Over the Rhône",
+      "The Swing"
+    ],
+    "image": "/images/art/almond-blossom.webp",
+    "imageAlt": "Picture of Almond Blossom",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Almond Blossoms"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Night Café",
+      "The Night Cafe"
+    ],
+    "kind": "text",
+    "note": "Van Gogh wrote that he had tried to show a place where one could ruin oneself, with clashing reds and greens in an Arles café.",
+    "family": "img:art:the-night-café",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Night Café",
+      "The Two Fridas",
+      "Bathers at Asnières",
+      "Saturn Devouring His Son"
+    ],
+    "image": "/images/art/the-night-café.webp",
+    "imageAlt": "Picture of The Night Café",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Night Café"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Venus of Urbino"
+    ],
+    "kind": "text",
+    "note": "Titian's nude looks straight out of a Venetian bedroom; Manet's Olympia would answer her three centuries later.",
+    "family": "img:art:venus-of-urbino",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Venus of Urbino",
+      "Portrait of Madame X",
+      "The Treachery of Images",
+      "Rain, Steam and Speed"
+    ],
+    "image": "/images/art/venus-of-urbino.webp",
+    "imageAlt": "Picture of Venus of Urbino",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Venus of Urbino"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Bedroom",
+      "Bedroom in Arles"
+    ],
+    "kind": "text",
+    "note": "Van Gogh painted his simple bedroom in the Yellow House three times, the chairs and bed pulled into uneasy perspective.",
+    "family": "img:art:the-bedroom",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Bedroom",
+      "The Swing",
+      "The Hunters in the Snow",
+      "The Burial of the Count of Orgaz"
+    ],
+    "image": "/images/art/the-bedroom.webp",
+    "imageAlt": "Picture of The Bedroom",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Bedroom in Arles"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Swing"
+    ],
+    "kind": "text",
+    "note": "Fragonard's rococo garden scene, a slipper flying, was painted for a series about the progress of love.",
+    "family": "img:art:the-swing",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Swing",
+      "The Potato Eaters",
+      "Rain, Steam and Speed",
+      "The Anatomy Lesson of Dr. Nicolaes Tulp"
+    ],
+    "image": "/images/art/the-swing.webp",
+    "imageAlt": "Picture of The Swing",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Swing (Fragonard)"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Milkmaid"
+    ],
+    "kind": "text",
+    "note": "Vermeer's servant pours milk in a quiet Delft kitchen, a small panel that is now one of the Rijksmuseum's treasures.",
+    "family": "img:art:the-milkmaid",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Milkmaid",
+      "Self-Portrait with Two Circles",
+      "The Night Café",
+      "The Hunters in the Snow"
+    ],
+    "image": "/images/art/the-milkmaid.webp",
+    "imageAlt": "Picture of The Milkmaid",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Milkmaid (Vermeer)"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Gleaners"
+    ],
+    "kind": "text",
+    "note": "Millet's three women picking leftover grain made rural labour a subject for the Salon, and later for socialist posters.",
+    "family": "img:art:the-gleaners",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Gleaners",
+      "Grande Odalisque",
+      "The Potato Eaters",
+      "Sunflowers"
+    ],
+    "image": "/images/art/the-gleaners.webp",
+    "imageAlt": "Picture of The Gleaners",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Gleaners"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Third of May 1808",
+      "The Third of May"
+    ],
+    "kind": "text",
+    "note": "Goya painted the execution of Spanish rebels by Napoleon's troops, the white shirt of the victim lit like a lamp.",
+    "family": "img:art:the-third-of-may-1808",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Third of May 1808",
+      "Golconda",
+      "The Death of Socrates",
+      "The Treachery of Images"
+    ],
+    "image": "/images/art/the-third-of-may-1808.webp",
+    "imageAlt": "Picture of The Third of May 1808",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Third of May 1808"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Saturn Devouring His Son"
+    ],
+    "kind": "text",
+    "note": "Goya painted the black mural directly on the wall of his house, the Quinta del Sordo, near the end of his life.",
+    "family": "img:art:saturn-devouring-his-son",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Saturn Devouring His Son",
+      "Almond Blossom",
+      "The Japanese Footbridge",
+      "Wanderer above the Sea of Fog"
+    ],
+    "image": "/images/art/saturn-devouring-his-son.webp",
+    "imageAlt": "Picture of Saturn Devouring His Son",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Saturn Devouring His Son"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Haystacks",
+      "Wheatstacks"
+    ],
+    "kind": "text",
+    "note": "Monet painted the grain stacks at Giverny in every light, a series that taught collectors to buy paintings as a set.",
+    "family": "img:art:haystacks",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Haystacks",
+      "Marilyn Diptych",
+      "Bathers at Asnières",
+      "The Cornfield"
+    ],
+    "image": "/images/art/haystacks.webp",
+    "imageAlt": "Picture of Haystacks",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Haystacks (Monet series)"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Woman with a Parasol"
+    ],
+    "kind": "text",
+    "note": "Monet painted Camille and their son on a windy hillside, the sketch left loose on purpose.",
+    "family": "img:art:woman-with-a-parasol",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Woman with a Parasol",
+      "Water Lilies",
+      "A Bar at the Folies-Bergère",
+      "The Potato Eaters"
+    ],
+    "image": "/images/art/woman-with-a-parasol.webp",
+    "imageAlt": "Picture of Woman with a Parasol",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Woman with a Parasol – Madame Monet and Her Son"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Card Players"
+    ],
+    "kind": "text",
+    "note": "Cézanne painted Provençal peasants at cards in several versions, all weight and silence rather than anecdote.",
+    "family": "img:art:the-card-players",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Card Players",
+      "The Starry Night",
+      "The Slave Ship",
+      "Self-Portrait with Two Circles"
+    ],
+    "image": "/images/art/the-card-players.webp",
+    "imageAlt": "Picture of The Card Players",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Card Players"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Dance",
+      "The Dance"
+    ],
+    "kind": "text",
+    "note": "Matisse's ring of red figures was painted for a Russian collector and is now in the Hermitage, a manifesto of pure colour.",
+    "family": "img:art:dance",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Dance",
+      "The Cornfield",
+      "The Bedroom",
+      "The Last Supper"
+    ],
+    "image": "/images/art/dance.webp",
+    "imageAlt": "Picture of Dance",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Dance (Matisse)"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Japanese Footbridge",
+      "Japanese Footbridge"
+    ],
+    "kind": "text",
+    "note": "Monet's green bridge over the water-lily pond at Giverny appears in a long series, later dissolving into colour.",
+    "family": "img:art:the-japanese-footbridge",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Japanese Footbridge",
+      "The Milkmaid",
+      "The Oath of the Horatii",
+      "The Lovers"
+    ],
+    "image": "/images/art/the-japanese-footbridge.webp",
+    "imageAlt": "Picture of The Japanese Footbridge",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Japanese Footbridge"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Wheatfield with Crows",
+      "Wheat Field with Crows"
+    ],
+    "kind": "text",
+    "note": "Often called Van Gogh's last painting, the wheatfield under a dark sky was made in Auvers in July 1890.",
+    "family": "img:art:wheatfield-with-crows",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Wheatfield with Crows",
+      "The Anatomy Lesson of Dr. Nicolaes Tulp",
+      "Dance",
+      "View of Toledo"
+    ],
+    "image": "/images/art/wheatfield-with-crows.webp",
+    "imageAlt": "Picture of Wheatfield with Crows",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Wheatfield with Crows"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Starry Night Over the Rhône",
+      "Starry Night over the Rhone"
+    ],
+    "kind": "text",
+    "note": "Van Gogh painted the gaslights on the river at Arles in 1888, a year before the more famous swirling night at Saint-Rémy.",
+    "family": "img:art:starry-night-over-the-rhône",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Starry Night Over the Rhône",
+      "The Lovers",
+      "Syndics of the Drapers' Guild",
+      "Le Déjeuner sur l'herbe"
+    ],
+    "image": "/images/art/starry-night-over-the-rhône.webp",
+    "imageAlt": "Picture of Starry Night Over the Rhône",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Starry Night Over the Rhône"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Two Fridas"
+    ],
+    "kind": "text",
+    "note": "Kahlo painted her two selves, hearts exposed and hands joined, in 1939 as her marriage to Diego Rivera was ending.",
+    "family": "img:art:the-two-fridas",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Two Fridas",
+      "Woman with a Parasol",
+      "The Burial of the Count of Orgaz",
+      "The Lovers"
+    ],
+    "image": "/images/art/the-two-fridas.webp",
+    "imageAlt": "Picture of The Two Fridas",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Two Fridas"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Marilyn Diptych"
+    ],
+    "kind": "text",
+    "note": "Warhol silkscreened Monroe fifty times after her death, half in colour and half fading to black.",
+    "family": "img:art:marilyn-diptych",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Marilyn Diptych",
+      "Primavera",
+      "A Bar at the Folies-Bergère",
+      "The Japanese Footbridge"
+    ],
+    "image": "/images/art/marilyn-diptych.webp",
+    "imageAlt": "Picture of Marilyn Diptych",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Marilyn Diptych"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Treachery of Images",
+      "Ceci n'est pas une pipe"
+    ],
+    "kind": "text",
+    "note": "Magritte's pipe with the caption 'this is not a pipe' is a painting of a pipe, not a pipe you can smoke.",
+    "family": "img:art:the-treachery-of-images",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Treachery of Images",
+      "The Surrender of Breda",
+      "Saturn Devouring His Son",
+      "Ophelia"
+    ],
+    "image": "/images/art/the-treachery-of-images.webp",
+    "imageAlt": "Picture of The Treachery of Images",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Treachery of Images"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Golconda"
+    ],
+    "kind": "text",
+    "note": "Magritte's raining men in bowler hats and overcoats fill a suburban sky, a deadpan dream of conformity.",
+    "family": "img:art:golconda",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Golconda",
+      "The Cornfield",
+      "Rain, Steam and Speed",
+      "The Calling of Saint Matthew"
+    ],
+    "image": "/images/art/golconda.webp",
+    "imageAlt": "Picture of Golconda",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Golconda (Magritte)"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Death of Socrates"
+    ],
+    "kind": "text",
+    "note": "David painted the philosopher reaching for the hemlock, a neoclassical lesson in civic virtue on the eve of the Revolution.",
+    "family": "img:art:the-death-of-socrates",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Death of Socrates",
+      "Salisbury Cathedral from the Meadows",
+      "Wanderer above the Sea of Fog",
+      "Wilton Diptych"
+    ],
+    "image": "/images/art/the-death-of-socrates.webp",
+    "imageAlt": "Picture of The Death of Socrates",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Death of Socrates"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Oath of the Horatii",
+      "Oath of the Horatii"
+    ],
+    "kind": "text",
+    "note": "David's three brothers swear on their swords while the women collapse, a manifesto of neoclassical history painting.",
+    "family": "img:art:the-oath-of-the-horatii",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Oath of the Horatii",
+      "Automat",
+      "The Night Café",
+      "The Burial of the Count of Orgaz"
+    ],
+    "image": "/images/art/the-oath-of-the-horatii.webp",
+    "imageAlt": "Picture of The Oath of the Horatii",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Oath of the Horatii"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Coronation of Napoleon"
+    ],
+    "kind": "text",
+    "note": "David's huge canvas shows Napoleon crowning Josephine; the emperor had already crowned himself, and the pope only watches.",
+    "family": "img:art:the-coronation-of-napoleon",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Coronation of Napoleon",
+      "Dance",
+      "Portinari Altarpiece",
+      "Sunflowers"
+    ],
+    "image": "/images/art/the-coronation-of-napoleon.webp",
+    "imageAlt": "Picture of The Coronation of Napoleon",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Coronation of Napoleon"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Grande Odalisque"
+    ],
+    "kind": "text",
+    "note": "Ingres lengthened the back of his reclining nude by several vertebrae, and critics counted them.",
+    "family": "img:art:grande-odalisque",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Grande Odalisque",
+      "Wheatfield with Crows",
+      "The Night Café",
+      "Napoleon Crossing the Alps"
+    ],
+    "image": "/images/art/grande-odalisque.webp",
+    "imageAlt": "Picture of Grande Odalisque",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Grande Odalisque"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Lovers"
+    ],
+    "kind": "text",
+    "note": "Magritte's couple kiss through cloth veils, a painting about desire and about not being able to see.",
+    "family": "img:art:the-lovers",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Lovers",
+      "Saturn Devouring His Son",
+      "Wanderer above the Sea of Fog",
+      "The Night Café"
+    ],
+    "image": "/images/art/the-lovers.webp",
+    "imageAlt": "Picture of The Lovers",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Lovers (Magritte)"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Automat"
+    ],
+    "kind": "text",
+    "note": "Hopper's woman sits alone with a cup of coffee in an automat at night, the window giving nothing back but a reflection.",
+    "family": "img:art:automat",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Automat",
+      "Dance",
+      "The Coronation of Napoleon",
+      "Golconda"
+    ],
+    "image": "/images/art/automat.webp",
+    "imageAlt": "Picture of Automat",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Automat (painting)"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Early Sunday Morning"
+    ],
+    "kind": "text",
+    "note": "Hopper's row of empty shops in a low morning light is a New York street with nobody on it yet.",
+    "family": "img:art:early-sunday-morning",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Early Sunday Morning",
+      "The Jewish Bride",
+      "Guernica",
+      "Bathers at Asnières"
+    ],
+    "image": "/images/art/early-sunday-morning.webp",
+    "imageAlt": "Picture of Early Sunday Morning",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Early Sunday Morning"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Potato Eaters"
+    ],
+    "kind": "text",
+    "note": "Van Gogh's dark early masterpiece shows a peasant family at their meal, painted before Paris and the bright south.",
+    "family": "img:art:the-potato-eaters",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Potato Eaters",
+      "Café Terrace at Night",
+      "The Milkmaid",
+      "Wheatfield with Crows"
+    ],
+    "image": "/images/art/the-potato-eaters.webp",
+    "imageAlt": "Picture of The Potato Eaters",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Potato Eaters"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Hunters in the Snow"
+    ],
+    "kind": "text",
+    "note": "Bruegel's winter landscape sends hunters and dogs down into a valley of skaters, part of a series of the seasons.",
+    "family": "img:art:the-hunters-in-the-snow",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Hunters in the Snow",
+      "The Burial of the Count of Orgaz",
+      "Grande Odalisque",
+      "Netherlandish Proverbs"
+    ],
+    "image": "/images/art/the-hunters-in-the-snow.webp",
+    "imageAlt": "Picture of The Hunters in the Snow",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Hunters in the Snow"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Netherlandish Proverbs"
+    ],
+    "kind": "text",
+    "note": "Bruegel packed more than a hundred literal proverbs into one village scene, from 'banging your head against a brick wall' onward.",
+    "family": "img:art:netherlandish-proverbs",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Netherlandish Proverbs",
+      "The Bedroom",
+      "Grande Odalisque",
+      "The Third of May 1808"
+    ],
+    "image": "/images/art/netherlandish-proverbs.webp",
+    "imageAlt": "Picture of Netherlandish Proverbs",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Netherlandish Proverbs"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Portrait of Madame X",
+      "Madame X"
+    ],
+    "kind": "text",
+    "note": "Sargent's portrait of Virginie Gautreau, with one strap slipped, caused a scandal at the 1884 Salon and made his Paris career impossible.",
+    "family": "img:art:portrait-of-madame-x",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Portrait of Madame X",
+      "The Oath of the Horatii",
+      "The Yellow Christ",
+      "Marilyn Diptych"
+    ],
+    "image": "/images/art/portrait-of-madame-x.webp",
+    "imageAlt": "Picture of Portrait of Madame X",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Portrait of Madame X"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Rain, Steam and Speed",
+      "Rain, Steam and Speed – The Great Western Railway"
+    ],
+    "kind": "text",
+    "note": "Turner's train crosses the Maidenhead bridge in a smear of weather, the industrial future arriving through the rain.",
+    "family": "img:art:rain-steam-and-speed",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Rain, Steam and Speed",
+      "Supper at Emmaus",
+      "Water Lilies",
+      "The Scream"
+    ],
+    "image": "/images/art/rain-steam-and-speed.webp",
+    "imageAlt": "Picture of Rain, Steam and Speed",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Rain, Steam and Speed – The Great Western Railway"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Slave Ship"
+    ],
+    "kind": "text",
+    "note": "Turner's painting of slavers throwing the dead and dying overboard is a sunset and an indictment at once.",
+    "family": "img:art:the-slave-ship",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Slave Ship",
+      "Wheatfield with Crows",
+      "Saturn Devouring His Son",
+      "A Bar at the Folies-Bergère"
+    ],
+    "image": "/images/art/the-slave-ship.webp",
+    "imageAlt": "Picture of The Slave Ship",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Slave Ship"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Salisbury Cathedral from the Meadows"
+    ],
+    "kind": "text",
+    "note": "Constable set the spire under a rainbow and a storm, a late landscape that is also a statement of faith.",
+    "family": "img:art:salisbury-cathedral-from-the-meadows",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Salisbury Cathedral from the Meadows",
+      "Irises",
+      "The Milkmaid",
+      "Mona Lisa"
+    ],
+    "image": "/images/art/salisbury-cathedral-from-the-meadows.webp",
+    "imageAlt": "Picture of Salisbury Cathedral from the Meadows",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Salisbury Cathedral from the Meadows"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Le Déjeuner sur l'herbe",
+      "The Luncheon on the Grass"
+    ],
+    "kind": "text",
+    "note": "Manet's picnic, with a nude woman looking out at the viewer, was refused by the Salon and helped start the Salon des Refusés.",
+    "family": "img:art:le-déjeuner-sur-l-herbe",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Le Déjeuner sur l'herbe",
+      "The Gleaners",
+      "The Lovers",
+      "The Surrender of Breda"
+    ],
+    "image": "/images/art/le-déjeuner-sur-l-herbe.webp",
+    "imageAlt": "Picture of Le Déjeuner sur l'herbe",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Le Déjeuner sur l'herbe"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "A Bar at the Folies-Bergère",
+      "Un bar aux Folies Bergère"
+    ],
+    "kind": "text",
+    "note": "Manet's last major painting sets a barmaid in front of a mirror that does not quite agree with the room.",
+    "family": "img:art:a-bar-at-the-folies-bergère",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "A Bar at the Folies-Bergère",
+      "Sunflowers",
+      "Ophelia",
+      "The Treachery of Images"
+    ],
+    "image": "/images/art/a-bar-at-the-folies-bergère.webp",
+    "imageAlt": "Picture of A Bar at the Folies-Bergère",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "A Bar at the Folies-Bergère"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Bathers at Asnières",
+      "Bathers at Asnieres"
+    ],
+    "kind": "text",
+    "note": "Seurat's working-class boys on the Seine, painted before La Grande Jatte, already uses his systematic dots of colour.",
+    "family": "img:art:bathers-at-asnières",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Bathers at Asnières",
+      "Syndics of the Drapers' Guild",
+      "The Slave Ship",
+      "Le Déjeuner sur l'herbe"
+    ],
+    "image": "/images/art/bathers-at-asnières.webp",
+    "imageAlt": "Picture of Bathers at Asnières",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Bathers at Asnières"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Yellow Christ"
+    ],
+    "kind": "text",
+    "note": "Gauguin painted the crucifixion in acid yellow among Breton women, a symbolist Christ rather than a biblical illustration.",
+    "family": "img:art:the-yellow-christ",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Yellow Christ",
+      "Wanderer above the Sea of Fog",
+      "Portinari Altarpiece",
+      "The Calling of Saint Matthew"
+    ],
+    "image": "/images/art/the-yellow-christ.webp",
+    "imageAlt": "Picture of The Yellow Christ",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Yellow Christ"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Cornfield"
+    ],
+    "kind": "text",
+    "note": "Constable's boy drinking from a stream on the path to Dedham was a landscape he hoped would finally win him full Academy honours.",
+    "family": "img:art:the-cornfield",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Cornfield",
+      "Wanderer above the Sea of Fog",
+      "Grande Odalisque",
+      "Napoleon Crossing the Alps"
+    ],
+    "image": "/images/art/the-cornfield.webp",
+    "imageAlt": "Picture of The Cornfield",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Cornfield"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Ophelia"
+    ],
+    "kind": "text",
+    "note": "Millais painted Shakespeare's drowned Ophelia in a Surrey river, the flowers copied from life and the model kept warm by lamps under the bath.",
+    "family": "img:art:ophelia",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Ophelia",
+      "Saturn Devouring His Son",
+      "The Calling of Saint Matthew",
+      "The Hunters in the Snow"
+    ],
+    "image": "/images/art/ophelia.webp",
+    "imageAlt": "Picture of Ophelia",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Ophelia (Millais)"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Burial of the Count of Orgaz"
+    ],
+    "kind": "text",
+    "note": "El Greco's altarpiece in Toledo shows saints lowering the count into the grave while heaven opens above the mourners.",
+    "family": "img:art:the-burial-of-the-count-of-orgaz",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Burial of the Count of Orgaz",
+      "The Slave Ship",
+      "Wanderer above the Sea of Fog",
+      "The Japanese Footbridge"
+    ],
+    "image": "/images/art/the-burial-of-the-count-of-orgaz.webp",
+    "imageAlt": "Picture of The Burial of the Count of Orgaz",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Burial of the Count of Orgaz"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "View of Toledo"
+    ],
+    "kind": "text",
+    "note": "El Greco's only surviving landscape piles the city on a hill under a green-black sky, more vision than map.",
+    "family": "img:art:view-of-toledo",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "View of Toledo",
+      "Le Déjeuner sur l'herbe",
+      "The Last Supper",
+      "Grande Odalisque"
+    ],
+    "image": "/images/art/view-of-toledo.webp",
+    "imageAlt": "Picture of View of Toledo",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "View of Toledo"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Surrender of Breda"
+    ],
+    "kind": "text",
+    "note": "Velázquez shows the Dutch governor handing the key of Breda to a Spanish general who refuses to gloat.",
+    "family": "img:art:the-surrender-of-breda",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Surrender of Breda",
+      "Automat",
+      "The Gleaners",
+      "Le Déjeuner sur l'herbe"
+    ],
+    "image": "/images/art/the-surrender-of-breda.webp",
+    "imageAlt": "Picture of The Surrender of Breda",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Surrender of Breda"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Portinari Altarpiece",
+      "Portinari Triptych"
+    ],
+    "kind": "text",
+    "note": "Hugo van der Goes painted this huge nativity for an Italian banker; the shepherds and the still life of flowers arrived in Florence like a shock.",
+    "family": "img:art:portinari-altarpiece",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Portinari Altarpiece",
+      "Salisbury Cathedral from the Meadows",
+      "Bal du moulin de la Galette",
+      "The Burial of the Count of Orgaz"
+    ],
+    "image": "/images/art/portinari-altarpiece.webp",
+    "imageAlt": "Picture of Portinari Altarpiece",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Portinari Altarpiece"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Wilton Diptych"
+    ],
+    "kind": "text",
+    "note": "The small English or French panel shows Richard II kneeling before the Virgin, and it is now in the National Gallery.",
+    "family": "img:art:wilton-diptych",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Wilton Diptych",
+      "Wheatfield with Crows",
+      "Sunflowers",
+      "View of Toledo"
+    ],
+    "image": "/images/art/wilton-diptych.webp",
+    "imageAlt": "Picture of Wilton Diptych",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Wilton Diptych"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Judith Slaying Holofernes",
+      "Judith Beheading Holofernes"
+    ],
+    "kind": "text",
+    "note": "Artemisia Gentileschi's Judith saws through the general's neck with a maid's help, a painting often read against the artist's own trial.",
+    "family": "img:art:judith-slaying-holofernes",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Judith Slaying Holofernes",
+      "The Gleaners",
+      "The Cornfield",
+      "Starry Night Over the Rhône"
+    ],
+    "image": "/images/art/judith-slaying-holofernes.webp",
+    "imageAlt": "Picture of Judith Slaying Holofernes",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Judith Slaying Holofernes (Artemisia Gentileschi)"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Calling of Saint Matthew"
+    ],
+    "kind": "text",
+    "note": "Caravaggio's beam of light picks Matthew out of a group of tax collectors in a bare Roman room.",
+    "family": "img:art:the-calling-of-saint-matthew",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Calling of Saint Matthew",
+      "Portrait of Madame X",
+      "The Slave Ship",
+      "The Swing"
+    ],
+    "image": "/images/art/the-calling-of-saint-matthew.webp",
+    "imageAlt": "Picture of The Calling of Saint Matthew",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Calling of Saint Matthew"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Supper at Emmaus"
+    ],
+    "kind": "text",
+    "note": "Caravaggio's disciples recognise Christ as he blesses the bread, one chair about to tip into the viewer's space.",
+    "family": "img:art:supper-at-emmaus",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Supper at Emmaus",
+      "Saturn Devouring His Son",
+      "Water Lilies",
+      "Wanderer above the Sea of Fog"
+    ],
+    "image": "/images/art/supper-at-emmaus.webp",
+    "imageAlt": "Picture of Supper at Emmaus",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Supper at Emmaus (Caravaggio)"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Anatomy Lesson of Dr. Nicolaes Tulp",
+      "The Anatomy Lesson"
+    ],
+    "kind": "text",
+    "note": "Rembrandt's group portrait shows the Amsterdam surgeons' guild leaning in as Tulp lifts a tendon in the corpse's arm.",
+    "family": "img:art:the-anatomy-lesson-of-dr-nicolaes-tulp",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Anatomy Lesson of Dr. Nicolaes Tulp",
+      "Mona Lisa",
+      "A Bar at the Folies-Bergère",
+      "The Milkmaid"
+    ],
+    "image": "/images/art/the-anatomy-lesson-of-dr-nicolaes-tulp.webp",
+    "imageAlt": "Picture of The Anatomy Lesson of Dr. Nicolaes Tulp",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Anatomy Lesson of Dr. Nicolaes Tulp"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Jewish Bride"
+    ],
+    "kind": "text",
+    "note": "Rembrandt's couple, his hand on her breast and hers over his, is less a portrait of a known pair than a painting about touch.",
+    "family": "img:art:the-jewish-bride",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "The Jewish Bride",
+      "The Japanese Footbridge",
+      "The Cornfield",
+      "Salisbury Cathedral from the Meadows"
+    ],
+    "image": "/images/art/the-jewish-bride.webp",
+    "imageAlt": "Picture of The Jewish Bride",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "The Jewish Bride"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Syndics of the Drapers' Guild",
+      "The Syndics"
+    ],
+    "kind": "text",
+    "note": "Rembrandt's sampling officials of the cloth guild look up as if the viewer has just walked in on their meeting.",
+    "family": "img:art:syndics-of-the-drapers-guild",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Syndics of the Drapers' Guild",
+      "Grande Odalisque",
+      "Woman with a Parasol",
+      "Saturn Devouring His Son"
+    ],
+    "image": "/images/art/syndics-of-the-drapers-guild.webp",
+    "imageAlt": "Picture of Syndics of the Drapers' Guild",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Syndics of the Drapers' Guild"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Self-Portrait with Two Circles"
+    ],
+    "kind": "text",
+    "note": "Rembrandt, late and unflattered, stands before two arcs on the wall, a geometry nobody has fully explained.",
+    "family": "img:art:self-portrait-with-two-circles",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "choices": [
+      "Self-Portrait with Two Circles",
+      "Haystacks",
+      "Le Déjeuner sur l'herbe",
+      "Wheatfield with Crows"
+    ],
+    "image": "/images/art/self-portrait-with-two-circles.webp",
+    "imageAlt": "Picture of Self-Portrait with Two Circles",
+    "imageCredit": "Wikimedia Commons",
+    "wiki": "Self-Portrait with Two Circles"
+  },
+  {
+    "difficulty": 1,
     "prompt": "Which brand is this?",
     "answers": [
       "Nike"
@@ -7017,7 +11122,7 @@
     "iconSource": "simple:pepsi:9.21.0:2150A0"
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which brand is this?",
     "answers": [
       "BMW"
@@ -7039,7 +11144,7 @@
     "iconSource": "simple:bmw:13.21.0:0066B1"
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which brand is this?",
     "answers": [
       "Mercedes-Benz",
@@ -7062,7 +11167,7 @@
     "iconSource": "simple:mercedes:13.21.0:242424"
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which brand is this?",
     "answers": [
       "PlayStation"
@@ -7084,7 +11189,7 @@
     "iconSource": "simple:playstation:13.21.0:0070D1"
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which brand is this?",
     "answers": [
       "Netflix"
@@ -7128,7 +11233,7 @@
     "iconSource": "simple:spotify:13.21.0:1ED760"
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which brand is this?",
     "answers": [
       "Instagram"
@@ -7150,7 +11255,7 @@
     "iconSource": "simple:instagram:13.21.0:FF0069"
   },
   {
-    "difficulty": 3,
+    "difficulty": 1,
     "prompt": "Which brand is this?",
     "answers": [
       "Facebook",
@@ -7173,7 +11278,7 @@
     "iconSource": "simple:facebook:13.21.0:0866FF"
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which brand is this?",
     "answers": [
       "Twitter",
@@ -7196,7 +11301,7 @@
     "iconSource": "simple:twitter:9.21.0:1DA1F2"
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which brand is this?",
     "answers": [
       "Snapchat"
@@ -7218,7 +11323,7 @@
     "iconSource": "simple:snapchat:13.21.0:FFFC00"
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which brand is this?",
     "answers": [
       "TikTok"
@@ -7284,7 +11389,7 @@
     "iconSource": "simple:airbnb:13.21.0:FF5A5F"
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which brand is this?",
     "answers": [
       "Shell"
@@ -7306,7 +11411,7 @@
     "iconSource": "simple:shell:13.21.0:FFD500"
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which brand is this?",
     "answers": [
       "Wikipedia"
@@ -7328,7 +11433,7 @@
     "iconSource": "commons:Wikipedia-logo-v2.svg"
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which brand is this?",
     "answers": [
       "Android"
@@ -7350,7 +11455,7 @@
     "iconSource": "simple:android:13.21.0:34A853"
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which brand is this?",
     "answers": [
       "Xbox"
@@ -7372,7 +11477,7 @@
     "iconSource": "simple:xbox:9.21.0:107C10"
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which brand is this?",
     "answers": [
       "Volkswagen",
@@ -7395,7 +11500,7 @@
     "iconSource": "simple:volkswagen:13.21.0:151F5D"
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which brand is this?",
     "answers": [
       "Audi"
@@ -7417,7 +11522,7 @@
     "iconSource": "simple:audi:13.21.0:BB0A30"
   },
   {
-    "difficulty": 4,
+    "difficulty": 3,
     "prompt": "Which brand is this?",
     "answers": [
       "Tesla"
@@ -7439,7 +11544,7 @@
     "iconSource": "simple:tesla:13.21.0:CC0000"
   },
   {
-    "difficulty": 4,
+    "difficulty": 3,
     "prompt": "Which brand is this?",
     "answers": [
       "GitHub"
@@ -7461,7 +11566,7 @@
     "iconSource": "simple:github:13.21.0:181717"
   },
   {
-    "difficulty": 4,
+    "difficulty": 3,
     "prompt": "Which brand is this?",
     "answers": [
       "Reddit"
@@ -7483,7 +11588,7 @@
     "iconSource": "simple:reddit:13.21.0:FF4500"
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which brand is this?",
     "answers": [
       "Mastercard",
@@ -7506,7 +11611,7 @@
     "iconSource": "simple:mastercard:13.21.0:EB001B"
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "Which brand is this?",
     "answers": [
       "Discord"
@@ -7528,7 +11633,7 @@
     "iconSource": "simple:discord:13.21.0:5865F2"
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "Which brand is this?",
     "answers": [
       "Twitch"
@@ -7550,7 +11655,7 @@
     "iconSource": "simple:twitch:13.21.0:9146FF"
   },
   {
-    "difficulty": 5,
+    "difficulty": 1,
     "prompt": "Which brand is this?",
     "answers": [
       "WhatsApp"
@@ -7572,7 +11677,7 @@
     "iconSource": "simple:whatsapp:13.21.0:25D366"
   },
   {
-    "difficulty": 5,
+    "difficulty": 2,
     "prompt": "Which brand is this?",
     "answers": [
       "Puma"
@@ -7594,7 +11699,7 @@
     "iconSource": "simple:puma:13.21.0:242B2F"
   },
   {
-    "difficulty": 5,
+    "difficulty": 2,
     "prompt": "Which brand is this?",
     "answers": [
       "Ferrari"
@@ -7616,7 +11721,7 @@
     "iconSource": "simple:ferrari:13.21.0:D40000"
   },
   {
-    "difficulty": 5,
+    "difficulty": 2,
     "prompt": "Which brand is this?",
     "answers": [
       "Olympics",
@@ -7640,7 +11745,7 @@
     "iconSource": "commons:Olympic rings without rims.svg"
   },
   {
-    "difficulty": 5,
+    "difficulty": 2,
     "prompt": "Which brand is this?",
     "answers": [
       "Toyota"
@@ -7662,7 +11767,7 @@
     "iconSource": "simple:toyota:13.21.0:EB0A1E"
   },
   {
-    "difficulty": 5,
+    "difficulty": 4,
     "prompt": "Which brand is this?",
     "answers": [
       "Chevrolet",
@@ -7683,6 +11788,1338 @@
     "imageAlt": "Icon of Chevrolet",
     "imageCredit": "Simple Icons",
     "iconSource": "simple:chevrolet:13.21.0:CD9834"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Pokémon",
+      "Pokemon"
+    ],
+    "kind": "text",
+    "note": "The red-and-white ball is the face of the Japanese creature game that became a global cartoon and card craze.",
+    "family": "img:brand:pokemon",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Pokémon",
+      "Digimon",
+      "Yu-Gi-Oh!",
+      "Nintendo"
+    ],
+    "image": "/images/brands/pokemon.webp",
+    "imageAlt": "Icon of Pokémon",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:pokemon:13.21.0:FFCB05"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Red Bull"
+    ],
+    "kind": "text",
+    "note": "Two bulls and a sun are the mark of the Austrian drink that turned extreme sport into a marketing department.",
+    "family": "img:brand:redbull",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Red Bull",
+      "Monster",
+      "Rockstar",
+      "Pepsi"
+    ],
+    "image": "/images/brands/redbull.webp",
+    "imageAlt": "Icon of Red Bull",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:redbull:13.21.0:DB0A40"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Peugeot"
+    ],
+    "kind": "text",
+    "note": "The lion rampant has badged the French car firm since it was still a steel and bicycle works in the nineteenth century.",
+    "family": "img:brand:peugeot",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Peugeot",
+      "Renault",
+      "Citroën",
+      "Škoda"
+    ],
+    "image": "/images/brands/peugeot.webp",
+    "imageAlt": "Icon of Peugeot",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:peugeot:13.21.0:000000"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Tinder"
+    ],
+    "kind": "text",
+    "note": "A flame is the icon of the dating app that turned a swipe into the way a generation met.",
+    "family": "img:brand:tinder",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Tinder",
+      "Bumble",
+      "Hinge",
+      "Badoo"
+    ],
+    "image": "/images/brands/tinder.webp",
+    "imageAlt": "Icon of Tinder",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:tinder:13.21.0:FE3C72"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Honda"
+    ],
+    "kind": "text",
+    "note": "The wing mark belongs to the Japanese firm that went from motorcycles to cars and is a fixture of European roads.",
+    "family": "img:brand:honda",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Honda",
+      "Toyota",
+      "Yamaha",
+      "Suzuki"
+    ],
+    "image": "/images/brands/honda.webp",
+    "imageAlt": "Icon of Honda",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:honda:13.21.0:E40521"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Citroën",
+      "Citroen"
+    ],
+    "kind": "text",
+    "note": "The double chevron comes from the helical gears André Citroën first manufactured, before the firm made cars.",
+    "family": "img:brand:citroen",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Citroën",
+      "Peugeot",
+      "Renault",
+      "Opel"
+    ],
+    "image": "/images/brands/citroen.webp",
+    "imageAlt": "Icon of Citroën",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:citroen:13.21.0:000000"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Jaguar"
+    ],
+    "kind": "text",
+    "note": "The leaping cat has been the British marque's badge since the 1930s, long before it joined Land Rover.",
+    "family": "img:brand:jaguar",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Jaguar",
+      "Land Rover",
+      "Aston Martin",
+      "Bentley"
+    ],
+    "image": "/images/brands/jaguar.webp",
+    "imageAlt": "Icon of Jaguar",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:jaguar:13.21.0:000000"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Premier League"
+    ],
+    "kind": "text",
+    "note": "The lion with a paw on a football is the badge of England's top division, founded in 1992 when the clubs broke from the Football League.",
+    "family": "img:brand:premierleague",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Premier League",
+      "La Liga",
+      "Bundesliga",
+      "Serie A"
+    ],
+    "image": "/images/brands/premierleague.webp",
+    "imageAlt": "Icon of Premier League",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:premierleague:13.21.0:38003C"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "NBA"
+    ],
+    "kind": "text",
+    "note": "The red and blue silhouette of a dribbler is the logo of the National Basketball Association, redrawn from a photograph of Jerry West.",
+    "family": "img:brand:nba",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "NBA",
+      "NFL",
+      "NHL",
+      "MLB"
+    ],
+    "image": "/images/brands/nba.webp",
+    "imageAlt": "Icon of NBA",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:nba:13.21.0:17408B"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Telegram"
+    ],
+    "kind": "text",
+    "note": "A paper plane on blue is the icon of the messaging app founded by the creators of the Russian social network VKontakte.",
+    "family": "img:brand:telegram",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Telegram",
+      "WhatsApp",
+      "Signal",
+      "Messenger"
+    ],
+    "image": "/images/brands/telegram.webp",
+    "imageAlt": "Icon of Telegram",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:telegram:13.21.0:26A5E4"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Opel"
+    ],
+    "kind": "text",
+    "note": "The lightning bolt, the Blitz, has marked the German car firm since the 1930s and still sits on the grilles of European hatchbacks.",
+    "family": "img:brand:opel",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Opel",
+      "Vauxhall",
+      "Ford",
+      "Volkswagen"
+    ],
+    "image": "/images/brands/opel.webp",
+    "imageAlt": "Icon of Opel",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:opel:13.21.0:000000"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Renault"
+    ],
+    "kind": "text",
+    "note": "The diamond lozenge is the badge of the French state-linked carmaker, used in one form or another since the 1920s.",
+    "family": "img:brand:renault",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Renault",
+      "Peugeot",
+      "Citroën",
+      "Dacia"
+    ],
+    "image": "/images/brands/renault.webp",
+    "imageAlt": "Icon of Renault",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:renault:13.21.0:000000"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Škoda",
+      "Skoda"
+    ],
+    "kind": "text",
+    "note": "The winged arrow is the Czech marque's badge, a green circle that survived the firm's years inside the Volkswagen group.",
+    "family": "img:brand:skoda",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Škoda",
+      "Volkswagen",
+      "Seat",
+      "Peugeot"
+    ],
+    "image": "/images/brands/skoda.webp",
+    "imageAlt": "Icon of Škoda",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:skoda:13.21.0:4BA82E"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Mitsubishi"
+    ],
+    "kind": "text",
+    "note": "Three diamonds are the family crest of the Japanese firm that builds cars, and originally ships and banks, under one mark.",
+    "family": "img:brand:mitsubishi",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Mitsubishi",
+      "Honda",
+      "Toyota",
+      "Mazda"
+    ],
+    "image": "/images/brands/mitsubishi.webp",
+    "imageAlt": "Icon of Mitsubishi",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:mitsubishi:13.21.0:E60012"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Subaru"
+    ],
+    "kind": "text",
+    "note": "The six stars are the Pleiades, a Japanese name for the cluster, and the badge of the all-wheel-drive carmaker.",
+    "family": "img:brand:subaru",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Subaru",
+      "Honda",
+      "Mazda",
+      "Nissan"
+    ],
+    "image": "/images/brands/subaru.webp",
+    "imageAlt": "Icon of Subaru",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:subaru:13.21.0:013C74"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Lamborghini"
+    ],
+    "kind": "text",
+    "note": "The charging bull is Ferruccio Lamborghini's answer to Ferrari's horse, chosen for his own star sign.",
+    "family": "img:brand:lamborghini",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Lamborghini",
+      "Ferrari",
+      "Maserati",
+      "Bugatti"
+    ],
+    "image": "/images/brands/lamborghini.webp",
+    "imageAlt": "Icon of Lamborghini",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:lamborghini:13.21.0:DDB321"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Firefox"
+    ],
+    "kind": "text",
+    "note": "The fox curled around a globe is the logo of Mozilla's browser, the heir of Netscape for people who would not use Internet Explorer.",
+    "family": "img:brand:firefox",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Firefox",
+      "Chrome",
+      "Safari",
+      "Edge"
+    ],
+    "image": "/images/brands/firefox.webp",
+    "imageAlt": "Icon of Firefox",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:firefox:13.21.0:FF7139"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Google Chrome",
+      "Chrome"
+    ],
+    "kind": "text",
+    "note": "The circular mark, a simplified take on the old multi-colour sphere, is the icon of Google's browser.",
+    "family": "img:brand:googlechrome",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Google Chrome",
+      "Firefox",
+      "Safari",
+      "Edge"
+    ],
+    "image": "/images/brands/googlechrome.webp",
+    "imageAlt": "Icon of Google Chrome",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:googlechrome:13.21.0:4285F4"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Bluetooth"
+    ],
+    "kind": "text",
+    "note": "The rune bind of H and B stands for Harald Bluetooth, the king whose name was borrowed for the short-range radio standard.",
+    "family": "img:brand:bluetooth",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Bluetooth",
+      "Wi-Fi",
+      "USB",
+      "NFC"
+    ],
+    "image": "/images/brands/bluetooth.webp",
+    "imageAlt": "Icon of Bluetooth",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:bluetooth:13.21.0:0082FC"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Steam"
+    ],
+    "kind": "text",
+    "note": "The mechanical arm and piston is the icon of Valve's PC game shop, which became the default storefront for computer games.",
+    "family": "img:brand:steam",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Steam",
+      "Epic Games",
+      "GOG",
+      "Origin"
+    ],
+    "image": "/images/brands/steam.webp",
+    "imageAlt": "Icon of Steam",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:steam:13.21.0:000000"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Tripadvisor",
+      "TripAdvisor"
+    ],
+    "kind": "text",
+    "note": "The owl eyes are the logo of the travel-review site, a pair of binoculars looking for the next hotel.",
+    "family": "img:brand:tripadvisor",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Tripadvisor",
+      "Booking.com",
+      "Airbnb",
+      "Yelp"
+    ],
+    "image": "/images/brands/tripadvisor.webp",
+    "imageAlt": "Icon of Tripadvisor",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:tripadvisor:13.21.0:34E0A1"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Messenger"
+    ],
+    "kind": "text",
+    "note": "A lightning bolt in a speech bubble is the icon of Facebook's chat app, split out from the main blue site.",
+    "family": "img:brand:messenger",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Messenger",
+      "WhatsApp",
+      "Telegram",
+      "iMessage"
+    ],
+    "image": "/images/brands/messenger.webp",
+    "imageAlt": "Icon of Messenger",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:messenger:13.21.0:00B2FF"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "WeChat"
+    ],
+    "kind": "text",
+    "note": "Two speech bubbles are the mark of Tencent's app, which in China is chat, payment, and half of daily life.",
+    "family": "img:brand:wechat",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "WeChat",
+      "WhatsApp",
+      "Line",
+      "Telegram"
+    ],
+    "image": "/images/brands/wechat.webp",
+    "imageAlt": "Icon of WeChat",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:wechat:13.21.0:07C160"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "SoundCloud"
+    ],
+    "kind": "text",
+    "note": "An orange cloud is the logo of the site where unsigned musicians upload tracks and the waveform is the player.",
+    "family": "img:brand:soundcloud",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "SoundCloud",
+      "Spotify",
+      "Bandcamp",
+      "Mixcloud"
+    ],
+    "image": "/images/brands/soundcloud.webp",
+    "imageAlt": "Icon of SoundCloud",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:soundcloud:13.21.0:FF5500"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Shazam"
+    ],
+    "kind": "text",
+    "note": "The stylised S is the icon of the app that names a song from a few seconds of sound, later bought by Apple.",
+    "family": "img:brand:shazam",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Shazam",
+      "SoundHound",
+      "Spotify",
+      "Siri"
+    ],
+    "image": "/images/brands/shazam.webp",
+    "imageAlt": "Icon of Shazam",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:shazam:13.21.0:0088FF"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Linux"
+    ],
+    "kind": "text",
+    "note": "Tux, the penguin, is the mascot of the kernel Linus Torvalds began as a student project in 1991.",
+    "family": "img:brand:linux",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Linux",
+      "Unix",
+      "Windows",
+      "Ubuntu"
+    ],
+    "image": "/images/brands/linux.webp",
+    "imageAlt": "Icon of Linux",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:linux:13.21.0:000000"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Zoom"
+    ],
+    "kind": "text",
+    "note": "A video camera in a blue square became the face of remote meetings in 2020, when the app's name turned into a verb.",
+    "family": "img:brand:zoom",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Zoom",
+      "Teams",
+      "Skype",
+      "Meet"
+    ],
+    "image": "/images/brands/zoom.webp",
+    "imageAlt": "Icon of Zoom",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:zoom:13.21.0:2D8CFF"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Maserati"
+    ],
+    "kind": "text",
+    "note": "The trident is the symbol of Bologna, where the Maserati brothers built racing cars, and it still sits on the grille.",
+    "family": "img:brand:maserati",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Maserati",
+      "Ferrari",
+      "Alfa Romeo",
+      "Lamborghini"
+    ],
+    "image": "/images/brands/maserati.webp",
+    "imageAlt": "Icon of Maserati",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:maserati:13.21.0:0C2340"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Hyundai"
+    ],
+    "kind": "text",
+    "note": "The slanted H in an oval is the badge of the South Korean carmaker, meant to be read as two people shaking hands.",
+    "family": "img:brand:hyundai",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Hyundai",
+      "Kia",
+      "Toyota",
+      "Honda"
+    ],
+    "image": "/images/brands/hyundai.webp",
+    "imageAlt": "Icon of Hyundai",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:hyundai:13.21.0:002C5F"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Mazda"
+    ],
+    "kind": "text",
+    "note": "The stylised M is meant to suggest wings, and it has marked the Hiroshima carmaker since a 1990s redesign.",
+    "family": "img:brand:mazda",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Mazda",
+      "Honda",
+      "Subaru",
+      "Toyota"
+    ],
+    "image": "/images/brands/mazda.webp",
+    "imageAlt": "Icon of Mazda",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:mazda:13.21.0:101010"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "The North Face",
+      "North Face"
+    ],
+    "kind": "text",
+    "note": "The quarter-circle is the outdoor brand's mark, named for the coldest side of a mountain in the northern hemisphere.",
+    "family": "img:brand:thenorthface",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "The North Face",
+      "Patagonia",
+      "Columbia",
+      "Arc'teryx"
+    ],
+    "image": "/images/brands/thenorthface.webp",
+    "imageAlt": "Icon of The North Face",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:thenorthface:13.21.0:000000"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Under Armour",
+      "Under Armor"
+    ],
+    "kind": "text",
+    "note": "The interlocking U and A is the logo of the American sportswear firm that started with tight shirts for football players.",
+    "family": "img:brand:underarmour",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Under Armour",
+      "Nike",
+      "Adidas",
+      "Lululemon"
+    ],
+    "image": "/images/brands/underarmour.webp",
+    "imageAlt": "Icon of Under Armour",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:underarmour:13.21.0:1D1D1D"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Nvidia",
+      "NVIDIA"
+    ],
+    "kind": "text",
+    "note": "The stylised eye is the badge of the graphics-chip company whose processors also train most modern AI models.",
+    "family": "img:brand:nvidia",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Nvidia",
+      "AMD",
+      "Intel",
+      "Qualcomm"
+    ],
+    "image": "/images/brands/nvidia.webp",
+    "imageAlt": "Icon of Nvidia",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:nvidia:13.21.0:76B900"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Atari"
+    ],
+    "kind": "text",
+    "note": "The three-bar fuji symbol is the logo of the company that put Pong in bars and the 2600 in living rooms.",
+    "family": "img:brand:atari",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Atari",
+      "Nintendo",
+      "Sega",
+      "Intellivision"
+    ],
+    "image": "/images/brands/atari.webp",
+    "imageAlt": "Icon of Atari",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:atari:13.21.0:000000"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Signal"
+    ],
+    "kind": "text",
+    "note": "A speech bubble with a broken ring is the icon of the encrypted messenger favoured by people who do not trust the bigger apps.",
+    "family": "img:brand:signal",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Signal",
+      "Telegram",
+      "WhatsApp",
+      "Wire"
+    ],
+    "image": "/images/brands/signal.webp",
+    "imageAlt": "Icon of Signal",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:signal:13.21.0:3A76F0"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Dropbox"
+    ],
+    "kind": "text",
+    "note": "An open box, drawn from a diamond, is the logo of the file-sync service that made a folder feel like it lived in the cloud.",
+    "family": "img:brand:dropbox",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Dropbox",
+      "Google Drive",
+      "OneDrive",
+      "Box"
+    ],
+    "image": "/images/brands/dropbox.webp",
+    "imageAlt": "Icon of Dropbox",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:dropbox:13.21.0:0061FF"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Slack"
+    ],
+    "kind": "text",
+    "note": "The hash-like octothorpe is the mark of the workplace chat app that organised talk into channels.",
+    "family": "img:brand:slack",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Slack",
+      "Teams",
+      "Discord",
+      "Mattermost"
+    ],
+    "image": "/images/brands/slack.webp",
+    "imageAlt": "Icon of Slack",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:slack:13.21.0:4A154B"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Safari"
+    ],
+    "kind": "text",
+    "note": "A compass is the icon of Apple's browser, the default on iPhones and Macs since it replaced Internet Explorer for Mac.",
+    "family": "img:brand:safari",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Safari",
+      "Chrome",
+      "Firefox",
+      "Edge"
+    ],
+    "image": "/images/brands/safari.webp",
+    "imageAlt": "Icon of Safari",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:safari:13.21.0:006CFF"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Opera"
+    ],
+    "kind": "text",
+    "note": "A red O is the logo of the Norwegian browser, long known for a sidebar and, later, a built-in VPN.",
+    "family": "img:brand:opera",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Opera",
+      "Firefox",
+      "Chrome",
+      "Vivaldi"
+    ],
+    "image": "/images/brands/opera.webp",
+    "imageAlt": "Icon of Opera",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:opera:13.21.0:FF1B2D"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Meta"
+    ],
+    "kind": "text",
+    "note": "The infinity-like loop is the mark Facebook adopted when the parent company renamed itself Meta in 2021.",
+    "family": "img:brand:meta",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Meta",
+      "Facebook",
+      "Alphabet",
+      "ByteDance"
+    ],
+    "image": "/images/brands/meta.webp",
+    "imageAlt": "Icon of Meta",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:meta:13.21.0:0668E1"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Threads"
+    ],
+    "kind": "text",
+    "note": "A looping @-shaped mark is the icon of Meta's text app, launched as a rival to the network formerly called Twitter.",
+    "family": "img:brand:threads",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Threads",
+      "Twitter",
+      "Instagram",
+      "Bluesky"
+    ],
+    "image": "/images/brands/threads.webp",
+    "imageAlt": "Icon of Threads",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:threads:13.21.0:000000"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "OpenAI"
+    ],
+    "kind": "text",
+    "note": "The geometric blossom is the logo of the lab behind ChatGPT, a knot of hexagons rather than a wordmark.",
+    "family": "img:brand:openai",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "OpenAI",
+      "Anthropic",
+      "Google",
+      "DeepMind"
+    ],
+    "image": "/images/brands/openai.webp",
+    "imageAlt": "Icon of OpenAI",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:openai:13.21.0:000000"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Vimeo"
+    ],
+    "kind": "text",
+    "note": "A stylised v is the mark of the video site that pitched itself at filmmakers rather than at home uploads.",
+    "family": "img:brand:vimeo",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Vimeo",
+      "YouTube",
+      "Dailymotion",
+      "Twitch"
+    ],
+    "image": "/images/brands/vimeo.webp",
+    "imageAlt": "Icon of Vimeo",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:vimeo:13.21.0:1AB7EA"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Flickr"
+    ],
+    "kind": "text",
+    "note": "Two dots, blue and pink, are the logo of the photo-sharing site that was the web's album before Instagram.",
+    "family": "img:brand:flickr",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Flickr",
+      "Instagram",
+      "500px",
+      "SmugMug"
+    ],
+    "image": "/images/brands/flickr.webp",
+    "imageAlt": "Icon of Flickr",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:flickr:13.21.0:FF0084"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Tumblr"
+    ],
+    "kind": "text",
+    "note": "A white t on a dark square is the icon of the blogging platform known for fandoms and reblogs.",
+    "family": "img:brand:tumblr",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Tumblr",
+      "WordPress",
+      "Blogger",
+      "Medium"
+    ],
+    "image": "/images/brands/tumblr.webp",
+    "imageAlt": "Icon of Tumblr",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:tumblr:13.21.0:36465D"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Quora"
+    ],
+    "kind": "text",
+    "note": "A red Q is the logo of the question-and-answer site where people write under their real names.",
+    "family": "img:brand:quora",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Quora",
+      "Reddit",
+      "Stack Exchange",
+      "Yahoo Answers"
+    ],
+    "image": "/images/brands/quora.webp",
+    "imageAlt": "Icon of Quora",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:quora:13.21.0:B92B27"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Bugatti"
+    ],
+    "kind": "text",
+    "note": "The red oval with the initials EB belongs to the Molsheim marque Ettore Bugatti founded, revived in the 1990s for very fast cars.",
+    "family": "img:brand:bugatti",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Bugatti",
+      "Ferrari",
+      "Lamborghini",
+      "Pagani"
+    ],
+    "image": "/images/brands/bugatti.webp",
+    "imageAlt": "Icon of Bugatti",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:bugatti:13.21.0:000000"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "McLaren",
+      "Mclaren"
+    ],
+    "kind": "text",
+    "note": "The speed mark, a swoosh like a sideways chevron, is the badge of the British racing team and its road cars.",
+    "family": "img:brand:mclaren",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "McLaren",
+      "Ferrari",
+      "Williams",
+      "Red Bull"
+    ],
+    "image": "/images/brands/mclaren.webp",
+    "imageAlt": "Icon of McLaren",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:mclaren:13.21.0:FF8000"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Alfa Romeo"
+    ],
+    "kind": "text",
+    "note": "The cross of Milan and the Visconti serpent share a roundel that has marked the Italian marque for a century.",
+    "family": "img:brand:alfaromeo",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Alfa Romeo",
+      "Ferrari",
+      "Maserati",
+      "Fiat"
+    ],
+    "image": "/images/brands/alfaromeo.webp",
+    "imageAlt": "Icon of Alfa Romeo",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:alfaromeo:13.21.0:9B1B30"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Rolls-Royce",
+      "Rolls Royce"
+    ],
+    "kind": "text",
+    "note": "The interlocked Rs, and the Spirit of Ecstasy on the bonnet, mark the British luxury car firm split from its aero-engine namesake.",
+    "family": "img:brand:rollsroyce",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Rolls-Royce",
+      "Bentley",
+      "Mercedes-Benz",
+      "Maybach"
+    ],
+    "image": "/images/brands/rollsroyce.webp",
+    "imageAlt": "Icon of Rolls-Royce",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:rollsroyce:13.21.0:000000"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Hermès",
+      "Hermes"
+    ],
+    "kind": "text",
+    "note": "The horse-and-carriage, or the simple H, is the mark of the Paris saddler that still makes the Birkin bag by hand.",
+    "family": "img:brand:hermes",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Hermès",
+      "Chanel",
+      "Louis Vuitton",
+      "Gucci"
+    ],
+    "image": "/images/brands/hermes.webp",
+    "imageAlt": "Icon of Hermès",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:hermes:13.21.0:000000"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Ubuntu"
+    ],
+    "kind": "text",
+    "note": "The circle of friends, three figures holding hands, is the logo of the Linux distribution aimed at ordinary desktops.",
+    "family": "img:brand:ubuntu",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Ubuntu",
+      "Debian",
+      "Fedora",
+      "Linux"
+    ],
+    "image": "/images/brands/ubuntu.webp",
+    "imageAlt": "Icon of Ubuntu",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:ubuntu:13.21.0:E95420"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Figma"
+    ],
+    "kind": "text",
+    "note": "A cluster of shapes is the logo of the browser-based design tool that replaced desktop apps for a generation of interface designers.",
+    "family": "img:brand:figma",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Figma",
+      "Sketch",
+      "Adobe",
+      "Canva"
+    ],
+    "image": "/images/brands/figma.webp",
+    "imageAlt": "Icon of Figma",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:figma:13.21.0:F24E1E"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "SpaceX"
+    ],
+    "kind": "text",
+    "note": "An X with a rising arc is the badge on the boosters of Elon Musk's rocket company, the ones that land themselves.",
+    "family": "img:brand:spacex",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "SpaceX",
+      "NASA",
+      "Blue Origin",
+      "Boeing"
+    ],
+    "image": "/images/brands/spacex.webp",
+    "imageAlt": "Icon of SpaceX",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:spacex:13.21.0:000000"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Ubisoft"
+    ],
+    "kind": "text",
+    "note": "A swirl like a vortex is the logo of the French game publisher behind Assassin's Creed and the Far Cry series.",
+    "family": "img:brand:ubisoft",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Ubisoft",
+      "EA",
+      "Activision",
+      "Rockstar Games"
+    ],
+    "image": "/images/brands/ubisoft.webp",
+    "imageAlt": "Icon of Ubisoft",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:ubisoft:13.21.0:0080FF"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Riot Games"
+    ],
+    "kind": "text",
+    "note": "A fist is the mark of the studio that made League of Legends and, later, the animated series Arcane.",
+    "family": "img:brand:riotgames",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Riot Games",
+      "Valve",
+      "Blizzard",
+      "Epic Games"
+    ],
+    "image": "/images/brands/riotgames.webp",
+    "imageAlt": "Icon of Riot Games",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:riotgames:13.21.0:D13639"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Rockstar Games"
+    ],
+    "kind": "text",
+    "note": "An R with a star is the logo of the publisher of Grand Theft Auto, founded by the Houser brothers in New York.",
+    "family": "img:brand:rockstargames",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Rockstar Games",
+      "Rockstar",
+      "EA",
+      "Ubisoft"
+    ],
+    "image": "/images/brands/rockstargames.webp",
+    "imageAlt": "Icon of Rockstar Games",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:rockstargames:13.21.0:000000"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Epic Games"
+    ],
+    "kind": "text",
+    "note": "A geometric castle-like mark is the logo of the company behind Unreal Engine and the Fortnite storefront.",
+    "family": "img:brand:epicgames",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Epic Games",
+      "Valve",
+      "Unity",
+      "Ubisoft"
+    ],
+    "image": "/images/brands/epicgames.webp",
+    "imageAlt": "Icon of Epic Games",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:epicgames:13.21.0:313131"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "EA",
+      "Electronic Arts"
+    ],
+    "kind": "text",
+    "note": "The circled letters are the logo of Electronic Arts, the publisher that grew from a 1980s software label into FIFA and The Sims.",
+    "family": "img:brand:ea",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "EA",
+      "Ubisoft",
+      "Activision",
+      "Take-Two"
+    ],
+    "image": "/images/brands/ea.webp",
+    "imageAlt": "Icon of EA",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:ea:13.21.0:000000"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Koenigsegg"
+    ],
+    "kind": "text",
+    "note": "A shield with a ghost is the badge of the Swedish maker of very few, very fast cars, founded by Christian von Koenigsegg.",
+    "family": "img:brand:koenigsegg",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Koenigsegg",
+      "Bugatti",
+      "Pagani",
+      "McLaren"
+    ],
+    "image": "/images/brands/koenigsegg.webp",
+    "imageAlt": "Icon of Koenigsegg",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:koenigsegg:13.21.0:000000"
   },
   {
     "difficulty": 1,

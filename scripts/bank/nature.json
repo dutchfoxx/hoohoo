@@ -723,5 +723,1028 @@
       "Puya raimondii",
       "Ginkgo"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which Australian marsupial hops on powerful hind legs and carries its joey in a pouch?",
+    "answers": [
+      "Kangaroo"
+    ],
+    "kind": "text",
+    "note": "A red kangaroo can bound nine metres at a time, yet the species is almost incapable of walking backwards.",
+    "family": "nat:kangaroo",
+    "choices": [
+      "Kangaroo",
+      "Wallaby",
+      "Quokka",
+      "Pademelon"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which African big cat, living in prides on open savanna, is often nicknamed the king of the jungle?",
+    "answers": [
+      "Lion",
+      "African lion"
+    ],
+    "kind": "text",
+    "note": "Lions are the only truly social big cats; a coalition of males may rule a pride for just a few years before being ousted.",
+    "family": "nat:lion",
+    "choices": [
+      "Lion",
+      "Leopard",
+      "Caracal",
+      "Serval"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Arctic bear has translucent fur over black skin and is the world's largest land carnivore?",
+    "answers": [
+      "Polar bear",
+      "Ursus maritimus"
+    ],
+    "kind": "text",
+    "note": "The hairs are hollow and scatter light, which is why the coat looks white even though the skin beneath is black.",
+    "family": "nat:polar-bear",
+    "choices": [
+      "Polar bear",
+      "Kodiak bear",
+      "Spectacled bear",
+      "Sloth bear"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which striped Asian big cat is the largest living species of cat?",
+    "answers": [
+      "Tiger",
+      "Panthera tigris"
+    ],
+    "kind": "text",
+    "note": "Each tiger's stripe pattern is unique, as distinctive to researchers as a human fingerprint.",
+    "family": "nat:tiger",
+    "choices": [
+      "Tiger",
+      "Jaguar",
+      "Leopard",
+      "Clouded leopard"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which desert mammal stores fat in one or two humps and can drink more than a hundred litres in minutes?",
+    "answers": [
+      "Camel",
+      "Dromedary",
+      "Bactrian camel"
+    ],
+    "kind": "text",
+    "note": "The humps are fat, not water tanks; metabolising that fat later yields both energy and metabolic water.",
+    "family": "nat:camel",
+    "choices": [
+      "Camel",
+      "Llama",
+      "Alpaca",
+      "Guanaco"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which bulky African mammal, whose name means river horse, secretes a red oily fluid that acts as sunscreen?",
+    "answers": [
+      "Hippopotamus",
+      "Hippo",
+      "Hippopotamus amphibius"
+    ],
+    "kind": "text",
+    "note": "Despite the piggy look, hippos' closest living relatives are whales and dolphins, not pigs or horses.",
+    "family": "nat:hippopotamus",
+    "choices": [
+      "Hippopotamus",
+      "Rhinoceros",
+      "Tapir",
+      "Manatee"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which social insect tells hive-mates where nectar is by performing a figure-eight waggle dance?",
+    "answers": [
+      "Honeybee",
+      "Honey bee",
+      "Western honey bee",
+      "Apis mellifera"
+    ],
+    "kind": "text",
+    "note": "Karl von Frisch decoded the dance and later shared a Nobel Prize, proving a bee can talk in angles and duration.",
+    "family": "nat:honeybee",
+    "choices": [
+      "Honeybee",
+      "Bumblebee",
+      "Mason bee",
+      "Hoverfly"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which bird is famous for the iridescent eye-spots on the male's enormous train of feathers?",
+    "answers": [
+      "Peacock",
+      "Indian peafowl",
+      "Peafowl",
+      "Pavo cristatus"
+    ],
+    "kind": "text",
+    "note": "The showy train is not the tail itself but elongated upper-tail coverts that can be fanned into a quivering fan.",
+    "family": "nat:peacock",
+    "choices": [
+      "Peacock",
+      "Bird of paradise",
+      "Mandarin duck",
+      "Lyrebird"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which California conifer includes Hyperion, the tallest known living tree on Earth?",
+    "answers": [
+      "Coast redwood",
+      "California redwood",
+      "Sequoia sempervirens",
+      "Redwood"
+    ],
+    "kind": "text",
+    "note": "Hyperion tops 115 metres in a hidden grove; giant sequoias nearby are thicker and heavier but not as tall.",
+    "family": "nat:coast-redwood",
+    "choices": [
+      "Coast redwood",
+      "Giant sequoia",
+      "Douglas fir",
+      "Sitka spruce"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What marine animals, not plants, build the calcium-carbonate reefs of tropical seas?",
+    "answers": [
+      "Coral",
+      "Coral polyps",
+      "Corals"
+    ],
+    "kind": "text",
+    "note": "A bleached reef is one that has expelled its symbiotic algae; without them the colony slowly starves.",
+    "family": "nat:coral",
+    "choices": [
+      "Coral",
+      "Kelp",
+      "Sponge",
+      "Barnacle"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which bird of prey is the fastest animal on Earth in a hunting stoop, routinely exceeding 300 kilometres per hour?",
+    "answers": [
+      "Peregrine falcon",
+      "Peregrine",
+      "Falco peregrinus"
+    ],
+    "kind": "text",
+    "note": "The species breeds on every continent except Antarctica, including on city skyscrapers that mimic cliff ledges.",
+    "family": "nat:peregrine-falcon",
+    "choices": [
+      "Peregrine falcon",
+      "Golden eagle",
+      "Gyrfalcon",
+      "Harris's hawk"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which large reptile has a V-shaped snout and a fourth tooth that remains visible when its jaws are closed?",
+    "answers": [
+      "Crocodile",
+      "True crocodile"
+    ],
+    "kind": "text",
+    "note": "Alligators hide that tooth in a socket; crocodiles leave it on show, a handy field mark if you are unwise enough to look.",
+    "family": "nat:crocodile",
+    "choices": [
+      "Crocodile",
+      "Alligator",
+      "Gharial",
+      "Caiman"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "How many legs does a true insect have?",
+    "answers": [
+      "6",
+      "six"
+    ],
+    "kind": "number",
+    "note": "Three pairs is part of the definition: spiders have eight, crustaceans often ten, and millipedes rather more.",
+    "family": "nat:insect-legs",
+    "choices": [
+      "6",
+      "8",
+      "10",
+      "4"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which marine mammal uses echolocation clicks and is famous for riding the bow waves of ships?",
+    "answers": [
+      "Dolphin",
+      "Bottlenose dolphin",
+      "Oceanic dolphin"
+    ],
+    "kind": "text",
+    "note": "Dolphins sleep with one brain hemisphere at a time so they can keep swimming and surfacing to breathe.",
+    "family": "nat:dolphin",
+    "choices": [
+      "Dolphin",
+      "Porpoise",
+      "Manatee",
+      "Seal"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which wild canine, ancestor of the domestic dog, hunts in packs across much of the Northern Hemisphere?",
+    "answers": [
+      "Wolf",
+      "Grey wolf",
+      "Gray wolf",
+      "Canis lupus"
+    ],
+    "kind": "text",
+    "note": "A howl can carry ten kilometres on a still night, which is why wolves bother with long-distance shouting.",
+    "family": "nat:wolf",
+    "choices": [
+      "Wolf",
+      "Coyote",
+      "Jackal",
+      "Dingo"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which large predatory shark, sometimes called white pointer, is known for breaching when it hunts seals?",
+    "answers": [
+      "Great white shark",
+      "Great white",
+      "White shark",
+      "Carcharodon carcharias"
+    ],
+    "kind": "text",
+    "note": "It is regionally endothermic, keeping swimming muscles warmer than the water so it can sprint in cold seas.",
+    "family": "nat:great-white",
+    "choices": [
+      "Great white shark",
+      "Tiger shark",
+      "Bull shark",
+      "Mako shark"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Congolese rainforest mammal looks like a zebra-striped giraffe and was unknown to Western science until 1901?",
+    "answers": [
+      "Okapi",
+      "Okapia johnstoni"
+    ],
+    "kind": "text",
+    "note": "It is the giraffe's only living close relative; the stripes help a calf vanish in forest sun-flecks.",
+    "family": "nat:okapi",
+    "choices": [
+      "Okapi",
+      "Bongo",
+      "Kudu",
+      "Nyala"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which small Australian marsupial of Rottnest Island became a global selfie celebrity for its apparent grin?",
+    "answers": [
+      "Quokka",
+      "Setonix brachyurus"
+    ],
+    "kind": "text",
+    "note": "Feeding them is illegal in Western Australia; the smile is just resting jaw anatomy, not a pose for tourists.",
+    "family": "nat:quokka",
+    "choices": [
+      "Quokka",
+      "Potoroo",
+      "Bettong",
+      "Pademelon"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which African tree, nicknamed the upside-down tree, stores water in a swollen trunk and can live for millennia?",
+    "answers": [
+      "Baobab",
+      "African baobab",
+      "Adansonia digitata"
+    ],
+    "kind": "text",
+    "note": "Leafless branches look like roots in the sky. Hollow trunks have served as bars, prisons, and bus shelters.",
+    "family": "nat:baobab",
+    "choices": [
+      "Baobab",
+      "Acacia",
+      "Sausage tree",
+      "Marula"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which flightless bird of New Guinea and northern Australia has a casque on its head and a dagger-like inner toe?",
+    "answers": [
+      "Cassowary",
+      "Southern cassowary",
+      "Casuarius"
+    ],
+    "kind": "text",
+    "note": "The inner claw can be twelve centimetres long. Cassowaries have killed people who cornered them on a path.",
+    "family": "nat:cassowary",
+    "choices": [
+      "Cassowary",
+      "Emu",
+      "Rhea",
+      "Ostrich"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Amazonian knifefish can discharge hundreds of volts to stun prey, despite not being a true eel?",
+    "answers": [
+      "Electric eel",
+      "Electrophorus"
+    ],
+    "kind": "text",
+    "note": "Three electric organs run along the body; Electrophorus voltai has been measured above 800 volts.",
+    "family": "nat:electric-eel",
+    "choices": [
+      "Electric eel",
+      "Electric ray",
+      "Stargazer",
+      "Catfish"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which nearly hairless East African rodent lives in eusocial colonies with a queen, more like bees than mice?",
+    "answers": [
+      "Naked mole-rat",
+      "Naked mole rat",
+      "Heterocephalus glaber",
+      "Sand puppy"
+    ],
+    "kind": "text",
+    "note": "Colonies are famously cancer-resistant, feel little acid pain, and can survive long stretches of low oxygen.",
+    "family": "nat:naked-mole-rat",
+    "choices": [
+      "Naked mole-rat",
+      "Groundhog",
+      "Prairie dog",
+      "Meerkat"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which North American butterfly migrates thousands of kilometres to overwinter in fir forests of central Mexico?",
+    "answers": [
+      "Monarch butterfly",
+      "Monarch",
+      "Danaus plexippus"
+    ],
+    "kind": "text",
+    "note": "No single butterfly makes the round trip; it takes three or four generations to complete the annual circuit.",
+    "family": "nat:monarch-butterfly",
+    "choices": [
+      "Monarch butterfly",
+      "Painted lady",
+      "Red admiral",
+      "Swallowtail"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which transparent Indo-Pacific cnidarian has venom among the most dangerous to humans and clusters of eyes on its bell?",
+    "answers": [
+      "Box jellyfish",
+      "Sea wasp",
+      "Chironex fleckeri"
+    ],
+    "kind": "text",
+    "note": "Chironex fleckeri packs enough venom to kill in minutes. Oddly, it also carries twenty-four eyes in four clusters.",
+    "family": "nat:box-jellyfish",
+    "choices": [
+      "Box jellyfish",
+      "Portuguese man o' war",
+      "Lion's mane jellyfish",
+      "Moon jellyfish"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which living-fossil tree from China has fan-shaped leaves and female seeds that smell of rancid butter?",
+    "answers": [
+      "Ginkgo",
+      "Ginkgo biloba",
+      "Maidenhair tree"
+    ],
+    "kind": "text",
+    "note": "The stink is butyric acid. Temple plantings in East Asia saved a lineage that is otherwise extinct in the wild.",
+    "family": "nat:ginkgo",
+    "choices": [
+      "Ginkgo",
+      "Dawn redwood",
+      "Cycad",
+      "Gnetum"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Madagascar carnivore looks like a mongoose-cat hybrid and is the island's top mammalian predator?",
+    "answers": [
+      "Fossa",
+      "Cryptoprocta ferox"
+    ],
+    "kind": "text",
+    "note": "Despite the cat-like face it belongs with mongooses, and it hunts lemurs by running along branches.",
+    "family": "nat:fossa",
+    "choices": [
+      "Fossa",
+      "Civet",
+      "Genet",
+      "Serval"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Australian bird can mimic chainsaws, camera shutters, car alarms, and other birds with uncanny accuracy?",
+    "answers": [
+      "Lyrebird",
+      "Superb lyrebird",
+      "Menura novaehollandiae"
+    ],
+    "kind": "text",
+    "note": "Males sing from a mound and flash a lyre-shaped tail; David Attenborough once let one steal the documentary.",
+    "family": "nat:lyrebird",
+    "choices": [
+      "Lyrebird",
+      "Mockingbird",
+      "Catbird",
+      "Myna"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which fish inflates into a spiny ball and contains the neurotoxin tetrodotoxin, served as fugu in Japan?",
+    "answers": [
+      "Pufferfish",
+      "Puffer",
+      "Fugu",
+      "Blowfish"
+    ],
+    "kind": "text",
+    "note": "Licensed fugu chefs train for years to leave just enough tingle. The toxin is made by bacteria, not by the fish itself.",
+    "family": "nat:pufferfish",
+    "choices": [
+      "Pufferfish",
+      "Stonefish",
+      "Lionfish",
+      "Triggerfish"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which New World ants farm fungus on chewed leaves in vast underground gardens?",
+    "answers": [
+      "Leafcutter ant",
+      "Leaf-cutter ant",
+      "Atta",
+      "Acromyrmex"
+    ],
+    "kind": "text",
+    "note": "Their agriculture is tens of millions of years older than ours; the fungus cannot live without the ants, nor they without it.",
+    "family": "nat:leafcutter-ant",
+    "choices": [
+      "Leafcutter ant",
+      "Army ant",
+      "Fire ant",
+      "Weaver ant"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Amazonian bird, nicknamed the stinkbird, has clawed wings as a chick and ferments leaves in a huge crop?",
+    "answers": [
+      "Hoatzin",
+      "Opisthocomus hoazin",
+      "Stinkbird"
+    ],
+    "kind": "text",
+    "note": "Chicks use wing claws to clamber back after a splash-down escape. The crop works like a cow's rumen, hence the smell.",
+    "family": "nat:hoatzin",
+    "choices": [
+      "Hoatzin",
+      "Toucan",
+      "Cock-of-the-rock",
+      "Motmot"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which marine arthropod, more closely related to spiders than to crabs, has blue blood used to test medical sterility?",
+    "answers": [
+      "Horseshoe crab",
+      "Limulus",
+      "Limulus polyphemus"
+    ],
+    "kind": "text",
+    "note": "Limulus amebocyte lysate clots around bacterial toxins. The lineage has paddled along for some 450 million years.",
+    "family": "nat:horseshoe-crab",
+    "choices": [
+      "Horseshoe crab",
+      "King crab",
+      "Hermit crab",
+      "Coconut crab"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which New Guinea and Australian bird builds a decorated stick arena, often preferring blue objects, to woo mates?",
+    "answers": [
+      "Bowerbird",
+      "Satin bowerbird",
+      "Bower bird"
+    ],
+    "kind": "text",
+    "note": "Males are interior designers, not nest-builders: the female raises the chicks alone after inspecting the gallery.",
+    "family": "nat:bowerbird",
+    "choices": [
+      "Bowerbird",
+      "Bird of paradise",
+      "Riflebird",
+      "Bower thrush"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Central Asian antelope has a swollen, trunk-like nose that filters dust and warms freezing air?",
+    "answers": [
+      "Saiga",
+      "Saiga antelope",
+      "Saiga tatarica"
+    ],
+    "kind": "text",
+    "note": "A 2015 pasteurellosis outbreak killed most of the males in Kazakhstan in a matter of days.",
+    "family": "nat:saiga",
+    "choices": [
+      "Saiga",
+      "Tibetan antelope",
+      "Springbok",
+      "Gerenuk"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which iridescent Mesoamerican bird, sacred to the Maya, has tail streamers longer than its body?",
+    "answers": [
+      "Quetzal",
+      "Resplendent quetzal",
+      "Pharomachrus mocinno"
+    ],
+    "kind": "text",
+    "note": "Aztec and Maya rulers prized the plumes; the bird fares so poorly in cages that it became a symbol of liberty.",
+    "family": "nat:quetzal",
+    "choices": [
+      "Quetzal",
+      "Bird of paradise",
+      "Keel-billed toucan",
+      "Macaw"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which deep-sea cephalopod, long known from beached remains and sperm-whale scars, can exceed ten metres with tentacles?",
+    "answers": [
+      "Giant squid",
+      "Architeuthis",
+      "Architeuthis dux"
+    ],
+    "kind": "text",
+    "note": "Its eyes are the size of dinner plates. A live adult was not filmed in the wild until 2004, off Japan.",
+    "family": "nat:giant-squid",
+    "choices": [
+      "Giant squid",
+      "Colossal squid",
+      "Humboldt squid",
+      "Dumbo octopus"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which carnivorous plant drowns insects in a slippery, nectar-lined cup of digestive fluid?",
+    "answers": [
+      "Pitcher plant",
+      "Nepenthes",
+      "Sarracenia",
+      "Monkey cup"
+    ],
+    "kind": "text",
+    "note": "Some Bornean Nepenthes have evolved to collect tree-shrew droppings instead of insects, a rather deluxe fertiliser.",
+    "family": "nat:pitcher-plant",
+    "choices": [
+      "Pitcher plant",
+      "Sundew",
+      "Butterwort",
+      "Bladderwort"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which New Zealand reptile, last of the rhynchocephalians, has a parietal third eye on its forehead?",
+    "answers": [
+      "Tuatara",
+      "Sphenodon",
+      "Sphenodon punctatus"
+    ],
+    "kind": "text",
+    "note": "It can live well past a century and has two rows of teeth on the upper jaw that saw against a single lower row.",
+    "family": "nat:tuatara",
+    "choices": [
+      "Tuatara",
+      "Iguana",
+      "Gila monster",
+      "Skink"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which deep-water shark has a flattened pinkish snout and jaws that shoot forward like a slingshot?",
+    "answers": [
+      "Goblin shark",
+      "Mitsukurina owstoni"
+    ],
+    "kind": "text",
+    "note": "The pink colour is blood showing through translucent skin. It hunts in twilight waters by electro-sensing prey.",
+    "family": "nat:goblin-shark",
+    "choices": [
+      "Goblin shark",
+      "Megamouth shark",
+      "Frilled shark",
+      "Cookiecutter shark"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which parasitic Sumatran flower produces the world's largest single bloom and smells of rotting meat?",
+    "answers": [
+      "Rafflesia",
+      "Rafflesia arnoldii",
+      "Corpse lily"
+    ],
+    "kind": "text",
+    "note": "Unlike the titan arum, it has no stem or leaves and lives inside a vine, bursting out as a speckled five-lobed flower.",
+    "family": "nat:rafflesia",
+    "choices": [
+      "Rafflesia",
+      "Titan arum",
+      "Stapelia",
+      "Carrion flower"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which tropical invertebrate, a living fossil, shoots sticky slime from glands beside its mouth to trap prey?",
+    "answers": [
+      "Velvet worm",
+      "Onychophoran",
+      "Onychophora",
+      "Peripatus"
+    ],
+    "kind": "text",
+    "note": "The glue hardens in seconds. Velvet worms sit on the arthropod family tree as a velvet-clad missing link.",
+    "family": "nat:velvet-worm",
+    "choices": [
+      "Velvet worm",
+      "Millipede",
+      "Centipede",
+      "Harvestman"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which beetle blasts boiling, irritating chemicals from its abdomen when threatened?",
+    "answers": [
+      "Bombardier beetle",
+      "Bombardier"
+    ],
+    "kind": "text",
+    "note": "Hydroquinone and hydrogen peroxide mix in an explosion chamber and spray out at about 100 degrees Celsius.",
+    "family": "nat:bombardier-beetle",
+    "choices": [
+      "Bombardier beetle",
+      "Blister beetle",
+      "Stink bug",
+      "Oil beetle"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which deep-sea fish has a transparent head and tubular eyes that can rotate to look up or forward?",
+    "answers": [
+      "Barreleye",
+      "Macropinna",
+      "Macropinna microstoma",
+      "Barreleye fish"
+    ],
+    "kind": "text",
+    "note": "Monterey Bay footage in 2009 showed the green eyes swinging to peer through the forehead at prey above.",
+    "family": "nat:barreleye",
+    "choices": [
+      "Barreleye",
+      "Hatchetfish",
+      "Lanternfish",
+      "Viperfish"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Indian crocodilian has a thin snout ending, in males, in a bulbous ghara used to buzz and bubble?",
+    "answers": [
+      "Gharial",
+      "Gavial",
+      "Gavialis gangeticus"
+    ],
+    "kind": "text",
+    "note": "The ghara is named after a pot. Gharials eat fish and are among the most endangered of all crocodilians.",
+    "family": "nat:gharial",
+    "choices": [
+      "Gharial",
+      "Nile crocodile",
+      "Mugger crocodile",
+      "Saltwater crocodile"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Australian lizard drinks by channelling dew along grooves between its spines to the corner of its mouth?",
+    "answers": [
+      "Thorny devil",
+      "Moloch horridus",
+      "Thorny dragon",
+      "Mountain devil"
+    ],
+    "kind": "text",
+    "note": "The skin is a built-in aqueduct. It also rocks on its heels and presents a false head on its neck to confuse attackers.",
+    "family": "nat:thorny-devil",
+    "choices": [
+      "Thorny devil",
+      "Horned lizard",
+      "Bearded dragon",
+      "Frilled lizard"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which dinosaur-era conifer, thought extinct for millions of years, was found in a Blue Mountains gorge in 1994?",
+    "answers": [
+      "Wollemi pine",
+      "Wollemia",
+      "Wollemia nobilis"
+    ],
+    "kind": "text",
+    "note": "A parks officer named David Noble spotted it. Wild sites are still secret, while garden cuttings now sell worldwide.",
+    "family": "nat:wollemi-pine",
+    "choices": [
+      "Wollemi pine",
+      "Dawn redwood",
+      "Kauri",
+      "Celery-top pine"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which spiny Australian egg-laying mammal, with the platypus, is one of only two living monotremes?",
+    "answers": [
+      "Echidna",
+      "Short-beaked echidna",
+      "Spiny anteater",
+      "Tachyglossus"
+    ],
+    "kind": "text",
+    "note": "The snout is packed with electroreceptors. A puggle hatches from an egg and then rides in a temporary pouch.",
+    "family": "nat:echidna",
+    "choices": [
+      "Echidna",
+      "Hedgehog",
+      "Porcupine",
+      "Tenrec"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which long-legged African raptor stamps snakes to death and was named for the quill-like feathers in its crest?",
+    "answers": [
+      "Secretary bird",
+      "Sagittarius serpentarius"
+    ],
+    "kind": "text",
+    "note": "A kick can deliver five times the bird's weight. The crest supposedly recalled 19th-century clerks' quill pens.",
+    "family": "nat:secretary-bird",
+    "choices": [
+      "Secretary bird",
+      "Marabou stork",
+      "Seriema",
+      "Kori bustard"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which shrimp snaps an enlarged claw so fast that the collapsing bubble stuns prey with a shock wave?",
+    "answers": [
+      "Pistol shrimp",
+      "Snapping shrimp",
+      "Alpheidae",
+      "Alpheid"
+    ],
+    "kind": "text",
+    "note": "The snap can exceed 200 decibels underwater, one of the loudest sounds any animal makes relative to its size.",
+    "family": "nat:pistol-shrimp",
+    "choices": [
+      "Pistol shrimp",
+      "Mantis shrimp",
+      "Cleaner shrimp",
+      "Pistol crab"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Asian moth has a wingspan over 25 centimetres and wing tips that resemble a snake's head?",
+    "answers": [
+      "Atlas moth",
+      "Attacus atlas"
+    ],
+    "kind": "text",
+    "note": "Adults have no mouthparts and live only a few days on fat stored as caterpillars, which is one way to skip dinner.",
+    "family": "nat:atlas-moth",
+    "choices": [
+      "Atlas moth",
+      "Luna moth",
+      "Death's-head hawkmoth",
+      "Hercules moth"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which cephalopod lives in a spiral chambered shell and jet-propels itself, little changed since the Mesozoic?",
+    "answers": [
+      "Nautilus",
+      "Chambered nautilus",
+      "Nautilus pompilius"
+    ],
+    "kind": "text",
+    "note": "It adds chambers as it grows and adjusts buoyancy with gas and liquid. Eyes work like pinhole cameras, without lenses.",
+    "family": "nat:nautilus",
+    "choices": [
+      "Nautilus",
+      "Ammonite",
+      "Cuttlefish",
+      "Paper nautilus"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which carnivorous plant snares insects on glistening sticky tentacles that then curl around the prey?",
+    "answers": [
+      "Sundew",
+      "Drosera",
+      "Dew plant"
+    ],
+    "kind": "text",
+    "note": "Charles Darwin spent months timing those curls and called sundews the most wonderful plants in the world.",
+    "family": "nat:sundew",
+    "choices": [
+      "Sundew",
+      "Pitcher plant",
+      "Butterwort",
+      "Bladderwort"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Bornean primate is named for the males' pendulous, fleshy nose?",
+    "answers": [
+      "Proboscis monkey",
+      "Nasalis larvatus",
+      "Long-nosed monkey"
+    ],
+    "kind": "text",
+    "note": "The nose may amplify honks. They are expert swimmers with webbed feet and a pot belly full of fermenting leaves.",
+    "family": "nat:proboscis-monkey",
+    "choices": [
+      "Proboscis monkey",
+      "Howler monkey",
+      "Mandrill",
+      "Snub-nosed monkey"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Indonesian octopus impersonates lionfish, sea snakes, and flatfish when it needs a disguise?",
+    "answers": [
+      "Mimic octopus",
+      "Thaumoctopus mimicus"
+    ],
+    "kind": "text",
+    "note": "It was described in 1998 from Sulawesi. The impersonations are not random: it picks a model that deters the local threat.",
+    "family": "nat:mimic-octopus",
+    "choices": [
+      "Mimic octopus",
+      "Blue-ringed octopus",
+      "Coconut octopus",
+      "Dumbo octopus"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which venomous Caribbean mammal, a living fossil, delivers toxic saliva through grooved incisors?",
+    "answers": [
+      "Solenodon",
+      "Hispaniolan solenodon",
+      "Solenodon paradoxus"
+    ],
+    "kind": "text",
+    "note": "The name means grooved tooth. Two species cling on in Hispaniola and Cuba, looking like shrews that refused the Mesozoic memo.",
+    "family": "nat:solenodon",
+    "choices": [
+      "Solenodon",
+      "Tenrec",
+      "Desman",
+      "Moonrat"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which New Caledonian shrub is the sister group to all other living flowering plants?",
+    "answers": [
+      "Amborella",
+      "Amborella trichopoda"
+    ],
+    "kind": "text",
+    "note": "Its lineage split off before water lilies and the rest of the angiosperms, so botanists treat it as a green time machine.",
+    "family": "nat:amborella",
+    "choices": [
+      "Amborella",
+      "Water lily",
+      "Magnolia",
+      "Illicium"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which sea slug steals chloroplasts from algae and then photosynthesises for months on the stolen greenery?",
+    "answers": [
+      "Elysia chlorotica",
+      "Eastern emerald elysia",
+      "Emerald sea slug"
+    ],
+    "kind": "text",
+    "note": "It is the closest a solar-powered animal gets to being a leaf, keeping kleptoplasts running long after the algae are gone.",
+    "family": "nat:elysia-chlorotica",
+    "choices": [
+      "Elysia chlorotica",
+      "Nudibranch",
+      "Sea hare",
+      "Leafy sea dragon"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Australian frog swallowed its eggs and gave birth through the mouth, a trick now lost with its extinction?",
+    "answers": [
+      "Gastric-brooding frog",
+      "Rheobatrachus",
+      "Platypus frog"
+    ],
+    "kind": "text",
+    "note": "Prostaglandin E2 switched the stomach off. Last seen in the 1980s, it is a favourite of de-extinction daydreams.",
+    "family": "nat:gastric-brooding-frog",
+    "choices": [
+      "Gastric-brooding frog",
+      "Darwin's frog",
+      "Surinam toad",
+      "Marsupial frog"
+    ]
   }
 ]

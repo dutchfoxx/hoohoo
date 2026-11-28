@@ -41,7 +41,15 @@ CATEGORY_FILES: list[tuple[str, str]] = [
 
 KINDS = {"text", "name", "place", "year", "number", "formula", "short"}
 IMAGE_TOPICS = {"People", "Landmarks", "Flags", "Art pieces", "Brands", "Languages"}
-MAP_TOPICS = {"Countries", "Outlines", "Capitals", "Pin the country", "Rivers & Lakes"}
+MAP_TOPICS = {
+    "Countries",
+    "Outlines",
+    "Capitals",
+    "Rivers & Lakes",
+    "Pin the country",
+    "Pin the capital",
+    "Geographic features",
+}
 MAX_DIFFICULTY = 5
 GENERAL_MINIMUM = 500
 CATEGORY_MINIMUM = 33
@@ -162,6 +170,9 @@ def validate_entry(category: str, index: int, entry: dict) -> dict:
     pin_target = str(entry.get("pinTarget", "")).strip()
     if pin_target:
         item["pinTarget"] = pin_target
+    pin_max = entry.get("pinMax")
+    if isinstance(pin_max, int) and pin_max > 0:
+        item["pinMax"] = pin_max
     if kind == "name" and entry.get("surname") is False:
         item["surname"] = False
     image = str(entry.get("image", "")).strip()

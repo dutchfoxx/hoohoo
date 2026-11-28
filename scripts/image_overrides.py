@@ -14,6 +14,10 @@ COMMONS_FILES: dict[str, str] = {
     "img:art:the-fighting-temeraire": "The Fighting Temeraire, JMW Turner, National Gallery.jpg",
     "img:art:the-death-of-marat": "Jacques-Louis David - The Death of Marat - Google Cultural Institute.jpg",
     "img:art:las-hilanderas": "Diego Velázquez - The Spinners (Las Hilanderas) - WGA23018.jpg",
+    "img:art:napoleon-crossing-the-alps": "Napoleon at the Great St. Bernard - Jacques-Louis David - Google Cultural Institute.jpg",
+    "img:art:the-japanese-footbridge": "Claude Monet, The Japanese Footbridge, 1899, NGA 74796.jpg",
+    "img:art:judith-slaying-holofernes": "Artemisia Gentileschi - Judith Beheading Holofernes - WGA8563.jpg",
+    "img:art:supper-at-emmaus": "Supper at Emmaus-Caravaggio (1601).jpg",
     # People
     "img:person:marilyn-monroe": "Marilyn Monroe, 1953 (2).jpg",
     "img:person:martin-luther-king-jr": "Martin Luther King Jr., Washington, D.C. (1963-08-28) (retouched).jpg",

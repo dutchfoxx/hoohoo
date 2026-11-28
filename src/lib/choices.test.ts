@@ -24,7 +24,7 @@ describe("buildFourChoices", () => {
   it("returns four unique authored options including the canonical answer", () => {
     const question = QUESTIONS[0];
     assert.ok(question);
-    const options = buildFourChoices(question, QUESTIONS, seed(42));
+    const options = buildFourChoices(question, seed(42));
     assert.equal(options.length, 4);
     assert.ok(options.includes(question.answers[0] ?? ""));
     assert.equal(new Set(options.map(fold)).size, 4);
@@ -50,7 +50,7 @@ describe("buildFourChoices", () => {
   it("keeps NATO W among other W-words, not other letters' code words", () => {
     const nato = QUESTIONS.find((q) => /phonetic alphabet/i.test(q.prompt));
     assert.ok(nato);
-    const options = buildFourChoices(nato, QUESTIONS, seed(7));
+    const options = buildFourChoices(nato, seed(7));
     assert.ok(options.includes("Whiskey"));
     for (const option of options) {
       assert.equal(option[0]?.toUpperCase(), "W", `${option} does not start with W`);
@@ -82,7 +82,7 @@ describe("buildFourChoices", () => {
     for (const question of QUESTIONS) {
       assert.equal(question.choices.length, 4, question.prompt);
       assert.equal(fold(question.choices[0] ?? ""), fold(question.answers[0] ?? ""));
-      const options = buildFourChoices(question, QUESTIONS, seed(question.prompt.length + 13));
+      const options = buildFourChoices(question, seed(question.prompt.length + 13));
       assert.equal(options.length, 4, question.prompt);
       assert.ok(options.includes(question.answers[0] ?? ""), question.prompt);
     }

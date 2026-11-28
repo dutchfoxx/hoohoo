@@ -12,6 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from map_difficulty import (  # noqa: E402
+    PIN_CAPITAL,
     capital_difficulty,
     country_difficulty,
     lake_difficulty,
@@ -19,6 +20,7 @@ from map_difficulty import (  # noqa: E402
     river_difficulty,
 )
 from map_facts import capital_fact, country_fact, lake_fact, river_fact  # noqa: E402
+from geo_features import FEATURES, index_features  # noqa: E402
 from render_maps import CONTINENT_SLUG, country_code, feature_bbox, load_layer  # noqa: E402
 
 OUT = Path(__file__).resolve().parent / "bank" / "maps.json"
@@ -402,19 +404,6 @@ def slug(value: str) -> str:
     return "".join(ch if ch.isalnum() or ch == "-" else "-" for ch in text).strip("-")
 
 
-def difficulty_from_rank(rank: object) -> int:
-    level = int(rank or 6)
-    if level <= 2:
-        return 1
-    if level == 3:
-        return 2
-    if level == 4:
-        return 3
-    if level == 5:
-        return 4
-    return 5
-
-
 def included_country(feature: dict) -> bool:
     props = feature["properties"]
     code = country_code(feature)
@@ -491,6 +480,7 @@ def card(
     image_alt: str,
     spec: dict,
     pin_target: str | None = None,
+    pin_max: int | None = None,
 ) -> dict:
     item = {
         "difficulty": difficulty,
@@ -508,6 +498,8 @@ def card(
     }
     if pin_target:
         item["pinTarget"] = pin_target
+    if pin_max is not None:
+        item["pinMax"] = pin_max
     return item
 
 
@@ -709,8 +701,8 @@ def main() -> None:
                 spec={"type": "silhouette", "country": code, "pad": 6},
             )
         )
-        slug = CONTINENT_SLUG.get(continent)
-        if slug:
+        continent_slug = CONTINENT_SLUG.get(continent)
+        if continent_slug:
             items.append(
                 card(
                     topic="Pin the country",
@@ -721,7 +713,7 @@ def main() -> None:
                     note=fact,
                     family=f"maps:pin:{code.lower()}",
                     subtype="map-pin",
-                    image=f"/maps/pin-{slug}.svg",
+                    image=f"/maps/pin-{continent_slug}.svg",
                     image_alt=f"Unlabelled map of {continent}",
                     spec={"type": "pin", "continent": continent},
                     pin_target=code,
@@ -746,6 +738,42 @@ def main() -> None:
                 image=f"/maps/capital-{code.lower()}.svg",
                 image_alt="Map with a capital city marked",
                 spec=spec,
+            )
+        )
+
+    by_code = {row[0]: row for row in capital_rows}
+    pin_capitals: list[tuple[str, str, list[str], int, str, list[str]]] = []
+    for code in PIN_CAPITAL:
+        row = by_code.get(code)
+        if row is None:
+            continue
+        pin_capitals.append(row)
+        if len(pin_capitals) == 100:
+            break
+    if len(pin_capitals) < 80:
+        raise SystemExit(f"Pin the capital only found {len(pin_capitals)} easy countries")
+
+    for code, name, aliases, difficulty, continent, also in pin_capitals:
+        extra = foils(code, continent, capital_pool)
+        spec = {"type": "pin-capital", "country": code}
+        if also:
+            spec["also"] = also
+        country_name = next((row[1] for row in country_rows if row[0] == code), code)
+        items.append(
+            card(
+                topic="Pin the capital",
+                difficulty=capital_difficulty(code, difficulty),
+                prompt=f"Where is {name} on this map of {country_name}?",
+                answers=[name, *aliases],
+                choices=[name, *extra],
+                note=capital_fact(code, name),
+                family=f"maps:pincap:{code.lower()}",
+                subtype="map-pin-capital",
+                image=f"/maps/pincap-{code.lower()}.svg",
+                image_alt=f"Unlabelled outline of {country_name}",
+                spec=spec,
+                pin_target=code,
+                pin_max=100,
             )
         )
 
@@ -785,11 +813,80 @@ def main() -> None:
             )
         )
 
+    regions = load_layer("regions")
+    marine_layer = load_layer("marine")
+    land_index = index_features(regions, "land")
+    marine_index = index_features(marine_layer, "marine")
+    feature_rows: list[dict] = []
+    for difficulty, kind, layer, canonical, match, aliases, note in FEATURES:
+        grouped = land_index if layer == "land" else marine_index
+        hits = grouped.get(match.casefold())
+        if not hits:
+            raise SystemExit(f"No geometry for {canonical!r} (match {match!r})")
+        boxes = [box for box in (feature_bbox(hit) for hit in hits) if box]
+        if not boxes:
+            raise SystemExit(f"{canonical} has no extent")
+        west = min(box[0] for box in boxes)
+        east = max(box[2] for box in boxes)
+        if east - west > 200:
+            raise SystemExit(f"{canonical} crosses the antimeridian")
+        feature_rows.append(
+            {
+                "difficulty": difficulty,
+                "kind": kind,
+                "layer": layer,
+                "canonical": canonical,
+                "match": match,
+                "aliases": aliases,
+                "note": note,
+            }
+        )
+    if len(feature_rows) < 80:
+        raise SystemExit(f"Expected about 100 geographical features, got {len(feature_rows)}")
+    by_kind: dict[str, list[str]] = {}
+    for row in feature_rows:
+        by_kind.setdefault(row["kind"], []).append(row["canonical"])
+    all_names = [row["canonical"] for row in feature_rows]
+
+    def feature_foils(canonical: str, kind: str) -> list[str]:
+        pool = [name for name in by_kind.get(kind, []) if name.casefold() != canonical.casefold()]
+        if len(pool) < 3:
+            pool = [name for name in all_names if name.casefold() != canonical.casefold()]
+        pool.sort(key=lambda name: hashlib.sha1(f"{canonical}:{name}".encode()).hexdigest())
+        return pool[:3]
+
+    for row in feature_rows:
+        extra = feature_foils(row["canonical"], row["kind"])
+        if len(extra) != 3:
+            raise SystemExit(f"Not enough foils for {row['canonical']}")
+        key = slug(row["canonical"])
+        accepted = {row["canonical"].casefold(), *(alias.casefold() for alias in row["aliases"])}
+        if any(name.casefold() in accepted for name in extra):
+            raise SystemExit(f"Foil collides with an alias of {row['canonical']}")
+        items.append(
+            card(
+                topic="Geographic features",
+                difficulty=row["difficulty"],
+                prompt="Which geographical feature is highlighted?",
+                answers=[row["canonical"], *row["aliases"]],
+                choices=[row["canonical"], *extra],
+                note=row["note"],
+                family=f"maps:feature:{key}",
+                subtype="map-feature",
+                image=f"/maps/feature-{key}.svg",
+                image_alt=f"Map with {row['canonical']} highlighted",
+                spec={"type": "feature", "layer": row["layer"], "name": row["match"]},
+            )
+        )
+
     OUT.write_text(json.dumps(items, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Wrote {len(items)} maps to {OUT}")
     print("Topics:", dict(Counter(item["topic"] for item in items)))
     print("Difficulties:", dict(sorted(Counter(item["difficulty"] for item in items).items())))
-    print(f"Countries {len(country_rows)}, capitals {len(capital_rows)}, rivers {len(river_rows)}, lakes {len(lake_rows)}")
+    print(
+        f"Countries {len(country_rows)}, capitals {len(capital_rows)}, "
+        f"pin-capitals {len(pin_capitals)}, rivers {len(river_rows)}, lakes {len(lake_rows)}"
+    )
 
 
 if __name__ == "__main__":

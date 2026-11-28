@@ -728,5 +728,972 @@
       "Generalised continuum hypothesis",
       "Suslin's problem"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "How many degrees are there in a right angle?",
+    "answers": [
+      "90"
+    ],
+    "kind": "number",
+    "note": "Two of them make a straight line; a set square in a school geometry box is cut to this angle on purpose.",
+    "family": "math:right-angle-90",
+    "choices": [
+      "90",
+      "45",
+      "60",
+      "180"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which ancient Greek mathematician, associated with a theorem about right-angled triangles, led a mystical school at Croton?",
+    "answers": [
+      "Pythagoras"
+    ],
+    "kind": "name",
+    "note": "The theorem was known earlier in Babylon; the school’s secrecy and bean taboo are later biographical colour.",
+    "family": "math:pythagoras-school",
+    "choices": [
+      "Pythagoras",
+      "Euclid",
+      "Thales",
+      "Archimedes"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "How many sides does a regular pentagon have?",
+    "answers": [
+      "5"
+    ],
+    "kind": "number",
+    "note": "The Pentagon building in Virginia is the architectural cheat-sheet; a regular one has equal sides and equal angles.",
+    "family": "math:pentagon-sides",
+    "choices": [
+      "5",
+      "6",
+      "8",
+      "4"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "How many sides does a regular octagon have, as on a standard stop sign?",
+    "answers": [
+      "8"
+    ],
+    "kind": "number",
+    "note": "The name is Greek for eight angles; a stop sign is a regular octagon so it reads as a command even from the back.",
+    "family": "math:octagon-sides",
+    "choices": [
+      "8",
+      "6",
+      "10",
+      "12"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In statistics, what name is given to the average obtained by adding numbers and dividing by how many there are?",
+    "answers": [
+      "Mean",
+      "Arithmetic mean",
+      "Average"
+    ],
+    "kind": "text",
+    "note": "Outliers drag it around; journalists say average when they sometimes mean the median instead.",
+    "family": "math:mean-average",
+    "choices": [
+      "Mean",
+      "Median",
+      "Mode",
+      "Range"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In a sorted list of numbers, what name is given to the middle value, or the average of the two middle values if the count is even?",
+    "answers": [
+      "Median"
+    ],
+    "kind": "text",
+    "note": "House prices are often quoted this way so one mansion does not distort the picture the mean would give.",
+    "family": "math:median-middle",
+    "choices": [
+      "Median",
+      "Mean",
+      "Mode",
+      "Midrange"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What name is given to a triangle that has exactly two sides of equal length?",
+    "answers": [
+      "Isosceles",
+      "Isosceles triangle"
+    ],
+    "kind": "text",
+    "note": "The equal sides make the base angles equal; an equilateral triangle is the special case with three.",
+    "family": "math:isosceles-two",
+    "choices": [
+      "Isosceles",
+      "Equilateral",
+      "Scalene",
+      "Obtuse"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What name is given to a triangle whose three sides are all the same length?",
+    "answers": [
+      "Equilateral",
+      "Equilateral triangle"
+    ],
+    "kind": "text",
+    "note": "All three angles are 60 degrees; it is also equiangular, which school textbooks mention and then move on.",
+    "family": "math:equilateral-three",
+    "choices": [
+      "Equilateral",
+      "Isosceles",
+      "Scalene",
+      "Right"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In a circle, what name is given to a straight line that passes through the centre and whose ends both lie on the circumference?",
+    "answers": [
+      "Diameter"
+    ],
+    "kind": "text",
+    "note": "It is twice the radius and the longest possible chord; π is circumference divided by this length.",
+    "family": "math:diameter-line",
+    "choices": [
+      "Diameter",
+      "Radius",
+      "Chord",
+      "Tangent"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In a circle, what name is given to a line from the centre to a point on the circumference?",
+    "answers": [
+      "Radius"
+    ],
+    "kind": "text",
+    "note": "All radii of a given circle are equal; area uses the square of this length times π.",
+    "family": "math:radius-centre",
+    "choices": [
+      "Radius",
+      "Diameter",
+      "Secant",
+      "Arc"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In Roman numerals, what number does the letter M represent?",
+    "answers": [
+      "1000"
+    ],
+    "kind": "number",
+    "note": "It comes from mille, a thousand; MMXXVI is how a pedantic clock face would write 2026.",
+    "family": "math:roman-m-thousand",
+    "choices": [
+      "1000",
+      "500",
+      "100",
+      "2000"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What name is given to a number that is the product of an integer with itself, such as 1, 4, 9 or 16?",
+    "answers": [
+      "Square number",
+      "Perfect square",
+      "Square"
+    ],
+    "kind": "text",
+    "note": "They form a square of dots if you arrange them; 1 is a square and also a cube, which is a pub-quiz trap of its own.",
+    "family": "math:square-number",
+    "choices": [
+      "Square number",
+      "Cube number",
+      "Prime number",
+      "Triangular number"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "On a fair two-sided coin, what is the probability of landing heads, written as a simplified fraction?",
+    "answers": [
+      "1/2",
+      "1 in 2",
+      "one half"
+    ],
+    "kind": "text",
+    "note": "Independence means the next flip does not care that you just had four tails; gamblers still argue with the coin.",
+    "family": "math:coin-half",
+    "choices": [
+      "1/2",
+      "1/3",
+      "2/3",
+      "1/4"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What name is given to the familiar x–y coordinate plane, after the French philosopher who promoted it in the 17th century?",
+    "answers": [
+      "Cartesian plane",
+      "Cartesian coordinates",
+      "Coordinate plane"
+    ],
+    "kind": "text",
+    "note": "René Descartes's La Géométrie linked algebra to geometry; the origin is where the axes cross at (0, 0).",
+    "family": "math:cartesian-plane",
+    "choices": [
+      "Cartesian plane",
+      "Polar plane",
+      "Argand plane",
+      "Projective plane"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What name is given to a polynomial equation whose highest power of x is two, typically written ax² + bx + c = 0?",
+    "answers": [
+      "Quadratic",
+      "Quadratic equation"
+    ],
+    "kind": "text",
+    "note": "The quadratic formula solves it; the discriminant b² − 4ac tells you how many real roots you get.",
+    "family": "math:quadratic-degree-two",
+    "choices": [
+      "Quadratic",
+      "Cubic",
+      "Linear",
+      "Quartic"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What name is given to a whole number greater than 1 that is not prime, such as 4, 6, 8, 9 or 15?",
+    "answers": [
+      "Composite",
+      "Composite number"
+    ],
+    "kind": "text",
+    "note": "Every such number has a factor other than 1 and itself; 1 is neither prime nor composite, which still annoys people.",
+    "family": "math:composite-number",
+    "choices": [
+      "Composite",
+      "Prime",
+      "Odd",
+      "Natural"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is the name of the relation, for a right-angled triangle, that the square of the hypotenuse equals the sum of the squares of the other two sides?",
+    "answers": [
+      "Pythagorean theorem",
+      "Pythagoras's theorem",
+      "a² + b² = c²"
+    ],
+    "kind": "text",
+    "note": "Clay tablets show the triples a thousand years before Pythagoras; the proof still occupies a page of Euclid.",
+    "family": "math:pythagorean-theorem",
+    "choices": [
+      "Pythagorean theorem",
+      "Thales' theorem",
+      "Law of sines",
+      "Law of cosines"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "In a right-angled triangle, what trigonometric ratio is the opposite side divided by the hypotenuse?",
+    "answers": [
+      "Sine",
+      "sin"
+    ],
+    "kind": "text",
+    "note": "SOHCAHTOA is the mnemonic; a unit-circle definition later lets sine talk to angles bigger than 90 degrees.",
+    "family": "math:sine-opposite",
+    "choices": [
+      "Sine",
+      "Cosine",
+      "Tangent",
+      "Cosecant"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "In a right-angled triangle, what trigonometric ratio is the adjacent side divided by the hypotenuse?",
+    "answers": [
+      "Cosine",
+      "cos"
+    ],
+    "kind": "text",
+    "note": "It is sine of the complementary angle; the name is a contraction of 'complementary sine'.",
+    "family": "math:cosine-adjacent",
+    "choices": [
+      "Cosine",
+      "Sine",
+      "Tangent",
+      "Secant"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What mathematical function, the inverse of exponentiation, turns multiplication into addition and was a navigator's friend before calculators?",
+    "answers": [
+      "Logarithm",
+      "Log"
+    ],
+    "kind": "text",
+    "note": "Napier published tables in 1614; the common log is base 10 and the natural log is base e.",
+    "family": "math:logarithm-inverse",
+    "choices": [
+      "Logarithm",
+      "Exponential",
+      "Factorial",
+      "Root"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What letter names the base of natural logarithms, a constant about 2.718 that appears in compound interest and growth?",
+    "answers": [
+      "e"
+    ],
+    "kind": "formula",
+    "note": "Euler popularised the symbol; (1 + 1/n)^n heads towards it as n grows, which is compound interest taken to the limit.",
+    "family": "math:e-constant",
+    "choices": [
+      "e",
+      "π",
+      "φ",
+      "i"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What name is given to a tiling of the plane by shapes with no gaps or overlaps, as in a honeycomb of hexagons?",
+    "answers": [
+      "Tessellation",
+      "Tiling"
+    ],
+    "kind": "text",
+    "note": "Regular tessellations use one regular polygon; only triangles, squares and hexagons manage that on the flat plane.",
+    "family": "math:tessellation-tiling",
+    "choices": [
+      "Tessellation",
+      "Fractal",
+      "Mosaic",
+      "Packing"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is the four-dimensional analogue of a cube, with 8 cubic cells and 16 vertices, sometimes drawn as a cube within a cube?",
+    "answers": [
+      "Tesseract",
+      "Hypercube",
+      "8-cell"
+    ],
+    "kind": "text",
+    "note": "A square is a 2-cube and a cube is a 3-cube; Salvador Dalí used the net of one as a crucifixion.",
+    "family": "math:tesseract-4d",
+    "choices": [
+      "Tesseract",
+      "Simplex",
+      "Pentachoron",
+      "Hypersphere"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What doughnut-shaped surface, generated by rotating a circle around an axis, is the usual example of a genus-1 surface?",
+    "answers": [
+      "Torus"
+    ],
+    "kind": "text",
+    "note": "A coffee cup is topologically the same because of the handle; video-game worlds that wrap left-to-right are tori in disguise.",
+    "family": "math:torus-doughnut",
+    "choices": [
+      "Torus",
+      "Möbius strip",
+      "Klein bottle",
+      "Sphere"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which ancient algorithm finds prime numbers by crossing out multiples of each prime in turn, starting from 2?",
+    "answers": [
+      "Sieve of Eratosthenes",
+      "Eratosthenes' sieve"
+    ],
+    "kind": "text",
+    "note": "Eratosthenes of Cyrene also measured the Earth; the sieve is still the first program many people write in a new language.",
+    "family": "math:sieve-eratosthenes",
+    "choices": [
+      "Sieve of Eratosthenes",
+      "Euclidean algorithm",
+      "Sieve of Sundaram",
+      "Atkin sieve"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which unproved conjecture, posed in 1742, claims that every even integer greater than 2 is the sum of two primes?",
+    "answers": [
+      "Goldbach's conjecture",
+      "Goldbach conjecture"
+    ],
+    "kind": "text",
+    "note": "Christian Goldbach wrote to Euler about it; computers have checked vast ranges, but a proof is still missing.",
+    "family": "math:goldbach-conjecture",
+    "choices": [
+      "Goldbach's conjecture",
+      "Twin prime conjecture",
+      "Collatz conjecture",
+      "Catalan's conjecture"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What name is given to a pair of prime numbers that differ by two, such as 11 and 13 or 17 and 19?",
+    "answers": [
+      "Twin primes",
+      "Twin prime"
+    ],
+    "kind": "text",
+    "note": "There are infinitely many primes, but whether infinitely many such pairs exist is still open; Zhang Yitang's bounded gaps were a 2013 shock.",
+    "family": "math:twin-primes",
+    "choices": [
+      "Twin primes",
+      "Cousin primes",
+      "Sexy primes",
+      "Sophie Germain primes"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "In statistics, what measure of spread is the square root of the variance, often written with a lower-case sigma?",
+    "answers": [
+      "Standard deviation"
+    ],
+    "kind": "text",
+    "note": "A small one means the data hug the mean; IQ tests and exam marking schemes both live on this scale.",
+    "family": "math:standard-deviation",
+    "choices": [
+      "Standard deviation",
+      "Variance",
+      "Range",
+      "Mean absolute deviation"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which bell-shaped probability distribution, also called Gaussian, is the usual model for measurement error and many natural totals?",
+    "answers": [
+      "Normal distribution",
+      "Gaussian distribution",
+      "Bell curve"
+    ],
+    "kind": "text",
+    "note": "The central limit theorem explains why sums look like it; the 68–95–99.7 rule is the rule of thumb for its widths.",
+    "family": "math:normal-distribution",
+    "choices": [
+      "Normal distribution",
+      "Poisson distribution",
+      "Uniform distribution",
+      "Binomial distribution"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "In calculus, what name is given to the instantaneous rate of change of a function, the slope of its tangent line?",
+    "answers": [
+      "Derivative",
+      "Differential coefficient"
+    ],
+    "kind": "text",
+    "note": "Newton and Leibniz found it independently; velocity is the derivative of position, which is why the notation stuck.",
+    "family": "math:derivative-slope",
+    "choices": [
+      "Derivative",
+      "Integral",
+      "Limit",
+      "Partial fraction"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "In calculus, what name is given to the operation that finds the area under a curve, the inverse of differentiation?",
+    "answers": [
+      "Integral",
+      "Integration",
+      "Antiderivative"
+    ],
+    "kind": "text",
+    "note": "The fundamental theorem of calculus links the two; a definite integral between a and b is a signed area.",
+    "family": "math:integral-area",
+    "choices": [
+      "Integral",
+      "Derivative",
+      "Series",
+      "Transform"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What word describes two figures that have the same shape and size, so one can be moved onto the other by rotation, reflection or translation?",
+    "answers": [
+      "Congruent",
+      "Congruence"
+    ],
+    "kind": "text",
+    "note": "Similar figures have the same shape but may differ in size; SAS, SSS and ASA are the usual triangle tests.",
+    "family": "math:congruent-figures",
+    "choices": [
+      "Congruent",
+      "Similar",
+      "Equal",
+      "Parallel"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 9th-century Persian mathematician of Baghdad, whose name gave us the word algorithm, wrote the founding text of algebra?",
+    "answers": [
+      "Al-Khwarizmi",
+      "Muhammad ibn Musa al-Khwarizmi"
+    ],
+    "kind": "name",
+    "note": "Al-jabr in his title became algebra; he also wrote on Hindu–Arabic numerals that Europe later adopted.",
+    "family": "math:al-khwarizmi-algebra",
+    "choices": [
+      "Al-Khwarizmi",
+      "Omar Khayyam",
+      "Al-Biruni",
+      "Avicenna"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Neoplatonist mathematician of Alexandria, one of the first named women in the subject's history, was murdered in 415 AD?",
+    "answers": [
+      "Hypatia"
+    ],
+    "kind": "name",
+    "note": "She taught philosophy and edited astronomical tables; later retellings made her a martyr of science, which is partly romance.",
+    "family": "math:hypatia-alexandria",
+    "choices": [
+      "Hypatia",
+      "Theon",
+      "Pandrosion",
+      "Maria Agnesi"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which German philosopher-mathematician independently invented calculus, gave us dy/dx notation, and also described binary arithmetic?",
+    "answers": [
+      "Gottfried Wilhelm Leibniz",
+      "Leibniz"
+    ],
+    "kind": "name",
+    "note": "The priority fight with Newton got ugly; the notation that survived the fight was mostly his.",
+    "family": "math:leibniz-calculus",
+    "choices": [
+      "Gottfried Wilhelm Leibniz",
+      "Isaac Newton",
+      "Pierre de Fermat",
+      "Brook Taylor"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "In a data set, what name is given to the value that appears most often?",
+    "answers": [
+      "Mode"
+    ],
+    "kind": "text",
+    "note": "A set can be bimodal or have no mode at all; fashion and the statistical sense share a Latin root for measure.",
+    "family": "math:mode-most",
+    "choices": [
+      "Mode",
+      "Mean",
+      "Median",
+      "Modulus"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Clay Millennium Prize problem asks whether every problem whose solution can be checked quickly can also be solved quickly?",
+    "answers": [
+      "P versus NP",
+      "P vs NP",
+      "P = NP"
+    ],
+    "kind": "text",
+    "note": "A yes would collapse a zoo of hard problems; almost nobody expects that, but a proof either way is worth a million dollars.",
+    "family": "math:p-versus-np",
+    "choices": [
+      "P versus NP",
+      "P versus PSPACE",
+      "NP versus co-NP",
+      "BQP versus NP"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Russian mathematician proved the Poincaré conjecture using Ricci flow, then declined both a Fields Medal and a Clay Prize million?",
+    "answers": [
+      "Grigori Perelman",
+      "Perelman",
+      "Grisha Perelman"
+    ],
+    "kind": "name",
+    "note": "Hamilton had launched the Ricci-flow programme; Perelman's 2002–03 preprints finished the three-dimensional case and then he walked away.",
+    "family": "math:perelman-poincare",
+    "choices": [
+      "Grigori Perelman",
+      "Andrew Wiles",
+      "Terence Tao",
+      "Richard Hamilton"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "For a convex polyhedron, what combination of vertices, edges and faces always equals 2, a fact often written V − E + F = 2?",
+    "answers": [
+      "Euler characteristic",
+      "Euler's formula",
+      "V − E + F = 2"
+    ],
+    "kind": "text",
+    "note": "A cube is 8 − 12 + 6 = 2; a torus has characteristic 0, which is why doughnuts are not topological spheres.",
+    "family": "math:euler-characteristic",
+    "choices": [
+      "Euler characteristic",
+      "Genus",
+      "Betti number",
+      "Chromatic number"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which non-Euclidean geometry, developed by Bolyai and Lobachevsky, allows many parallels through a point not on a given line?",
+    "answers": [
+      "Hyperbolic geometry"
+    ],
+    "kind": "text",
+    "note": "Gauss knew it and stayed quiet; Escher's circle-limit prints are the usual picture of the infinite tiling.",
+    "family": "math:hyperbolic-geometry",
+    "choices": [
+      "Hyperbolic geometry",
+      "Elliptic geometry",
+      "Spherical geometry",
+      "Projective geometry"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which aperiodic tiling of the plane, using two rhombs, was introduced by a British physicist-mathematician in the 1970s?",
+    "answers": [
+      "Penrose tiling"
+    ],
+    "kind": "text",
+    "note": "Roger Penrose found several versions; quasicrystals later showed nature had got there with atoms as well as cardboard.",
+    "family": "math:penrose-tiling",
+    "choices": [
+      "Penrose tiling",
+      "Voronoi tessellation",
+      "Wang tiles",
+      "Ammann–Beenker tiling"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which fractal set in the complex plane, defined by iterating z → z² + c, is the most famous picture of chaos in a computer?",
+    "answers": [
+      "Mandelbrot set"
+    ],
+    "kind": "text",
+    "note": "Benoit Mandelbrot popularised it at IBM; the boundary is infinitely wrinkly and still hides copies of the whole bug.",
+    "family": "math:mandelbrot-set",
+    "choices": [
+      "Mandelbrot set",
+      "Julia set",
+      "Cantor set",
+      "Sierpiński triangle"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which largest sporadic simple group has more than 8 × 10^53 elements and a smallest faithful representation of dimension 196,883?",
+    "answers": [
+      "Monster group",
+      "Fischer–Griess monster",
+      "Friendly giant"
+    ],
+    "kind": "text",
+    "note": "Griess constructed it by hand as the 'friendly giant'; monstrous moonshine later tied it to modular functions.",
+    "family": "math:monster-group",
+    "choices": [
+      "Monster group",
+      "Baby Monster",
+      "Mathieu group M24",
+      "Conway group Co1"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What Hebrew-letter name, with a subscript zero, denotes the smallest infinite cardinal, the size of the set of natural numbers?",
+    "answers": [
+      "Aleph-null",
+      "Aleph-nought",
+      "Aleph-zero",
+      "Aleph 0"
+    ],
+    "kind": "text",
+    "note": "Cantor showed the reals are strictly bigger; the continuum hypothesis asks whether anything sits between them.",
+    "family": "math:aleph-null",
+    "choices": [
+      "Aleph-null",
+      "Aleph-one",
+      "Beth-one",
+      "Omega"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which proof technique, used by Georg Cantor, shows that the real numbers are uncountable by constructing a number that dodges every list?",
+    "answers": [
+      "Diagonal argument",
+      "Cantor's diagonal argument",
+      "Diagonalisation"
+    ],
+    "kind": "text",
+    "note": "You flip the nth digit of the nth listed number; Turing later used a similar dodge on the halting problem.",
+    "family": "math:cantor-diagonal",
+    "choices": [
+      "Diagonal argument",
+      "Infinite descent",
+      "Compactness",
+      "Transfinite induction"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which set-theoretic axiom, formulated by Zermelo, says that from any collection of non-empty sets you can pick one element from each?",
+    "answers": [
+      "Axiom of choice",
+      "AC"
+    ],
+    "kind": "text",
+    "note": "It is equivalent to the well-ordering theorem; Banach–Tarski needs it, which is why some mathematicians still side-eye it.",
+    "family": "math:axiom-of-choice",
+    "choices": [
+      "Axiom of choice",
+      "Axiom of infinity",
+      "Axiom of replacement",
+      "Axiom of foundation"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which algorithm, described in Euclid's Elements, finds the greatest common divisor of two integers by repeated remainders?",
+    "answers": [
+      "Euclidean algorithm"
+    ],
+    "kind": "text",
+    "note": "It is fast even for huge numbers; Bézout's identity, that gcd is a combination of the two inputs, falls out of the same steps.",
+    "family": "math:euclidean-algorithm",
+    "choices": [
+      "Euclidean algorithm",
+      "Sieve of Eratosthenes",
+      "Newton's method",
+      "Gaussian elimination"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which theorem, known to Chinese mathematicians by the 3rd century, solves a system of congruences with pairwise coprime moduli?",
+    "answers": [
+      "Chinese remainder theorem",
+      "CRT"
+    ],
+    "kind": "text",
+    "note": "Sunzi's puzzle about remainders 2, 3 and 2 on division by 3, 5 and 7 is the textbook example; RSA hardware still uses it.",
+    "family": "math:chinese-remainder",
+    "choices": [
+      "Chinese remainder theorem",
+      "Fermat's little theorem",
+      "Wilson's theorem",
+      "Euler's theorem"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which function φ(n), named for Euler, counts how many integers from 1 to n − 1 are coprime to n?",
+    "answers": [
+      "Euler's totient",
+      "Euler's totient function",
+      "φ(n)",
+      "Euler's phi function"
+    ],
+    "kind": "text",
+    "note": "For a prime p it is p − 1; Euler's theorem then says a^φ(n) ≡ 1 mod n when a is coprime to n.",
+    "family": "math:euler-totient",
+    "choices": [
+      "Euler's totient",
+      "Möbius function",
+      "Partition function",
+      "Sigma function"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What name is given to a prime of the form 2^p − 1, which can only possibly be prime if the exponent p itself is prime?",
+    "answers": [
+      "Mersenne prime"
+    ],
+    "kind": "text",
+    "note": "Marin Mersenne listed them in the 1600s; GIMPS still hunts larger ones on spare computers, and they yield even perfect numbers.",
+    "family": "math:mersenne-prime",
+    "choices": [
+      "Mersenne prime",
+      "Fermat prime",
+      "Sophie Germain prime",
+      "Wilson prime"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 20th-century French mathematician rebuilt algebraic geometry with schemes, then later withdrew from public mathematics?",
+    "answers": [
+      "Alexander Grothendieck",
+      "Grothendieck"
+    ],
+    "kind": "name",
+    "note": "EGA and SGA are the monuments; he left IHÉS over military funding and spent his last decades in the Ariège.",
+    "family": "math:grothendieck-schemes",
+    "choices": [
+      "Alexander Grothendieck",
+      "Jean-Pierre Serre",
+      "André Weil",
+      "Pierre Deligne"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Hungarian-American polymath helped found game theory, wrote the EDVAC computer report, and axiomatised a model of set theory?",
+    "answers": [
+      "John von Neumann",
+      "von Neumann",
+      "János von Neumann"
+    ],
+    "kind": "name",
+    "note": "The architecture that stores programs in memory still bears his name; he also worked on the Manhattan Project and on self-reproducing automata.",
+    "family": "math:von-neumann",
+    "choices": [
+      "John von Neumann",
+      "Alan Turing",
+      "John Nash",
+      "Stanislaw Ulam"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "In geometry, what name is given to the maximum number of equal non-overlapping spheres that can touch a central sphere of the same size?",
+    "answers": [
+      "Kissing number"
+    ],
+    "kind": "text",
+    "note": "In three dimensions it is 12, as Newton thought; Gregory suspected 13, and a proof took until the 1950s.",
+    "family": "math:kissing-number",
+    "choices": [
+      "Kissing number",
+      "Packing density",
+      "Coordination number",
+      "Newton number"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which German algebraist, after whom a theorem linking symmetries to conservation laws is named, transformed abstract algebra in the 1920s?",
+    "answers": [
+      "Emmy Noether",
+      "Amalie Emmy Noether"
+    ],
+    "kind": "name",
+    "note": "Noether's theorem is daily bread in physics; Göttingen made her wait for a proper post, and Bryn Mawr took her after 1933.",
+    "family": "math:emmy-noether",
+    "choices": [
+      "Emmy Noether",
+      "Sophie Germain",
+      "Hilda Geiringer",
+      "Olga Taussky-Todd"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Iranian-born mathematician, the first woman to win a Fields Medal, worked on the dynamics of Riemann surfaces?",
+    "answers": [
+      "Maryam Mirzakhani"
+    ],
+    "kind": "name",
+    "note": "She received the medal in 2014 and died in 2017; her pictures of moduli space made billiards on polygons a deep subject.",
+    "family": "math:mirzakhani-fields",
+    "choices": [
+      "Maryam Mirzakhani",
+      "Ingrid Daubechies",
+      "Karen Uhlenbeck",
+      "Claire Voisin"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which French mathematician, killed in a duel in 1832 at the age of 20, founded group theory in a letter written the night before?",
+    "answers": [
+      "Évariste Galois",
+      "Evariste Galois",
+      "Galois"
+    ],
+    "kind": "name",
+    "note": "His criterion decides which polynomial equations can be solved by radicals; the manuscript survived, just, and Liouville later published it.",
+    "family": "math:galois-duel",
+    "choices": [
+      "Évariste Galois",
+      "Niels Henrik Abel",
+      "Augustin-Louis Cauchy",
+      "Paolo Ruffini"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "How many problems did David Hilbert pose to the International Congress of Mathematicians in Paris in 1900, a list that shaped a century?",
+    "answers": [
+      "23"
+    ],
+    "kind": "number",
+    "note": "Some, such as the continuum hypothesis, were later shown independent; others, such as the Riemann hypothesis, are still open.",
+    "family": "math:hilbert-23",
+    "choices": [
+      "23",
+      "10",
+      "16",
+      "24"
+    ]
   }
 ]

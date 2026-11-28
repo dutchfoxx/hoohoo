@@ -214,7 +214,7 @@ function tokensOf(input: string): string[] {
   return input.split(" ").filter((token) => token && !ARTICLES.has(token));
 }
 
-export function damerau(a: string, b: string, limit = 99): number {
+function damerau(a: string, b: string, limit = 99): number {
   if (a === b) return 0;
   const al = a.length;
   const bl = b.length;
@@ -406,6 +406,12 @@ function parseSpokenYear(phrase: string): number | null {
   return null;
 }
 
+function numericAlias(answer: string): number | null {
+  const compact = answer.replace(/,/g, "").replace(/\s/g, "");
+  if (/^-?\d+(\.\d+)?$/.test(compact)) return Number(compact);
+  return parseLooseNumber(answer, "");
+}
+
 function parseLooseNumber(user: string, question: string): number | null {
   const cleaned = cleanNumberPhrase(user);
   const direct = parseNumberWords(cleaned);
@@ -516,11 +522,16 @@ export function matchAnswer(raw: string, question: Pick<Question, "prompt" | "an
   }
 
   if (kind === "number") {
-    const expected = Number(String(canonical).replace(/,/g, ""));
+    const expected = question.answers
+      .map(numericAlias)
+      .filter((value): value is number => value !== null);
+    const primary = expected[0];
     const parsed = parseLooseNumber(userRaw, question.prompt);
-    if (parsed === null || Number.isNaN(expected)) return finish("wrong", "none", canonical);
-    if (parsed === expected) return finish("correct", "exact", canonical, canonical);
-    if (Math.abs(parsed - expected) === 1) return finish("close", "near", canonical);
+    if (parsed === null || primary === undefined) return finish("wrong", "none", canonical);
+    const hit = expected.findIndex((value) => value === parsed);
+    if (hit === 0) return finish("correct", "exact", canonical, canonical);
+    if (hit > 0) return finish("correct", "alias", canonical, question.answers[hit] ?? canonical);
+    if (Math.abs(parsed - primary) === 1) return finish("close", "near", canonical);
     return finish("wrong", "none", canonical);
   }
 
@@ -619,20 +630,4 @@ export function matchAnswer(raw: string, question: Pick<Question, "prompt" | "an
     return finish("close", "near", canonical);
   }
   return finish("wrong", "none", canonical);
-}
-
-export function distinctAlternatives(answers: string[]): string[] {
-  if (answers.length < 2) return [];
-  const canon = normalize(answers[0] ?? "");
-  const seen = new Set<string>([canon]);
-  const extras: string[] = [];
-  for (const answer of answers.slice(1)) {
-    const norm = normalize(answer);
-    if (!norm || seen.has(norm)) continue;
-    seen.add(norm);
-    if (damerau(norm, canon, 3) <= 2 && compact(norm) !== compact(canon)) continue;
-    if (damerau(compact(norm), compact(canon), 3) <= 2) continue;
-    extras.push(answer);
-  }
-  return extras;
 }

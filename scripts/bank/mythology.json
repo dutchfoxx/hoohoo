@@ -707,5 +707,959 @@
       "Huitzilopochtli",
       "Tezcatlipoca"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "In Greek mythology, which brother of Zeus rules the underworld and lends his name to that realm of the dead?",
+    "answers": [
+      "Hades",
+      "Pluto"
+    ],
+    "kind": "name",
+    "note": "The Romans called him Pluto; mortals avoided saying Hades aloud, which is why you hear 'the wealthy one' in older texts.",
+    "family": "myth:hades-underworld",
+    "choices": [
+      "Hades",
+      "Thanatos",
+      "Cronus",
+      "Ares"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Greek god of music, prophecy and the sun drove a chariot of light and spoke through the oracle at Delphi?",
+    "answers": [
+      "Apollo"
+    ],
+    "kind": "name",
+    "note": "He is Artemis's twin; the Homeric Hymn has him claim Delphi after slaying the serpent Python.",
+    "family": "myth:apollo-delphi",
+    "choices": [
+      "Apollo",
+      "Helios",
+      "Hermes",
+      "Dionysus"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Greek goddess of wisdom and strategy sprang fully armed from the head of Zeus and is symbolised by an owl?",
+    "answers": [
+      "Athena",
+      "Athene",
+      "Pallas Athena"
+    ],
+    "kind": "name",
+    "note": "Athens named itself for her after the olive-tree contest with Poseidon; the Parthenon is her great temple.",
+    "family": "myth:athena-owl",
+    "choices": [
+      "Athena",
+      "Hera",
+      "Artemis",
+      "Demeter"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In Norse myth, which one-eyed Allfather rules Asgard, receives slain warriors in Valhalla, and gives Wednesday its name?",
+    "answers": [
+      "Odin",
+      "Woden",
+      "Wotan"
+    ],
+    "kind": "name",
+    "note": "He traded an eye at Mímir's well for wisdom; his spear is Gungnir and his eight-legged horse is Sleipnir.",
+    "family": "myth:odin-allfather",
+    "choices": [
+      "Odin",
+      "Thor",
+      "Tyr",
+      "Loki"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In ancient Egyptian religion, which sun god sailed a barque across the sky by day and through the underworld by night?",
+    "answers": [
+      "Ra",
+      "Re",
+      "Amun-Ra"
+    ],
+    "kind": "name",
+    "note": "He was later fused with Amun as Amun-Ra; the scarab rolling the sun is one of his morning forms, Khepri.",
+    "family": "myth:ra-sun-barque",
+    "choices": [
+      "Ra",
+      "Horus",
+      "Osiris",
+      "Ptah"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Egyptian goddess of magic and motherhood reassembled her husband Osiris and raised their son Horus?",
+    "answers": [
+      "Isis"
+    ],
+    "kind": "name",
+    "note": "Her cult spread across the Roman world; the knot of Isis, the tyet, is a common amulet on mummy wrappings.",
+    "family": "myth:isis-magic",
+    "choices": [
+      "Isis",
+      "Hathor",
+      "Nephthys",
+      "Sekhmet"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Hindu god of the Trimurti is the destroyer and transformer, often shown with a third eye and the Ganges in his hair?",
+    "answers": [
+      "Shiva"
+    ],
+    "kind": "name",
+    "note": "His dance as Nataraja beats the rhythm of creation and ruin; the lingam is a principal aniconic form in temples.",
+    "family": "myth:shiva-destroyer",
+    "choices": [
+      "Shiva",
+      "Vishnu",
+      "Brahma",
+      "Indra"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Hindu preserver god of the Trimurti sleeps on the serpent Shesha and appears on Earth as avatars such as Rama and Krishna?",
+    "answers": [
+      "Vishnu"
+    ],
+    "kind": "name",
+    "note": "Ten principal avatars make up the Dashavatara; the next, Kalki, is still to come at the end of the age.",
+    "family": "myth:vishnu-preserver",
+    "choices": [
+      "Vishnu",
+      "Shiva",
+      "Brahma",
+      "Ganesha"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Greek hero of Ithaca thought up the Trojan Horse and then spent ten years getting home from Troy?",
+    "answers": [
+      "Odysseus",
+      "Ulysses"
+    ],
+    "kind": "name",
+    "note": "Homer's Odyssey is his travel diary of monsters and hospitality; the Romans knew him as Ulysses.",
+    "family": "myth:odysseus-ithaca",
+    "choices": [
+      "Odysseus",
+      "Achilles",
+      "Agamemnon",
+      "Ajax"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Athenian hero entered the Cretan Labyrinth with Ariadne's thread and slew the Minotaur?",
+    "answers": [
+      "Theseus"
+    ],
+    "kind": "name",
+    "note": "He later became a legendary king of Athens; abandoning Ariadne on Naxos is the stain on the homecoming.",
+    "family": "myth:theseus-labyrinth",
+    "choices": [
+      "Theseus",
+      "Perseus",
+      "Heracles",
+      "Jason"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Greek hero led the Argonauts to Colchis to seize the Golden Fleece, with help from the sorceress Medea?",
+    "answers": [
+      "Jason"
+    ],
+    "kind": "name",
+    "note": "The Argo was the first ship in some tellings; Medea's later revenge in Corinth is a darker second act.",
+    "family": "myth:jason-argonauts",
+    "choices": [
+      "Jason",
+      "Theseus",
+      "Perseus",
+      "Orpheus"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Thracian musician descended to the underworld to fetch his wife Eurydice, then lost her by looking back?",
+    "answers": [
+      "Orpheus"
+    ],
+    "kind": "name",
+    "note": "His lyre could charm stones and Furies; Maenads later tore him apart, and his head kept singing down a river.",
+    "family": "myth:orpheus-lyre",
+    "choices": [
+      "Orpheus",
+      "Apollo",
+      "Pan",
+      "Linus"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Spartan queen, said to be the most beautiful woman in the world, was taken to Troy by Paris and so started a war?",
+    "answers": [
+      "Helen",
+      "Helen of Troy"
+    ],
+    "kind": "name",
+    "note": "Whether she went willingly depends on the poet; Marlowe later gave her the face that launched a thousand ships.",
+    "family": "myth:helen-troy",
+    "choices": [
+      "Helen",
+      "Clytemnestra",
+      "Penelope",
+      "Cassandra"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which twin, suckled by a she-wolf with his brother Remus, is said to have founded Rome in 753 BC?",
+    "answers": [
+      "Romulus"
+    ],
+    "kind": "name",
+    "note": "He killed Remus in a quarrel over walls; the city's name and the first king list both start with him.",
+    "family": "myth:romulus-founder",
+    "choices": [
+      "Romulus",
+      "Remus",
+      "Aeneas",
+      "Numa"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In Arthurian legend, which wizard and prophet advised King Arthur and was later imprisoned by Nimue or Viviane?",
+    "answers": [
+      "Merlin",
+      "Myrddin"
+    ],
+    "kind": "name",
+    "note": "Geoffrey of Monmouth mixed a Welsh wild-man poet with Ambrosius; later romances made him Arthur's court magician.",
+    "family": "myth:merlin-wizard",
+    "choices": [
+      "Merlin",
+      "Mordred",
+      "Taliesin",
+      "Gwydion"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In Norse myth, what is the name of the rainbow bridge that links Midgard to Asgard and is guarded by Heimdall?",
+    "answers": [
+      "Bifröst",
+      "Bifrost",
+      "Bilröst"
+    ],
+    "kind": "place",
+    "note": "At Ragnarök the fire-giant Surtr's host is fated to storm it; some poems call the bridge trembling or brightly coloured.",
+    "family": "myth:bifrost-rainbow",
+    "choices": [
+      "Bifröst",
+      "Gjallarbrú",
+      "Rainbow Serpent",
+      "Asgard Road"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Greek goddess of the hunt and the moon is Apollo's twin and was worshipped as a protector of wild animals?",
+    "answers": [
+      "Artemis"
+    ],
+    "kind": "name",
+    "note": "The Romans called her Diana; Actaeon was turned into a stag for seeing her bathe, then killed by his own hounds.",
+    "family": "myth:artemis-hunt",
+    "choices": [
+      "Artemis",
+      "Athena",
+      "Hestia",
+      "Selene"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Greek messenger god wears winged sandals, invented the lyre, and guides souls to the underworld?",
+    "answers": [
+      "Hermes"
+    ],
+    "kind": "name",
+    "note": "The Romans called him Mercury; his caduceus of two snakes is often mixed up with the medical staff of Asclepius.",
+    "family": "myth:hermes-caduceus",
+    "choices": [
+      "Hermes",
+      "Iris",
+      "Apollo",
+      "Pan"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Greek god of wine, theatre and ecstasy was born twice, once from Semele and again from Zeus's thigh?",
+    "answers": [
+      "Dionysus",
+      "Bacchus"
+    ],
+    "kind": "name",
+    "note": "His followers were Maenads; tragedy and comedy both grew out of his festivals in Athens.",
+    "family": "myth:dionysus-wine",
+    "choices": [
+      "Dionysus",
+      "Pan",
+      "Apollo",
+      "Priapus"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Norse goddess of love, war and seiðr magic rides a chariot pulled by cats and receives some of the slain in Fólkvangr?",
+    "answers": [
+      "Freyja",
+      "Freya"
+    ],
+    "kind": "name",
+    "note": "Her necklace is Brísingamen; she is not the same as Frigg, though the two were sometimes blurred in later sources.",
+    "family": "myth:freyja-cats",
+    "choices": [
+      "Freyja",
+      "Frigg",
+      "Sif",
+      "Idunn"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Norse watchman of the gods guards Bifröst, will blow Gjallarhorn at Ragnarök, and is said to hear grass grow?",
+    "answers": [
+      "Heimdall",
+      "Heimdallr"
+    ],
+    "kind": "name",
+    "note": "He is the son of nine mothers in some poems; at the end of the world he and Loki kill each other.",
+    "family": "myth:heimdall-horn",
+    "choices": [
+      "Heimdall",
+      "Vidar",
+      "Tyr",
+      "Bragi"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which enormous serpent of Norse myth encircles Midgard and is fated to kill and be killed by Thor at Ragnarök?",
+    "answers": [
+      "Jörmungandr",
+      "Jormungand",
+      "Midgard Serpent"
+    ],
+    "kind": "name",
+    "note": "Thor once fished it up on an ox-head; the poisoned last fight is why Thor takes nine steps and falls.",
+    "family": "myth:jormungandr-serpent",
+    "choices": [
+      "Jörmungandr",
+      "Níðhöggr",
+      "Fenrir",
+      "Fafnir"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which falcon-headed Egyptian god avenged his father Osiris and whose eye became a symbol of protection and wholeness?",
+    "answers": [
+      "Horus"
+    ],
+    "kind": "name",
+    "note": "Horus the Younger battled Set for the throne; the wedjat eye was a mathematical as well as a magical sign.",
+    "family": "myth:horus-falcon",
+    "choices": [
+      "Horus",
+      "Ra",
+      "Thoth",
+      "Anubis"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Egyptian god of deserts and storms murdered his brother Osiris and later fought their son Horus for the throne?",
+    "answers": [
+      "Set",
+      "Seth",
+      "Sutekh"
+    ],
+    "kind": "name",
+    "note": "Early on he also protected Ra's barque from the serpent Apep; later theology made him a foreigner's villain.",
+    "family": "myth:set-desert",
+    "choices": [
+      "Set",
+      "Apep",
+      "Sobek",
+      "Anubis"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Hindu goddess of time and destruction is often shown with a garland of heads, a lolling tongue and a skirt of arms?",
+    "answers": [
+      "Kali"
+    ],
+    "kind": "name",
+    "note": "She is a fierce form of the Great Goddess; in the battle with Raktabija she drinks the blood that would otherwise spawn clones.",
+    "family": "myth:kali-garland",
+    "choices": [
+      "Kali",
+      "Durga",
+      "Parvati",
+      "Chamunda"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which vanara hero of the Ramayana leaps to Lanka, finds Sita, and is a model of devoted service to Rama?",
+    "answers": [
+      "Hanuman"
+    ],
+    "kind": "name",
+    "note": "He is son of the wind god Vayu in many tellings; burning Lanka with his tail is the comic-book chapter everyone remembers.",
+    "family": "myth:hanuman-leap",
+    "choices": [
+      "Hanuman",
+      "Sugriva",
+      "Vali",
+      "Jambavan"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which sorceress of Aeaea turned Odysseus's men into pigs before he stayed a year and won his crew back?",
+    "answers": [
+      "Circe"
+    ],
+    "kind": "name",
+    "note": "Hermes gave Odysseus moly as an antidote; later poets made her a tragic exile rather than only a witch.",
+    "family": "myth:circe-pigs",
+    "choices": [
+      "Circe",
+      "Calypso",
+      "Medea",
+      "Scylla"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Cyclops, a son of Poseidon, trapped Odysseus in a cave and was blinded after drinking the wine of 'Nobody'?",
+    "answers": [
+      "Polyphemus"
+    ],
+    "kind": "name",
+    "note": "The Nobody trick is why the other Cyclopes did not help; the curse that followed delayed the voyage home.",
+    "family": "myth:polyphemus-cyclops",
+    "choices": [
+      "Polyphemus",
+      "Antiphates",
+      "Polyphemus of Thrace",
+      "Geryon"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which bird-women of Greek myth lured sailors onto rocks with song, until Odysseus had himself lashed to the mast?",
+    "answers": [
+      "Sirens",
+      "the Sirens"
+    ],
+    "kind": "name",
+    "note": "Homer does not give them bird bodies; later vases do. Orpheus out-sang them on the Argo.",
+    "family": "myth:sirens-song",
+    "choices": [
+      "Sirens",
+      "Harpies",
+      "Furies",
+      "Graeae"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Trojan hero, son of Venus, wandered to Italy after Troy's fall and is the ancestor of the Romans in Virgil's epic?",
+    "answers": [
+      "Aeneas"
+    ],
+    "kind": "name",
+    "note": "The Aeneid sends him through Carthage and the underworld; his son Iulus was claimed by the Julian house.",
+    "family": "myth:aeneas-virgil",
+    "choices": [
+      "Aeneas",
+      "Hector",
+      "Ascanius",
+      "Turnus"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which king of Uruk, two-thirds divine, is the hero of a Mesopotamian epic in which he befriends Enkidu and seeks immortality?",
+    "answers": [
+      "Gilgamesh"
+    ],
+    "kind": "name",
+    "note": "The standard version is from Ashurbanipal's library; Utnapishtim's flood tale is the epic's still-startling inset story.",
+    "family": "myth:gilgamesh-uruk",
+    "choices": [
+      "Gilgamesh",
+      "Enkidu",
+      "Sargon",
+      "Etana"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Geatish hero of an Old English epic fights Grendel, Grendel's mother, and, in old age, a dragon?",
+    "answers": [
+      "Beowulf"
+    ],
+    "kind": "name",
+    "note": "The unique manuscript survived a library fire; Seamus Heaney later made the alliterative monster-slaying famous again.",
+    "family": "myth:beowulf-geat",
+    "choices": [
+      "Beowulf",
+      "Sigurd",
+      "Arthur",
+      "Cú Chulainn"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which many-headed water serpent of Lerna grew two heads for each one cut off, until Heracles and Iolaus cauterised the necks?",
+    "answers": [
+      "Hydra",
+      "Lernaean Hydra"
+    ],
+    "kind": "text",
+    "note": "The crab Cancer pinched Heracles' foot mid-fight and was promoted to a constellation; the last immortal head was buried under a rock.",
+    "family": "myth:hydra-lerna",
+    "choices": [
+      "Hydra",
+      "Chimera",
+      "Python",
+      "Ladon"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which riddling monster of Thebes, with a woman's head and a lion's body, killed travellers until Oedipus answered her riddle?",
+    "answers": [
+      "Sphinx"
+    ],
+    "kind": "text",
+    "note": "The riddle is about four, two and three legs through a life; she threw herself from a rock when Oedipus solved it.",
+    "family": "myth:sphinx-thebes",
+    "choices": [
+      "Sphinx",
+      "Chimera",
+      "Harpy",
+      "Griffin"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which mythical bird lives for centuries, burns itself, and is reborn from the ashes, a Greek telling of the Egyptian Bennu?",
+    "answers": [
+      "Phoenix"
+    ],
+    "kind": "text",
+    "note": "Herodotus placed it in Egypt; Roman poets then made the pyre-and-rebirth image that still sells insurance logos.",
+    "family": "myth:phoenix-ashes",
+    "choices": [
+      "Phoenix",
+      "Bennu",
+      "Garuda",
+      "Simurgh"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "In Arthurian legend, which misty island of apples is the place where the wounded king is taken after his last battle?",
+    "answers": [
+      "Avalon",
+      "Avallon",
+      "Isle of Avalon"
+    ],
+    "kind": "place",
+    "note": "Geoffrey of Monmouth named it; later writers put Morgan le Fay there as a healer rather than only a rival.",
+    "family": "myth:avalon-apples",
+    "choices": [
+      "Avalon",
+      "Camelot",
+      "Glastonbury",
+      "Lyonesse"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which hero of the Ulster Cycle, born Sétanta, took up arms as a boy and fought in a warp-spasm with the spear Gáe Bolg?",
+    "answers": [
+      "Cú Chulainn",
+      "Cu Chulainn",
+      "Cuchulainn"
+    ],
+    "kind": "name",
+    "note": "He earned the name after killing Culann's hound and offering to replace it; the Táin Bó Cúailnge is his great cattle-raid.",
+    "family": "myth:cu-chulainn",
+    "choices": [
+      "Cú Chulainn",
+      "Fionn mac Cumhaill",
+      "Lugh",
+      "Diarmuid"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which many-skilled god of the Tuatha Dé Danann, whose festival is Lughnasadh, wielded an unstoppable spear?",
+    "answers": [
+      "Lugh",
+      "Lug",
+      "Lú"
+    ],
+    "kind": "name",
+    "note": "He arrived at Tara as a samildánach, master of every art; his Welsh cousin is Lleu Llaw Gyffes.",
+    "family": "myth:lugh-spear",
+    "choices": [
+      "Lugh",
+      "Dagda",
+      "Nuada",
+      "Ogma"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 'good god' of Irish myth owned an inexhaustible cauldron, a club that could kill and revive, and a living harp?",
+    "answers": [
+      "Dagda",
+      "The Dagda",
+      "Eochaid Ollathair"
+    ],
+    "kind": "name",
+    "note": "He is a father-figure of the Tuatha Dé; the cauldron of plenty is one of the four treasures of the people of the goddess Danu.",
+    "family": "myth:dagda-cauldron",
+    "choices": [
+      "Dagda",
+      "Lugh",
+      "Nuada",
+      "Manannán"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "In Irish folklore, which female spirit wails to announce an imminent death, her name meaning 'woman of the fairy mound'?",
+    "answers": [
+      "Banshee",
+      "Bean sí",
+      "Bean sidhe"
+    ],
+    "kind": "text",
+    "note": "Families of certain names were said to have their own; the comb and the washing of shrouds are later trappings.",
+    "family": "myth:banshee-wail",
+    "choices": [
+      "Banshee",
+      "Dullahan",
+      "Pooka",
+      "Merrow"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "In Irish folklore, which headless horseman carries his own grinning head and uses a spine as a whip?",
+    "answers": [
+      "Dullahan"
+    ],
+    "kind": "text",
+    "note": "If he stops at your door and calls your name, the story ends badly; gold is said to drive him off, which is convenient for jewellers.",
+    "family": "myth:dullahan-headless",
+    "choices": [
+      "Dullahan",
+      "Banshee",
+      "Headless Horseman of Sleepy Hollow",
+      "Nuckelavee"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "In Slavic folklore, which deathless sorcerer hides his soul in a needle inside an egg, inside a duck, inside a hare, inside a chest?",
+    "answers": [
+      "Koschei",
+      "Koschei the Deathless",
+      "Kashchei"
+    ],
+    "kind": "name",
+    "note": "Heroes have to smash the nested containers; Stravinsky's Firebird ballet put him on the stage in orange light.",
+    "family": "myth:koschei-deathless",
+    "choices": [
+      "Koschei",
+      "Baba Yaga",
+      "Koshchei the Wise",
+      "Zmey Gorynych"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "In Russian folklore, which glowing bird's stolen feathers set princes on quests, often into the garden of a tsar or a deathless wizard?",
+    "answers": [
+      "Firebird",
+      "Zhar-ptitsa"
+    ],
+    "kind": "text",
+    "note": "Catching it is rarely the end of the tale; a grey wolf or a clever horse usually has to finish the job.",
+    "family": "myth:firebird-zhar",
+    "choices": [
+      "Firebird",
+      "Phoenix",
+      "Simurgh",
+      "Roc"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "In Norse legend, which dwarf-turned-dragon sleeps on a cursed hoard of Andvari's gold until Sigurd slays him?",
+    "answers": [
+      "Fafnir"
+    ],
+    "kind": "name",
+    "note": "Tasting the dragon's blood lets Sigurd understand birds; Wagner's Fafner is the same greedy shape-changer.",
+    "family": "myth:fafnir-dragon",
+    "choices": [
+      "Fafnir",
+      "Níðhöggr",
+      "Jörmungandr",
+      "Glaurung"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "In Norse myth, what is the name of Odin's spear, said never to miss its mark and often used to start a battle?",
+    "answers": [
+      "Gungnir"
+    ],
+    "kind": "text",
+    "note": "Dwarves forged it; oaths sworn on its point were binding, which is a risky piece of cutlery for a god of broken treaties.",
+    "family": "myth:gungnir-spear",
+    "choices": [
+      "Gungnir",
+      "Mjölnir",
+      "Gram",
+      "Gungnir's sister"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Norse goddess kept the golden apples that maintained the gods' youth, until a giant abducted her with Loki's help?",
+    "answers": [
+      "Iðunn",
+      "Idunn",
+      "Idun"
+    ],
+    "kind": "name",
+    "note": "Loki lured her out with a story about new apples; without her, the Aesir went grey until she was stolen back as a nut.",
+    "family": "myth:idunn-apples",
+    "choices": [
+      "Iðunn",
+      "Sif",
+      "Freyja",
+      "Frigg"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Hawaiian goddess of volcanoes is said to live in the crater of Kīlauea and to appear as an old woman or a beautiful young one?",
+    "answers": [
+      "Pele"
+    ],
+    "kind": "name",
+    "note": "Offerings of gin and ohelo berries still turn up at the rim; her sister Nāmaka is a sea goddess and a rival.",
+    "family": "myth:pele-volcano",
+    "choices": [
+      "Pele",
+      "Poliʻahu",
+      "Hiʻiaka",
+      "Kapo"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Andean creator god, often shown as a bearded traveller with a staff, rose from Lake Titicaca in Inca tradition?",
+    "answers": [
+      "Viracocha",
+      "Wiracocha",
+      "Con-Tici Viracocha"
+    ],
+    "kind": "name",
+    "note": "He made the sun and moon and walked away across the Pacific; Spanish chroniclers eagerly compared him to a wandering apostle.",
+    "family": "myth:viracocha-creator",
+    "choices": [
+      "Viracocha",
+      "Inti",
+      "Pachamama",
+      "Illapa"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Aztec god of night and discord, whose name means 'Smoking Mirror', was a rival of Quetzalcoatl and often appeared as a jaguar?",
+    "answers": [
+      "Tezcatlipoca"
+    ],
+    "kind": "name",
+    "note": "Obsidian mirrors were his cult objects; the Toxcatl festival once centred on a captivating impersonator of the god.",
+    "family": "myth:tezcatlipoca-mirror",
+    "choices": [
+      "Tezcatlipoca",
+      "Huitzilopochtli",
+      "Xipe Totec",
+      "Mixcoatl"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "In the Babylonian Enuma Elish, which salt-water chaos dragon is split in two by Marduk to make the sky and the earth?",
+    "answers": [
+      "Tiamat"
+    ],
+    "kind": "name",
+    "note": "Her consort is Apsu of the fresh waters; Marduk's fifty names celebrate the butchery that organised the cosmos.",
+    "family": "myth:tiamat-dragon",
+    "choices": [
+      "Tiamat",
+      "Leviathan",
+      "Rahab",
+      "Lotan"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which patron god of Babylon, armed with winds and a net, slew Tiamat and became king of the Mesopotamian gods?",
+    "answers": [
+      "Marduk"
+    ],
+    "kind": "name",
+    "note": "The New Year akītu festival reenacted his victory; his temple was Esagila, beside the ziggurat Etemenanki.",
+    "family": "myth:marduk-babylon",
+    "choices": [
+      "Marduk",
+      "Enlil",
+      "Ashur",
+      "Nabu"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Colchian sorceress helped Jason win the Golden Fleece, fled with him, and in Euripides' play kills their children in Corinth?",
+    "answers": [
+      "Medea"
+    ],
+    "kind": "name",
+    "note": "She is granddaughter of Helios; Seneca and later operas kept the infanticide, which older epics treated more briefly.",
+    "family": "myth:medea-colchis",
+    "choices": [
+      "Medea",
+      "Circe",
+      "Pasiphaë",
+      "Ariadne"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Athenian craftsman designed the Labyrinth for Minos, then escaped Crete on wings of feathers and wax with his son Icarus?",
+    "answers": [
+      "Daedalus"
+    ],
+    "kind": "name",
+    "note": "Ovid has him warn Icarus not to fly too high or low; in Sicily he was later said to have built marvels for a new king.",
+    "family": "myth:daedalus-wings",
+    "choices": [
+      "Daedalus",
+      "Hephaestus",
+      "Talos",
+      "Icarus"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Shinto storm god, brother of Amaterasu, slew the eight-headed serpent Yamata no Orochi and found the sword Kusanagi in its tail?",
+    "answers": [
+      "Susanoo",
+      "Susano-o",
+      "Susanowo"
+    ],
+    "kind": "name",
+    "note": "He was banished from the heavens for ruining his sister's weaving hall; the sword later became one of Japan's three imperial treasures.",
+    "family": "myth:susanoo-orochi",
+    "choices": [
+      "Susanoo",
+      "Tsukuyomi",
+      "Takemikazuchi",
+      "Ōkuninushi"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Mesopotamian queen of the underworld, sister of Inanna, rules Irkalla and detained the love goddess on her descent?",
+    "answers": [
+      "Ereshkigal"
+    ],
+    "kind": "name",
+    "note": "The poem of Inanna's descent has her hang her sister on a hook; Nergal later becomes her consort in another tale.",
+    "family": "myth:ereshkigal-irkalla",
+    "choices": [
+      "Ereshkigal",
+      "Inanna",
+      "Ereshkigal of Thebes",
+      "Namtar"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "In the Welsh Mabinogi, which woman was conjured from flowers as a wife for Lleu, then turned into an owl for betraying him?",
+    "answers": [
+      "Blodeuwedd"
+    ],
+    "kind": "name",
+    "note": "Gwydion and Math made her from oak, broom and meadowsweet; her name means flower-face, which is bleak once she is a bird.",
+    "family": "myth:blodeuwedd-owl",
+    "choices": [
+      "Blodeuwedd",
+      "Arianrhod",
+      "Rhiannon",
+      "Branwen"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "In Norse myth, which dragon or serpent gnaws the roots of Yggdrasil and is also said to chew corpses on the shore of Náströnd?",
+    "answers": [
+      "Níðhöggr",
+      "Nidhogg",
+      "Níðhögg"
+    ],
+    "kind": "name",
+    "note": "Ratatoskr the squirrel ferries insults between this dragon and the eagle at the tree's crown; the name suggests spite or malice.",
+    "family": "myth:nidhogg-roots",
+    "choices": [
+      "Níðhöggr",
+      "Fafnir",
+      "Jörmungandr",
+      "Garm"
+    ]
   }
 ]

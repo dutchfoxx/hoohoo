@@ -1,3 +1,4 @@
+import { shuffle } from "./shuffle.ts";
 import {
   MAX_DIFFICULTY,
   type Category,
@@ -6,7 +7,7 @@ import {
   type Question,
 } from "./types.ts";
 
-export type TimerSeconds = 0 | 5 | 10 | 15 | 20;
+export type TimerSeconds = 0 | 10 | 15 | 20;
 
 export type PlayMode = "single" | "multi";
 
@@ -28,7 +29,9 @@ export function bucketKey(question: Question): string {
   return question.category;
 }
 
-export function poolFor(questions: Question[], settings: RoundSettings): Question[] {
+export type PoolCard = Pick<Question, "category" | "difficulty"> & { topic?: string };
+
+export function poolFor<T extends PoolCard>(questions: readonly T[], settings: RoundSettings): T[] {
   const selected = new Set(settings.categories);
   const imageTopics = new Set(settings.imageTopics ?? []);
   const topics = new Set(settings.mapTopics);
@@ -44,17 +47,6 @@ export function poolFor(questions: Question[], settings: RoundSettings): Questio
     }
     return selected.has(question.category);
   });
-}
-
-function shuffle<T>(items: T[], random: () => number): T[] {
-  const copy = [...items];
-  for (let index = copy.length - 1; index > 0; index--) {
-    const swap = Math.floor(random() * (index + 1));
-    const current = copy[index];
-    copy[index] = copy[swap];
-    copy[swap] = current;
-  }
-  return copy;
 }
 
 /**

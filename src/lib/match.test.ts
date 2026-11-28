@@ -10,6 +10,7 @@ function question(partial: Partial<Question> & Pick<Question, "prompt" | "answer
     difficulty: 1,
     kind: "text",
     ...partial,
+    choices: partial.choices ?? ["", "", "", ""],
   };
 }
 

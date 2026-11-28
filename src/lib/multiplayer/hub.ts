@@ -1,0 +1,310 @@
+import { sql } from "../db.ts";
+import {
+  type ClientQuestion,
+  type PublicPlayer,
+  type RevealPayload,
+  type RoomPhase,
+  type Standing,
+  type WireMessage,
+  normalizeRoomCode,
+  randomId,
+  randomRoomCode,
+} from "./protocol.ts";
+
+export type HubPlayer = {
+  id: string;
+  name: string;
+  locked: boolean;
+  score: number;
+  streak: number;
+  typedPoints: number;
+  input: string;
+  mode: "type" | "choice" | "pin";
+};
+
+export type RoomRecord = {
+  code: string;
+  hostSecret: string;
+  hostPlays: boolean;
+  phase: RoomPhase;
+  question?: ClientQuestion;
+  reveal?: RevealPayload;
+  standings: Standing[];
+  roundIndex: number;
+  roundTotal: number;
+  players: HubPlayer[];
+};
+
+type RoomRow = {
+  code: string;
+  host_secret: string;
+  host_plays: boolean | string | number;
+  phase: string;
+  question: unknown;
+  reveal: unknown;
+  standings: unknown;
+  round_index: number | string;
+  round_total: number | string;
+};
+
+type PlayerRow = {
+  id: string;
+  name: string;
+  locked: boolean | string | number;
+  score: number | string;
+  streak: number | string;
+  typed_points: number | string;
+  input: string;
+  mode: string;
+};
+
+function asBool(value: boolean | string | number): boolean {
+  return value === true || value === "t" || value === "true" || value === 1 || value === "1";
+}
+
+function asJson<T>(value: unknown, fallback: T): T {
+  if (value == null) return fallback;
+  if (typeof value === "string") {
+    try {
+      return JSON.parse(value) as T;
+    } catch {
+      return fallback;
+    }
+  }
+  return value as T;
+}
+
+function ranks(players: HubPlayer[]): PublicPlayer[] {
+  const ordered = [...players].sort((a, b) => b.score - a.score || a.name.localeCompare(b.name));
+  return ordered.map((player, index) => ({
+    id: player.id,
+    name: player.name,
+    locked: player.locked,
+    score: player.score,
+    rank: index + 1,
+  }));
+}
+
+function mapPlayer(row: PlayerRow): HubPlayer {
+  const mode = row.mode === "choice" || row.mode === "pin" ? row.mode : "type";
+  return {
+    id: row.id,
+    name: row.name,
+    locked: asBool(row.locked),
+    score: Number(row.score) || 0,
+    streak: Number(row.streak) || 0,
+    typedPoints: Number(row.typed_points) || 0,
+    input: row.input ?? "",
+    mode,
+  };
+}
+
+function mapRoom(row: RoomRow, players: HubPlayer[]): RoomRecord {
+  const phase = (["lobby", "question", "reveal", "results"] as const).includes(row.phase as RoomPhase)
+    ? (row.phase as RoomPhase)
+    : "lobby";
+  return {
+    code: row.code,
+    hostSecret: row.host_secret,
+    hostPlays: asBool(row.host_plays),
+    phase,
+    question: asJson<ClientQuestion | undefined>(row.question, undefined),
+    reveal: asJson<RevealPayload | undefined>(row.reveal, undefined),
+    standings: asJson<Standing[]>(row.standings, []),
+    roundIndex: Number(row.round_index) || 0,
+    roundTotal: Number(row.round_total) || 0,
+    players,
+  };
+}
+
+export function snapshot(room: RoomRecord): Extract<WireMessage, { type: "STATE_SYNC" }> {
+  return {
+    type: "STATE_SYNC",
+    phase: room.phase,
+    players: ranks(room.players),
+    question: room.question,
+    reveal: room.reveal,
+    standings: room.standings,
+    hostPlays: room.hostPlays,
+    roundIndex: room.roundIndex,
+    roundTotal: room.roundTotal,
+  };
+}
+
+export async function getRoom(code: string): Promise<RoomRecord | undefined> {
+  const normalized = normalizeRoomCode(code);
+  if (!normalized) return undefined;
+  const rooms = await sql<RoomRow>("select * from rooms where code = $1", [normalized]);
+  const row = rooms[0];
+  if (!row) return undefined;
+  const players = await sql<PlayerRow>(
+    "select id, name, locked, score, streak, typed_points, input, mode from players where code = $1",
+    [normalized],
+  );
+  return mapRoom(row, players.map(mapPlayer));
+}
+
+export async function createRoom(): Promise<{ code: string; hostSecret: string }> {
+  await sql("delete from rooms where created_at < now() - interval '12 hours'");
+  for (let attempt = 0; attempt < 12; attempt++) {
+    const code = randomRoomCode();
+    const hostSecret = randomId();
+    try {
+      await sql(
+        "insert into rooms (code, host_secret, phase) values ($1, $2, 'lobby')",
+        [code, hostSecret],
+      );
+      return { code, hostSecret };
+    } catch {
+      /* code collision */
+    }
+  }
+  throw new Error("Could not open a table.");
+}
+
+export async function joinRoom(code: string, playerName: string, playerId?: string): Promise<HubPlayer | null> {
+  const room = await getRoom(code);
+  if (!room) return null;
+  const name = playerName.trim().slice(0, 14);
+  if (!name) return null;
+  const existing = playerId ? room.players.find((player) => player.id === playerId) : undefined;
+  const id = existing?.id ?? randomId();
+  if (existing) {
+    await sql("update players set name = $1 where id = $2", [name, id]);
+    return { ...existing, name };
+  }
+  await sql(
+    "insert into players (id, code, name) values ($1, $2, $3)",
+    [id, room.code, name],
+  );
+  return {
+    id,
+    name,
+    locked: false,
+    score: 0,
+    streak: 0,
+    typedPoints: 0,
+    input: "",
+    mode: "type",
+  };
+}
+
+export async function kickPlayer(code: string, hostSecret: string, playerId: string): Promise<boolean> {
+  const room = await getRoom(code);
+  if (!room || room.hostSecret !== hostSecret) return false;
+  await sql("delete from players where code = $1 and id = $2", [room.code, playerId]);
+  return true;
+}
+
+export async function setHostPlays(code: string, hostSecret: string, on: boolean): Promise<boolean> {
+  const room = await getRoom(code);
+  if (!room || room.hostSecret !== hostSecret) return false;
+  await sql("update rooms set host_plays = $1, updated_at = now() where code = $2", [on, room.code]);
+  return true;
+}
+
+export async function startQuestion(
+  code: string,
+  hostSecret: string,
+  question: ClientQuestion,
+): Promise<boolean> {
+  const room = await getRoom(code);
+  if (!room || room.hostSecret !== hostSecret) return false;
+  await sql(
+    `update rooms set phase = 'question', question = $1::jsonb, reveal = null,
+      round_index = $2, round_total = $3, updated_at = now() where code = $4`,
+    [JSON.stringify(question), question.index, question.total, room.code],
+  );
+  await sql(
+    "update players set locked = false, input = '', mode = 'type' where code = $1",
+    [room.code],
+  );
+  return true;
+}
+
+export async function submitAnswer(
+  code: string,
+  playerId: string,
+  input: string,
+  mode: "type" | "choice" | "pin",
+): Promise<boolean> {
+  const room = await getRoom(code);
+  if (!room || room.phase !== "question") return false;
+  const player = room.players.find((item) => item.id === playerId);
+  if (!player) return false;
+  const safeMode = mode === "choice" || mode === "pin" ? mode : "type";
+  await sql(
+    "update players set input = $1, mode = $2, locked = true where id = $3 and code = $4",
+    [input.slice(0, 200), safeMode, playerId, room.code],
+  );
+  return true;
+}
+
+export async function revealQuestion(
+  code: string,
+  hostSecret: string,
+  payload: RevealPayload,
+  standings: Standing[],
+): Promise<boolean> {
+  const room = await getRoom(code);
+  if (!room || room.hostSecret !== hostSecret) return false;
+  if (room.phase === "reveal") return true;
+  await sql(
+    `update rooms set phase = 'reveal', reveal = $1::jsonb, standings = $2::jsonb, updated_at = now()
+     where code = $3`,
+    [JSON.stringify(payload), JSON.stringify(standings), room.code],
+  );
+  for (const result of payload.results) {
+    const standing = standings.find((item) => item.id === result.id);
+    await sql(
+      "update players set score = $1, streak = $2, typed_points = $3, locked = true where id = $4 and code = $5",
+      [result.score, standing?.streak ?? 0, standing?.typedPoints ?? 0, result.id, room.code],
+    );
+  }
+  return true;
+}
+
+export async function finishRound(code: string, hostSecret: string, standings: Standing[]): Promise<boolean> {
+  const room = await getRoom(code);
+  if (!room || room.hostSecret !== hostSecret) return false;
+  await sql(
+    `update rooms set phase = 'results', question = null, reveal = null, standings = $1::jsonb,
+      updated_at = now() where code = $2`,
+    [JSON.stringify(standings), room.code],
+  );
+  return true;
+}
+
+export async function resetLobby(code: string, hostSecret: string): Promise<boolean> {
+  const room = await getRoom(code);
+  if (!room || room.hostSecret !== hostSecret) return false;
+  await sql(
+    `update rooms set phase = 'lobby', question = null, reveal = null, standings = '[]'::jsonb,
+      round_index = 0, round_total = 0, updated_at = now() where code = $1`,
+    [room.code],
+  );
+  await sql(
+    `update players set locked = false, input = '', score = 0, streak = 0, typed_points = 0, mode = 'type'
+     where code = $1`,
+    [room.code],
+  );
+  return true;
+}
+
+export async function playerAnswers(
+  code: string,
+): Promise<
+  { id: string; name: string; input: string; mode: HubPlayer["mode"]; score: number; streak: number; typedPoints: number }[]
+> {
+  const room = await getRoom(code);
+  if (!room) return [];
+  return room.players.map((player) => ({
+    id: player.id,
+    name: player.name,
+    input: player.input,
+    mode: player.mode,
+    score: player.score,
+    streak: player.streak,
+    typedPoints: player.typedPoints,
+  }));
+}

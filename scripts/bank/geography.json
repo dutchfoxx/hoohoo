@@ -744,5 +744,950 @@
       "Bouvet Island",
       "Saint Helena"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is the capital city of France, home to the Eiffel Tower and the Louvre?",
+    "answers": [
+      "Paris"
+    ],
+    "kind": "place",
+    "note": "The city sits in a loop of the Seine; 'City of Light' first referred to early street lamps, not just the art.",
+    "family": "geo:paris",
+    "choices": [
+      "Paris",
+      "Lyon",
+      "Marseille",
+      "Brussels"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is the capital city of Canada, chosen as a lumber-town compromise between Toronto and Montreal?",
+    "answers": [
+      "Ottawa"
+    ],
+    "kind": "place",
+    "note": "Queen Victoria picked it in 1857, partly because it sat on the border of English and French Canada and was harder to invade than a St Lawrence port.",
+    "family": "geo:ottawa",
+    "choices": [
+      "Ottawa",
+      "Toronto",
+      "Montreal",
+      "Vancouver"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which South American river has the largest discharge of any river on Earth?",
+    "answers": [
+      "Amazon",
+      "Amazon River",
+      "River Amazon"
+    ],
+    "kind": "place",
+    "note": "At its mouth it can dump more fresh water in a day than some famous rivers manage in a month, staining the Atlantic for hundreds of kilometres.",
+    "family": "geo:amazon-river",
+    "choices": [
+      "Amazon",
+      "Paraná",
+      "Orinoco",
+      "São Francisco"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is the capital city of New Zealand, sitting on a famously windy harbour at the south of the North Island?",
+    "answers": [
+      "Wellington"
+    ],
+    "kind": "place",
+    "note": "It is the world's southernmost capital of a sovereign state; Māori know the harbour as Te Whanganui-a-Tara.",
+    "family": "geo:wellington",
+    "choices": [
+      "Wellington",
+      "Auckland",
+      "Christchurch",
+      "Dunedin"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In which Southeast Asian country would you find the vast temple complex of Angkor Wat?",
+    "answers": [
+      "Cambodia"
+    ],
+    "kind": "place",
+    "note": "The 12th-century temple began as a Hindu shrine to Vishnu and later became Buddhist; it still occupies the centre of Cambodia's flag.",
+    "family": "geo:angkor-cambodia",
+    "choices": [
+      "Cambodia",
+      "Thailand",
+      "Vietnam",
+      "Laos"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which body of water separates southern England from northern France?",
+    "answers": [
+      "English Channel",
+      "the English Channel",
+      "La Manche"
+    ],
+    "kind": "place",
+    "note": "The French call it La Manche, 'the sleeve'. The Strait of Dover is its narrowest pinch, little more than 30 kilometres across.",
+    "family": "geo:english-channel",
+    "choices": [
+      "English Channel",
+      "North Sea",
+      "Irish Sea",
+      "Bay of Biscay"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is the largest in Africa by land area, most of it Sahara?",
+    "answers": [
+      "Algeria"
+    ],
+    "kind": "place",
+    "note": "It overtook Sudan when South Sudan seceded in 2011. Almost the entire population lives on a thin Mediterranean strip.",
+    "family": "geo:algeria-area",
+    "choices": [
+      "Algeria",
+      "Sudan",
+      "Democratic Republic of the Congo",
+      "Libya"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is the capital city of Argentina, a vast port whose Spanish name means 'fair winds'?",
+    "answers": [
+      "Buenos Aires"
+    ],
+    "kind": "place",
+    "note": "The metro area holds more than a third of the country's people, and the city's tango halls sit on what was once a muddy riverbank of the Plata.",
+    "family": "geo:buenos-aires",
+    "choices": [
+      "Buenos Aires",
+      "Córdoba",
+      "Rosario",
+      "Montevideo"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which island is the largest in the Mediterranean Sea, sitting just off the toe of Italy's boot?",
+    "answers": [
+      "Sicily"
+    ],
+    "kind": "place",
+    "note": "Mount Etna, one of the world's most active volcanoes, dominates the east; the island has been Greek, Roman, Arab, Norman, and Spanish in turn.",
+    "family": "geo:sicily",
+    "choices": [
+      "Sicily",
+      "Sardinia",
+      "Cyprus",
+      "Corsica"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is the capital city of Japan, the most populous metropolitan area on Earth?",
+    "answers": [
+      "Tokyo"
+    ],
+    "kind": "place",
+    "note": "It was called Edo until 1868, when the Meiji emperor moved east from Kyoto and the 'eastern capital' got its modern name.",
+    "family": "geo:tokyo",
+    "choices": [
+      "Tokyo",
+      "Kyoto",
+      "Osaka",
+      "Yokohama"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which sacred Indian river, personified as a goddess, flows from the Himalayas across the north Indian plain to the Bay of Bengal?",
+    "answers": [
+      "Ganges",
+      "Ganga",
+      "River Ganges",
+      "the Ganges"
+    ],
+    "kind": "place",
+    "note": "Hindus bathe at Varanasi to wash away sin. Together with the Brahmaputra it builds the world's largest river delta in Bangladesh.",
+    "family": "geo:ganges",
+    "choices": [
+      "Ganges",
+      "Indus",
+      "Yamuna",
+      "Godavari"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is the capital city of Iceland, the world's northernmost capital of a sovereign state?",
+    "answers": [
+      "Reykjavík",
+      "Reykjavik"
+    ],
+    "kind": "place",
+    "note": "The name means 'bay of smokes', a nod to geothermal steam. On winter nights the streetlights can look up at the aurora rather than fight it.",
+    "family": "geo:reykjavik",
+    "choices": [
+      "Reykjavík",
+      "Akureyri",
+      "Tórshavn",
+      "Nuuk"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which South African city is overlooked by the flat-topped sandstone landmark Table Mountain?",
+    "answers": [
+      "Cape Town"
+    ],
+    "kind": "place",
+    "note": "A tablecloth of cloud often spills over the summit. The city is the legislative capital, while Pretoria and Bloemfontein take the other two branches.",
+    "family": "geo:cape-town",
+    "choices": [
+      "Cape Town",
+      "Johannesburg",
+      "Durban",
+      "Pretoria"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which river is the longest in Asia, flowing across China from the Tibetan Plateau to the East China Sea near Shanghai?",
+    "answers": [
+      "Yangtze",
+      "Yangtze River",
+      "Chang Jiang",
+      "Yangzi"
+    ],
+    "kind": "place",
+    "note": "Chinese speakers call it Chang Jiang, the 'long river'. The Three Gorges Dam on its middle course is the world's largest hydroelectric station.",
+    "family": "geo:yangtze",
+    "choices": [
+      "Yangtze",
+      "Yellow River",
+      "Mekong",
+      "Brahmaputra"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Of which West African country is Accra the capital?",
+    "answers": [
+      "Ghana"
+    ],
+    "kind": "place",
+    "note": "It was the first sub-Saharan African colony to win independence, in 1957, and was named for a medieval gold-trading empire that actually sat to the north.",
+    "family": "geo:accra-ghana",
+    "choices": [
+      "Ghana",
+      "Nigeria",
+      "Ivory Coast",
+      "Togo"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which autonomous Danish territory is the largest island in the world?",
+    "answers": [
+      "Greenland"
+    ],
+    "kind": "place",
+    "note": "Most of it sits under an ice sheet up to three kilometres thick. If that ice melted, global sea levels would rise by about seven metres.",
+    "family": "geo:greenland",
+    "choices": [
+      "Greenland",
+      "New Guinea",
+      "Borneo",
+      "Madagascar"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is the capital city of Ethiopia, also the headquarters of the African Union?",
+    "answers": [
+      "Addis Ababa"
+    ],
+    "kind": "place",
+    "note": "The name means 'new flower' in Amharic. At about 2,400 metres it is one of the world's highest capitals, which is why visiting football teams gasp.",
+    "family": "geo:addis-ababa",
+    "choices": [
+      "Addis Ababa",
+      "Asmara",
+      "Nairobi",
+      "Khartoum"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which strategic strait at the mouth of the Persian Gulf separates Iran from the Arabian Peninsula?",
+    "answers": [
+      "Strait of Hormuz",
+      "Hormuz"
+    ],
+    "kind": "place",
+    "note": "A huge share of the world's seaborne oil has to squeeze through this choke point, which is why navies treat it as a global pulse.",
+    "family": "geo:hormuz",
+    "choices": [
+      "Strait of Hormuz",
+      "Strait of Malacca",
+      "Bab el-Mandeb",
+      "Bosporus"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is the purpose-built capital of Myanmar, announced in 2005 and carved out of scrub north of Yangon?",
+    "answers": [
+      "Naypyidaw",
+      "Nay Pyi Taw",
+      "Naypyitaw"
+    ],
+    "kind": "place",
+    "note": "The junta moved ministries in secret, leaving a city of empty eight-lane roads and a parliament complex the size of a small town.",
+    "family": "geo:naypyidaw",
+    "choices": [
+      "Naypyidaw",
+      "Yangon",
+      "Mandalay",
+      "Bagan"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is the capital of Turkey, an inland Anatolian city that replaced Istanbul in 1923?",
+    "answers": [
+      "Ankara"
+    ],
+    "kind": "place",
+    "note": "Atatürk chose it as a break with the Ottoman court on the Bosphorus. The Hittite ruins of Gordion lie just to the west.",
+    "family": "geo:ankara",
+    "choices": [
+      "Ankara",
+      "Istanbul",
+      "Izmir",
+      "Bursa"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which coastal desert of Namibia and Angola is often cited as the world's oldest desert?",
+    "answers": [
+      "Namib",
+      "Namib Desert"
+    ],
+    "kind": "place",
+    "note": "Some dunes near Sossusvlei rise more than 300 metres. The cold Benguela Current offshore is why rain so rarely makes it inland.",
+    "family": "geo:namib",
+    "choices": [
+      "Namib",
+      "Kalahari",
+      "Karoo",
+      "Danakil"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is the capital of Mongolia, often ranked as the coldest capital city on Earth?",
+    "answers": [
+      "Ulaanbaatar",
+      "Ulan Bator"
+    ],
+    "kind": "place",
+    "note": "The name means 'red hero'. January averages sit well below −20°C, and a ring of coal-heated ger districts can bury the city in smog.",
+    "family": "geo:ulaanbaatar",
+    "choices": [
+      "Ulaanbaatar",
+      "Astana",
+      "Bishkek",
+      "Ulan-Ude"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which river flows from the Tibetan Plateau through six countries before spreading into Vietnam's Nine Dragons delta?",
+    "answers": [
+      "Mekong",
+      "Mekong River"
+    ],
+    "kind": "place",
+    "note": "China, Myanmar, Laos, Thailand, Cambodia, and Vietnam all share it. In Cambodia the Tonlé Sap tributary famously reverses flow with the monsoon.",
+    "family": "geo:mekong",
+    "choices": [
+      "Mekong",
+      "Irrawaddy",
+      "Salween",
+      "Red River"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which rocky headland at the southern tip of South America's Hornos Island is the classic rounding-point from Atlantic to Pacific?",
+    "answers": [
+      "Cape Horn",
+      "the Horn"
+    ],
+    "kind": "place",
+    "note": "Westerlies, ice, and a sudden shelf make it a graveyard of sailing ships. Magellan's strait is the sheltered alternative to the north.",
+    "family": "geo:cape-horn",
+    "choices": [
+      "Cape Horn",
+      "Cape of Good Hope",
+      "Cape Leeuwin",
+      "Cape Farewell"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which of the five oceans is the smallest and shallowest, centred on the North Pole?",
+    "answers": [
+      "Arctic Ocean",
+      "the Arctic"
+    ],
+    "kind": "place",
+    "note": "Much of it is a seasonally frozen basin rather than a wide open sea, which is why 19th-century maps sometimes refused to call it an ocean at all.",
+    "family": "geo:arctic-ocean",
+    "choices": [
+      "Arctic Ocean",
+      "Southern Ocean",
+      "Indian Ocean",
+      "Atlantic Ocean"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which mountain, the world's second-highest, stands on the Pakistan–China border in the Karakoram?",
+    "answers": [
+      "K2",
+      "Mount Godwin-Austen",
+      "Chhogori"
+    ],
+    "kind": "place",
+    "note": "Surveyors named it for being the second peak in their Karakoram list. It has no local holy-name consensus, and its fatality rate dwarfs Everest's.",
+    "family": "geo:k2",
+    "choices": [
+      "K2",
+      "Kangchenjunga",
+      "Nanga Parbat",
+      "Broad Peak"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is the capital city of Peru, founded by the Spanish on the Pacific coastal desert rather than in the Inca highlands?",
+    "answers": [
+      "Lima"
+    ],
+    "kind": "place",
+    "note": "Pizarro called it the City of Kings. A cool garúa mist keeps the capital grey for months even though almost no rain falls.",
+    "family": "geo:lima",
+    "choices": [
+      "Lima",
+      "Cusco",
+      "Arequipa",
+      "Quito"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country, an archipelago of more than 13,000 islands, is the world's largest island state by area and population?",
+    "answers": [
+      "Indonesia"
+    ],
+    "kind": "place",
+    "note": "It stretches farther east to west than the continental United States and is the most populous Muslim-majority country on Earth.",
+    "family": "geo:indonesia-islands",
+    "choices": [
+      "Indonesia",
+      "Philippines",
+      "Japan",
+      "Malaysia"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is the capital of Morocco, a royal city on the Atlantic that is often skipped by tourists heading to Casablanca or Marrakesh?",
+    "answers": [
+      "Rabat"
+    ],
+    "kind": "place",
+    "note": "The king resides here, not in Casablanca, whose fame owes more to a Hollywood film than to the constitution. Salé sits just across the Bou Regreg.",
+    "family": "geo:rabat",
+    "choices": [
+      "Rabat",
+      "Casablanca",
+      "Marrakesh",
+      "Fez"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which African great lake is the world's longest freshwater lake and the second-deepest after Baikal?",
+    "answers": [
+      "Lake Tanganyika",
+      "Tanganyika"
+    ],
+    "kind": "place",
+    "note": "It fills a Rift Valley trench shared by Tanzania, the DRC, Burundi, and Zambia, and holds an extraordinary flock of endemic cichlid fish.",
+    "family": "geo:tanganyika",
+    "choices": [
+      "Lake Tanganyika",
+      "Lake Malawi",
+      "Lake Turkana",
+      "Lake Albert"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which tropic line, at about 23.5 degrees north, marks the northern edge of the tropics?",
+    "answers": [
+      "Tropic of Cancer",
+      "Cancer"
+    ],
+    "kind": "text",
+    "note": "In June the noon sun sits overhead here. It currently crosses Mexico, Egypt, Saudi Arabia, India, and southern China, among others.",
+    "family": "geo:tropic-cancer",
+    "choices": [
+      "Tropic of Cancer",
+      "Tropic of Capricorn",
+      "Arctic Circle",
+      "Equator"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Southeast Asian capital on Java was known as Batavia during Dutch colonial rule?",
+    "answers": [
+      "Jakarta"
+    ],
+    "kind": "place",
+    "note": "It is sinking as groundwater is pumped out, which is one reason Indonesia has begun building a new capital, Nusantara, in Borneo.",
+    "family": "geo:jakarta",
+    "choices": [
+      "Jakarta",
+      "Surabaya",
+      "Bandung",
+      "Singapore"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which river is the longest in Europe, flowing entirely within Russia to the Caspian Sea?",
+    "answers": [
+      "Volga",
+      "Volga River"
+    ],
+    "kind": "place",
+    "note": "It is Mother Volga in Russian song, a trade spine of the khanates and the tsars, and today a staircase of vast Soviet-era reservoirs.",
+    "family": "geo:volga",
+    "choices": [
+      "Volga",
+      "Danube",
+      "Dnieper",
+      "Don"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Pacific archipelago, famous for giant tortoises and Darwin's finches, belongs to Ecuador?",
+    "answers": [
+      "Galápagos Islands",
+      "Galapagos",
+      "Galápagos"
+    ],
+    "kind": "place",
+    "note": "The name comes from an old Spanish word for tortoise. Cold upwellings make the equator here surprisingly cool, and the islands are still volcanically restless.",
+    "family": "geo:galapagos",
+    "choices": [
+      "Galápagos Islands",
+      "Juan Fernández Islands",
+      "Revillagigedo Islands",
+      "Cocos Island"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is the capital of Kazakhstan, a planned city on the steppe that briefly took the name Nur-Sultan?",
+    "answers": [
+      "Astana",
+      "Nur-Sultan",
+      "Nursultan"
+    ],
+    "kind": "place",
+    "note": "It has been Akmola, Astana, Nur-Sultan, and Astana again. Architects were handed a blank frozen plain and produced a skyline of golden cones and a giant tent mall.",
+    "family": "geo:astana",
+    "choices": [
+      "Astana",
+      "Almaty",
+      "Tashkent",
+      "Bishkek"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is the capital of Bhutan, one of the few world capitals without a single traffic light?",
+    "answers": [
+      "Thimphu"
+    ],
+    "kind": "place",
+    "note": "A white-gloved officer still directs cars at the main junction. The city sits in a Himalayan valley and only became the official capital in 1961.",
+    "family": "geo:thimphu",
+    "choices": [
+      "Thimphu",
+      "Paro",
+      "Punakha",
+      "Gangtok"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which inland delta in Botswana, a UNESCO site, spills the Okavango River into the Kalahari instead of the sea?",
+    "answers": [
+      "Okavango Delta",
+      "Okavango"
+    ],
+    "kind": "place",
+    "note": "It is one of the world's largest inland deltas. Seasonal floods turn dry woodland into a maze of papyrus channels that elephants wade like streets.",
+    "family": "geo:okavango",
+    "choices": [
+      "Okavango Delta",
+      "Nile Delta",
+      "Niger Delta",
+      "Zambezi Delta"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is the name of the ocean trench in the western Pacific that contains Challenger Deep, the deepest known point in the ocean?",
+    "answers": [
+      "Mariana Trench",
+      "Marianas Trench"
+    ],
+    "kind": "place",
+    "note": "Challenger Deep plunges nearly 11 kilometres. If you dropped Everest into it, the summit would still sit more than a mile under the waves.",
+    "family": "geo:mariana-trench",
+    "choices": [
+      "Mariana Trench",
+      "Tonga Trench",
+      "Japan Trench",
+      "Puerto Rico Trench"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is the capital of Tajikistan, a city whose name means 'Monday' after a once-a-week market?",
+    "answers": [
+      "Dushanbe"
+    ],
+    "kind": "place",
+    "note": "It was a village until Soviet planners needed a Tajik capital. The city sits on the Varzob River with the Pamirs rising not far to the east.",
+    "family": "geo:dushanbe",
+    "choices": [
+      "Dushanbe",
+      "Bishkek",
+      "Ashgabat",
+      "Khujand"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Central Asian lake, once one of the world's largest, shrank to remnant basins after Soviet irrigation diverted its feeder rivers?",
+    "answers": [
+      "Aral Sea",
+      "Aral"
+    ],
+    "kind": "place",
+    "note": "The Amu Darya and Syr Darya were tapped for cotton. Abandoned trawlers now sit in sand, and a smaller North Aral has been partly revived by a Kazakh dam.",
+    "family": "geo:aral-sea",
+    "choices": [
+      "Aral Sea",
+      "Lake Balkhash",
+      "Caspian Sea",
+      "Issyk-Kul"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which dormant volcano in Russia's Caucasus is generally counted as the highest peak in Europe?",
+    "answers": [
+      "Mount Elbrus",
+      "Elbrus"
+    ],
+    "kind": "place",
+    "note": "The two-headed summit stands 5,642 metres above sea level. Whether the Caucasus counts as Europe is a geographer's argument; quizmasters usually say yes.",
+    "family": "geo:elbrus",
+    "choices": [
+      "Mount Elbrus",
+      "Mont Blanc",
+      "Mount Kazbek",
+      "Dykh-Tau"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Bolivian city, the world's highest de facto capital, is the seat of government while Sucre remains the constitutional capital?",
+    "answers": [
+      "La Paz"
+    ],
+    "kind": "place",
+    "note": "It sits in a canyon about 3,650 metres up, with El Alto even higher on the rim. Thin air and a dramatic airport approach are part of the civic brand.",
+    "family": "geo:la-paz",
+    "choices": [
+      "La Paz",
+      "Sucre",
+      "Santa Cruz",
+      "Quito"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which cold desert stretches across southern Mongolia and northern China, a sea of gravel more than of sand?",
+    "answers": [
+      "Gobi Desert",
+      "Gobi"
+    ],
+    "kind": "place",
+    "note": "The name means 'waterless place' in Mongolian. Fossil hunters have pulled Velociraptor and dinosaur eggs from its Cretaceous dunes.",
+    "family": "geo:gobi",
+    "choices": [
+      "Gobi Desert",
+      "Taklamakan",
+      "Ordos",
+      "Karakum"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is the highest mountain on the Australian mainland, a modest peak in the Snowy Mountains of New South Wales?",
+    "answers": [
+      "Mount Kosciuszko",
+      "Kosciuszko",
+      "Mount Kościuszko"
+    ],
+    "kind": "place",
+    "note": "It was named by a Polish-born explorer for the hero Tadeusz Kościuszko. Australia's true highest peak, Mawson Peak, sits on distant Heard Island.",
+    "family": "geo:kosciuszko",
+    "choices": [
+      "Mount Kosciuszko",
+      "Mount Townsend",
+      "Mount Bogong",
+      "Mount Cook"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Bolivian salt flat is the world's largest, so level that satellites use it to calibrate altimeters?",
+    "answers": [
+      "Salar de Uyuni",
+      "Uyuni",
+      "Uyuni salt flat"
+    ],
+    "kind": "place",
+    "note": "After rain it becomes a giant mirror. Beneath the crust lie vast lithium brines, which is why electric-car chemistry has put this white desert on the map.",
+    "family": "geo:uyuni",
+    "choices": [
+      "Salar de Uyuni",
+      "Salar de Atacama",
+      "Bonneville Salt Flats",
+      "Etosha Pan"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Russian Baltic exclave, squeezed between Poland and Lithuania, was the German city of Königsberg until 1945?",
+    "answers": [
+      "Kaliningrad"
+    ],
+    "kind": "place",
+    "note": "Immanuel Kant spent his life there. After the war the German population was expelled, and the ice-free port became a Soviet, then Russian, naval outpost.",
+    "family": "geo:kaliningrad",
+    "choices": [
+      "Kaliningrad",
+      "Gdansk",
+      "Klaipėda",
+      "Murmansk"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which cape, not the Cape of Good Hope, is the southernmost point of the African continent, where the Atlantic and Indian Oceans are said to meet?",
+    "answers": [
+      "Cape Agulhas"
+    ],
+    "kind": "place",
+    "note": "The name means 'needles' in Portuguese, a warning about rocks and a magnetic compass that once pointed true. Good Hope is a better-known headland to the west.",
+    "family": "geo:cape-agulhas",
+    "choices": [
+      "Cape Agulhas",
+      "Cape of Good Hope",
+      "Cape Columbine",
+      "Cape Recife"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which vast subglacial lake in Antarctica lies under nearly four kilometres of ice near the Russian Vostok Station?",
+    "answers": [
+      "Lake Vostok",
+      "Vostok"
+    ],
+    "kind": "place",
+    "note": "It has been sealed off for millions of years, which is why drillers treat its water as a stand-in for icy moons. The station above it also recorded Earth's coldest air temperature.",
+    "family": "geo:vostok-lake",
+    "choices": [
+      "Lake Vostok",
+      "Lake Ellsworth",
+      "Lake Whillans",
+      "Lake Vida"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which African river plunges over Victoria Falls on the border of Zambia and Zimbabwe?",
+    "answers": [
+      "Zambezi",
+      "Zambezi River"
+    ],
+    "kind": "place",
+    "note": "The falls are Mosi-oa-Tunya, 'the smoke that thunders'. Downstream the river feeds Cahora Bassa and Kariba, then reaches the Indian Ocean in Mozambique.",
+    "family": "geo:zambezi",
+    "choices": [
+      "Zambezi",
+      "Limpopo",
+      "Orange River",
+      "Save"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Iranian desert, a UNESCO site, has recorded the highest land-surface temperatures ever measured by satellite?",
+    "answers": [
+      "Dasht-e Lut",
+      "Lut Desert",
+      "Dasht-e-Lut"
+    ],
+    "kind": "place",
+    "note": "Dark, wind-carved yardangs called kaluts bake in a rain-shadow basin. In 2005 a NASA satellite read a skin temperature of about 70°C on the desert floor.",
+    "family": "geo:lut-desert",
+    "choices": [
+      "Dasht-e Lut",
+      "Dasht-e Kavir",
+      "Rub' al Khali",
+      "Thar Desert"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which wide estuary, whose name means 'river of silver', separates Buenos Aires from the coast of Uruguay?",
+    "answers": [
+      "Río de la Plata",
+      "Rio de la Plata",
+      "River Plate"
+    ],
+    "kind": "place",
+    "note": "It is the shared mouth of the Paraná and Uruguay rivers, so broad that early sailors treated it as a freshwater sea. The football club River Plate borrowed the English name.",
+    "family": "geo:rio-de-la-plata",
+    "choices": [
+      "Río de la Plata",
+      "Amazon estuary",
+      "Orinoco Delta",
+      "Gulf of San Matías"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which extinct stratovolcano, Africa's second-highest peak, gave Kenya its name?",
+    "answers": [
+      "Mount Kenya",
+      "Kirinyaga"
+    ],
+    "kind": "place",
+    "note": "The summit Batian stands 5,199 metres up, a jagged nest of former plugs. Kikuyu tradition treats the mountain as the resting place of the god Ngai.",
+    "family": "geo:mount-kenya",
+    "choices": [
+      "Mount Kenya",
+      "Mount Stanley",
+      "Mount Meru",
+      "Ras Dashen"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is the capital of Palau, a tiny planned complex in the hills of Babeldaob often named as the world's least populous capital?",
+    "answers": [
+      "Ngerulmud"
+    ],
+    "kind": "place",
+    "note": "The government moved there from Koror in 2006. Visitors sometimes miss it entirely: a cluster of buildings in Melekeok state rather than a city with streets.",
+    "family": "geo:ngerulmud",
+    "choices": [
+      "Ngerulmud",
+      "Koror",
+      "Melekeok",
+      "Ngiwal"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which hypersaline crater lake in Djibouti is Africa's lowest point on land, more than 150 metres below sea level?",
+    "answers": [
+      "Lake Assal",
+      "Assal"
+    ],
+    "kind": "place",
+    "note": "It is about ten times saltier than the ocean, a white pan in the Afar Depression where the crust of Africa is pulling apart in plain sight.",
+    "family": "geo:lake-assal",
+    "choices": [
+      "Lake Assal",
+      "Lake Malawi",
+      "Qattara Depression",
+      "Lake Eyasi"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is the highest mountain in Antarctica, a massif in the Sentinel Range of the Ellsworth Mountains?",
+    "answers": [
+      "Vinson Massif",
+      "Mount Vinson",
+      "Vinson"
+    ],
+    "kind": "place",
+    "note": "It was unseen until aircraft spotted it in 1958 and is now the Seven Summits tick for Antarctica. Named for a US congressman who backed polar research.",
+    "family": "geo:vinson",
+    "choices": [
+      "Vinson Massif",
+      "Mount Erebus",
+      "Mount Kirkpatrick",
+      "Mount Sidley"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which uninhabited Norwegian island in the South Atlantic is often called the most remote island on Earth, more than 1,600 kilometres from the nearest land?",
+    "answers": [
+      "Bouvet Island",
+      "Bouvetøya",
+      "Bouvet"
+    ],
+    "kind": "place",
+    "note": "A dependency of Norway since 1739's rediscovery claims, it is a glacier-covered speck used mainly by passing seals, penguins, and the odd weather station.",
+    "family": "geo:bouvet",
+    "choices": [
+      "Bouvet Island",
+      "Heard Island",
+      "Tristan da Cunha",
+      "Peter I Island"
+    ]
   }
 ]

@@ -276,6 +276,9 @@ def _answers(iso: str, name: str) -> list[str]:
 
 
 def _foils(iso: str, name: str, pool: list[str]) -> list[str]:
+    # Chile's lone white star is easily confused with other starred banners, not with a US state.
+    if iso == "cl":
+        return [name, "Cuba", "Liberia", "Somalia"]
     others = [item for item in pool if item != name]
     seed = int(hashlib.sha1(f"flag-foil:{iso}".encode("utf-8")).hexdigest()[:8], 16)
     picks: list[str] = []

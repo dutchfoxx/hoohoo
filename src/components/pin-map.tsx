@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent, type WheelEvent } from "react";
 import { Minus, Plus } from "lucide-react";
+import { pinCapitalPoints } from "@/lib/scoring";
 
 type PinPath = {
   code: string;
@@ -16,12 +17,26 @@ type PinPath = {
 const MIN_ZOOM = 1;
 const MAX_ZOOM = 8;
 
-function parseSvg(markup: string): { viewBox: string; land: string[]; pins: PinPath[] } {
+const pinCache = new Map<string, Promise<ReturnType<typeof parseSvg>>>();
+
+function parseSvg(markup: string): {
+  viewBox: string;
+  land: string[];
+  pins: PinPath[];
+  capital?: { x: number; y: number; maxR: number };
+} {
   const doc = new DOMParser().parseFromString(markup, "image/svg+xml");
   const root = doc.documentElement;
   const viewBox = root.getAttribute("viewBox") || "0 0 900 640";
   const land: string[] = [];
   const pins: PinPath[] = [];
+  const capX = Number(root.getAttribute("data-capital-x") || "");
+  const capY = Number(root.getAttribute("data-capital-y") || "");
+  const maxR = Number(root.getAttribute("data-max-r") || "");
+  const capital =
+    Number.isFinite(capX) && Number.isFinite(capY) && Number.isFinite(maxR) && maxR > 0
+      ? { x: capX, y: capY, maxR }
+      : undefined;
   for (const node of Array.from(root.querySelectorAll("path, circle"))) {
     const code = node.getAttribute("data-code") || "";
     const name = node.getAttribute("data-name") || code;
@@ -42,7 +57,139 @@ function parseSvg(markup: string): { viewBox: string; land: string[]; pins: PinP
     if (code) pins.push({ code, name, d, kind: "path" });
     else land.push(d);
   }
-  return { viewBox, land, pins };
+  return { viewBox, land, pins, capital };
+}
+
+function loadPinSvg(src: string): Promise<ReturnType<typeof parseSvg>> {
+  let pending = pinCache.get(src);
+  if (!pending) {
+    pending = fetch(src)
+      .then((response) => {
+        if (!response.ok) throw new Error(String(response.status));
+        return response.text();
+      })
+      .then(parseSvg)
+      .catch((error) => {
+        pinCache.delete(src);
+        throw error;
+      });
+    pinCache.set(src, pending);
+  }
+  return pending;
+}
+
+export function preloadPinMap(src: string): void {
+  void loadPinSvg(src);
+}
+
+function svgPoint(svg: SVGSVGElement, clientX: number, clientY: number): { x: number; y: number } | null {
+  const ctm = svg.getScreenCTM();
+  if (!ctm) return null;
+  const point = svg.createSVGPoint();
+  point.x = clientX;
+  point.y = clientY;
+  const mapped = point.matrixTransform(ctm.inverse());
+  return { x: mapped.x, y: mapped.y };
+}
+
+function starPoints(cx: number, cy: number, outer: number, inner: number): string {
+  const pts: string[] = [];
+  for (let i = 0; i < 5; i++) {
+    const a = -Math.PI / 2 + (i * 2 * Math.PI) / 5;
+    const b = a + Math.PI / 5;
+    pts.push(`${cx + outer * Math.cos(a)},${cy + outer * Math.sin(a)}`);
+    pts.push(`${cx + inner * Math.cos(b)},${cy + inner * Math.sin(b)}`);
+  }
+  return pts.join(" ");
+}
+
+function offsetMid(
+  ax: number,
+  ay: number,
+  bx: number,
+  by: number,
+  away = 22,
+): { x: number; y: number } {
+  const mx = (ax + bx) / 2;
+  const my = (ay + by) / 2;
+  const dx = bx - ax;
+  const dy = by - ay;
+  const len = Math.hypot(dx, dy) || 1;
+  return { x: mx - (dy / len) * away, y: my + (dx / len) * away };
+}
+
+function CapitalReveal({
+  capital,
+  guess,
+  points,
+  animate,
+}: {
+  capital: { x: number; y: number };
+  guess: { x: number; y: number };
+  points: number;
+  animate: boolean;
+}) {
+  const [shown, setShown] = useState(animate ? 0 : points);
+  const gap = Math.hypot(guess.x - capital.x, guess.y - capital.y);
+  const scoreAt = offsetMid(guess.x, guess.y, capital.x, capital.y, gap < 36 ? 28 : 20);
+  const guessLabelY = guess.y + (guess.y >= capital.y ? 22 : -16);
+  const targetLabelY = capital.y + (capital.y > guess.y ? 22 : -16);
+
+  useEffect(() => {
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!animate || reduced || points === 0) {
+      const id = window.setTimeout(() => setShown(points), 0);
+      return () => window.clearTimeout(id);
+    }
+    let frame = 0;
+    const started = performance.now();
+    const tick = (now: number) => {
+      const t = Math.min(1, (now - started) / 720);
+      const eased = 1 - (1 - t) ** 3;
+      setShown(Math.round(points * eased));
+      if (t < 1) frame = requestAnimationFrame(tick);
+      else setShown(points);
+    };
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+  }, [animate, points, guess.x, guess.y]);
+
+  return (
+    <g className="pin-reveal" aria-hidden="true">
+      {gap > 10 ? (
+        <line
+          className={`pin-link${animate ? " is-live" : ""}`}
+          x1={guess.x}
+          y1={guess.y}
+          x2={capital.x}
+          y2={capital.y}
+        />
+      ) : null}
+      <circle className="pin-mark-target-ring" cx={capital.x} cy={capital.y} r={16} />
+      <polygon
+        className="pin-mark pin-mark-target"
+        points={starPoints(capital.x, capital.y, 11, 4.6)}
+      />
+      <text className="pin-mark-label" x={capital.x} y={targetLabelY}>
+        Capital
+      </text>
+      <circle className="pin-mark-guess-dot" cx={guess.x} cy={guess.y} r={5.5} />
+      <path
+        className="pin-mark pin-mark-guess"
+        d={`M${guess.x - 9} ${guess.y - 9} L${guess.x + 9} ${guess.y + 9} M${guess.x + 9} ${guess.y - 9} L${guess.x - 9} ${guess.y + 9}`}
+      />
+      <text className="pin-mark-label" x={guess.x} y={guessLabelY}>
+        You
+      </text>
+      <text
+        className={`pin-mark-score${points <= 0 ? " is-zero" : ""}`}
+        x={scoreAt.x}
+        y={scoreAt.y}
+      >
+        {points > 0 ? `+${shown}` : "0"}
+      </text>
+    </g>
+  );
 }
 
 export function PinMap({
@@ -51,14 +198,22 @@ export function PinMap({
   pickedCode,
   disabled = false,
   compact = false,
+  mode = "country",
+  guess,
+  points,
   onPick,
+  onDrop,
 }: {
   src: string;
   target: string;
   pickedCode?: string;
   disabled?: boolean;
   compact?: boolean;
+  mode?: "country" | "capital";
+  guess?: { x: number; y: number };
+  points?: number;
   onPick?: (code: string, name: string) => void;
+  onDrop?: (point: { x: number; y: number; points: number }) => void;
 }) {
   const stageRef = useRef<HTMLDivElement>(null);
   const drag = useRef<{
@@ -69,32 +224,29 @@ export function PinMap({
     originY: number;
     moved: boolean;
   } | null>(null);
-  const [ready, setReady] = useState<{ viewBox: string; land: string[]; pins: PinPath[] } | null>(
-    null,
-  );
+  const svgRef = useRef<SVGSVGElement>(null);
+  const [ready, setReady] = useState<ReturnType<typeof parseSvg> | null>(null);
   const [failed, setFailed] = useState(false);
   const [zoom, setZoom] = useState(1);
   const [pan, setPan] = useState({ x: 0, y: 0 });
 
   useEffect(() => {
     let cancelled = false;
-    setReady(null);
-    setFailed(false);
-    setZoom(1);
-    setPan({ x: 0, y: 0 });
-    fetch(src)
-      .then((response) => {
-        if (!response.ok) throw new Error(String(response.status));
-        return response.text();
-      })
-      .then((markup) => {
-        if (!cancelled) setReady(parseSvg(markup));
+    const reset = window.setTimeout(() => {
+      setFailed(false);
+      setZoom(1);
+      setPan({ x: 0, y: 0 });
+    }, 0);
+    loadPinSvg(src)
+      .then((parsed) => {
+        if (!cancelled) setReady(parsed);
       })
       .catch(() => {
         if (!cancelled) setFailed(true);
       });
     return () => {
       cancelled = true;
+      window.clearTimeout(reset);
     };
   }, [src]);
 
@@ -152,6 +304,16 @@ export function PinMap({
       event.currentTarget.releasePointerCapture(event.pointerId);
     }
     if (moved || disabled || compact) return;
+    if (mode === "capital") {
+      const svg = svgRef.current;
+      const capital = ready?.capital;
+      if (!svg || !capital) return;
+      const point = svgPoint(svg, event.clientX, event.clientY);
+      if (!point) return;
+      const distance = Math.hypot(point.x - capital.x, point.y - capital.y);
+      onDrop?.({ x: point.x, y: point.y, points: pinCapitalPoints(distance, capital.maxR) });
+      return;
+    }
     const node = document.elementFromPoint(event.clientX, event.clientY);
     const host = node instanceof Element ? node.closest("[data-code]") : null;
     const code = host?.getAttribute("data-code");
@@ -172,7 +334,7 @@ export function PinMap({
     <div className={`pin-map ${compact ? "pin-map-compact" : ""}`}>
       <div
         ref={stageRef}
-        className="pin-stage"
+        className={`pin-stage${mode === "capital" ? " pin-stage-aim" : ""}`}
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
         onPointerUp={endDrag}
@@ -185,15 +347,24 @@ export function PinMap({
           <p className="pin-status">Loading map…</p>
         ) : (
           <svg
+            ref={svgRef}
             viewBox={ready.viewBox}
             className="pin-svg"
             role="img"
-            aria-label="Continent map"
+            aria-label={mode === "capital" ? "Country map" : "Continent map"}
             style={{ transform: `translate(${pan.x}px, ${pan.y}px) scale(${zoom})` }}
           >
             {ready.land.map((d) => (
               <path key={d.slice(0, 24)} d={d} className="pin-land" />
             ))}
+            {mode === "capital" && ready.capital && guess ? (
+              <CapitalReveal
+                capital={ready.capital}
+                guess={guess}
+                points={points ?? 0}
+                animate={!compact}
+              />
+            ) : null}
             {ready.pins.map((pin) => {
               const code = pin.code.toUpperCase();
               const state =
@@ -257,7 +428,11 @@ export function PinMap({
         )}
       </div>
       {compact ? null : (
-        <p className="pin-hint">Tap the country · drag to move · pinch or use + − to zoom</p>
+        <p className="pin-hint">
+          {mode === "capital"
+            ? "Tap the capital · drag to move · pinch or use + − to zoom"
+            : "Tap the country · drag to move · pinch or use + − to zoom"}
+        </p>
       )}
     </div>
   );

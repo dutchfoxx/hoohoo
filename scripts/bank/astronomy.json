@@ -667,5 +667,229 @@
       "Pioneer 11",
       "Dawn"
     ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which planet is the farthest from the Sun now that Pluto has been reclassified as a dwarf planet?",
+    "answers": [
+      "Neptune"
+    ],
+    "kind": "text",
+    "note": "It takes about 165 Earth years to complete one orbit. Voyager 2 is still the only spacecraft to have flown past, in 1989, revealing a Great Dark Spot that later vanished.",
+    "family": "astro:neptune-farthest",
+    "choices": [
+      "Neptune",
+      "Uranus",
+      "Saturn",
+      "Pluto"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is the name of the doughnut of rocky leftovers that orbits between Mars and Jupiter?",
+    "answers": [
+      "asteroid belt",
+      "the asteroid belt",
+      "main asteroid belt"
+    ],
+    "kind": "place",
+    "note": "Ceres, a dwarf planet, is its largest resident. Early science fiction packed it with wall-to-wall rocks; in reality you could fly through and never see one.",
+    "family": "astro:asteroid-belt",
+    "choices": [
+      "asteroid belt",
+      "Kuiper belt",
+      "Oort cloud",
+      "scattered disc"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What do we call the event in which the Moon passes directly between the Earth and the Sun, blocking the solar disc?",
+    "answers": [
+      "solar eclipse",
+      "eclipse of the Sun",
+      "total solar eclipse"
+    ],
+    "kind": "text",
+    "note": "Totality is a tiny moving shadow, which is why you may wait decades at home and still miss it. A lunar eclipse, by contrast, is visible from a whole night-side of Earth.",
+    "family": "astro:solar-eclipse",
+    "choices": [
+      "solar eclipse",
+      "lunar eclipse",
+      "transit of Venus",
+      "occultation"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which moon of Jupiter is the largest natural satellite in the Solar System, even bigger than the planet Mercury?",
+    "answers": [
+      "Ganymede"
+    ],
+    "kind": "text",
+    "note": "It has its own magnetic field, unique among moons, and a likely saltwater ocean under the ice. ESA's JUICE mission is on the way to take a closer look.",
+    "family": "astro:ganymede",
+    "choices": [
+      "Ganymede",
+      "Titan",
+      "Callisto",
+      "Io"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which German-born astronomer discovered the planet Uranus in 1781 with a homemade telescope in Bath?",
+    "answers": [
+      "William Herschel",
+      "Herschel",
+      "Sir William Herschel"
+    ],
+    "kind": "name",
+    "note": "He first thought it was a comet. He wanted to name it George's Star for George III; the classical planets won, and his sister Caroline swept the sky beside him.",
+    "family": "astro:herschel-uranus",
+    "choices": [
+      "William Herschel",
+      "Johann Bode",
+      "John Flamsteed",
+      "Urbain Le Verrier"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What name is given to the stretching of light toward longer wavelengths, used to show that distant galaxies are receding?",
+    "answers": [
+      "redshift"
+    ],
+    "kind": "text",
+    "note": "Hubble's extra-galactic redshifts underpinned the expanding universe. A blueshift, the opposite, is rarer on cosmic scales and means something is heading towards us.",
+    "family": "astro:redshift",
+    "choices": [
+      "redshift",
+      "blueshift",
+      "dispersion",
+      "parallax"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What name is given to the five gravitational parking spots in a two-body system, used by spacecraft such as JWST at L2?",
+    "answers": [
+      "Lagrange points",
+      "Lagrangian points",
+      "libration points"
+    ],
+    "kind": "text",
+    "note": "Joseph-Louis Lagrange found three of them; Euler had the other two. L4 and L5 can collect Trojan asteroids; L1 and L2 are favourites for solar observatories.",
+    "family": "astro:lagrange",
+    "choices": [
+      "Lagrange points",
+      "Roche lobes",
+      "Hill spheres",
+      "Van Allen belts"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is the name of the supermassive black hole at the centre of the Milky Way, imaged by the Event Horizon Telescope in 2022?",
+    "answers": [
+      "Sagittarius A*",
+      "Sgr A*",
+      "Sagittarius A star"
+    ],
+    "kind": "text",
+    "note": "It weighs about four million Suns and sits some 26,000 light-years away in the constellation Sagittarius. Stars such as S2 whip around it like a clock, proving the mass.",
+    "family": "astro:sagittarius-a",
+    "choices": [
+      "Sagittarius A*",
+      "M87*",
+      "Cygnus X-1",
+      "TON 618"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which largest moon of Neptune orbits backwards, and is thought to be a captured Kuiper-belt world?",
+    "answers": [
+      "Triton"
+    ],
+    "kind": "text",
+    "note": "Voyager 2 found nitrogen geysers on a frozen surface that looks geologically young. The retrograde orbit is slowly decaying, so Triton may one day be shredded into a ring.",
+    "family": "astro:triton",
+    "choices": [
+      "Triton",
+      "Nereid",
+      "Titania",
+      "Charon"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Harvard 'computer' discovered the period-luminosity relation of Cepheid variable stars, the rung that lets astronomers measure extra-galactic distances?",
+    "answers": [
+      "Henrietta Swan Leavitt",
+      "Henrietta Leavitt",
+      "Leavitt"
+    ],
+    "kind": "name",
+    "note": "She worked through photographic plates of the Magellanic Clouds on a clerk's wage. Hubble used her relation to show that Andromeda sits far outside the Milky Way.",
+    "family": "astro:leavitt",
+    "choices": [
+      "Henrietta Swan Leavitt",
+      "Annie Jump Cannon",
+      "Cecilia Payne-Gaposchkin",
+      "Williamina Fleming"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which astronomer showed in her 1925 thesis that stars are made mostly of hydrogen and helium, against the then-orthodox view that they matched the Earth's rocks?",
+    "answers": [
+      "Cecilia Payne-Gaposchkin",
+      "Cecilia Payne",
+      "Payne-Gaposchkin"
+    ],
+    "kind": "name",
+    "note": "Henry Norris Russell talked her into softening the conclusion, then confirmed it himself four years later. She later became Harvard's first female professor of astronomy.",
+    "family": "astro:payne-gaposchkin",
+    "choices": [
+      "Cecilia Payne-Gaposchkin",
+      "Annie Jump Cannon",
+      "Henrietta Swan Leavitt",
+      "Margaret Burbidge"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which comet broke apart and slammed into Jupiter in 1994, giving astronomers their first ringside view of a planetary impact?",
+    "answers": [
+      "Shoemaker–Levy 9",
+      "Shoemaker-Levy 9",
+      "D/1993 F2"
+    ],
+    "kind": "text",
+    "note": "Carolyn and Eugene Shoemaker and David Levy found it orbiting Jupiter, already in pieces. The scars in the clouds were Earth-sized bruises that lasted for months.",
+    "family": "astro:shoemaker-levy",
+    "choices": [
+      "Shoemaker–Levy 9",
+      "Hale–Bopp",
+      "Hyakutake",
+      "Comet Encke"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which icy moon of Saturn sprays water-ice geysers from 'tiger stripe' fractures at its south pole, evidence of a subsurface ocean?",
+    "answers": [
+      "Enceladus"
+    ],
+    "kind": "text",
+    "note": "Cassini flew through the plumes and tasted salt water. A tiny moon only 500 kilometres across, it is now a favourite in the search for habitats beyond Earth.",
+    "family": "astro:enceladus",
+    "choices": [
+      "Enceladus",
+      "Mimas",
+      "Tethys",
+      "Europa"
+    ]
   }
 ]

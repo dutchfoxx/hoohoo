@@ -14,7 +14,7 @@ from pathlib import Path
 
 from PIL import Image
 
-from commons_media import download_bytes, search_filename
+from commons_media import download_bytes, search_filename, wiki_lead_bytes
 from image_overrides import COMMONS_FILES
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -228,6 +228,22 @@ def process_item(item: dict, force: bool) -> bool:
             save_brand_webp(item, dest)
         except Exception as error:
             raise RuntimeError(error) from error
+        item["image"] = public_path(dest)
+        return True
+
+    if str(item.get("family", "")) in COMMONS_FILES:
+        raw = fetch_item_bytes(item)
+        save_webp(raw, dest, MAX_WIDTH.get(item.get("topic", ""), 800))
+        item["image"] = public_path(dest)
+        return True
+
+    wiki = str(item.get("wiki", "")).strip()
+    if wiki:
+        try:
+            raw = wiki_lead_bytes(wiki, max_width=MAX_WIDTH.get(item.get("topic", ""), 800))
+        except (FileNotFoundError, RuntimeError, OSError) as error:
+            raise RuntimeError(error) from error
+        save_webp(raw, dest, MAX_WIDTH.get(item.get("topic", ""), 800))
         item["image"] = public_path(dest)
         return True
 

@@ -744,5 +744,262 @@
       "Plasma",
       "Supercritical fluid"
     ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Russian chemist published the first widely recognised periodic table in 1869, leaving gaps for elements not yet found?",
+    "answers": [
+      "Dmitri Mendeleev",
+      "Mendeleev",
+      "Dmitry Mendeleyev"
+    ],
+    "kind": "name",
+    "note": "He arranged elements by atomic weight and chemical family, then predicted gallium and germanium with uncomfortable accuracy. The table now runs by atomic number instead.",
+    "family": "sci:mendeleev",
+    "choices": [
+      "Dmitri Mendeleev",
+      "Lothar Meyer",
+      "Antoine Lavoisier",
+      "Henry Moseley"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "To the nearest degree, at what temperature in degrees Celsius is absolute zero?",
+    "answers": [
+      "-273",
+      "minus 273"
+    ],
+    "kind": "number",
+    "note": "It is the point at which molecular motion bottoms out, 0 kelvin. Nothing can be cooled below it, though laboratories now flirt with billionths of a kelvin above.",
+    "family": "sci:absolute-zero",
+    "choices": [
+      "-273",
+      "-100",
+      "0",
+      "-459"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is the chemical formula for carbon dioxide, the gas we exhale and plants take in?",
+    "answers": [
+      "CO2",
+      "CO₂"
+    ],
+    "kind": "formula",
+    "note": "One carbon, two oxygens, a linear molecule. It is a trace gas in air, but a potent greenhouse blanket, which is why a few hundred parts per million matter.",
+    "family": "sci:co2",
+    "choices": [
+      "CO2",
+      "CO",
+      "CH4",
+      "O2"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which English physician developed the first smallpox vaccine in 1796 by inoculating a boy with cowpox?",
+    "answers": [
+      "Edward Jenner",
+      "Jenner"
+    ],
+    "kind": "name",
+    "note": "Milkmaids with cowpox seemed to skip smallpox. He named the technique after vacca, Latin for cow, and two centuries later smallpox became the first disease driven extinct on purpose.",
+    "family": "sci:jenner",
+    "choices": [
+      "Edward Jenner",
+      "Louis Pasteur",
+      "Robert Koch",
+      "Joseph Lister"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which New Zealand-born physicist discovered the atomic nucleus by firing alpha particles at gold foil and watching some bounce back?",
+    "answers": [
+      "Ernest Rutherford",
+      "Rutherford",
+      "Lord Rutherford"
+    ],
+    "kind": "name",
+    "note": "He later split the nucleus and joked that it was the most incredible result of his life: it was 'as if you fired a 15-inch shell at a piece of tissue paper and it came back'.",
+    "family": "sci:rutherford",
+    "choices": [
+      "Ernest Rutherford",
+      "J. J. Thomson",
+      "Niels Bohr",
+      "James Chadwick"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which German meteorologist proposed continental drift in 1912, arguing that the continents had once formed a single landmass he called Pangaea?",
+    "answers": [
+      "Alfred Wegener",
+      "Wegener"
+    ],
+    "kind": "name",
+    "note": "Geologists mocked him because he lacked a mechanism. Plate tectonics in the 1960s finally supplied the engine his fossil and coastline evidence had been waiting for.",
+    "family": "sci:wegener",
+    "choices": [
+      "Alfred Wegener",
+      "Charles Lyell",
+      "James Hutton",
+      "Harry Hess"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "In thermodynamics, what name is given to the quantity that measures a system's disorder, or the number of ways its energy can be arranged?",
+    "answers": [
+      "entropy"
+    ],
+    "kind": "text",
+    "note": "The second law says it tends to increase in a closed system, which is why heat flows one way and perpetual-motion machines do not. Rudolf Clausius coined the word.",
+    "family": "sci:entropy",
+    "choices": [
+      "entropy",
+      "enthalpy",
+      "free energy",
+      "temperature"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What name did Murray Gell-Mann give to the fractionally charged particles that combine in threes to make protons and neutrons?",
+    "answers": [
+      "quark",
+      "quarks"
+    ],
+    "kind": "text",
+    "note": "He borrowed the word from a line in Joyce's Finnegans Wake. Six flavours are now in the textbooks: up, down, strange, charm, bottom, and top.",
+    "family": "sci:quark",
+    "choices": [
+      "quark",
+      "lepton",
+      "gluon",
+      "hadron"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is the name of the gene-editing technique adapted from a bacterial immune system, often paired with the Cas9 protein?",
+    "answers": [
+      "CRISPR",
+      "CRISPR-Cas9",
+      "CRISPR/Cas9"
+    ],
+    "kind": "text",
+    "note": "Bacteria keep a scrapbook of viral DNA and cut matching invaders. Jennifer Doudna and Emmanuelle Charpentier turned that into a programmable editor and shared a Nobel Prize.",
+    "family": "sci:crispr",
+    "choices": [
+      "CRISPR",
+      "PCR",
+      "RNA interference",
+      "TALEN"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which English scientist discovered electromagnetic induction in 1831 and lends his name to a metal enclosure that blocks electric fields?",
+    "answers": [
+      "Michael Faraday",
+      "Faraday"
+    ],
+    "kind": "name",
+    "note": "A bookbinder's apprentice who taught himself science, he refused knighthoods and refused to build chemical weapons. The farad, the SI unit of capacitance, is his too.",
+    "family": "sci:faraday",
+    "choices": [
+      "Michael Faraday",
+      "James Clerk Maxwell",
+      "André-Marie Ampère",
+      "Joseph Henry"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Chinese scientist won the 2015 Nobel Prize in Physiology or Medicine for extracting the antimalarial drug artemisinin from sweet wormwood?",
+    "answers": [
+      "Tu Youyou",
+      "Tu You You"
+    ],
+    "kind": "name",
+    "note": "She worked on Mao's secret Project 523, screening classical prescriptions. A 1,600-year-old hint to soak, not boil, the herb was what saved the active compound.",
+    "family": "sci:tu-youyou",
+    "choices": [
+      "Tu Youyou",
+      "Yuan Longping",
+      "Shinya Yamanaka",
+      "Li Shizhen"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which American cytogeneticist won a 1983 Nobel Prize for discovering transposons, or 'jumping genes', in maize?",
+    "answers": [
+      "Barbara McClintock",
+      "McClintock"
+    ],
+    "kind": "name",
+    "note": "For years her maize-chromosome lectures were politely ignored. Molecular biology later showed that jumping DNA is everywhere, from colourful kernels to our own genomes.",
+    "family": "sci:mcclintock",
+    "choices": [
+      "Barbara McClintock",
+      "Rosalind Franklin",
+      "Martha Chase",
+      "Nettie Stevens"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What name is given to the effect in which a superconductor expels magnetic fields, allowing magnets to levitate above a cooled disc?",
+    "answers": [
+      "Meissner effect",
+      "Meissner–Ochsenfeld effect"
+    ],
+    "kind": "text",
+    "note": "Walther Meissner and Robert Ochsenfeld saw it in 1933. It is why a superconductor is more than a perfect resistor: it is also a perfect diamagnet.",
+    "family": "sci:meissner",
+    "choices": [
+      "Meissner effect",
+      "Hall effect",
+      "Josephson effect",
+      "Casimir effect"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What name is given to the long record of atmospheric carbon dioxide measured atop Mauna Loa, showing the post-war rise and a seasonal sawtooth?",
+    "answers": [
+      "Keeling curve",
+      "the Keeling curve"
+    ],
+    "kind": "text",
+    "note": "Charles David Keeling started the measurements in 1958. The wiggle is the northern forests inhaling in summer; the climb is what we have added from fossil carbon.",
+    "family": "sci:keeling",
+    "choices": [
+      "Keeling curve",
+      "hockey-stick graph",
+      "Mauna Loa index",
+      "Callendar curve"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Hungarian physician showed in 1840s Vienna that doctors could cut childbed fever by washing their hands in chlorinated lime?",
+    "answers": [
+      "Ignaz Semmelweis",
+      "Semmelweis"
+    ],
+    "kind": "name",
+    "note": "His colleagues were insulted at the idea that they carried death under their nails. He died in a lunatic asylum; Lister and Pasteur later made the principle orthodox.",
+    "family": "sci:semmelweis",
+    "choices": [
+      "Ignaz Semmelweis",
+      "Joseph Lister",
+      "Louis Pasteur",
+      "Oliver Wendell Holmes"
+    ]
   }
 ]
