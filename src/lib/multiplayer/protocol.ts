@@ -1,4 +1,4 @@
-export type RoomPhase = "lobby" | "question" | "reveal" | "results";
+export type RoomPhase = "lobby" | "question" | "reveal" | "leaderboard" | "results";
 
 export type ClientQuestion = {
   index: number;
@@ -51,6 +51,7 @@ export type WireMessage =
   | { type: "SUBMIT_ANSWER"; playerId: string; input: string; mode: "type" | "choice" | "pin" }
   | { type: "PLAYER_LOCKED"; playerId: string }
   | { type: "QUESTION_REVEAL"; answer: string; note?: string; results: PlayerResult[]; standings: Standing[] }
+  | { type: "SHOW_LEADERBOARD" }
   | { type: "ROUND_OVER"; standings: Standing[] }
   | { type: "KICK"; playerId: string }
   | { type: "CLOSE_ROUND" }

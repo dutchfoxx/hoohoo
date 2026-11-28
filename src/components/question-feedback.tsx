@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useSyncExternalStore, useState } from "react";
-import type { Question } from "@/lib/types";
+import { MAX_DIFFICULTY, type Question } from "@/lib/types";
 
 export type FeedbackKind = "too-easy" | "too-hard" | "mistake";
 
@@ -43,6 +43,10 @@ export function useQuestionNotes(): QuestionNote[] {
   return useSyncExternalStore(subscribe, snapshot, () => notes);
 }
 
+export function kindForSuggested(current: number, suggested: number): "too-easy" | "too-hard" {
+  return suggested > current ? "too-easy" : "too-hard";
+}
+
 export function feedbackText(items: QuestionNote[]): string {
   const lines = [
     "Snug question feedback",
@@ -67,12 +71,19 @@ export function feedbackText(items: QuestionNote[]): string {
   return lines.join("\n");
 }
 
-function levelsToward(current: number, kind: "too-easy" | "too-hard"): number[] {
-  const all = [1, 2, 3, 4, 5];
-  return kind === "too-hard" ? all.filter((level) => level < current) : all.filter((level) => level > current);
+function baseNote(question: Question): Omit<QuestionNote, "kind" | "suggested" | "note"> {
+  return {
+    family: question.family ?? "",
+    id: question.id,
+    prompt: question.prompt,
+    answer: question.answers[0] ?? "",
+    category: question.category,
+    topic: question.topic,
+    difficulty: question.difficulty,
+  };
 }
 
-export function QuestionFeedback({
+export function DifficultyNote({
   question,
   onOpenChange,
 }: {
@@ -80,46 +91,33 @@ export function QuestionFeedback({
   onOpenChange?: (open: boolean) => void;
 }) {
   const saved = useQuestionNotes().find((item) => item.id === question.id);
-  const [open, setOpen] = useState<FeedbackKind | null>(null);
+  const [mistakeOpen, setMistakeOpen] = useState(false);
   const [mistake, setMistake] = useState("");
 
-  function setPanel(next: FeedbackKind | null) {
-    setOpen(next);
-    onOpenChange?.(next !== null);
-    if (next === "mistake") setMistake(saved?.kind === "mistake" ? (saved.note ?? "") : "");
+  function setOpen(open: boolean) {
+    setMistakeOpen(open);
+    onOpenChange?.(open);
+    if (open) setMistake(saved?.kind === "mistake" ? (saved.note ?? "") : "");
   }
 
   function pickLevel(level: number) {
-    if (open !== "too-easy" && open !== "too-hard") return;
     remember({
-      family: question.family ?? "",
-      id: question.id,
-      prompt: question.prompt,
-      answer: question.answers[0] ?? "",
-      category: question.category,
-      topic: question.topic,
-      difficulty: question.difficulty,
-      kind: open,
+      ...baseNote(question),
+      kind: kindForSuggested(question.difficulty, level),
       suggested: level,
     });
-    setPanel(null);
+    if (mistakeOpen) setOpen(false);
   }
 
   function saveMistake() {
     const text = mistake.trim();
     if (!text) return;
     remember({
-      family: question.family ?? "",
-      id: question.id,
-      prompt: question.prompt,
-      answer: question.answers[0] ?? "",
-      category: question.category,
-      topic: question.topic,
-      difficulty: question.difficulty,
+      ...baseNote(question),
       kind: "mistake",
       note: text,
     });
-    setPanel(null);
+    setOpen(false);
   }
 
   const onOpenChangeRef = useRef(onOpenChange);
@@ -130,67 +128,73 @@ export function QuestionFeedback({
     return () => onOpenChangeRef.current?.(false);
   }, []);
 
-  const suggestions = open === "too-easy" || open === "too-hard" ? levelsToward(question.difficulty, open) : [];
+  const levels = Array.from({ length: MAX_DIFFICULTY }, (_, index) => index + 1).filter(
+    (level) => level !== question.difficulty,
+  );
 
   return (
-    <div className="relative min-w-0">
-      {open ? (
-        <div className="mb-2 w-64 rounded-xl border border-paper-edge bg-paper p-3 text-left shadow-lg">
-          {open === "mistake" ? (
-            <form
-              onSubmit={(event) => {
-                event.preventDefault();
-                saveMistake();
-              }}
-            >
-              <label htmlFor={`mistake-${question.id}`} className="text-xs text-ink-soft">
-                What is wrong?
-              </label>
-              <textarea
-                id={`mistake-${question.id}`}
-                value={mistake}
-                onChange={(event) => setMistake(event.target.value)}
-                rows={3}
-                className="mt-1 w-full resize-none rounded-lg border border-paper-edge bg-white/70 px-2 py-1.5 text-sm text-ink"
-              />
-              <button type="submit" className="mt-2 text-xs text-ink underline-offset-4 hover:underline">
-                Save note
-              </button>
-            </form>
-          ) : (
-            <div className="flex flex-wrap gap-1.5">
-              {suggestions.map((level) => (
-                <button
-                  key={level}
-                  type="button"
-                  className="min-h-8 rounded-full border border-paper-edge px-2.5 text-xs text-ink hover:bg-white/70"
-                  onClick={() => pickLevel(level)}
-                >
-                  Level {level}
-                </button>
-              ))}
-            </div>
-          )}
-        </div>
+    <div className="flex flex-col items-center">
+      {mistakeOpen ? (
+        <form
+          className="mb-2 w-full max-w-xs text-left"
+          onSubmit={(event) => {
+            event.preventDefault();
+            saveMistake();
+          }}
+        >
+          <label htmlFor={`mistake-${question.id}`} className="text-[0.65rem] text-ink-soft">
+            What is wrong?
+          </label>
+          <textarea
+            id={`mistake-${question.id}`}
+            value={mistake}
+            onChange={(event) => setMistake(event.target.value)}
+            rows={2}
+            className="mt-1 w-full resize-none rounded-lg border border-paper-edge bg-white/70 px-2 py-1.5 text-sm text-ink"
+          />
+          <button type="submit" className="mt-1.5 text-[0.65rem] text-ink underline-offset-4 hover:underline">
+            Save note
+          </button>
+        </form>
       ) : null}
-      <div className="flex shrink-0 flex-nowrap gap-x-2 text-[0.6875rem] text-ink-soft">
-        {question.difficulty < 5 ? (
-          <button type="button" className="underline-offset-4 hover:underline" onClick={() => setPanel(open === "too-easy" ? null : "too-easy")}>
-            Too easy
-          </button>
-        ) : null}
-        {question.difficulty > 1 ? (
-          <button type="button" className="underline-offset-4 hover:underline" onClick={() => setPanel(open === "too-hard" ? null : "too-hard")}>
-            Too hard
-          </button>
-        ) : null}
-        <button type="button" className="underline-offset-4 hover:underline" onClick={() => setPanel(open === "mistake" ? null : "mistake")}>
+      <div className="flex flex-wrap items-center justify-center gap-1.5" role="group" aria-label="What level should this have been">
+        {levels.map((level) => {
+          const on = saved?.kind !== "mistake" && saved?.suggested === level;
+          return (
+            <button
+              key={level}
+              type="button"
+              aria-pressed={on}
+              aria-label={`Should have been level ${level}`}
+              className={`level-dot ${on ? "is-on" : ""}`}
+              onClick={() => pickLevel(level)}
+            >
+              {level}
+            </button>
+          );
+        })}
+        <button
+          type="button"
+          aria-pressed={mistakeOpen || saved?.kind === "mistake"}
+          aria-label="Report a mistake"
+          className={`level-dot level-dot-wide ${mistakeOpen || saved?.kind === "mistake" ? "is-on" : ""}`}
+          onClick={() => setOpen(!mistakeOpen)}
+        >
           Mistake
         </button>
-        {saved ? <span className="text-moss">noted</span> : null}
       </div>
     </div>
   );
+}
+
+export function QuestionFeedback({
+  question,
+  onOpenChange,
+}: {
+  question: Question;
+  onOpenChange?: (open: boolean) => void;
+}) {
+  return <DifficultyNote question={question} onOpenChange={onOpenChange} />;
 }
 
 export function CopyFeedbackButton() {

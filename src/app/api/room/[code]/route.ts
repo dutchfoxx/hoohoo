@@ -8,6 +8,7 @@ import {
   resetLobby,
   revealQuestion,
   setHostPlays,
+  showLeaderboard,
   startQuestion,
   submitAnswer,
 } from "@/lib/multiplayer/hub";
@@ -92,6 +93,12 @@ export async function POST(
           body.standings,
         ))
       ) {
+        return Response.json({ error: "Host only." }, { status: 403 });
+      }
+      return Response.json({ ok: true });
+    }
+    case "SHOW_LEADERBOARD": {
+      if (!body.hostSecret || !(await showLeaderboard(code, body.hostSecret))) {
         return Response.json({ error: "Host only." }, { status: 403 });
       }
       return Response.json({ ok: true });

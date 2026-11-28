@@ -27,6 +27,11 @@ export function standingsFromResults(
   results: { id: string; status: MarkStatus; delta: number; mode: AnswerMode }[],
 ): Standing[] {
   const byId = new Map(results.map((result) => [result.id, result]));
+  const previousRank = new Map(
+    [...previous]
+      .sort((a, b) => b.score - a.score || a.name.localeCompare(b.name))
+      .map((player, index) => [player.id, index + 1] as const),
+  );
   const scored = previous.map((player) => {
     const result = byId.get(player.id);
     const correct = result?.status === "correct";
@@ -34,13 +39,39 @@ export function standingsFromResults(
       id: player.id,
       name: player.name,
       score: player.score + (result?.delta ?? 0),
-      previousRank: undefined as number | undefined,
+      previousRank: previousRank.get(player.id),
       streak: correct ? player.streak + 1 : 0,
       typedPoints: player.typedPoints + (result?.mode === "type" && correct ? (result.delta ?? 0) : 0),
     };
   });
   scored.sort((a, b) => b.score - a.score || a.name.localeCompare(b.name));
   return scored.map((player, index) => ({ ...player, rank: index + 1 }));
+}
+
+export type BoardCallout = {
+  einstein?: { id: string; name: string };
+  hoohoo?: { id: string; name: string };
+};
+
+export function boardCallouts(standings: Standing[]): BoardCallout {
+  if (standings.length < 2) return {};
+  const ranked = [...standings].sort((a, b) => a.rank - b.rank || a.name.localeCompare(b.name));
+  const first = ranked[0];
+  const last = ranked[ranked.length - 1];
+  if (!first || !last) return {};
+
+  const prevFirstId = ranked.find((row) => row.previousRank === 1)?.id;
+  const prevLastRank = Math.max(0, ...ranked.map((row) => row.previousRank ?? 0));
+  const prevLastId = ranked.find((row) => row.previousRank === prevLastRank)?.id;
+
+  const callout: BoardCallout = {};
+  if (first.id !== prevFirstId) {
+    callout.einstein = { id: first.id, name: first.name };
+  }
+  if (last.id !== prevLastId) {
+    callout.hoohoo = { id: last.id, name: last.name };
+  }
+  return callout;
 }
 
 export function toPlayerResults(

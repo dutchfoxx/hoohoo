@@ -524,6 +524,82 @@
   padding-inline: 0.25rem;
 }
 
+.level-dot {
+  display: inline-flex;
+  height: 1.35rem;
+  min-width: 1.35rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  border: 1px solid #d9cbb0;
+  background: rgba(255, 255, 255, 0.45);
+  padding: 0 0.28rem;
+  font-size: 0.62rem;
+  font-weight: 600;
+  line-height: 1;
+  color: #5c5346;
+}
+
+.level-dot-wide {
+  min-width: 2.85rem;
+  padding-inline: 0.45rem;
+  letter-spacing: 0.02em;
+}
+
+.level-dot:hover {
+  border-color: #8a6a32;
+  color: #1d1a15;
+}
+
+.level-dot.is-on {
+  border-color: #2f6b4f;
+  background: color-mix(in srgb, #2f6b4f 14%, #f3ead8);
+  color: #2f6b4f;
+}
+
+.answer-veil {
+  animation: answer-veil 0.22s ease both;
+}
+
+.answer-pop {
+  animation: answer-pop 0.38s cubic-bezier(0.18, 0.9, 0.22, 1.08) both;
+}
+
+.board-callout {
+  animation: board-callout 0.45s cubic-bezier(0.18, 0.9, 0.22, 1.12) both;
+}
+
+@keyframes answer-veil {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes answer-pop {
+  from {
+    opacity: 0;
+    transform: translateY(22px) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes board-callout {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.92);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 .reveal-advance-bar {
   position: absolute;
   inset-inline: 0;
@@ -659,6 +735,11 @@
   .score-delta {
     animation: none;
     opacity: 0;
+  }
+  .answer-veil,
+  .answer-pop,
+  .board-callout {
+    animation: none;
   }
   .stake-pill-jackpot {
     animation: none;

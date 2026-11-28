@@ -1,10 +1,11 @@
 "use client";
 
-import { FormEvent, useEffect, useMemo, useState, type ReactNode } from "react";
+import { FormEvent, useEffect, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { Brain } from "lucide-react";
+import { AnimatedStandings } from "@/components/leaderboard";
 import { listenRoom, postRoom } from "@/lib/multiplayer/client";
-import { normalizeRoomCode, type ClientQuestion, type Standing, type WireMessage } from "@/lib/multiplayer/protocol";
+import { normalizeRoomCode, type ClientQuestion, type WireMessage } from "@/lib/multiplayer/protocol";
 import { formatSignedPoints } from "@/lib/scoring";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -106,7 +107,24 @@ export function JoinController({ code: rawCode }: { code: string }) {
     return (
       <JoinShell>
         <h1 className="font-display text-3xl text-ink">Last orders</h1>
-        <StandingsList standings={state.standings ?? []} me={playerId} />
+        <AnimatedStandings standings={state.standings ?? []} me={playerId} />
+      </JoinShell>
+    );
+  }
+
+  if (state?.phase === "leaderboard") {
+    return (
+      <JoinShell>
+        <p className="text-[0.65rem] font-semibold tracking-[0.22em] text-brass-deep uppercase">
+          Question {state.roundIndex} of {state.roundTotal}
+        </p>
+        <h1 className="font-display mt-1 text-3xl text-ink">The table</h1>
+        <AnimatedStandings
+          standings={state.standings ?? []}
+          results={state.reveal?.results}
+          me={playerId}
+          shout
+        />
       </JoinShell>
     );
   }
@@ -118,15 +136,15 @@ export function JoinController({ code: rawCode }: { code: string }) {
         <p className="text-[0.65rem] font-semibold tracking-[0.22em] text-brass-deep uppercase">
           Question {state.roundIndex} of {state.roundTotal}
         </p>
-        <p className="font-display mt-2 text-2xl text-ink">{state.reveal.answer}</p>
+        <p className="font-display mt-3 text-4xl leading-[0.95] text-ink sm:text-5xl">{state.reveal.answer}</p>
         {mine ? (
-          <p className="mt-2 text-lg text-ink">
+          <p className="mt-3 text-lg text-ink">
             {mine.status === "correct" ? "Not a hoohoo." : mine.status === "close" ? "Close — no points." : "Hoohoo."}{" "}
             <span className="font-display">{formatSignedPoints(mine.delta)}</span>
           </p>
         ) : null}
         {state.reveal.note ? <p className="mt-3 text-sm leading-snug text-ink-soft">{state.reveal.note}</p> : null}
-        <StandingsList standings={state.standings ?? []} me={playerId} />
+        <p className="mt-4 text-sm text-ink-soft">Eyes on the telly for the table.</p>
       </JoinShell>
     );
   }
@@ -217,31 +235,6 @@ function JoinShell({ children }: { children: ReactNode }) {
       </Link>
       <section className="paper mt-6 rounded-2xl p-5">{children}</section>
     </main>
-  );
-}
-
-function StandingsList({ standings, me }: { standings: Standing[]; me: string }) {
-  const rows = useMemo(
-    () => [...standings].sort((a, b) => a.rank - b.rank || a.name.localeCompare(b.name)),
-    [standings],
-  );
-  if (rows.length === 0) return null;
-  return (
-    <ol className="mt-4 space-y-1.5">
-      {rows.map((row) => (
-        <li
-          key={row.id}
-          className={`flex items-center justify-between rounded-lg px-2.5 py-1.5 text-sm ${
-            row.id === me ? "bg-white/70 text-ink" : "text-ink"
-          }`}
-        >
-          <span>
-            {row.rank}. {row.name}
-          </span>
-          <span className="font-display">{row.score}</span>
-        </li>
-      ))}
-    </ol>
   );
 }
 

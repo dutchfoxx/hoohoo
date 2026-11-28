@@ -2,7 +2,6 @@
 
 import { createElement, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent, type ReactNode } from "react";
 import {
-  ArrowRight,
   Brain,
   Image as ImageIcon,
   LayoutGrid,
@@ -10,13 +9,14 @@ import {
   SendHorizontal,
   Play,
   SkipForward,
-  Trophy,
   User,
   Users,
   type LucideIcon,
 } from "lucide-react";
+import { AnswerPopup } from "@/components/answer-popup";
 import { FunFact } from "@/components/fun-fact";
 import { LanguageMenu } from "@/components/language-menu";
+import { LeaderboardPopup } from "@/components/leaderboard";
 import { MediaCredit, QuestionFigure, preloadPicture } from "@/components/map-figure";
 import { CopyFeedbackButton, QuestionFeedback } from "@/components/question-feedback";
 import { PinMap, preloadPinMap } from "@/components/pin-map";
@@ -66,7 +66,7 @@ import {
 import { CATEGORY_ICONS, IMAGE_TOPIC_ICONS, MAP_TOPIC_ICONS } from "@/lib/subject-icons";
 import { fetchAnswers, listenRoom, openTable, postRoom, type Table } from "@/lib/multiplayer/client";
 import { gradeLockedAnswer, standingsFromResults, toPlayerResults } from "@/lib/multiplayer/grade";
-import type { ClientQuestion, PlayerResult, PublicPlayer, WireMessage } from "@/lib/multiplayer/protocol";
+import type { ClientQuestion, PlayerResult, PublicPlayer, Standing, WireMessage } from "@/lib/multiplayer/protocol";
 
 const STORAGE_KEY = "whos-the-hoohoo-v1";
 const LEGACY_STORAGE_KEYS = ["last-orders-v1", "the-snug-v5"];
@@ -255,37 +255,6 @@ function verdictPhrase(mark: Mark): string {
   return "Not a hoohoo.";
 }
 
-function VerdictPoints({ value }: { value: number }) {
-  const [shown, setShown] = useState(0);
-
-  useEffect(() => {
-    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduced || value === 0) {
-      const id = window.setTimeout(() => setShown(value), 0);
-      return () => window.clearTimeout(id);
-    }
-    let frame = 0;
-    const started = performance.now();
-    const tick = (now: number) => {
-      const t = Math.min(1, (now - started) / 680);
-      const eased = 1 - (1 - t) ** 3;
-      setShown(Math.round(value * eased));
-      if (t < 1) frame = requestAnimationFrame(tick);
-      else setShown(value);
-    };
-    frame = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(frame);
-  }, [value]);
-
-  const label = shown === 0 && value > 0 ? "+0" : formatSignedPoints(shown);
-  return (
-    <span className={`verdict-points tabular-nums ${value > 0 ? "is-up" : "is-down"}`}>
-      {label}
-      <span className="verdict-points-unit">pts</span>
-    </span>
-  );
-}
-
 function tone(status: Mark["status"]): string {
   if (status === "correct") return "text-moss";
   if (status === "close") return "text-brass-deep";
@@ -455,6 +424,9 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
   const [tableBusy, setTableBusy] = useState(false);
   const [tableError, setTableError] = useState<string | null>(null);
   const [playerResults, setPlayerResults] = useState<PlayerResult[] | null>(null);
+  const [tableStandings, setTableStandings] = useState<Standing[] | null>(null);
+  const [revealView, setRevealView] = useState<"answer" | "board">("answer");
+  const revealViewRef = useRef<"answer" | "board">("answer");
   const revealKeyRef = useRef<string | null>(null);
   const tableRef = useRef<Table | null>(null);
   const question = round[index];
@@ -512,6 +484,11 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
         setRoomPlayers(message.players);
         setHostPlays(message.hostPlays);
         if (message.reveal) setPlayerResults(message.reveal.results);
+        if (message.standings?.length) setTableStandings(message.standings);
+        if (message.phase === "leaderboard") {
+          revealViewRef.current = "board";
+          setRevealView("board");
+        }
       }
     });
   }, [table]);
@@ -537,8 +514,13 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
           });
         }
         const payload = await fetchAnswers(open.code, open.hostSecret);
-        if (payload.phase === "reveal" && payload.results?.length) {
+        if ((payload.phase === "reveal" || payload.phase === "leaderboard") && payload.results?.length) {
           setPlayerResults(payload.results);
+          setTableStandings(payload.standings ?? []);
+          if (payload.phase === "leaderboard") {
+            revealViewRef.current = "board";
+            setRevealView("board");
+          }
           setTableError(null);
           return;
         }
@@ -569,6 +551,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
           standings,
         });
         setPlayerResults(results);
+        setTableStandings(standings);
         setTableError(null);
       } catch (error) {
         revealKeyRef.current = null;
@@ -597,7 +580,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
     }
     if (!revealed) return;
     nextRef.current?.focus();
-  }, [screen, index, revealed, answerMode]);
+  }, [screen, index, revealed, answerMode, revealView]);
 
   function advance() {
     if (!revealed) return;
@@ -607,13 +590,16 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
       setScreen("results");
       setFeedbackOpen(false);
       setRevealed(null);
+      setRevealView("answer");
+      revealViewRef.current = "answer";
       setPlayerResults(null);
+      setTableStandings(null);
       const open = tableRef.current;
       if (open) {
         void postRoom(open.code, {
           type: "ROUND_OVER",
           hostSecret: open.hostSecret,
-          standings: (playerResults ?? []).map((result) => ({
+          standings: (tableStandings ?? playerResults ?? []).map((result) => ({
             id: result.id,
             name: result.name,
             score: result.score,
@@ -632,7 +618,10 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
     setDraft("");
     setFeedbackOpen(false);
     setRevealed(null);
+    setRevealView("answer");
+    revealViewRef.current = "answer";
     setPlayerResults(null);
+    setTableStandings(null);
     revealKeyRef.current = null;
     const next = round[index + 1];
     setAnswerMode(next && isPinPlay(next) ? "pin" : "type");
@@ -649,9 +638,31 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
     }
   }
 
-  const advanceRef = useRef(advance);
+  function nextFromReveal() {
+    if (!revealed) return;
+    if (table && revealViewRef.current === "answer") {
+      if (playerResults === null && !tableError) return;
+      revealViewRef.current = "board";
+      setFeedbackOpen(false);
+      setRevealCountdown(REVEAL_AUTO_ADVANCE_SECONDS);
+      setRevealView("board");
+      const open = tableRef.current;
+      if (open) {
+        void postRoom(open.code, {
+          type: "SHOW_LEADERBOARD",
+          hostSecret: open.hostSecret,
+        }).catch(() => {
+          setTableError("Could not show the table.");
+        });
+      }
+      return;
+    }
+    advance();
+  }
+
+  const advanceRef = useRef(nextFromReveal);
   useEffect(() => {
-    advanceRef.current = advance;
+    advanceRef.current = nextFromReveal;
   });
 
   useEffect(() => {
@@ -686,7 +697,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
       window.clearTimeout(arm);
       window.clearInterval(tick);
     };
-  }, [screen, revealed, index, table, playerResults, feedbackOpen]);
+  }, [screen, revealed, index, table, playerResults, feedbackOpen, revealView]);
 
   useEffect(() => {
     const limit = settings.timerSeconds ?? 0;
@@ -782,7 +793,10 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
     setMarks([]);
     setDraft("");
     setRevealed(null);
+    setRevealView("answer");
+    revealViewRef.current = "answer";
     setPlayerResults(null);
+    setTableStandings(null);
     revealKeyRef.current = null;
     setAnswerMode(dealt[0] && isPinPlay(dealt[0]) ? "pin" : "type");
     setChoiceOptions([]);
@@ -869,7 +883,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
 
   function onSubmit(event: FormEvent) {
     event.preventDefault();
-    if (revealed) advance();
+    if (revealed) nextFromReveal();
     else grade(!draft.trim());
   }
 
@@ -1143,71 +1157,9 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
                 </div>
               )
             ) : (
-              <div className="mt-5">
-                {table && !hostPlays ? (
-                  <div className="rise border-t border-paper-edge pt-4" aria-live="polite">
-                    <p className="font-display text-lg text-ink sm:text-xl">{revealed.question.answers[0]}</p>
-                    <FunFact text={revealed.question.note} />
-                  </div>
-                ) : (
-                  <Reveal mark={revealed} />
-                )}
-                {table && playerResults === null ? (
-                  <p className="mt-3 text-sm text-ink-soft">
-                    {tableError ?? "Scoring the table…"}
-                  </p>
-                ) : null}
-                {tableError && playerResults ? (
-                  <p className="mt-3 text-sm text-claret">{tableError}</p>
-                ) : null}
-                {playerResults && playerResults.length > 0 ? (
-                  <ol className="mt-3 space-y-1.5">
-                    {playerResults
-                      .slice()
-                      .sort((a, b) => a.rank - b.rank)
-                      .map((result) => (
-                        <li key={result.id} className="flex items-center justify-between text-sm text-ink">
-                          <span>
-                            {result.rank}. {result.name}
-                            {result.input ? ` · “${result.input}”` : " · passed"}
-                          </span>
-                          <span className="font-display">{formatSignedPoints(result.delta)}</span>
-                        </li>
-                      ))}
-                  </ol>
-                ) : null}
-                <div className="relative mt-4 w-full overflow-hidden rounded-lg">
-                  <Button
-                    ref={nextRef}
-                    type="button"
-                    className="h-10 w-full justify-center text-sm sm:h-11 sm:text-base"
-                    onClick={advance}
-                  >
-                    <span className="inline-flex items-center justify-center gap-2">
-                      {lastQuestion ? (
-                        <Trophy className="size-4 sm:size-5" />
-                      ) : (
-                        <ArrowRight className="size-4 sm:size-5" />
-                      )}
-                      <span>{lastQuestion ? "See the scores" : "Next"}</span>
-                      {shownCountdown !== null ? (
-                        <span className="font-sans text-sm font-normal text-ink-soft">
-                          · {shownCountdown}s
-                        </span>
-                      ) : null}
-                    </span>
-                  </Button>
-                  {shownCountdown !== null ? (
-                    <div className="reveal-advance-bar pointer-events-none" aria-hidden>
-                      <span
-                        style={{
-                          width: `${(shownCountdown / REVEAL_AUTO_ADVANCE_SECONDS) * 100}%`,
-                        }}
-                      />
-                    </div>
-                  ) : null}
-                </div>
-              </div>
+              <p className="mt-5 text-sm text-ink-soft">
+                {table && playerResults === null ? (tableError ?? "Scoring the table…") : "The answer is up."}
+              </p>
             )}
           </div>
         </section>
@@ -1239,15 +1191,44 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
             </p>
           </div>
         ) : null}
-        <div className="mt-2 flex items-start justify-between gap-3">
-          {revealed ? (
-            <QuestionFeedback key={question.id} question={question} onOpenChange={onFeedbackOpen} />
-          ) : (
-            <span />
-          )}
+        <div className="mt-2 flex items-start justify-end gap-3">
           {question.image ? <MediaCredit text={question.imageCredit} /> : null}
         </div>
         </div>
+      ) : null}
+
+      {screen === "play" && question && revealed && revealView === "answer" ? (
+        <AnswerPopup
+          answer={revealed.question.answers[0] ?? ""}
+          verdict={verdictPhrase(revealed)}
+          points={pointsOf(revealed)}
+          status={revealed.status}
+          written={revealed.input && revealed.status !== "correct" && !isCapitalPin(revealed.question) ? revealed.input : undefined}
+          writtenVerb={revealed.mode === "pin" ? "tapped" : "wrote"}
+          note={revealed.question.note}
+          question={question}
+          nextLabel={table || !lastQuestion ? "Next" : "See the scores"}
+          nextDisabled={Boolean(table && playerResults === null && !tableError)}
+          countdown={shownCountdown}
+          countdownMax={REVEAL_AUTO_ADVANCE_SECONDS}
+          onNext={nextFromReveal}
+          nextRef={nextRef}
+          onFeedbackOpen={onFeedbackOpen}
+          hostOnly={Boolean(table && !hostPlays)}
+        />
+      ) : null}
+
+      {screen === "play" && revealed && revealView === "board" ? (
+        <LeaderboardPopup
+          standings={tableStandings ?? []}
+          results={playerResults ?? []}
+          me={hostPlayerId}
+          nextLabel={lastQuestion ? "See the scores" : "Next"}
+          countdown={shownCountdown}
+          countdownMax={REVEAL_AUTO_ADVANCE_SECONDS}
+          onNext={nextFromReveal}
+          nextRef={nextRef}
+        />
       ) : null}
 
       {screen === "results" ? (
@@ -1590,26 +1571,6 @@ function Start({
           ? "No questions in this mix"
           : `${pool.toLocaleString("en-GB")} question${pool === 1 ? "" : "s"} in this mix`}
       </p>
-    </div>
-  );
-}
-
-function Reveal({ mark }: { mark: Mark }) {
-  const answer = mark.question.answers[0] ?? "";
-
-  return (
-    <div className="rise border-t border-paper-edge pt-4" aria-live="polite">
-      <p className={`font-display text-lg sm:text-xl ${tone(mark.status)}`}>
-        {verdictPhrase(mark)}
-        <VerdictPoints value={pointsOf(mark)} />
-      </p>
-      <p className="mt-1.5 text-sm leading-snug text-ink sm:text-base">{answer}</p>
-      {mark.input && mark.status !== "correct" && !isCapitalPin(mark.question) ? (
-        <p className="mt-1 text-sm text-ink-soft">
-          You {mark.mode === "pin" ? "tapped" : "wrote"} “{mark.input}”.
-        </p>
-      ) : null}
-      <FunFact text={mark.question.note} />
     </div>
   );
 }

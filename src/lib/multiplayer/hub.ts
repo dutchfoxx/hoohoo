@@ -100,7 +100,7 @@ function mapPlayer(row: PlayerRow): HubPlayer {
 }
 
 function mapRoom(row: RoomRow, players: HubPlayer[]): RoomRecord {
-  const phase = (["lobby", "question", "reveal", "results"] as const).includes(row.phase as RoomPhase)
+  const phase = (["lobby", "question", "reveal", "leaderboard", "results"] as const).includes(row.phase as RoomPhase)
     ? (row.phase as RoomPhase)
     : "lobby";
   return {
@@ -261,6 +261,14 @@ export async function revealQuestion(
       [result.score, standing?.streak ?? 0, standing?.typedPoints ?? 0, result.id, room.code],
     );
   }
+  return true;
+}
+
+export async function showLeaderboard(code: string, hostSecret: string): Promise<boolean> {
+  const room = await getRoom(code);
+  if (!room || room.hostSecret !== hostSecret) return false;
+  if (room.phase !== "reveal" && room.phase !== "leaderboard") return false;
+  await sql("update rooms set phase = 'leaderboard', updated_at = now() where code = $1", [room.code]);
   return true;
 }
 

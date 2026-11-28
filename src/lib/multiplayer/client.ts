@@ -71,5 +71,5 @@ export function listenRoom(code: string, onMessage: (message: WireMessage) => vo
 }
 
 export function isLivePhase(phase: RoomPhase | undefined): boolean {
-  return phase === "question" || phase === "reveal" || phase === "results";
+  return phase === "question" || phase === "reveal" || phase === "leaderboard" || phase === "results";
 }
