@@ -1060,6 +1060,17 @@ function Start({
             : `Start ${deal} question${deal === 1 ? "" : "s"}`}
         </Button>
       </section>
+      <p
+        className="picture-credit mt-2 text-right text-[0.6875rem] leading-snug tracking-wide text-ink-soft"
+        aria-live="polite"
+      >
+        {pool === 0
+          ? "No questions in this mix"
+          : `${pool.toLocaleString("en-GB")} question${pool === 1 ? "" : "s"} in this mix`}
+      </p>
+      <p className="picture-credit mt-0.5 text-right text-[0.6875rem] leading-snug tracking-wide text-ink-soft">
+        Maps: Natural Earth · Pictures: Wikimedia Commons, Flagcdn
+      </p>
     </div>
   );
 }
