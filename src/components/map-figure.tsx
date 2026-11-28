@@ -19,10 +19,12 @@ export function QuestionFigure({
   src,
   compact = false,
   badge = false,
+  preview = false,
 }: {
   src: string;
   compact?: boolean;
   badge?: boolean;
+  preview?: boolean;
 }) {
   const [loaded, setLoaded] = useState(false);
   const [failed, setFailed] = useState(false);
@@ -99,7 +101,7 @@ export function QuestionFigure({
   return (
     <figure
       className={`picture-frame overflow-hidden rounded-xl border border-paper-edge bg-white/40 ${
-        compact ? "picture-frame-compact mt-3" : "mt-4"
+        preview ? "picture-frame-preview mt-0" : compact ? "picture-frame-compact mt-3" : "mt-4"
       }${badge ? " picture-frame-badge" : ""}`}
     >
       <div className="picture-frame-inner relative flex w-full items-center justify-center bg-paper-edge/20">

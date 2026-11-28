@@ -3,6 +3,7 @@
 import { useEffect, useState, type Ref } from "react";
 import { ArrowRight, Trophy } from "lucide-react";
 import { FunFact } from "@/components/fun-fact";
+import { QuestionFigure } from "@/components/map-figure";
 import { OverlayPortal } from "@/components/overlay-portal";
 import { DifficultyNote } from "@/components/question-feedback";
 import { Button } from "@/components/ui/button";
@@ -60,12 +61,17 @@ export function AnswerPopup({
             <PopupPoints value={points} />
           </p>
         )}
-        <p
-          id="answer-popup-title"
-          className="font-display mt-2 text-4xl leading-[0.95] text-ink sm:mt-3 sm:text-6xl"
-        >
-          {answer}
-        </p>
+        <div className="mt-2 flex items-start gap-3 sm:mt-3 sm:gap-4">
+          <p
+            id="answer-popup-title"
+            className="min-w-0 flex-1 font-display text-4xl leading-[0.95] text-ink sm:text-6xl"
+          >
+            {answer}
+          </p>
+          {question.image ? (
+            <QuestionFigure src={question.image} preview badge={question.topic === "Brands"} />
+          ) : null}
+        </div>
         {written && status !== "correct" ? (
           <p className="mt-2 text-sm text-ink-soft">
             You {writtenVerb ?? "wrote"} “{written}”.
