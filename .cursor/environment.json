@@ -1,0 +1,14 @@
+{
+  "install": "npm ci",
+  "start": "exec npm run dev",
+  "enable_testing": false,
+  "clone": {
+    "filter": "blob:none"
+  },
+  "ports": [
+    {
+      "name": "The Snug dev server",
+      "port": 4721
+    }
+  ]
+}
