@@ -17,7 +17,7 @@
       "Max Planck",
       "Erwin Schrödinger"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Einstein%20Head.jpg?width=800",
+    "image": "/images/people/albert-einstein.webp",
     "imageAlt": "Portrait of Albert Einstein",
     "imageCredit": "Wikimedia Commons"
   },
@@ -39,7 +39,7 @@
       "Andrew Johnson",
       "James A. Garfield"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Lincoln%20O-77%20matte%20collodion%20print.jpg?width=800",
+    "image": "/images/people/abraham-lincoln.webp",
     "imageAlt": "Portrait of Abraham Lincoln",
     "imageCredit": "Wikimedia Commons"
   },
@@ -62,7 +62,7 @@
       "Harold Lloyd",
       "Stan Laurel"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Charlie%20Chaplin.jpg?width=800",
+    "image": "/images/people/charlie-chaplin.webp",
     "imageAlt": "Portrait of Charlie Chaplin",
     "imageCredit": "Wikimedia Commons"
   },
@@ -107,7 +107,7 @@
       "Chuck Berry",
       "Little Richard"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Elvis%20Presley%20promoting%20Jailhouse%20Rock.jpg?width=800",
+    "image": "/images/people/elvis-presley.webp",
     "imageAlt": "Portrait of Elvis Presley",
     "imageCredit": "Wikimedia Commons"
   },
@@ -130,7 +130,7 @@
       "Thabo Mbeki",
       "Oliver Tambo"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nelson%20Mandela%201994.jpg?width=800",
+    "image": "/images/people/nelson-mandela.webp",
     "imageAlt": "Portrait of Nelson Mandela",
     "imageCredit": "Wikimedia Commons"
   },
@@ -153,7 +153,7 @@
       "Mary of Teck",
       "Alexandra of Denmark"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Queen%20Elizabeth%20II%20official%20portrait%20for%201959%20tour.jpg?width=800",
+    "image": "/images/people/elizabeth-ii.webp",
     "imageAlt": "Portrait of Elizabeth II",
     "imageCredit": "Wikimedia Commons"
   },
@@ -176,7 +176,7 @@
       "George Foreman",
       "Sonny Liston"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Muhammad%20Ali%20NYWTS.jpg?width=800",
+    "image": "/images/people/muhammad-ali.webp",
     "imageAlt": "Portrait of Muhammad Ali",
     "imageCredit": "Wikimedia Commons"
   },
@@ -198,7 +198,7 @@
       "Neville Chamberlain",
       "Anthony Eden"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Winston%20Churchill%20-%2019086236948.jpg?width=800",
+    "image": "/images/people/winston-churchill.webp",
     "imageAlt": "Portrait of Winston Churchill",
     "imageCredit": "Wikimedia Commons"
   },
@@ -221,7 +221,7 @@
       "Sardar Patel",
       "Subhas Chandra Bose"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahatma-Gandhi%2C%20studio%2C%201931.jpg?width=800",
+    "image": "/images/people/mahatma-gandhi.webp",
     "imageAlt": "Portrait of Mahatma Gandhi",
     "imageCredit": "Wikimedia Commons"
   },
@@ -266,7 +266,7 @@
       "Georgia O'Keeffe",
       "Tamara de Lempicka"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Frida%20Kahlo%2C%20by%20Guillermo%20Kahlo.jpg?width=800",
+    "image": "/images/people/frida-kahlo.webp",
     "imageAlt": "Portrait of Frida Kahlo",
     "imageCredit": "Wikimedia Commons"
   },
@@ -311,7 +311,7 @@
       "Camilo Cienfuegos",
       "Raúl Castro"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CheHigh.jpg?width=800",
+    "image": "/images/people/che-guevara.webp",
     "imageAlt": "Portrait of Che Guevara",
     "imageCredit": "Wikimedia Commons"
   },
@@ -333,7 +333,7 @@
       "Aung San Suu Kyi",
       "Nadiya Hussain"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Malala%20Yousafzai%20at%20Girl%20Summit%202014.jpg?width=800",
+    "image": "/images/people/malala-yousafzai.webp",
     "imageAlt": "Portrait of Malala Yousafzai",
     "imageCredit": "Wikimedia Commons"
   },
@@ -355,7 +355,7 @@
       "Carl Sagan",
       "Richard Feynman"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stephen%20Hawking.StarChild.jpg?width=800",
+    "image": "/images/people/stephen-hawking.webp",
     "imageAlt": "Portrait of Stephen Hawking",
     "imageCredit": "Wikimedia Commons"
   },
@@ -377,7 +377,7 @@
       "Thomas Huxley",
       "Joseph Hooker"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Darwin%20seated%20crop.jpg?width=800",
+    "image": "/images/people/charles-darwin.webp",
     "imageAlt": "Portrait of Charles Darwin",
     "imageCredit": "Wikimedia Commons"
   },
@@ -400,7 +400,7 @@
       "Rosalind Franklin",
       "Dorothy Hodgkin"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie%20Curie%20c.%201920s.jpg?width=800",
+    "image": "/images/people/marie-curie.webp",
     "imageAlt": "Portrait of Marie Curie",
     "imageCredit": "Wikimedia Commons"
   },
@@ -422,7 +422,7 @@
       "Michael Collins",
       "John Glenn"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Neil%20Armstrong%20pose.jpg?width=800",
+    "image": "/images/people/neil-armstrong.webp",
     "imageAlt": "Portrait of Neil Armstrong",
     "imageCredit": "Wikimedia Commons"
   },
@@ -444,7 +444,7 @@
       "Ingrid Bergman",
       "Katharine Hepburn"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Audrey%20Hepburn%201956.jpg?width=800",
+    "image": "/images/people/audrey-hepburn.webp",
     "imageAlt": "Portrait of Audrey Hepburn",
     "imageCredit": "Wikimedia Commons"
   },
@@ -466,7 +466,7 @@
       "George Westinghouse",
       "Guglielmo Marconi"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20circa%201890.jpeg?width=800",
+    "image": "/images/people/nikola-tesla.webp",
     "imageAlt": "Portrait of Nikola Tesla",
     "imageCredit": "Wikimedia Commons"
   },
@@ -510,7 +510,7 @@
       "Grace Hopper",
       "Mary Somerville"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ada%20Lovelace%20portrait.jpg?width=800",
+    "image": "/images/people/ada-lovelace.webp",
     "imageAlt": "Portrait of Ada Lovelace",
     "imageCredit": "Wikimedia Commons"
   },
@@ -532,7 +532,7 @@
       "John Steinbeck",
       "William Faulkner"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernest%20Hemingway%201950.jpg?width=800",
+    "image": "/images/people/ernest-hemingway.webp",
     "imageAlt": "Portrait of Ernest Hemingway",
     "imageCredit": "Wikimedia Commons"
   },
@@ -554,7 +554,7 @@
       "Alonzo Church",
       "Claude Shannon"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alan%20Turing%20Aged%2016.jpg?width=800",
+    "image": "/images/people/alan-turing.webp",
     "imageAlt": "Portrait of Alan Turing",
     "imageCredit": "Wikimedia Commons"
   },
@@ -577,7 +577,7 @@
       "Hannah Arendt",
       "Simone Weil"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Simone%20de%20Beauvoir.jpg?width=800",
+    "image": "/images/people/simone-de-beauvoir.webp",
     "imageAlt": "Portrait of Simone de Beauvoir",
     "imageCredit": "Wikimedia Commons"
   },
@@ -600,7 +600,7 @@
       "Jomo Kenyatta",
       "Kwame Nkrumah"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Haile%20Selassie%20in%20full%20dress.jpg?width=800",
+    "image": "/images/people/haile-selassie.webp",
     "imageAlt": "Portrait of Haile Selassie",
     "imageCredit": "Wikimedia Commons"
   },
@@ -644,7 +644,7 @@
       "Greta Garbo",
       "Marlene Dietrich"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hedy%20Lamarr%20Publicity%20Photo%20for%20The%20Heavenly%20Body%201944.jpg?width=800",
+    "image": "/images/people/hedy-lamarr.webp",
     "imageAlt": "Portrait of Hedy Lamarr",
     "imageCredit": "Wikimedia Commons"
   },
@@ -666,7 +666,7 @@
       "Langston Hughes",
       "Ralph Ellison"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Baldwin%2037%20Allan%20Warren.jpg?width=800",
+    "image": "/images/people/james-baldwin.webp",
     "imageAlt": "Portrait of James Baldwin",
     "imageCredit": "Wikimedia Commons"
   },
@@ -710,7 +710,7 @@
       "W. E. B. Du Bois",
       "Sojourner Truth"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick%20Douglass%20%28circa%201879%29.jpg?width=800",
+    "image": "/images/people/frederick-douglass.webp",
     "imageAlt": "Portrait of Frederick Douglass",
     "imageCredit": "Wikimedia Commons"
   },
@@ -732,7 +732,7 @@
       "Arthur Schopenhauer",
       "G. W. F. Hegel"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kierkegaard.jpg?width=800",
+    "image": "/images/people/søren-kierkegaard.webp",
     "imageAlt": "Portrait of Søren Kierkegaard",
     "imageCredit": "Wikimedia Commons"
   },
@@ -755,7 +755,7 @@
       "Izumi Shikibu",
       "Ono no Komachi"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sei%20Shonagon.jpg?width=800",
+    "image": "/images/people/sei-shōnagon.webp",
     "imageAlt": "Portrait of Sei Shōnagon",
     "imageCredit": "Wikimedia Commons"
   },
@@ -800,7 +800,7 @@
       "Richard Owen",
       "Gideon Mantell"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary%20Anning.jpg?width=800",
+    "image": "/images/people/mary-anning.webp",
     "imageAlt": "Portrait of Mary Anning",
     "imageCredit": "Wikimedia Commons"
   },
@@ -822,7 +822,7 @@
       "Joseph Kasa-Vubu",
       "Moïse Tshombe"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Patrice%20Lumumba%2C%201960.jpg?width=800",
+    "image": "/images/people/patrice-lumumba.webp",
     "imageAlt": "Portrait of Patrice Lumumba",
     "imageCredit": "Wikimedia Commons"
   },
@@ -844,7 +844,7 @@
       "Walter Benjamin",
       "Karl Jaspers"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hannah%20Arendt%201975.jpg?width=800",
+    "image": "/images/people/hannah-arendt.webp",
     "imageAlt": "Portrait of Hannah Arendt",
     "imageCredit": "Wikimedia Commons"
   },
@@ -910,7 +910,7 @@
       "Notre-Dame",
       "Sacré-Cœur"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tour%20Eiffel%20Wikimedia%20Commons.jpg?width=800",
+    "image": "/images/landmarks/eiffel-tower.webp",
     "imageAlt": "Photograph of Eiffel Tower",
     "imageCredit": "Wikimedia Commons"
   },
@@ -932,7 +932,7 @@
       "Colossus of Rhodes",
       "Motherland Calls"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue%20of%20Liberty%207.jpg?width=800",
+    "image": "/images/landmarks/statue-of-liberty.webp",
     "imageAlt": "Photograph of Statue of Liberty",
     "imageCredit": "Wikimedia Commons"
   },
@@ -953,7 +953,7 @@
       "Humayun's Tomb",
       "Jama Masjid"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Taj%20Mahal%20%28Edited%29.jpeg?width=800",
+    "image": "/images/landmarks/taj-mahal.webp",
     "imageAlt": "Photograph of Taj Mahal",
     "imageCredit": "Wikimedia Commons"
   },
@@ -977,7 +977,7 @@
       "Circus Maximus",
       "Roman Forum"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Colosseum%20in%20Rome%2C%20Italy%20-%20April%202007.jpg?width=800",
+    "image": "/images/landmarks/colosseum.webp",
     "imageAlt": "Photograph of Colosseum",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1000,7 +1000,7 @@
       "Nelson’s Column",
       "The Monument"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Clock%20Tower%20-%20Palace%20of%20Westminster%2C%20London%20-%20May%202007.jpg?width=800",
+    "image": "/images/landmarks/big-ben.webp",
     "imageAlt": "Photograph of Big Ben",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1021,7 +1021,7 @@
       "Walt Disney Concert Hall",
       "Harbour Bridge"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney%20Opera%20House%20-%20Dec%202008.jpg?width=800",
+    "image": "/images/landmarks/sydney-opera-house.webp",
     "imageAlt": "Photograph of Sydney Opera House",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1044,7 +1044,7 @@
       "Berlin Wall",
       "Maginot Line"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Great%20Wall%20of%20China%20at%20Jinshanling-edit.jpg?width=800",
+    "image": "/images/landmarks/great-wall-of-china.webp",
     "imageAlt": "Photograph of Great Wall of China",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1068,7 +1068,7 @@
       "Chichén Itzá",
       "Teotihuacan"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/All%20Gizah%20Pyramids.jpg?width=800",
+    "image": "/images/landmarks/pyramids-of-giza.webp",
     "imageAlt": "Photograph of Pyramids of Giza",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1090,7 +1090,7 @@
       "Christ of the Ozarks",
       "Cristo de la Concordia"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cristo%20Redentor%20Rio%20de%20Janeiro%204.jpg?width=800",
+    "image": "/images/landmarks/christ-the-redeemer.webp",
     "imageAlt": "Photograph of Christ the Redeemer",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1111,7 +1111,7 @@
       "Choquequirao",
       "Ollantaytambo"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Machu%20Picchu%2C%20Peru.jpg?width=800",
+    "image": "/images/landmarks/machu-picchu.webp",
     "imageAlt": "Photograph of Machu Picchu",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1132,7 +1132,7 @@
       "Tower Bridge",
       "Ponte Vecchio"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/GoldenGateBridge-001.jpg?width=800",
+    "image": "/images/landmarks/golden-gate-bridge.webp",
     "imageAlt": "Photograph of Golden Gate Bridge",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1153,7 +1153,7 @@
       "Carnac",
       "Newgrange"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stonehenge2007%2007%2030.jpg?width=800",
+    "image": "/images/landmarks/stonehenge.webp",
     "imageAlt": "Photograph of Stonehenge",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1176,7 +1176,7 @@
       "Mount Etna",
       "Mount Rainier"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Fuji%20from%20Lake%20Kawaguchi.jpg?width=800",
+    "image": "/images/landmarks/mount-fuji.webp",
     "imageAlt": "Photograph of Mount Fuji",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1200,7 +1200,7 @@
       "Olympia",
       "Knossos"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Parthenon%20in%20Athens.jpg?width=800",
+    "image": "/images/landmarks/acropolis-of-athens.webp",
     "imageAlt": "Photograph of Acropolis",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1243,7 +1243,7 @@
       "Duomo di Milano",
       "St Peter's Basilica"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sagrada%20Familia%2001.jpg?width=800",
+    "image": "/images/landmarks/sagrada-família.webp",
     "imageAlt": "Photograph of Sagrada Família",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1264,7 +1264,7 @@
       "Borobudur",
       "Ayutthaya"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Angkor%20Wat.jpg?width=800",
+    "image": "/images/landmarks/angkor-wat.webp",
     "imageAlt": "Photograph of Angkor Wat",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1286,7 +1286,7 @@
       "Versailles",
       "Windsor Castle"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Neuschwanstein%20Castle%20LOC%20print.jpg?width=800",
+    "image": "/images/landmarks/neuschwanstein-castle.webp",
     "imageAlt": "Photograph of Neuschwanstein",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1352,7 +1352,7 @@
       "Terracotta Army",
       "Sphinx"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Moai%20Rano%20raraku.jpg?width=800",
+    "image": "/images/landmarks/moai-of-rapa-nui.webp",
     "imageAlt": "Photograph of Moai",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1374,7 +1374,7 @@
       "Alcázar of Seville",
       "Generalife"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alhambra%20Granada%20Spain.jpg?width=800",
+    "image": "/images/landmarks/alhambra.webp",
     "imageAlt": "Photograph of Alhambra",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1397,7 +1397,7 @@
       "Palenque",
       "Teotihuacan"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chichen%20Itza%203.jpg?width=800",
+    "image": "/images/landmarks/chichén-itzá.webp",
     "imageAlt": "Photograph of Chichén Itzá",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1420,7 +1420,7 @@
       "Church of the Savior on Spilled Blood",
       "Assumption Cathedral"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint%20Basil%27s%20Cathedral%20in%20Moscow.jpg?width=800",
+    "image": "/images/landmarks/st-basil-s-cathedral.webp",
     "imageAlt": "Photograph of St Basil's Cathedral",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1484,7 +1484,7 @@
       "Polonnaruwa",
       "Dambulla"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sigiriya.jpg?width=800",
+    "image": "/images/landmarks/sigiriya.webp",
     "imageAlt": "Photograph of Sigiriya",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1506,7 +1506,7 @@
       "Norbulingka",
       "Tashilhunpo"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Potala%20Palace.jpg?width=800",
+    "image": "/images/landmarks/potala-palace.webp",
     "imageAlt": "Photograph of Potala Palace",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1527,7 +1527,7 @@
       "Knowth",
       "Maeshowe"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Newgrange.jpg?width=800",
+    "image": "/images/landmarks/newgrange.webp",
     "imageAlt": "Photograph of Newgrange",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1723,7 +1723,7 @@
       "Kairouan",
       "Hassan II Mosque"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Mosque%20of%20Djenn%C3%A9%203.jpg?width=800",
+    "image": "/images/landmarks/great-mosque-of-djenné.webp",
     "imageAlt": "Photograph of Great Mosque of Djenné",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1745,7 +1745,7 @@
       "Anakena",
       "Rano Raraku"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahu%20Tongariki.jpg?width=800",
+    "image": "/images/landmarks/moai-ahu-tongariki.webp",
     "imageAlt": "Photograph of Ahu Tongariki",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1766,7 +1766,7 @@
       "Jarlshof",
       "Callanish"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Skara%20Brae.jpg?width=800",
+    "image": "/images/landmarks/skara-brae.webp",
     "imageAlt": "Photograph of Skara Brae",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1791,7 +1791,7 @@
       "Australia",
       "New Zealand"
     ],
-    "image": "https://flagcdn.com/w320/us.png",
+    "image": "/images/flags/us.webp",
     "imageAlt": "Flag of United States",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -1815,7 +1815,7 @@
       "New Zealand",
       "Fiji"
     ],
-    "image": "https://flagcdn.com/w320/gb.png",
+    "image": "/images/flags/gb.webp",
     "imageAlt": "Flag of United Kingdom",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -1836,7 +1836,7 @@
       "Russia",
       "Luxembourg"
     ],
-    "image": "https://flagcdn.com/w320/fr.png",
+    "image": "/images/flags/fr.webp",
     "imageAlt": "Flag of France",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -1857,7 +1857,7 @@
       "Armenia",
       "Lithuania"
     ],
-    "image": "https://flagcdn.com/w320/de.png",
+    "image": "/images/flags/de.webp",
     "imageAlt": "Flag of Germany",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -1878,7 +1878,7 @@
       "Palau",
       "Greenland"
     ],
-    "image": "https://flagcdn.com/w320/jp.png",
+    "image": "/images/flags/jp.webp",
     "imageAlt": "Flag of Japan",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -1899,7 +1899,7 @@
       "Hungary",
       "Ireland"
     ],
-    "image": "https://flagcdn.com/w320/it.png",
+    "image": "/images/flags/it.webp",
     "imageAlt": "Flag of Italy",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -1920,7 +1920,7 @@
       "Lebanon",
       "Switzerland"
     ],
-    "image": "https://flagcdn.com/w320/ca.png",
+    "image": "/images/flags/ca.webp",
     "imageAlt": "Flag of Canada",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -1941,7 +1941,7 @@
       "United Kingdom",
       "Tuvalu"
     ],
-    "image": "https://flagcdn.com/w320/au.png",
+    "image": "/images/flags/au.webp",
     "imageAlt": "Flag of Australia",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -1962,7 +1962,7 @@
       "Cameroon",
       "Jamaica"
     ],
-    "image": "https://flagcdn.com/w320/br.png",
+    "image": "/images/flags/br.webp",
     "imageAlt": "Flag of Brazil",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -1983,7 +1983,7 @@
       "Ireland",
       "Côte d'Ivoire"
     ],
-    "image": "https://flagcdn.com/w320/in.png",
+    "image": "/images/flags/in.webp",
     "imageAlt": "Flag of India",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2005,7 +2005,7 @@
       "North Korea",
       "Kyrgyzstan"
     ],
-    "image": "https://flagcdn.com/w320/cn.png",
+    "image": "/images/flags/cn.webp",
     "imageAlt": "Flag of China",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2026,7 +2026,7 @@
       "Venezuela",
       "Bolivia"
     ],
-    "image": "https://flagcdn.com/w320/es.png",
+    "image": "/images/flags/es.webp",
     "imageAlt": "Flag of Spain",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2047,7 +2047,7 @@
       "Iran",
       "Tajikistan"
     ],
-    "image": "https://flagcdn.com/w320/mx.png",
+    "image": "/images/flags/mx.webp",
     "imageAlt": "Flag of Mexico",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2069,7 +2069,7 @@
       "Côte d'Ivoire",
       "India"
     ],
-    "image": "https://flagcdn.com/w320/ie.png",
+    "image": "/images/flags/ie.webp",
     "imageAlt": "Flag of Ireland",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2090,7 +2090,7 @@
       "Finland",
       "Norway"
     ],
-    "image": "https://flagcdn.com/w320/se.png",
+    "image": "/images/flags/se.webp",
     "imageAlt": "Flag of Sweden",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2111,7 +2111,7 @@
       "Namibia",
       "Central African Republic"
     ],
-    "image": "https://flagcdn.com/w320/za.png",
+    "image": "/images/flags/za.webp",
     "imageAlt": "Flag of South Africa",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2132,7 +2132,7 @@
       "Israel",
       "Cuba"
     ],
-    "image": "https://flagcdn.com/w320/gr.png",
+    "image": "/images/flags/gr.webp",
     "imageAlt": "Flag of Greece",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2154,7 +2154,7 @@
       "Algeria",
       "Pakistan"
     ],
-    "image": "https://flagcdn.com/w320/tr.png",
+    "image": "/images/flags/tr.webp",
     "imageAlt": "Flag of Turkey",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2175,7 +2175,7 @@
       "Honduras",
       "El Salvador"
     ],
-    "image": "https://flagcdn.com/w320/ar.png",
+    "image": "/images/flags/ar.webp",
     "imageAlt": "Flag of Argentina",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2196,7 +2196,7 @@
       "Syria",
       "Yemen"
     ],
-    "image": "https://flagcdn.com/w320/eg.png",
+    "image": "/images/flags/eg.webp",
     "imageAlt": "Flag of Egypt",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2218,7 +2218,7 @@
       "Japan",
       "Taiwan"
     ],
-    "image": "https://flagcdn.com/w320/kr.png",
+    "image": "/images/flags/kr.webp",
     "imageAlt": "Flag of South Korea",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2239,7 +2239,7 @@
       "Denmark",
       "Faroe Islands"
     ],
-    "image": "https://flagcdn.com/w320/no.png",
+    "image": "/images/flags/no.webp",
     "imageAlt": "Flag of Norway",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2260,7 +2260,7 @@
       "Morocco",
       "Ghana"
     ],
-    "image": "https://flagcdn.com/w320/pt.png",
+    "image": "/images/flags/pt.webp",
     "imageAlt": "Flag of Portugal",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2281,7 +2281,7 @@
       "Monaco",
       "Malta"
     ],
-    "image": "https://flagcdn.com/w320/pl.png",
+    "image": "/images/flags/pl.webp",
     "imageAlt": "Flag of Poland",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2302,7 +2302,7 @@
       "Gabon",
       "Rwanda"
     ],
-    "image": "https://flagcdn.com/w320/ua.png",
+    "image": "/images/flags/ua.webp",
     "imageAlt": "Flag of Ukraine",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2323,7 +2323,7 @@
       "Tonga",
       "Georgia"
     ],
-    "image": "https://flagcdn.com/w320/ch.png",
+    "image": "/images/flags/ch.webp",
     "imageAlt": "Flag of Switzerland",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2344,7 +2344,7 @@
       "Netherlands",
       "Paraguay"
     ],
-    "image": "https://flagcdn.com/w320/th.png",
+    "image": "/images/flags/th.webp",
     "imageAlt": "Flag of Thailand",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2365,7 +2365,7 @@
       "Malawi",
       "Eswatini"
     ],
-    "image": "https://flagcdn.com/w320/ke.png",
+    "image": "/images/flags/ke.webp",
     "imageAlt": "Flag of Kenya",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2386,7 +2386,7 @@
       "Cook Islands",
       "Tuvalu"
     ],
-    "image": "https://flagcdn.com/w320/nz.png",
+    "image": "/images/flags/nz.webp",
     "imageAlt": "Flag of New Zealand",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2407,7 +2407,7 @@
       "India",
       "Côte d'Ivoire"
     ],
-    "image": "https://flagcdn.com/w320/ng.png",
+    "image": "/images/flags/ng.webp",
     "imageAlt": "Flag of Nigeria",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2428,7 +2428,7 @@
       "Puerto Rico",
       "Cuba"
     ],
-    "image": "https://flagcdn.com/w320/cl.png",
+    "image": "/images/flags/cl.webp",
     "imageAlt": "Flag of Chile",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2449,7 +2449,7 @@
       "Norway",
       "Iceland"
     ],
-    "image": "https://flagcdn.com/w320/fi.png",
+    "image": "/images/flags/fi.webp",
     "imageAlt": "Flag of Finland",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2470,7 +2470,7 @@
       "Sikkim",
       "Nepal"
     ],
-    "image": "https://flagcdn.com/w320/bt.png",
+    "image": "/images/flags/bt.webp",
     "imageAlt": "Flag of Bhutan",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2491,7 +2491,7 @@
       "Bhutan",
       "Tonga"
     ],
-    "image": "https://flagcdn.com/w320/np.png",
+    "image": "/images/flags/np.webp",
     "imageAlt": "Flag of Nepal",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2512,7 +2512,7 @@
       "Finland",
       "Sierra Leone"
     ],
-    "image": "https://flagcdn.com/w320/ee.png",
+    "image": "/images/flags/ee.webp",
     "imageAlt": "Flag of Estonia",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2533,7 +2533,7 @@
       "Trinidad and Tobago",
       "Bahamas"
     ],
-    "image": "https://flagcdn.com/w320/bb.png",
+    "image": "/images/flags/bb.webp",
     "imageAlt": "Flag of Barbados",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2554,7 +2554,7 @@
       "Saint Kitts and Nevis",
       "Mozambique"
     ],
-    "image": "https://flagcdn.com/w320/jm.png",
+    "image": "/images/flags/jm.webp",
     "imageAlt": "Flag of Jamaica",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2575,7 +2575,7 @@
       "Faroe Islands",
       "Shetland"
     ],
-    "image": "https://flagcdn.com/w320/is.png",
+    "image": "/images/flags/is.webp",
     "imageAlt": "Flag of Iceland",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2596,7 +2596,7 @@
       "Serbia",
       "Slovenia"
     ],
-    "image": "https://flagcdn.com/w320/hr.png",
+    "image": "/images/flags/hr.webp",
     "imageAlt": "Flag of Croatia",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2619,7 +2619,7 @@
       "Monaco",
       "San Marino"
     ],
-    "image": "https://flagcdn.com/w320/va.png",
+    "image": "/images/flags/va.webp",
     "imageAlt": "Flag of Vatican City",
     "imageCredit": "Flags via Flagcdn"
   },
@@ -2635,14 +2635,14 @@
     "note": "Leonardo's portrait of Lisa Gherardini hangs behind glass in the Louvre and is the most visited painting on Earth.",
     "family": "img:art:mona-lisa",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "Mona Lisa",
       "Girl with a Pearl Earring",
       "The Lady of Shalott",
       "Whistler's Mother"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mona%20Lisa%2C%20by%20Leonardo%20da%20Vinci%2C%20from%20C2RMF%20retouched.jpg?width=800",
+    "image": "/images/art/mona-lisa.webp",
     "imageAlt": "Painting: Mona Lisa",
     "imageCredit": "Wikimedia Commons"
   },
@@ -2657,14 +2657,14 @@
     "note": "Van Gogh painted the swirling sky in 1889 from the asylum at Saint-Rémy; the village is invented.",
     "family": "img:art:the-starry-night",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "The Starry Night",
       "Wheatfield with Crows",
       "The Scream",
       "Impression, Sunrise"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Gogh%20-%20Starry%20Night%20-%20Google%20Art%20Project.jpg?width=800",
+    "image": "/images/art/the-starry-night.webp",
     "imageAlt": "Painting: The Starry Night",
     "imageCredit": "Wikimedia Commons"
   },
@@ -2678,14 +2678,14 @@
     "note": "Munch wrote of feeling a 'great infinite scream' through nature; the most famous version is in Oslo's National Gallery.",
     "family": "img:art:the-scream",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "The Scream",
       "The Starry Night",
       "The Kiss",
       "Composition VIII"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Scream.jpg?width=800",
+    "image": "/images/art/the-scream.webp",
     "imageAlt": "Painting: The Scream",
     "imageCredit": "Wikimedia Commons"
   },
@@ -2699,14 +2699,14 @@
     "note": "Vermeer's tronie of a girl in a turban is often called the Dutch Mona Lisa; the pearl may be glass.",
     "family": "img:art:girl-with-a-pearl-earring",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "Girl with a Pearl Earring",
       "Mona Lisa",
       "The Milkmaid",
       "Las Meninas"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl%20with%20a%20Pearl%20Earring.jpg?width=800",
+    "image": "/images/art/girl-with-a-pearl-earring.webp",
     "imageAlt": "Painting: Girl with a Pearl Earring",
     "imageCredit": "Wikimedia Commons"
   },
@@ -2720,14 +2720,14 @@
     "note": "Botticelli's Venus arrives on a scallop shell, a Medici-era hymn to classical myth painted in Florence.",
     "family": "img:art:the-birth-of-venus",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "The Birth of Venus",
       "Primavera",
       "Venus of Urbino",
       "Olympia"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro%20Botticelli%20-%20La%20nascita%20di%20Venere%20-%20Google%20Art%20Project%20-%20edited.jpg?width=800",
+    "image": "/images/art/the-birth-of-venus.webp",
     "imageAlt": "Painting: The Birth of Venus",
     "imageCredit": "Wikimedia Commons"
   },
@@ -2741,14 +2741,14 @@
     "note": "Grant Wood used his sister and his dentist as the pitchfork pair in front of a Carpenter Gothic house in Iowa.",
     "family": "img:art:american-gothic",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "American Gothic",
       "Nighthawks",
       "Christina's World",
       "Campbell's Soup Cans"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Grant%20Wood%20-%20American%20Gothic%20-%20Google%20Art%20Project.jpg?width=800",
+    "image": "/images/art/american-gothic.webp",
     "imageAlt": "Painting: American Gothic",
     "imageCredit": "Wikimedia Commons"
   },
@@ -2762,7 +2762,7 @@
     "note": "Dalí's melting watches on a Catalan shore became the postcard of Surrealism.",
     "family": "img:art:the-persistence-of-memory",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "The Persistence of Memory",
       "The Elephants",
@@ -2783,14 +2783,14 @@
     "note": "Rembrandt's huge militia portrait is not actually a night scene; varnish made it look that way for centuries.",
     "family": "img:art:the-night-watch",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "The Night Watch",
       "The Anatomy Lesson",
       "Las Meninas",
       "The Ambassadors"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Night%20Watch%20-%20HD.jpg?width=800",
+    "image": "/images/art/the-night-watch.webp",
     "imageAlt": "Painting: The Night Watch",
     "imageCredit": "Wikimedia Commons"
   },
@@ -2806,14 +2806,14 @@
     "note": "Hokusai's woodblock of a clawing wave with Mount Fuji beyond is the most famous image in Japanese art.",
     "family": "img:art:the-great-wave-off-kanagawa",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "The Great Wave off Kanagawa",
       "Red Fuji",
       "Sudden Shower over Shin-Ōhashi",
       "Ejiri in Suruga Province"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami%20by%20hokusai%2019th%20century.jpg?width=800",
+    "image": "/images/art/the-great-wave-off-kanagawa.webp",
     "imageAlt": "Painting: The Great Wave off Kanagawa",
     "imageCredit": "Wikimedia Commons"
   },
@@ -2827,7 +2827,7 @@
     "note": "Picasso painted the bombing of a Basque town in black, white, and grey for the 1937 Paris Exposition.",
     "family": "img:art:guernica",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "Guernica",
       "Les Demoiselles d'Avignon",
@@ -2848,14 +2848,14 @@
     "note": "Klimt's gold-leaf couple is the jewel of Viennese Jugendstil, two figures dissolving into pattern.",
     "family": "img:art:the-kiss",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "The Kiss",
       "Judith and the Head of Holofernes",
       "Portrait of Adele Bloch-Bauer I",
       "Danaë"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Kiss%20-%20Gustav%20Klimt%20-%20Google%20Cultural%20Institute.jpg?width=800",
+    "image": "/images/art/the-kiss.webp",
     "imageAlt": "Painting: The Kiss",
     "imageCredit": "Wikimedia Commons"
   },
@@ -2870,14 +2870,14 @@
     "note": "Monet spent his last decades painting the pond at Giverny until the lilies filled entire walls.",
     "family": "img:art:water-lilies",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "Water Lilies",
       "Impression, Sunrise",
       "Woman with a Parasol",
       "Haystacks"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%20-%20Water%20Lilies%20-%201906%2C%20Ryerson.jpg?width=800",
+    "image": "/images/art/water-lilies.webp",
     "imageAlt": "Painting: Water Lilies",
     "imageCredit": "Wikimedia Commons"
   },
@@ -2891,14 +2891,14 @@
     "note": "Velázquez paints himself painting the Infanta, with the king and queen only visible in a mirror.",
     "family": "img:art:las-meninas",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "Las Meninas",
       "The Night Watch",
       "Arnolfini Portrait",
       "The Ambassadors"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Las%20Meninas%2C%20by%20Diego%20Vel%C3%A1zquez%2C%20from%20Prado%20in%20Google%20Earth.jpg?width=800",
+    "image": "/images/art/las-meninas.webp",
     "imageAlt": "Painting: Las Meninas",
     "imageCredit": "Wikimedia Commons"
   },
@@ -2912,14 +2912,14 @@
     "note": "The nearly touching fingers of God and Adam are the most quoted detail of the Sistine Chapel ceiling.",
     "family": "img:art:the-creation-of-adam",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "The Creation of Adam",
       "The Last Judgement",
       "School of Athens",
       "The Expulsion"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo%20-%20Creation%20of%20Adam%20%28cropped%29.jpg?width=800",
+    "image": "/images/art/the-creation-of-adam.webp",
     "imageAlt": "Painting: The Creation of Adam",
     "imageCredit": "Wikimedia Commons"
   },
@@ -2933,14 +2933,14 @@
     "note": "Hopper's all-night diner, all glass and loneliness, has no visible door; the street is empty.",
     "family": "img:art:nighthawks",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "Nighthawks",
       "American Gothic",
       "Early Sunday Morning",
       "Automat"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nighthawks%20by%20Edward%20Hopper%201942.jpg?width=800",
+    "image": "/images/art/nighthawks.webp",
     "imageAlt": "Painting: Nighthawks",
     "imageCredit": "Wikimedia Commons"
   },
@@ -2954,14 +2954,14 @@
     "note": "A hazy Le Havre dawn that gave Impressionism its name after a critic used the title as an insult.",
     "family": "img:art:impression--sunrise",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "Impression, Sunrise",
       "Water Lilies",
       "The Houses of Parliament",
       "Woman with a Parasol"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%2C%20Impression%2C%20soleil%20levant.jpg?width=800",
+    "image": "/images/art/impression--sunrise.webp",
     "imageAlt": "Painting: Impression, Sunrise",
     "imageCredit": "Wikimedia Commons"
   },
@@ -2977,14 +2977,14 @@
     "note": "Van Eyck's 1434 couple, a convex mirror, and a signature that says he 'was here' — still argued over as wedding or contract.",
     "family": "img:art:arnolfini-portrait",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "Arnolfini Portrait",
       "The Ambassadors",
       "Las Meninas",
       "Giovanni Arnolfini"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Eyck%20-%20Arnolfini%20Portrait.jpg?width=800",
+    "image": "/images/art/arnolfini-portrait.webp",
     "imageAlt": "Painting: Arnolfini Portrait",
     "imageCredit": "Wikimedia Commons"
   },
@@ -2998,14 +2998,14 @@
     "note": "Raphael put Plato and Aristotle at the centre of a Vatican fresco packed with ancient philosophers in Renaissance dress.",
     "family": "img:art:the-school-of-athens",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "The School of Athens",
       "The Disputation of the Sacrament",
       "Parnassus",
       "The Fire in the Borgo"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sanzio%2001.jpg?width=800",
+    "image": "/images/art/the-school-of-athens.webp",
     "imageAlt": "Painting: The School of Athens",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3019,14 +3019,14 @@
     "note": "Delacroix's bare-breasted Liberty on the barricades commemorates the July Revolution of 1830, not 1789.",
     "family": "img:art:liberty-leading-the-people",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "Liberty Leading the People",
       "The Raft of the Medusa",
       "The Death of Marat",
       "The Third of May 1808"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Delacroix%20-%20Liberty%20Leading%20the%20People%20%2828th%20July%201830%29%20-%20WGA6177.jpg?width=800",
+    "image": "/images/art/liberty-leading-the-people.webp",
     "imageAlt": "Painting: Liberty Leading the People",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3041,14 +3041,14 @@
     "note": "Seurat's pointillist park scene took two years of tiny dots and froze a Paris Sunday into geometry.",
     "family": "img:art:a-sunday-afternoon-on-the-island-of-la-grande-jatte",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "A Sunday Afternoon on the Island of La Grande Jatte",
       "Bathers at Asnières",
       "Luncheon of the Boating Party",
       "Le Déjeuner sur l'herbe"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges%20Seurat%20-%20A%20Sunday%20on%20La%20Grande%20Jatte%20--%201884%20-%20Google%20Art%20Project.jpg?width=800",
+    "image": "/images/art/a-sunday-afternoon-on-the-island-of-la-grande-jatte.webp",
     "imageAlt": "Painting: A Sunday Afternoon on the Island of La Grande Jatte",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3062,14 +3062,14 @@
     "note": "Holbein's two Frenchmen hide a distorted skull that only resolves when you stand to the side.",
     "family": "img:art:the-ambassadors",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "The Ambassadors",
       "Arnolfini Portrait",
       "Las Meninas",
       "The Night Watch"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Holbein%20the%20Younger%20-%20The%20Ambassadors%20-%20Google%20Art%20Project.jpg?width=800",
+    "image": "/images/art/the-ambassadors.webp",
     "imageAlt": "Painting: The Ambassadors",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3083,14 +3083,14 @@
     "note": "Géricault turned a real French shipwreck and cannibalism scandal into a vast Romantic history painting.",
     "family": "img:art:the-raft-of-the-medusa",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "The Raft of the Medusa",
       "Liberty Leading the People",
       "The Death of Sardanapalus",
       "Scene of the Deluge"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/JEAN%20LOUIS%20TH%C3%89ODORE%20G%C3%89RICAULT%20-%20La%20Balsa%20de%20la%20Medusa%20%28Museo%20del%20Louvre%2C%201818-19%29.jpg?width=800",
+    "image": "/images/art/the-raft-of-the-medusa.webp",
     "imageAlt": "Painting: The Raft of the Medusa",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3104,14 +3104,14 @@
     "note": "Mondrian's grid and primary colours are De Stijl in a nutshell, painted in 1930.",
     "family": "img:art:composition-with-red--blue-and-yellow",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "Composition with Red, Blue and Yellow",
       "Broadway Boogie Woogie",
       "Black Square",
       "Who's Afraid of Red, Yellow and Blue"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Piet%20Mondriaan%2C%201930%20-%20Mondrian%20Composition%20II%20in%20Red%2C%20Blue%2C%20and%20Yellow.jpg?width=800",
+    "image": "/images/art/composition-with-red--blue-and-yellow.webp",
     "imageAlt": "Painting: Composition with Red, Blue and Yellow",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3125,14 +3125,14 @@
     "note": "Magritte's bowler-hatted man with a hovering green apple hiding the face is a self-portrait of concealment.",
     "family": "img:art:the-son-of-man",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "The Son of Man",
       "The Treachery of Images",
       "Golconda",
       "The Human Condition"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Son%20of%20Man.jpg?width=800",
+    "image": "/images/art/the-son-of-man.webp",
     "imageAlt": "Painting: The Son of Man",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3146,14 +3146,14 @@
     "note": "Bosch's triptych of Paradise, a surreal orgy, and Hell still refuses a single agreed meaning.",
     "family": "img:art:the-garden-of-earthly-delights",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "The Garden of Earthly Delights",
       "The Haywain Triptych",
       "The Last Judgement",
       "The Temptation of St Anthony"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Garden%20of%20Earthly%20Delights%20by%20Bosch%20High%20Resolution.jpg?width=800",
+    "image": "/images/art/the-garden-of-earthly-delights.webp",
     "imageAlt": "Painting: The Garden of Earthly Delights",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3167,7 +3167,7 @@
     "note": "Picasso's 1907 brothel scene, with Iberian and African mask faces, is treated as Cubism's big bang.",
     "family": "img:art:les-demoiselles-d-avignon",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "Les Demoiselles d'Avignon",
       "Guernica",
@@ -3189,14 +3189,14 @@
     "note": "Whistler insisted it was an arrangement in grey and black; the world insisted on calling it his mother.",
     "family": "img:art:whistler-s-mother",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "Whistler's Mother",
       "American Gothic",
       "Portrait of Madame X",
       "Arrangement in Grey and Black No. 2"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Whistlers%20Mother%20high%20res.jpg?width=800",
+    "image": "/images/art/whistler-s-mother.webp",
     "imageAlt": "Painting: Whistler's Mother",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3210,7 +3210,7 @@
     "note": "David painted the murdered revolutionary in his bath as a Jacobin Pietà, the letter from Charlotte Corday still in his hand.",
     "family": "img:art:the-death-of-marat",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "The Death of Marat",
       "The Death of Socrates",
@@ -3231,7 +3231,7 @@
     "note": "Wyeth's neighbour Anna Christina Olson crawls through a Maine field toward a grey house; she had a degenerative disease.",
     "family": "img:art:christina-s-world",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "Christina's World",
       "Nighthawks",
@@ -3252,14 +3252,14 @@
     "note": "Bruegel's unfinished ziggurat is Rome's Colosseum recast as Genesis pride, busy with tiny labourers.",
     "family": "img:art:the-tower-of-babel",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "The Tower of Babel",
       "The Hunters in the Snow",
       "Netherlandish Proverbs",
       "The Census at Bethlehem"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20The%20Tower%20of%20Babel%20%28Vienna%29%20-%20Google%20Art%20Project%20-%20edited.jpg?width=800",
+    "image": "/images/art/the-tower-of-babel.webp",
     "imageAlt": "Painting: The Tower of Babel",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3273,14 +3273,14 @@
     "note": "Manet's 1863 nude stares back; the black cat and orchid made a Titian pose into a Paris scandal.",
     "family": "img:art:olympia",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "Olympia",
       "Venus of Urbino",
       "The Birth of Venus",
       "Grande Odalisque"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard%20Manet%20-%20Olympia%20-%20Google%20Art%20Project.jpg?width=800",
+    "image": "/images/art/olympia.webp",
     "imageAlt": "Painting: Olympia",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3294,7 +3294,7 @@
     "note": "Turner towed the veteran of Trafalgar to the breaker's yard in a blaze of sunset, sail giving way to steam.",
     "family": "img:art:the-fighting-temeraire",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "The Fighting Temeraire",
       "Rain, Steam and Speed",
@@ -3317,14 +3317,14 @@
     "note": "Van Eyck's polyptych has been stolen, split, and copied more than almost any work; the Just Judges panel is still missing.",
     "family": "img:art:ghent-altarpiece",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "Ghent Altarpiece",
       "Isenheim Altarpiece",
       "Portinari Altarpiece",
       "Beaune Altarpiece"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lamgods%20open.jpg?width=800",
+    "image": "/images/art/ghent-altarpiece.webp",
     "imageAlt": "Painting: Ghent Altarpiece",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3340,7 +3340,7 @@
     "note": "Velázquez stages Arachne's contest with Minerva as a tapestry workshop, a painting about painting.",
     "family": "img:art:las-hilanderas",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "Las Hilanderas",
       "Las Meninas",
@@ -3361,14 +3361,14 @@
     "note": "Grünewald's crucified Christ, pitted with plague sores, was made for a hospital chapel at Isenheim.",
     "family": "img:art:isenheim-altarpiece",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "Isenheim Altarpiece",
       "Ghent Altarpiece",
       "Beaune Altarpiece",
       "Portinari Altarpiece"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Grunewald%20Isenheim1.jpg?width=800",
+    "image": "/images/art/isenheim-altarpiece.webp",
     "imageAlt": "Painting: Isenheim Altarpiece",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3382,14 +3382,14 @@
     "note": "Malevich hung this black-on-white square in the icon corner of a 1915 Petrograd show and called it the zero of painting.",
     "family": "img:art:black-square",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "Black Square",
       "White on White",
       "Composition with Red, Blue and Yellow",
       "Who's Afraid of Red, Yellow and Blue"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kazimir%20Malevich%2C%201915%2C%20Black%20Suprematic%20Square%2C%20oil%20on%20linen%20canvas%2C%2079.5%20x%2079.5%20cm%2C%20Tretyakov%20Gallery%2C%20Moscow.jpg?width=800",
+    "image": "/images/art/black-square.webp",
     "imageAlt": "Painting: Black Square",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3403,14 +3403,14 @@
     "note": "Constable's Dedham Vale cart crossing the Stour looked radical in 1821 for being a working landscape, not a history scene.",
     "family": "img:art:the-hay-wain",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "The Hay Wain",
       "Salisbury Cathedral from the Meadows",
       "Flatford Mill",
       "The Cornfield"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Constable%20The%20Hay%20Wain.jpg?width=800",
+    "image": "/images/art/the-hay-wain.webp",
     "imageAlt": "Painting: The Hay Wain",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3424,7 +3424,7 @@
     "note": "Gauguin painted this huge Tahitian allegory in 1897 and said he intended it as a last testament.",
     "family": "img:art:where-do-we-come-from--what-are-we--where-are-we-going",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "Where Do We Come From? What Are We? Where Are We Going?",
       "Spirit of the Dead Watching",
@@ -3445,7 +3445,7 @@
     "note": "Rousseau's lion sniffing a sleeping lute-player in the desert is naïve, moonlit, and oddly tender.",
     "family": "img:art:the-sleeping-gypsy",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "The Sleeping Gypsy",
       "The Dream",
@@ -3467,7 +3467,7 @@
     "note": "Warhol's 32 canvases of soup flavours, one per variety, made the supermarket shelf into a museum wall.",
     "family": "img:art:campbell-s-soup-cans",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "choices": [
       "Campbell's Soup Cans",
       "Marilyn Diptych",

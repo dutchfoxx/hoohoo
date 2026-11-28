@@ -335,7 +335,7 @@ def art() -> list[dict]:
         out.append(
             card(
                 difficulty,
-                "Art",
+                "Art pieces",
                 "Which painting is this?",
                 answers,
                 "text",

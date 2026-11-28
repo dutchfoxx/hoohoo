@@ -30,7 +30,7 @@ export const IMAGE_TOPIC_ICONS: Record<ImageTopic, LucideIcon> = {
   People: UserRound,
   Landmarks: Landmark,
   Flags: Flag,
-  Art: Palette,
+  "Art pieces": Palette,
   Languages: Languages,
 };
 
@@ -54,7 +54,7 @@ export const CATEGORY_ICONS: Record<GeneralCategory, LucideIcon> = {
   Art: Palette,
   Sports: Trophy,
   "Food & Drink": UtensilsCrossed,
-  Language: Languages,
+  Linguistics: Languages,
   Mythology: Sparkles,
   Technology: Cpu,
   Mathematics: Calculator,

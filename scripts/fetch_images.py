@@ -21,11 +21,11 @@ TOPIC_DIR = {
     "People": "people",
     "Landmarks": "landmarks",
     "Flags": "flags",
-    "Art": "art",
+    "Art pieces": "art",
     "Languages": "languages",
 }
 
-MAX_WIDTH = {"Flags": 320, "People": 800, "Landmarks": 800, "Art": 800}
+MAX_WIDTH = {"Flags": 320, "People": 800, "Landmarks": 800, "Art pieces": 800}
 WEBP_QUALITY = 82
 USER_AGENT = "the-snug/1.0 (quiz image fetch; contact via repo)"
 TIMEOUT = 60
@@ -90,14 +90,14 @@ def process_item(item: dict, force: bool) -> bool:
         raise SystemExit(f"unknown topic for {item.get('family')!r}")
 
     image = str(item.get("image", "")).strip()
-    if image.startswith("/images/") and dest.exists() and not force:
+    if dest.is_file() and not force:
+        if image != public_path(dest):
+            item["image"] = public_path(dest)
+            return True
         return False
 
     if not image.startswith("http://") and not image.startswith("https://"):
-        if dest.exists():
-            item["image"] = public_path(dest)
-            return False
-        raise SystemExit(f"missing remote URL and file for {item.get('family')!r}")
+        raise SystemExit(f"missing remote URL and on-disk file for {item.get('family')!r}")
 
     raw = download(image)
     save_webp(raw, dest, MAX_WIDTH.get(item.get("topic", ""), 800))

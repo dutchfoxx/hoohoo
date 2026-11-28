@@ -101,12 +101,16 @@ const DEFAULTS: RoundSettings = {
 function parseSettings(raw: string): RoundSettings | null {
   try {
     const value = JSON.parse(raw) as Partial<RoundSettings>;
-    const categories = (value.categories ?? []).filter((category): category is Category =>
-      (GENERAL_CATEGORIES as readonly string[]).includes(category),
-    );
-    let imageTopics = (value.imageTopics ?? []).filter((topic): topic is ImageTopic =>
-      (IMAGE_TOPICS as readonly string[]).includes(topic),
-    );
+    const categories = (value.categories ?? [])
+      .map((category) => (String(category) === "Language" ? "Linguistics" : category))
+      .filter((category): category is Category =>
+        (GENERAL_CATEGORIES as readonly string[]).includes(category),
+      );
+    let imageTopics = (value.imageTopics ?? [])
+      .map((topic) => (String(topic) === "Art" ? "Art pieces" : topic))
+      .filter((topic): topic is ImageTopic =>
+        (IMAGE_TOPICS as readonly string[]).includes(topic),
+      );
     if (imageTopics.length > 0) {
       for (const topic of IMAGE_TOPICS) {
         if (!imageTopics.includes(topic)) imageTopics = [...imageTopics, topic];

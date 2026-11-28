@@ -27,7 +27,7 @@ CATEGORY_FILES: list[tuple[str, str]] = [
     ("Art", "art.json"),
     ("Sports", "sports.json"),
     ("Food & Drink", "food_and_drink.json"),
-    ("Language", "language.json"),
+    ("Linguistics", "language.json"),
     ("Mythology", "mythology.json"),
     ("Technology", "technology.json"),
     ("Mathematics", "mathematics.json"),
@@ -37,7 +37,7 @@ CATEGORY_FILES: list[tuple[str, str]] = [
 ]
 
 KINDS = {"text", "name", "place", "year", "number", "formula", "short"}
-IMAGE_TOPICS = {"People", "Landmarks", "Flags", "Art", "Languages"}
+IMAGE_TOPICS = {"People", "Landmarks", "Flags", "Art pieces", "Languages"}
 MAP_TOPICS = {"Countries", "Outlines", "Capitals", "Rivers", "Lakes"}
 MAX_DIFFICULTY = 5
 GENERAL_MINIMUM = 500
@@ -159,6 +159,10 @@ def validate_entry(category: str, index: int, entry: dict) -> dict:
         item["surname"] = False
     image = str(entry.get("image", "")).strip()
     if image.startswith("http://") or image.startswith("https://"):
+        if category == "Images":
+            raise SystemExit(
+                f"{category}[{index}]: Images must use local /images paths (run scripts/fetch_images.py): {entry.get('family')!r}"
+            )
         item["image"] = image
         # Alt is omitted in the app so a spoiler label never flashes while images load.
         credit = " ".join(str(entry.get("imageCredit", "")).split())

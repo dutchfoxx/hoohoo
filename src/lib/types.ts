@@ -10,14 +10,14 @@ export const GENERAL_CATEGORIES = [
   "Art",
   "Sports",
   "Food & Drink",
-  "Language",
+  "Linguistics",
   "Mythology",
   "Technology",
   "Mathematics",
   "Miscellaneous",
 ] as const;
 
-export const IMAGE_TOPICS = ["People", "Landmarks", "Flags", "Art", "Languages"] as const;
+export const IMAGE_TOPICS = ["People", "Landmarks", "Flags", "Art pieces", "Languages"] as const;
 
 export const MAP_TOPICS = ["Countries", "Outlines", "Capitals", "Rivers", "Lakes"] as const;
 

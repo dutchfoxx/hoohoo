@@ -9109,7 +9109,7 @@
   },
   {
     "id": "feaa18e1c5ba",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 1,
     "prompt": "What word describes a word or phrase—like 'level', 'radar', or 'madam'—that reads the exact same forwards and backwards?",
     "answers": [
@@ -9128,7 +9128,7 @@
   },
   {
     "id": "15449454eee0",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 1,
     "prompt": "How many letters are in the standard modern English alphabet?",
     "answers": [
@@ -9146,7 +9146,7 @@
   },
   {
     "id": "a89fa4a1dbf2",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 1,
     "prompt": "Which punctuation mark is used at the end of a sentence to show strong excitement, surprise, or shouting?",
     "answers": [
@@ -9165,7 +9165,7 @@
   },
   {
     "id": "412ee3a4c389",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 1,
     "prompt": "Which Romance language is the official language of Brazil?",
     "answers": [
@@ -9183,7 +9183,7 @@
   },
   {
     "id": "a6ed29bc4a0b",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 1,
     "prompt": "What word describes a word—such as 'buzz', 'hiss', or 'splash'—that phonetically imitates the sound it describes?",
     "answers": [
@@ -9201,7 +9201,7 @@
   },
   {
     "id": "036e6b9a5038",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 1,
     "prompt": "What do you call a word or phrase formed by rearranging the exact letters of another, such as turning 'listen' into 'silent'?",
     "answers": [
@@ -9220,7 +9220,7 @@
   },
   {
     "id": "c88fadf33b9f",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 1,
     "prompt": "Which tiny three-letter word is the single most frequently used word in written English?",
     "answers": [
@@ -9239,7 +9239,7 @@
   },
   {
     "id": "a9f50d0b99ea",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 2,
     "prompt": "What is the most widely spoken native language in the world by number of first-language speakers?",
     "answers": [
@@ -9259,7 +9259,7 @@
   },
   {
     "id": "d9a75373dffa",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 2,
     "prompt": "In the NATO phonetic alphabet used by pilots and radio operators, what word stands for the letter 'W'?",
     "answers": [
@@ -9278,7 +9278,7 @@
   },
   {
     "id": "e11af20c8095",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 2,
     "prompt": "What is the name of the famous three-line Japanese poetic form following a 5–7–5 syllable pattern?",
     "answers": [
@@ -9298,7 +9298,7 @@
   },
   {
     "id": "599a7cd28f2a",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 2,
     "prompt": "Which word describes a phrase like 'a red herring' or 'break a leg' whose figurative meaning cannot be deduced from the literal words alone?",
     "answers": [
@@ -9317,7 +9317,7 @@
   },
   {
     "id": "6451bdc6511e",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 2,
     "prompt": "What is the name of the symbol '&', originally a handwritten ligature of the Latin word 'et' meaning 'and'?",
     "answers": [
@@ -9336,7 +9336,7 @@
   },
   {
     "id": "13fd18e67f7f",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 2,
     "prompt": "What do you call a sentence—such as 'The quick brown fox jumps over the lazy dog'—that contains every letter of the alphabet at least once?",
     "answers": [
@@ -9355,7 +9355,7 @@
   },
   {
     "id": "e5dd8d111523",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 2,
     "prompt": "What linguistic term describes a blended word like 'brunch' (breakfast + lunch) or 'smog' (smoke + fog), popularised by Humpty Dumpty in Lewis Carroll?",
     "answers": [
@@ -9375,7 +9375,7 @@
   },
   {
     "id": "f698b0200bff",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 2,
     "prompt": "Which figure of speech combines two contradictory terms side by side, as in 'deafening silence' or 'jumbo shrimp'?",
     "answers": [
@@ -9394,7 +9394,7 @@
   },
   {
     "id": "06531414b746",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 3,
     "prompt": "Which German loanword—literally 'harm-joy'—describes taking guilty pleasure in someone else's misfortune?",
     "answers": [
@@ -9413,7 +9413,7 @@
   },
   {
     "id": "78951f6722a9",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 3,
     "prompt": "Which famous English word—borrowed from the Japanese for 'empty orchestra'—describes singing along to backing tracks in a bar?",
     "answers": [
@@ -9432,7 +9432,7 @@
   },
   {
     "id": "330cae3abeef",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 3,
     "prompt": "What name is given to the comical slip of the tongue—like saying 'a well-boiled icicle' instead of 'a well-oiled bicycle'—named after an Oxford don?",
     "answers": [
@@ -9452,7 +9452,7 @@
   },
   {
     "id": "058c4debf348",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 3,
     "prompt": "What is the name of the curved symbol '~' placed over the letter 'n' in Spanish words like 'piñata' and 'mañana'?",
     "answers": [
@@ -9471,7 +9471,7 @@
   },
   {
     "id": "7115828a40d7",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 3,
     "prompt": "Which constructed international language—meaning 'one who hopes'—was published by Polish eye doctor L.L. Zamenhof in 1887?",
     "answers": [
@@ -9489,7 +9489,7 @@
   },
   {
     "id": "2473b1dbe995",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 3,
     "prompt": "Which everyday English word for a regular wage comes from the Latin 'salarium'—literally an allowance for buying salt?",
     "answers": [
@@ -9507,7 +9507,7 @@
   },
   {
     "id": "357c9b5f0c0f",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 3,
     "prompt": "Which European language—spoken in northern Spain and southwestern France—is a 'language isolate' completely unrelated to any other known language on Earth?",
     "answers": [
@@ -9527,7 +9527,7 @@
   },
   {
     "id": "06142e0c83b6",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 3,
     "prompt": "What is the name of the Korean alphabet, invented in the 1440s under King Sejong so ordinary people could learn to read in a single afternoon?",
     "answers": [
@@ -9546,7 +9546,7 @@
   },
   {
     "id": "d289f5d2ee35",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 4,
     "prompt": "What is the name of the punctuation mark '‽' that combines a question mark and an exclamation mark into a single glyph?",
     "answers": [
@@ -9565,7 +9565,7 @@
   },
   {
     "id": "c408c8796bb8",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 4,
     "prompt": "What is the charming six-letter name for the tiny dot placed above a lowercase letter 'i' or 'j'?",
     "answers": [
@@ -9584,7 +9584,7 @@
   },
   {
     "id": "f44edab937e5",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 4,
     "prompt": "Which word describes a word like 'dust' or 'cleave' that can mean two exact opposite things depending on context?",
     "answers": [
@@ -9605,7 +9605,7 @@
   },
   {
     "id": "70f5c38cdd92",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 4,
     "prompt": "What is the name of the still-undeciphered Bronze Age script of Minoan Crete, predecessor to the later Mycenaean Greek script cracked by Michael Ventris in 1952?",
     "answers": [
@@ -9623,7 +9623,7 @@
   },
   {
     "id": "ab1689e54433",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 4,
     "prompt": "Which vanished Old English letter 'þ' represented the 'th' sound—and explains why 'ye' in 'Ye Olde Pub' was actually pronounced 'the'?",
     "answers": [
@@ -9641,7 +9641,7 @@
   },
   {
     "id": "aeead3e37cb1",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 4,
     "prompt": "What is the name of the traditional whistled language still taught in schools on the Canary Island of La Gomera to carry messages across deep ravines?",
     "answers": [
@@ -9661,7 +9661,7 @@
   },
   {
     "id": "2ea54b89c77d",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 5,
     "prompt": "What delightfully strange term describes a deliberately fake entry—like 'esquivalience'—planted inside a dictionary or encyclopaedia to trap copyright plagiarists?",
     "answers": [
@@ -9682,7 +9682,7 @@
   },
   {
     "id": "bc1dd2874dac",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 5,
     "prompt": "What linguistic term describes the boundary-shifting folk-etymology slip that turned 'a napron' into 'an apron' and 'an ekename' into 'a nickname'?",
     "answers": [
@@ -9702,7 +9702,7 @@
   },
   {
     "id": "fc78c2d486fe",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 5,
     "prompt": "What Greek-derived scholarly term means a word—like 'honorificabilitudinitatibus' in Shakespeare—that appears only a single time in an entire author's works or language corpus?",
     "answers": [
@@ -9721,7 +9721,7 @@
   },
   {
     "id": "425485d0f65f",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 5,
     "prompt": "What is the name of the ancient writing style—literally 'as the ox turns'—in which alternating lines read left-to-right and then right-to-left like a ploughed field?",
     "answers": [
@@ -9739,7 +9739,7 @@
   },
   {
     "id": "cbfecdc470a8",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 1,
     "prompt": "What do we call a word that means almost the same as another word, such as 'big' and 'large'?",
     "answers": [
@@ -9758,7 +9758,7 @@
   },
   {
     "id": "ea3e76c4e879",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 1,
     "prompt": "Which punctuation mark ends a statement and is the most used stop in English prose?",
     "answers": [
@@ -9778,7 +9778,7 @@
   },
   {
     "id": "9c4a44c3b797",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 2,
     "prompt": "What name is given to the repetition of the same sound at the start of nearby words, as in 'wild and whirling words'?",
     "answers": [
@@ -9797,7 +9797,7 @@
   },
   {
     "id": "c4aaa2718dcd",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 2,
     "prompt": "Which ancient language of Rome is the parent of French, Spanish, Italian, Portuguese and Romanian?",
     "answers": [
@@ -9816,7 +9816,7 @@
   },
   {
     "id": "b9e664c8b732",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 3,
     "prompt": "What name is given to a verb form ending in -ing that behaves like a noun, as in 'Swimming is fun'?",
     "answers": [
@@ -9835,7 +9835,7 @@
   },
   {
     "id": "ba9c9f28666c",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 3,
     "prompt": "Which two dots over a German vowel, as in Schön, mark a change in the vowel sound?",
     "answers": [
@@ -9853,7 +9853,7 @@
   },
   {
     "id": "6792e0e5f7ce",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 4,
     "prompt": "What name is given to the consonants in Zulu and Xhosa, written c, q and x, that are made by sucking air with the tongue?",
     "answers": [
@@ -9874,7 +9874,7 @@
   },
   {
     "id": "8c0a9d3b94f9",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 4,
     "prompt": "Which minimal constructed language, created by Sonja Lang, has about 120 root words and a name meaning 'good language'?",
     "answers": [
@@ -9892,7 +9892,7 @@
   },
   {
     "id": "f6c8fef508b2",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 5,
     "prompt": "What name is given to a writing system that records consonants and leaves most vowels to the reader, as in Arabic and Hebrew?",
     "answers": [
@@ -9911,7 +9911,7 @@
   },
   {
     "id": "9b50ee5e2c3c",
-    "category": "Language",
+    "category": "Linguistics",
     "difficulty": 5,
     "prompt": "Which consonant, produced with the tongue against the uvula, is the French r in many Parisian accents?",
     "answers": [
@@ -16003,7 +16003,7 @@
     "note": "Leonardo's portrait of Lisa Gherardini hangs behind glass in the Louvre and is the most visited painting on Earth.",
     "family": "img:art:mona-lisa",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mona%20Lisa%2C%20by%20Leonardo%20da%20Vinci%2C%20from%20C2RMF%20retouched.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16026,7 +16026,7 @@
     "note": "Van Gogh painted the swirling sky in 1889 from the asylum at Saint-Rémy; the village is invented.",
     "family": "img:art:the-starry-night",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Gogh%20-%20Starry%20Night%20-%20Google%20Art%20Project.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16048,7 +16048,7 @@
     "note": "Munch wrote of feeling a 'great infinite scream' through nature; the most famous version is in Oslo's National Gallery.",
     "family": "img:art:the-scream",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Scream.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16070,7 +16070,7 @@
     "note": "Vermeer's tronie of a girl in a turban is often called the Dutch Mona Lisa; the pearl may be glass.",
     "family": "img:art:girl-with-a-pearl-earring",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl%20with%20a%20Pearl%20Earring.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16092,7 +16092,7 @@
     "note": "Botticelli's Venus arrives on a scallop shell, a Medici-era hymn to classical myth painted in Florence.",
     "family": "img:art:the-birth-of-venus",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro%20Botticelli%20-%20La%20nascita%20di%20Venere%20-%20Google%20Art%20Project%20-%20edited.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16114,7 +16114,7 @@
     "note": "Grant Wood used his sister and his dentist as the pitchfork pair in front of a Carpenter Gothic house in Iowa.",
     "family": "img:art:american-gothic",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Grant%20Wood%20-%20American%20Gothic%20-%20Google%20Art%20Project.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16136,7 +16136,7 @@
     "note": "Dalí's melting watches on a Catalan shore became the postcard of Surrealism.",
     "family": "img:art:the-persistence-of-memory",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Persistence%20of%20Memory.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16158,7 +16158,7 @@
     "note": "Rembrandt's huge militia portrait is not actually a night scene; varnish made it look that way for centuries.",
     "family": "img:art:the-night-watch",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Night%20Watch%20-%20HD.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16182,7 +16182,7 @@
     "note": "Hokusai's woodblock of a clawing wave with Mount Fuji beyond is the most famous image in Japanese art.",
     "family": "img:art:the-great-wave-off-kanagawa",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami%20by%20hokusai%2019th%20century.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16204,7 +16204,7 @@
     "note": "Picasso painted the bombing of a Basque town in black, white, and grey for the 1937 Paris Exposition.",
     "family": "img:art:guernica",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/PicassoGuernica.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16226,7 +16226,7 @@
     "note": "Klimt's gold-leaf couple is the jewel of Viennese Jugendstil, two figures dissolving into pattern.",
     "family": "img:art:the-kiss",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Kiss%20-%20Gustav%20Klimt%20-%20Google%20Cultural%20Institute.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16249,7 +16249,7 @@
     "note": "Monet spent his last decades painting the pond at Giverny until the lilies filled entire walls.",
     "family": "img:art:water-lilies",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%20-%20Water%20Lilies%20-%201906%2C%20Ryerson.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16271,7 +16271,7 @@
     "note": "Velázquez paints himself painting the Infanta, with the king and queen only visible in a mirror.",
     "family": "img:art:las-meninas",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Las%20Meninas%2C%20by%20Diego%20Vel%C3%A1zquez%2C%20from%20Prado%20in%20Google%20Earth.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16293,7 +16293,7 @@
     "note": "The nearly touching fingers of God and Adam are the most quoted detail of the Sistine Chapel ceiling.",
     "family": "img:art:the-creation-of-adam",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo%20-%20Creation%20of%20Adam%20%28cropped%29.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16315,7 +16315,7 @@
     "note": "Hopper's all-night diner, all glass and loneliness, has no visible door; the street is empty.",
     "family": "img:art:nighthawks",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nighthawks%20by%20Edward%20Hopper%201942.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16337,7 +16337,7 @@
     "note": "A hazy Le Havre dawn that gave Impressionism its name after a critic used the title as an insult.",
     "family": "img:art:impression--sunrise",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%2C%20Impression%2C%20soleil%20levant.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16361,7 +16361,7 @@
     "note": "Van Eyck's 1434 couple, a convex mirror, and a signature that says he 'was here' — still argued over as wedding or contract.",
     "family": "img:art:arnolfini-portrait",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Eyck%20-%20Arnolfini%20Portrait.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16383,7 +16383,7 @@
     "note": "Raphael put Plato and Aristotle at the centre of a Vatican fresco packed with ancient philosophers in Renaissance dress.",
     "family": "img:art:the-school-of-athens",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sanzio%2001.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16405,7 +16405,7 @@
     "note": "Delacroix's bare-breasted Liberty on the barricades commemorates the July Revolution of 1830, not 1789.",
     "family": "img:art:liberty-leading-the-people",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Delacroix%20-%20Liberty%20Leading%20the%20People%20%2828th%20July%201830%29%20-%20WGA6177.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16428,7 +16428,7 @@
     "note": "Seurat's pointillist park scene took two years of tiny dots and froze a Paris Sunday into geometry.",
     "family": "img:art:a-sunday-afternoon-on-the-island-of-la-grande-jatte",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges%20Seurat%20-%20A%20Sunday%20on%20La%20Grande%20Jatte%20--%201884%20-%20Google%20Art%20Project.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16450,7 +16450,7 @@
     "note": "Holbein's two Frenchmen hide a distorted skull that only resolves when you stand to the side.",
     "family": "img:art:the-ambassadors",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Holbein%20the%20Younger%20-%20The%20Ambassadors%20-%20Google%20Art%20Project.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16472,7 +16472,7 @@
     "note": "Géricault turned a real French shipwreck and cannibalism scandal into a vast Romantic history painting.",
     "family": "img:art:the-raft-of-the-medusa",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/JEAN%20LOUIS%20TH%C3%89ODORE%20G%C3%89RICAULT%20-%20La%20Balsa%20de%20la%20Medusa%20%28Museo%20del%20Louvre%2C%201818-19%29.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16494,7 +16494,7 @@
     "note": "Mondrian's grid and primary colours are De Stijl in a nutshell, painted in 1930.",
     "family": "img:art:composition-with-red--blue-and-yellow",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Piet%20Mondriaan%2C%201930%20-%20Mondrian%20Composition%20II%20in%20Red%2C%20Blue%2C%20and%20Yellow.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16516,7 +16516,7 @@
     "note": "Magritte's bowler-hatted man with a hovering green apple hiding the face is a self-portrait of concealment.",
     "family": "img:art:the-son-of-man",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Son%20of%20Man.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16538,7 +16538,7 @@
     "note": "Bosch's triptych of Paradise, a surreal orgy, and Hell still refuses a single agreed meaning.",
     "family": "img:art:the-garden-of-earthly-delights",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Garden%20of%20Earthly%20Delights%20by%20Bosch%20High%20Resolution.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16560,7 +16560,7 @@
     "note": "Picasso's 1907 brothel scene, with Iberian and African mask faces, is treated as Cubism's big bang.",
     "family": "img:art:les-demoiselles-d-avignon",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Les%20Demoiselles%20d%27Avignon.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16583,7 +16583,7 @@
     "note": "Whistler insisted it was an arrangement in grey and black; the world insisted on calling it his mother.",
     "family": "img:art:whistler-s-mother",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Whistlers%20Mother%20high%20res.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16605,7 +16605,7 @@
     "note": "David painted the murdered revolutionary in his bath as a Jacobin Pietà, the letter from Charlotte Corday still in his hand.",
     "family": "img:art:the-death-of-marat",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques-Louis%20David%20-%20The%20Death%20of%20Marat%20-%20Google%20Cultural%20Institute%202.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16627,7 +16627,7 @@
     "note": "Wyeth's neighbour Anna Christina Olson crawls through a Maine field toward a grey house; she had a degenerative disease.",
     "family": "img:art:christina-s-world",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Christina%27s%20World.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16649,7 +16649,7 @@
     "note": "Bruegel's unfinished ziggurat is Rome's Colosseum recast as Genesis pride, busy with tiny labourers.",
     "family": "img:art:the-tower-of-babel",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20The%20Tower%20of%20Babel%20%28Vienna%29%20-%20Google%20Art%20Project%20-%20edited.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16671,7 +16671,7 @@
     "note": "Manet's 1863 nude stares back; the black cat and orchid made a Titian pose into a Paris scandal.",
     "family": "img:art:olympia",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard%20Manet%20-%20Olympia%20-%20Google%20Art%20Project.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16693,7 +16693,7 @@
     "note": "Turner towed the veteran of Trafalgar to the breaker's yard in a blaze of sunset, sail giving way to steam.",
     "family": "img:art:the-fighting-temeraire",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Fighting%20Temeraire.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16717,7 +16717,7 @@
     "note": "Van Eyck's polyptych has been stolen, split, and copied more than almost any work; the Just Judges panel is still missing.",
     "family": "img:art:ghent-altarpiece",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lamgods%20open.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16741,7 +16741,7 @@
     "note": "Velázquez stages Arachne's contest with Minerva as a tapestry workshop, a painting about painting.",
     "family": "img:art:las-hilanderas",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Las%20Hilanderas%2C%20by%20Diego%20Vel%C3%A1zquez%2C%20from%20Prado%20in%20Google%20Earth.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16763,7 +16763,7 @@
     "note": "Grünewald's crucified Christ, pitted with plague sores, was made for a hospital chapel at Isenheim.",
     "family": "img:art:isenheim-altarpiece",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Grunewald%20Isenheim1.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16785,7 +16785,7 @@
     "note": "Malevich hung this black-on-white square in the icon corner of a 1915 Petrograd show and called it the zero of painting.",
     "family": "img:art:black-square",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kazimir%20Malevich%2C%201915%2C%20Black%20Suprematic%20Square%2C%20oil%20on%20linen%20canvas%2C%2079.5%20x%2079.5%20cm%2C%20Tretyakov%20Gallery%2C%20Moscow.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16807,7 +16807,7 @@
     "note": "Constable's Dedham Vale cart crossing the Stour looked radical in 1821 for being a working landscape, not a history scene.",
     "family": "img:art:the-hay-wain",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Constable%20The%20Hay%20Wain.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16829,7 +16829,7 @@
     "note": "Gauguin painted this huge Tahitian allegory in 1897 and said he intended it as a last testament.",
     "family": "img:art:where-do-we-come-from--what-are-we--where-are-we-going",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Gauguin-D%27ou%20venons-nous.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16851,7 +16851,7 @@
     "note": "Rousseau's lion sniffing a sleeping lute-player in the desert is naïve, moonlit, and oddly tender.",
     "family": "img:art:the-sleeping-gypsy",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Sleeping%20Gypsy.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
@@ -16874,7 +16874,7 @@
     "note": "Warhol's 32 canvases of soup flavours, one per variety, made the supermarket shelf into a museum wall.",
     "family": "img:art:campbell-s-soup-cans",
     "subtype": "image-art",
-    "topic": "Art",
+    "topic": "Art pieces",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Campbells%20Soup%20Cans%202.jpg?width=800",
     "imageCredit": "Wikimedia Commons"
   },
