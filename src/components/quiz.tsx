@@ -711,29 +711,37 @@ export function Quiz() {
             ) : (
               <div className="mt-5">
                 <Reveal mark={revealed} />
-                <Button
-                  ref={nextRef}
-                  type="button"
-                  className="reveal-advance mt-4 h-11 w-full gap-2 pb-3.5 text-base sm:h-12"
-                  onClick={advance}
-                >
-                  {lastQuestion ? <Trophy className="size-5" /> : <ArrowRight className="size-5" />}
-                  {lastQuestion ? "See the scores" : "Next"}
-                  {revealCountdown !== null ? (
-                    <span className="font-sans text-sm font-normal text-ink-soft">
-                      · {revealCountdown}s
+                <div className="relative mt-4 w-full overflow-hidden rounded-lg">
+                  <Button
+                    ref={nextRef}
+                    type="button"
+                    className="h-11 w-full justify-center text-base sm:h-12"
+                    onClick={advance}
+                  >
+                    <span className="inline-flex items-center justify-center gap-2">
+                      {lastQuestion ? (
+                        <Trophy className="size-5" />
+                      ) : (
+                        <ArrowRight className="size-5" />
+                      )}
+                      <span>{lastQuestion ? "See the scores" : "Next"}</span>
+                      {revealCountdown !== null ? (
+                        <span className="font-sans text-sm font-normal text-ink-soft">
+                          · {revealCountdown}s
+                        </span>
+                      ) : null}
                     </span>
-                  ) : null}
+                  </Button>
                   {revealCountdown !== null ? (
-                    <span className="reveal-advance-bar" aria-hidden>
+                    <div className="reveal-advance-bar pointer-events-none" aria-hidden>
                       <span
                         style={{
                           width: `${(revealCountdown / REVEAL_AUTO_ADVANCE_SECONDS) * 100}%`,
                         }}
                       />
-                    </span>
+                    </div>
                   ) : null}
-                </Button>
+                </div>
               </div>
             )}
           </div>

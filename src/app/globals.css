@@ -281,11 +281,6 @@
   padding-inline: 0.25rem;
 }
 
-.reveal-advance {
-  position: relative;
-  overflow: hidden;
-}
-
 .reveal-advance-bar {
   position: absolute;
   inset-inline: 0;
