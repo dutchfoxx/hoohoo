@@ -1,6 +1,6 @@
 # The Snug
 
-A pub quiz you answer by typing. There are 500 hand-curated questions, ranked from 1 (opening) to 10 (wipeout), balanced across 15 subjects: geography, history, science, nature, literature, film and television, music, art, sports, food and drink, language, mythology, technology, mathematics, and general knowledge.
+A pub quiz you answer by typing. There are 534 hand-curated questions, ranked from 1 (opening) to 10 (wipeout), balanced across 16 subjects: geography, history, science, nature, literature, film and television, music, art, sports, food and drink, language, mythology, technology, mathematics, general knowledge, and maps.
 
 On the start page you pick the subjects, how many questions (up to 50), and a difficulty range. A round spreads across subjects and avoids repeating question shapes or facts when it can. If the mix you chose has fewer cards than you asked for, the round uses what is there.
 
@@ -22,7 +22,7 @@ npm run lint
 
 ## The cards
 
-The bank lives in `src/data/questions.json`, built from the curated category files in `scripts/bank/`. Regenerate and validate it with:
+The bank lives in `src/data/questions.json`, built from the curated category files in `scripts/bank/`. Maps cards use public-domain [Natural Earth](https://www.naturalearthdata.com/) outlines rendered to SVG in `public/maps/`. Regenerate maps and validate the bank with:
 
 ```bash
 npm run questions

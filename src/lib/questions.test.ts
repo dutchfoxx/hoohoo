@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { dirname, join } from "node:path";
 import { matchAnswer } from "./match.ts";
 import { dealRound, poolFor } from "./quiz.ts";
 import { CATEGORIES, type Question } from "./types.ts";
@@ -8,10 +10,11 @@ import { CATEGORIES, type Question } from "./types.ts";
 const questions = JSON.parse(
   readFileSync(new URL("../data/questions.json", import.meta.url), "utf8"),
 ) as Question[];
+const publicRoot = join(dirname(fileURLToPath(import.meta.url)), "../../public");
 
 describe("question bank", () => {
-  it("has exactly 500 well-balanced, ranked questions across all categories", () => {
-    assert.equal(questions.length, 500);
+  it("has exactly 534 well-balanced, ranked questions across all categories", () => {
+    assert.equal(questions.length, 534);
     const ids = new Set(questions.map((question) => question.id));
     assert.equal(ids.size, questions.length);
     const prompts = new Set(questions.map((question) => question.prompt.toLowerCase()));
@@ -25,6 +28,13 @@ describe("question bank", () => {
       assert.equal(question.choices[0], question.answers[0], question.prompt);
       assert.ok(question.prompt.endsWith("?"), question.prompt);
       assert.ok(question.note && question.note.trim().length > 0, `missing note: ${question.prompt}`);
+      if (question.category === "Maps") {
+        assert.ok(question.image, `Maps card missing image: ${question.prompt}`);
+        assert.ok(
+          existsSync(join(publicRoot, question.image.replace(/^\//, ""))),
+          `missing file for ${question.image}`,
+        );
+      }
     }
 
     for (const category of CATEGORIES) {
@@ -57,12 +67,15 @@ describe("question bank", () => {
     atMost("lit:sherlock", 2);
     atMost("mus:queen", 2);
     atMost("food:guacamole", 2);
+    atMost("maps:italy-outline", 2);
 
     atLeast("geo:bir-tawil", 9);
     atLeast("lang:hapax", 9);
     atLeast("math:banach-tarski", 9);
     atLeast("myth:ratatoskr", 9);
     atLeast("gk:zarf", 9);
+    atLeast("maps:bhutan-outline", 9);
+    atLeast("maps:lesotho-highlight", 9);
 
     const gentle = questions.filter((q) => q.difficulty >= 1 && q.difficulty <= 3);
     const pub = questions.filter((q) => q.difficulty >= 2 && q.difficulty <= 6);

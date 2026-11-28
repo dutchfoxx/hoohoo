@@ -1,0 +1,506 @@
+#!/usr/bin/env python3
+"""Render Natural Earth maps as SVG cards for the Maps category."""
+
+from __future__ import annotations
+
+import json
+import math
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+BANK = Path(__file__).resolve().parent / "bank" / "maps.json"
+SOURCE = Path(__file__).resolve().parent / "source"
+OUT = ROOT / "public" / "maps"
+
+FILES = {
+    "countries": (
+        "ne_110m_admin_0_countries.geojson",
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson",
+    ),
+    "rivers": (
+        "ne_50m_rivers_lake_centerlines.geojson",
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_rivers_lake_centerlines.geojson",
+    ),
+    "lakes": (
+        "ne_110m_lakes.geojson",
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_lakes.geojson",
+    ),
+    "places": (
+        "ne_110m_populated_places.geojson",
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_populated_places.geojson",
+    ),
+}
+
+PAPER = "#f3ead8"
+LAND = "#e0d2b4"
+LAND_EDGE = "#cbb892"
+FOCUS = "#2f6b4f"
+FOCUS_EDGE = "#1d1a15"
+RIVER = "#8d3542"
+LAKE = "#8a6a32"
+MARKER = "#8d3542"
+INK = "#1d1a15"
+
+
+def load_layer(key: str) -> list[dict]:
+    filename, url = FILES[key]
+    path = SOURCE / filename
+    SOURCE.mkdir(parents=True, exist_ok=True)
+    if not path.exists():
+        print(f"Downloading {filename}…")
+        urllib.request.urlretrieve(url, path)
+    return json.loads(path.read_text(encoding="utf-8"))["features"]
+
+
+def country_code(feature: dict) -> str:
+    props = feature["properties"]
+    code = props.get("ADM0_A3") or props.get("ISO_A3") or ""
+    return "" if code in {"-99", "-1"} else code
+
+
+def polygons(geom: dict) -> list[list[list[list[float]]]]:
+    kind = geom["type"]
+    if kind == "Polygon":
+        return [geom["coordinates"]]
+    if kind == "MultiPolygon":
+        return geom["coordinates"]
+    return []
+
+
+def lines(geom: dict) -> list[list[list[float]]]:
+    kind = geom["type"]
+    if kind == "LineString":
+        return [geom["coordinates"]]
+    if kind == "MultiLineString":
+        return geom["coordinates"]
+    return []
+
+
+def ring_bbox(ring: list[list[float]]) -> tuple[float, float, float, float]:
+    xs = [p[0] for p in ring]
+    ys = [p[1] for p in ring]
+    return min(xs), min(ys), max(xs), max(ys)
+
+
+def union_bbox(boxes: list[tuple[float, float, float, float]]) -> tuple[float, float, float, float]:
+    return (
+        min(b[0] for b in boxes),
+        min(b[1] for b in boxes),
+        max(b[2] for b in boxes),
+        max(b[3] for b in boxes),
+    )
+
+
+def expand(box: tuple[float, float, float, float], pad: float) -> tuple[float, float, float, float]:
+    return box[0] - pad, box[1] - pad, box[2] + pad, box[3] + pad
+
+
+def context_box(
+    box: tuple[float, float, float, float], min_span: float = 28.0
+) -> tuple[float, float, float, float]:
+    """Grow a river/lake crop into a recognisable regional map instead of a tight strip."""
+    west, south, east, north = box
+    cx = (west + east) / 2
+    cy = (south + north) / 2
+    side = max(east - west, north - south, min_span) * 1.2
+    return cx - side / 2, cy - side / 2, cx + side / 2, cy + side / 2
+
+
+def overlaps(a: tuple[float, float, float, float], b: tuple[float, float, float, float]) -> bool:
+    return a[0] <= b[2] and a[2] >= b[0] and a[1] <= b[3] and a[3] >= b[1]
+
+
+def poly_bbox(poly: list[list[list[float]]]) -> tuple[float, float, float, float]:
+    return union_bbox([ring_bbox(ring) for ring in poly if ring])
+
+
+def feature_bbox(feature: dict) -> tuple[float, float, float, float] | None:
+    boxes = []
+    for poly in polygons(feature["geometry"]):
+        boxes.append(poly_bbox(poly))
+    for line in lines(feature["geometry"]):
+        if line:
+            boxes.append(ring_bbox(line))
+    if not boxes:
+        return None
+    return union_bbox(boxes)
+
+
+def keep_nearby(feature: dict, pad_deg: float) -> list[list[list[list[float]]]]:
+    parts = [poly for poly in polygons(feature["geometry"]) if poly and poly[0]]
+    if not parts:
+        return []
+    parts.sort(key=lambda poly: abs((poly_bbox(poly)[2] - poly_bbox(poly)[0]) * (poly_bbox(poly)[3] - poly_bbox(poly)[1])), reverse=True)
+    main = expand(poly_bbox(parts[0]), pad_deg)
+    return [poly for poly in parts if overlaps(poly_bbox(poly), main)]
+
+
+def find_country(countries: list[dict], code: str) -> dict:
+    for feature in countries:
+        if country_code(feature) == code:
+            return feature
+    raise SystemExit(f"Unknown country {code}")
+
+
+def find_rivers(rivers: list[dict], names: list[str]) -> list[dict]:
+    wanted = {name.casefold() for name in names}
+    hits = []
+    for feature in rivers:
+        blob = " ".join(
+            str(feature["properties"].get(key) or "") for key in ("name", "name_en", "name_alt")
+        ).casefold()
+        tokens = {token.strip() for token in blob.replace(",", " ").split() if token.strip()}
+        if any(name in blob for name in wanted) or wanted & tokens:
+            # Prefer exact name_en / name matches when a short name like "Nile" appears inside "Victoria Nile".
+            exact = (feature["properties"].get("name_en") or "").casefold() in wanted or (
+                feature["properties"].get("name") or ""
+            ).casefold() in wanted
+            hits.append((0 if exact else 1, feature))
+    hits.sort(key=lambda item: item[0])
+    chosen = [feature for _, feature in hits]
+    if not chosen:
+        raise SystemExit(f"No rivers matching {names}")
+    if all(item[0] == 1 for item in hits):
+        return chosen
+    return [feature for rank, feature in hits if rank == 0] or chosen
+
+
+def find_lake(lakes: list[dict], name: str) -> dict:
+    key = name.casefold()
+    for feature in lakes:
+        names = [(feature["properties"].get("name") or ""), (feature["properties"].get("name_en") or "")]
+        if any(key == value.casefold() or key in value.casefold() for value in names):
+            return feature
+    raise SystemExit(f"Unknown lake {name}")
+
+
+def find_place(places: list[dict], name: str) -> dict:
+    key = name.casefold()
+    for feature in places:
+        if (feature["properties"].get("NAME") or "").casefold() == key:
+            return feature
+        if (feature["properties"].get("NAME_EN") or "").casefold() == key:
+            return feature
+    raise SystemExit(f"Unknown place {name}")
+
+
+class Projector:
+    def __init__(self, box: tuple[float, float, float, float], width: float = 720, height: float = 520) -> None:
+        west, south, east, north = box
+        pad = 0.08
+        span_x = max(east - west, 0.2)
+        span_y = max(north - south, 0.2)
+        west -= span_x * pad
+        east += span_x * pad
+        south -= span_y * pad
+        north += span_y * pad
+        span_x = east - west
+        span_y = north - south
+        # Keep a mercator-ish vertical stretch at high latitudes without exploding polar maps.
+        mid = (south + north) / 2
+        stretch = min(2.2, max(1.0, 1 / max(0.35, math.cos(math.radians(mid)))))
+        self.west = west
+        self.north = north
+        self.span_x = span_x
+        self.span_y = span_y
+        self.width = width
+        self.height = height
+        fitted = min(width / span_x, height / (span_y * stretch))
+        self.scale_x = fitted
+        self.scale_y = fitted * stretch
+        self.off_x = (width - span_x * self.scale_x) / 2
+        self.off_y = (height - span_y * self.scale_y) / 2
+        self.width = width
+        self.height = height
+
+    def xy(self, lon: float, lat: float) -> tuple[float, float]:
+        x = self.off_x + (lon - self.west) * self.scale_x
+        y = self.off_y + (self.north - lat) * self.scale_y
+        return x, y
+
+
+def _lerp(a: list[float], b: list[float], t: float) -> list[float]:
+    return [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t]
+
+
+def _clip_edge(pts: list[list[float]], inside, t_at) -> list[list[float]]:
+    if not pts:
+        return []
+    out: list[list[float]] = []
+    prev = pts[-1]
+    prev_in = inside(prev)
+    for cur in pts:
+        cur_in = inside(cur)
+        if cur_in:
+            if not prev_in:
+                out.append(_lerp(prev, cur, t_at(prev, cur)))
+            out.append(cur)
+        elif prev_in:
+            out.append(_lerp(prev, cur, t_at(prev, cur)))
+        prev = cur
+        prev_in = cur_in
+    return out
+
+
+def clip_ring(ring: list[list[float]], box: tuple[float, float, float, float]) -> list[list[float]]:
+    west, south, east, north = box
+    pts = [[float(p[0]), float(p[1])] for p in ring]
+    if len(pts) >= 2 and pts[0] == pts[-1]:
+        pts = pts[:-1]
+    if ring_bbox(pts)[2] - ring_bbox(pts)[0] > 180:
+        return []
+
+    def tx(a: list[float], b: list[float], x: float) -> float:
+        dx = b[0] - a[0]
+        return 0.0 if abs(dx) < 1e-12 else (x - a[0]) / dx
+
+    def ty(a: list[float], b: list[float], y: float) -> float:
+        dy = b[1] - a[1]
+        return 0.0 if abs(dy) < 1e-12 else (y - a[1]) / dy
+
+    pts = _clip_edge(pts, lambda p: p[0] >= west, lambda a, b: tx(a, b, west))
+    pts = _clip_edge(pts, lambda p: p[0] <= east, lambda a, b: tx(a, b, east))
+    pts = _clip_edge(pts, lambda p: p[1] >= south, lambda a, b: ty(a, b, south))
+    pts = _clip_edge(pts, lambda p: p[1] <= north, lambda a, b: ty(a, b, north))
+    return pts if len(pts) >= 3 else []
+
+
+def clip_segment(
+    p: list[float], q: list[float], box: tuple[float, float, float, float]
+) -> tuple[list[float], list[float]] | None:
+    west, south, east, north = box
+    x0, y0 = p[0], p[1]
+    x1, y1 = q[0], q[1]
+    dx, dy = x1 - x0, y1 - y0
+    t0, t1 = 0.0, 1.0
+    for p_num, p_den in (
+        (-dx, x0 - west),
+        (dx, east - x0),
+        (-dy, y0 - south),
+        (dy, north - y0),
+    ):
+        if abs(p_den) < 1e-12 and abs(p_num) < 1e-12:
+            continue
+        if p_num == 0:
+            if p_den < 0:
+                return None
+            continue
+        t = p_den / p_num
+        if p_num < 0:
+            if t > t1:
+                return None
+            if t > t0:
+                t0 = t
+        else:
+            if t < t0:
+                return None
+            if t < t1:
+                t1 = t
+    return [x0 + t0 * dx, y0 + t0 * dy], [x0 + t1 * dx, y0 + t1 * dy]
+
+
+def clip_line(line: list[list[float]], box: tuple[float, float, float, float]) -> list[list[list[float]]]:
+    if ring_bbox(line)[2] - ring_bbox(line)[0] > 180:
+        return []
+    segments: list[list[list[float]]] = []
+    current: list[list[float]] = []
+    for start, end in zip(line, line[1:]):
+        clipped = clip_segment([start[0], start[1]], [end[0], end[1]], box)
+        if clipped is None:
+            if current:
+                segments.append(current)
+                current = []
+            continue
+        a, b = clipped
+        if not current:
+            current = [a, b]
+        else:
+            current.append(b)
+    if len(current) >= 2:
+        segments.append(current)
+    return segments
+
+
+def path_polygons(
+    polys: list[list[list[list[float]]]],
+    proj: Projector,
+    clip: tuple[float, float, float, float] | None = None,
+) -> str:
+    chunks: list[str] = []
+    for poly in polys:
+        for ring in poly:
+            if len(ring) < 3:
+                continue
+            pts = clip_ring(ring, clip) if clip is not None else ring
+            if len(pts) < 3:
+                continue
+            cmds: list[str] = []
+            for index, point in enumerate(pts):
+                x, y = proj.xy(point[0], point[1])
+                cmds.append(f"{'M' if index == 0 else 'L'}{x:.1f},{y:.1f}")
+            cmds.append("Z")
+            chunks.append("".join(cmds))
+    return "".join(chunks)
+
+
+def path_lines(
+    line_list: list[list[list[float]]],
+    proj: Projector,
+    clip: tuple[float, float, float, float] | None = None,
+) -> str:
+    chunks: list[str] = []
+    for line in line_list:
+        pieces = clip_line(line, clip) if clip is not None else ([line] if len(line) >= 2 else [])
+        for piece in pieces:
+            if len(piece) < 2:
+                continue
+            cmds: list[str] = []
+            for index, point in enumerate(piece):
+                x, y = proj.xy(point[0], point[1])
+                cmds.append(f"{'M' if index == 0 else 'L'}{x:.1f},{y:.1f}")
+            chunks.append("".join(cmds))
+    return "".join(chunks)
+
+
+def svg(body: str, width: float = 720, height: float = 520) -> str:
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width:.0f} {height:.0f}" '
+        f'role="img" aria-hidden="true" overflow="hidden">'
+        f'<rect width="100%" height="100%" fill="{PAPER}"/>'
+        f"{body}</svg>\n"
+    )
+
+
+def land_path(countries: list[dict], box: tuple[float, float, float, float], proj: Projector) -> str:
+    parts: list[str] = []
+    view = expand(box, 1.5)
+    for feature in countries:
+        d = path_polygons(polygons(feature["geometry"]), proj, clip=view)
+        if d:
+            parts.append(
+                f'<path fill="{LAND}" stroke="{LAND_EDGE}" stroke-width="1" fill-rule="evenodd" d="{d}"/>'
+            )
+    return "".join(parts)
+
+
+def render_silhouette(countries: list[dict], code: str, pad: float) -> str:
+    feature = find_country(countries, code)
+    polys = keep_nearby(feature, pad)
+    box = union_bbox([poly_bbox(poly) for poly in polys])
+    proj = Projector(box)
+    d = path_polygons(polys, proj)
+    return svg(
+        f'<path fill="{FOCUS}" stroke="{FOCUS_EDGE}" stroke-width="2.2" stroke-linejoin="round" '
+        f'fill-rule="evenodd" d="{d}"/>'
+    )
+
+
+def render_highlight(countries: list[dict], code: str, pad: float) -> str:
+    feature = find_country(countries, code)
+    polys = keep_nearby(feature, pad)
+    box = expand(union_bbox([poly_bbox(poly) for poly in polys]), 4)
+    proj = Projector(box)
+    body = land_path(countries, box, proj)
+    d = path_polygons(polys, proj)
+    body += (
+        f'<path fill="{FOCUS}" stroke="{FOCUS_EDGE}" stroke-width="2.2" stroke-linejoin="round" '
+        f'fill-rule="evenodd" d="{d}"/>'
+    )
+    return svg(body)
+
+
+def render_river(countries: list[dict], rivers: list[dict], names: list[str]) -> str:
+    hits = find_rivers(rivers, names)
+    boxes = [feature_bbox(feature) for feature in hits]
+    box = context_box(expand(union_bbox([b for b in boxes if b]), 2), 26)
+    proj = Projector(box)
+    body = land_path(countries, box, proj)
+    for feature in hits:
+        d = path_lines(lines(feature["geometry"]), proj, clip=expand(box, 1))
+        if d:
+            body += (
+                f'<path fill="none" stroke="{RIVER}" stroke-width="3.4" stroke-linecap="round" '
+                f'stroke-linejoin="round" d="{d}"/>'
+            )
+    return svg(body)
+
+
+def render_lake(countries: list[dict], lakes: list[dict], name: str) -> str:
+    feature = find_lake(lakes, name)
+    box = context_box(expand(feature_bbox(feature) or (0, 0, 1, 1), 4), 18)
+    proj = Projector(box)
+    body = land_path(countries, box, proj)
+    view = expand(box, 2)
+    for lake in lakes:
+        lb = feature_bbox(lake)
+        if lb is None or not overlaps(lb, view):
+            continue
+        d = path_polygons(polygons(lake["geometry"]), proj, clip=view)
+        if not d:
+            continue
+        focus = lake is feature
+        fill = LAKE if focus else "#c4b894"
+        stroke = FOCUS_EDGE if focus else LAND_EDGE
+        width = "2.2" if focus else "1"
+        body += f'<path fill="{fill}" stroke="{stroke}" stroke-width="{width}" fill-rule="evenodd" d="{d}"/>'
+    return svg(body)
+
+
+def render_city(countries: list[dict], places: list[dict], name: str) -> str:
+    place = find_place(places, name)
+    lon = float(place["properties"]["LONGITUDE"])
+    lat = float(place["properties"]["LATITUDE"])
+    code = place["properties"].get("ADM0_A3") or ""
+    feature = find_country(countries, code)
+    polys = keep_nearby(feature, 6)
+    box = expand(union_bbox([poly_bbox(poly) for poly in polys]), 1.5)
+    proj = Projector(box)
+    body = land_path(countries, box, proj)
+    d = path_polygons(polys, proj)
+    body += (
+        f'<path fill="{FOCUS}" fill-opacity="0.35" stroke="{FOCUS_EDGE}" stroke-width="1.6" '
+        f'fill-rule="evenodd" d="{d}"/>'
+    )
+    x, y = proj.xy(lon, lat)
+    body += (
+        f'<circle cx="{x:.1f}" cy="{y:.1f}" r="9" fill="{MARKER}" stroke="{PAPER}" stroke-width="3"/>'
+        f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{PAPER}"/>'
+    )
+    return svg(body)
+
+
+def render_spec(spec: dict, layers: dict[str, list[dict]]) -> str:
+    kind = spec["type"]
+    if kind == "silhouette":
+        return render_silhouette(layers["countries"], spec["country"], float(spec.get("pad", 6)))
+    if kind == "highlight":
+        return render_highlight(layers["countries"], spec["country"], float(spec.get("pad", 6)))
+    if kind == "river":
+        return render_river(layers["countries"], layers["rivers"], spec["names"])
+    if kind == "lake":
+        return render_lake(layers["countries"], layers["lakes"], spec["name"])
+    if kind == "city":
+        return render_city(layers["countries"], layers["places"], spec["name"])
+    raise SystemExit(f"Unknown map type {kind}")
+
+
+def main() -> None:
+    bank = json.loads(BANK.read_text(encoding="utf-8"))
+    layers = {key: load_layer(key) for key in FILES}
+    OUT.mkdir(parents=True, exist_ok=True)
+    written = 0
+    for entry in bank:
+        spec = entry.get("map")
+        image = entry.get("image")
+        if not spec or not image:
+            raise SystemExit(f"Maps entry missing map/image: {entry.get('prompt')}")
+        filename = Path(image).name
+        svg_text = render_spec(spec, layers)
+        (OUT / filename).write_text(svg_text, encoding="utf-8")
+        written += 1
+    print(f"Wrote {written} maps to {OUT}")
+
+
+if __name__ == "__main__":
+    main()

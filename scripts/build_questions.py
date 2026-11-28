@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build and validate the 500-question pub-quiz bank from scripts/bank/*.json."""
+"""Build and validate the pub-quiz bank from scripts/bank/*.json."""
 
 from __future__ import annotations
 
@@ -31,10 +31,11 @@ CATEGORY_FILES: list[tuple[str, str]] = [
     ("Technology", "technology.json"),
     ("Mathematics", "mathematics.json"),
     ("General Knowledge", "general_knowledge.json"),
+    ("Maps", "maps.json"),
 ]
 
 KINDS = {"text", "name", "place", "year", "number", "formula", "short"}
-TARGET_TOTAL = 500
+TARGET_TOTAL = 534
 
 
 def clean_answers(raw: list[str]) -> list[str]:
@@ -137,6 +138,16 @@ def validate_entry(category: str, index: int, entry: dict) -> dict:
         item["subtype"] = subtype
     if kind == "name" and entry.get("surname") is False:
         item["surname"] = False
+    image = str(entry.get("image", "")).strip()
+    if image:
+        public = ROOT / "public" / image.lstrip("/")
+        if not public.is_file():
+            raise SystemExit(f"{category}[{index}]: missing map file {public} for {prompt!r}")
+        item["image"] = image
+        alt = " ".join(str(entry.get("imageAlt", "")).split())
+        item["imageAlt"] = alt or "Unlabelled map for this question"
+    elif category == "Maps":
+        raise SystemExit(f"{category}[{index}]: Maps questions need an image for {prompt!r}")
     return item
 
 

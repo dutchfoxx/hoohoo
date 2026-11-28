@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent } from "react";
 import bank from "@/data/questions.json";
 import { Library } from "@/components/library";
+import { MapFigure } from "@/components/map-figure";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -385,6 +386,7 @@ export function Quiz() {
           <h2 className="font-display mt-2 text-3xl leading-tight text-ink sm:text-4xl">
             {question.prompt}
           </h2>
+          {question.image ? <MapFigure src={question.image} alt={question.imageAlt} /> : null}
           {answerMode === "type" ? (
             <form onSubmit={onSubmit} className="mt-6">
               <Label htmlFor="answer" className="sr-only">
@@ -520,7 +522,8 @@ function Start({
         </p>
         <p className="mt-2 max-w-xl text-sm leading-relaxed text-chalk/75">
           Type the answer for full points. A slip of the spelling still scores, and a question with
-          more than one fair answer will take any of them. On any card you can switch to four
+          more than one fair answer will take any of them. Maps cards show a Natural Earth outline,
+          river, lake, or marked city with the same response box. On any card you can switch to four
           answers instead — right picks earn half a point.
         </p>
         <button
@@ -761,6 +764,9 @@ function Results({
                   {mark.question.category} · {difficultyLabel(mark.question.difficulty)}
                 </p>
                 <p className="mt-1 text-ink">{mark.question.prompt}</p>
+                {mark.question.image ? (
+                  <MapFigure src={mark.question.image} alt={mark.question.imageAlt} compact />
+                ) : null}
                 <p className={`mt-1 text-sm ${tone(mark.status)}`}>
                   {mark.status === "passed"
                     ? "Passed"

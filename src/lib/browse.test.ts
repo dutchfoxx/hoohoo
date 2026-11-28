@@ -95,11 +95,11 @@ describe("browse", () => {
     const [header, history, geography] = csv.trimEnd().split("\n");
     assert.equal(
       header,
-      "id,category,difficulty,kind,subtype,prompt,answers,note,family,surname",
+      "id,category,difficulty,kind,subtype,prompt,answers,note,family,surname,image",
     );
     assert.match(history ?? "", /Ada \| Lovelace/);
     assert.match(history ?? "", /"A note, with a comma"/);
-    assert.match(geography ?? "", /,false$/);
+    assert.match(geography ?? "", /,false,$/);
   });
 
   it("names a download from the filters", () => {

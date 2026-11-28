@@ -81,6 +81,7 @@ const CSV_COLUMNS = [
   "note",
   "family",
   "surname",
+  "image",
 ] as const;
 
 function csvCell(value: string): string {
@@ -102,6 +103,7 @@ export function questionsToCsv(questions: Question[]): string {
       question.note ?? "",
       question.family ?? "",
       question.surname === undefined ? "" : String(question.surname),
+      question.image ?? "",
     ];
     lines.push(row.map(csvCell).join(","));
   }

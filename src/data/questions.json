@@ -277,7 +277,8 @@
     ],
     "kind": "place",
     "note": "It also passes through four national capitals: Vienna, Bratislava, Budapest, and Belgrade.",
-    "family": "geo:danube"
+    "family": "geo:danube",
+    "subtype": "which river *"
   },
   {
     "id": "ea5bbe005a64",
@@ -5492,7 +5493,8 @@
     ],
     "kind": "place",
     "note": "Before 1908, marathons varied wildly around 25 miles; the 1908 distance was formally standardised in 1921.",
-    "family": "spo:marathon-distance"
+    "family": "spo:marathon-distance",
+    "subtype": "which city *"
   },
   {
     "id": "4ea3d08e761b",
@@ -9539,5 +9541,742 @@
     "kind": "short",
     "note": "Originally ornate silver or brass holders for handleless Turkish coffee cups, patent lawyers revived the word for modern paper sleeves.",
     "family": "gk:zarf"
+  },
+  {
+    "id": "b173344dfa13",
+    "category": "Maps",
+    "difficulty": 1,
+    "prompt": "Which country is shown in this unlabelled outline?",
+    "answers": [
+      "Italy"
+    ],
+    "choices": [
+      "Italy",
+      "Greece",
+      "Croatia",
+      "Portugal"
+    ],
+    "kind": "place",
+    "note": "Sicily sits off the toe like a football waiting to be kicked—Natural Earth draws both on this silhouette.",
+    "family": "maps:italy-outline",
+    "subtype": "map-country",
+    "image": "/maps/italy-outline.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "1b8339c936ec",
+    "category": "Maps",
+    "difficulty": 1,
+    "prompt": "Which country does this unlabelled silhouette belong to?",
+    "answers": [
+      "Australia"
+    ],
+    "choices": [
+      "Australia",
+      "Greenland",
+      "Madagascar",
+      "Papua New Guinea"
+    ],
+    "kind": "place",
+    "note": "Tasmania is the island hanging off the south-east corner, still part of the same country.",
+    "family": "maps:australia-outline",
+    "subtype": "map-country",
+    "image": "/maps/australia-outline.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "1358eb08adb8",
+    "category": "Maps",
+    "difficulty": 1,
+    "prompt": "Name the country represented by this unlabelled outline?",
+    "answers": [
+      "United Kingdom",
+      "UK",
+      "Great Britain",
+      "Britain"
+    ],
+    "choices": [
+      "United Kingdom",
+      "Ireland",
+      "New Zealand",
+      "Japan"
+    ],
+    "kind": "place",
+    "note": "Great Britain plus Northern Ireland: Natural Earth's 110-metre coastline still shows the kink of Wales and the Irish Sea gap.",
+    "family": "maps:uk-outline",
+    "subtype": "map-country",
+    "image": "/maps/uk-outline.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "3d9d5d8812de",
+    "category": "Maps",
+    "difficulty": 1,
+    "prompt": "Which country is traced in this outline map?",
+    "answers": [
+      "Brazil"
+    ],
+    "choices": [
+      "Brazil",
+      "Argentina",
+      "Colombia",
+      "Mexico"
+    ],
+    "kind": "place",
+    "note": "It covers about half of South America and even on a blank outline you can still see the bulge of the north-east shoulder.",
+    "family": "maps:brazil-outline",
+    "subtype": "map-country",
+    "image": "/maps/brazil-outline.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "5edc21528f27",
+    "category": "Maps",
+    "difficulty": 2,
+    "prompt": "Which country appears in this unlabelled shape?",
+    "answers": [
+      "Japan"
+    ],
+    "choices": [
+      "Japan",
+      "New Zealand",
+      "Philippines",
+      "United Kingdom"
+    ],
+    "kind": "place",
+    "note": "Four main islands in a north-east curve: Hokkaido, Honshu, Shikoku, and Kyushu, drawn here from Natural Earth.",
+    "family": "maps:japan-outline",
+    "subtype": "map-country",
+    "image": "/maps/japan-outline.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "39be70d71508",
+    "category": "Maps",
+    "difficulty": 2,
+    "prompt": "Which country is depicted in this blank outline?",
+    "answers": [
+      "India"
+    ],
+    "choices": [
+      "India",
+      "Pakistan",
+      "Australia",
+      "South Africa"
+    ],
+    "kind": "place",
+    "note": "The Deccan peninsula tapers toward Sri Lanka; the northern edge is the wall of the Himalaya.",
+    "family": "maps:india-outline",
+    "subtype": "map-country",
+    "image": "/maps/india-outline.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "287f0636eb00",
+    "category": "Maps",
+    "difficulty": 2,
+    "prompt": "Which city is marked on this map?",
+    "answers": [
+      "Paris"
+    ],
+    "choices": [
+      "Paris",
+      "Lyon",
+      "Marseille",
+      "Bordeaux"
+    ],
+    "kind": "place",
+    "note": "The marker sits on the Seine in the north of the country, a little closer to the Channel than to the Mediterranean.",
+    "family": "maps:paris-point",
+    "subtype": "map-city",
+    "image": "/maps/paris-point.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "92b9f0b1690d",
+    "category": "Maps",
+    "difficulty": 2,
+    "prompt": "Which river is highlighted on this map?",
+    "answers": [
+      "Nile",
+      "The Nile",
+      "River Nile"
+    ],
+    "choices": [
+      "Nile",
+      "Congo",
+      "Niger",
+      "Zambezi"
+    ],
+    "kind": "place",
+    "note": "Natural Earth draws the main stem running north through Egypt to the Mediterranean, fed by the White and Blue Nile.",
+    "family": "maps:nile-river",
+    "subtype": "map-river",
+    "image": "/maps/nile-river.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "f456a4130b0b",
+    "category": "Maps",
+    "difficulty": 3,
+    "prompt": "Which country is highlighted in a darker colour on this map?",
+    "answers": [
+      "Portugal"
+    ],
+    "choices": [
+      "Portugal",
+      "Spain",
+      "Morocco",
+      "France"
+    ],
+    "kind": "place",
+    "note": "It occupies the western edge of the Iberian Peninsula, with Spain wrapping around it on two sides.",
+    "family": "maps:portugal-highlight",
+    "subtype": "map-country",
+    "image": "/maps/portugal-highlight.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "31aa4a9c9f79",
+    "category": "Maps",
+    "difficulty": 3,
+    "prompt": "Which river is drawn as the darker line on this map?",
+    "answers": [
+      "Amazon",
+      "Amazon River",
+      "Amazonas"
+    ],
+    "choices": [
+      "Amazon",
+      "Orinoco",
+      "Paraná",
+      "São Francisco"
+    ],
+    "kind": "place",
+    "note": "Natural Earth labels the main stem Amazonas: it drains a basin that covers much of northern South America.",
+    "family": "maps:amazon-river",
+    "subtype": "map-river",
+    "image": "/maps/amazon-river.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "a2d72b7fa75a",
+    "category": "Maps",
+    "difficulty": 3,
+    "prompt": "Which lake is filled in on this map?",
+    "answers": [
+      "Lake Victoria",
+      "Victoria"
+    ],
+    "choices": [
+      "Lake Victoria",
+      "Lake Tanganyika",
+      "Lake Malawi",
+      "Lake Chad"
+    ],
+    "kind": "place",
+    "note": "Africa's largest lake by area, shared by Uganda, Kenya, and Tanzania, and a headwater of the White Nile.",
+    "family": "maps:victoria-lake",
+    "subtype": "map-lake",
+    "image": "/maps/victoria-lake.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "a56da2272b8c",
+    "category": "Maps",
+    "difficulty": 3,
+    "prompt": "Which country is drawn in this unlabelled outline of a peninsula and islands?",
+    "answers": [
+      "Spain"
+    ],
+    "choices": [
+      "Spain",
+      "Portugal",
+      "Italy",
+      "Greece"
+    ],
+    "kind": "place",
+    "note": "Mainland plus the Balearics; Natural Earth's 110-metre layer also keeps a hint of the south-coast kink at Gibraltar.",
+    "family": "maps:spain-outline",
+    "subtype": "map-country",
+    "image": "/maps/spain-outline.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "740440ff64ed",
+    "category": "Maps",
+    "difficulty": 4,
+    "prompt": "Which country is drawn in this unlabelled silhouette?",
+    "answers": [
+      "Chile"
+    ],
+    "choices": [
+      "Chile",
+      "Norway",
+      "Vietnam",
+      "Panama"
+    ],
+    "kind": "place",
+    "note": "A ribbon down the west of South America, pinched between the Pacific and the Andes for more than 4,000 kilometres.",
+    "family": "maps:chile-outline",
+    "subtype": "map-country",
+    "image": "/maps/chile-outline.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "e259e1cf63f0",
+    "category": "Maps",
+    "difficulty": 4,
+    "prompt": "Which country is represented by this unlabelled map shape?",
+    "answers": [
+      "New Zealand"
+    ],
+    "choices": [
+      "New Zealand",
+      "Japan",
+      "United Kingdom",
+      "Fiji"
+    ],
+    "kind": "place",
+    "note": "Two main islands offset like a pair of commas, with Cook Strait the gap in the middle.",
+    "family": "maps:nz-outline",
+    "subtype": "map-country",
+    "image": "/maps/nz-outline.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "c9463aacc8fd",
+    "category": "Maps",
+    "difficulty": 4,
+    "prompt": "Which river is picked out on this map?",
+    "answers": [
+      "Mississippi",
+      "Mississippi River",
+      "The Mississippi"
+    ],
+    "choices": [
+      "Mississippi",
+      "Missouri",
+      "Colorado",
+      "Rio Grande"
+    ],
+    "kind": "place",
+    "note": "It runs south through the interior of the United States to a bird-foot delta on the Gulf of Mexico.",
+    "family": "maps:mississippi-river",
+    "subtype": "map-river",
+    "image": "/maps/mississippi-river.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "6c6c82d59757",
+    "category": "Maps",
+    "difficulty": 4,
+    "prompt": "Which city is the marked point on this map?",
+    "answers": [
+      "Cairo"
+    ],
+    "choices": [
+      "Cairo",
+      "Alexandria",
+      "Luxor",
+      "Aswan"
+    ],
+    "kind": "place",
+    "note": "The marker sits at the head of the Nile delta, just upriver of where the river fans out toward the Mediterranean.",
+    "family": "maps:cairo-point",
+    "subtype": "map-city",
+    "image": "/maps/cairo-point.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "effd0b6c4cc1",
+    "category": "Maps",
+    "difficulty": 5,
+    "prompt": "Which country does this outline map show?",
+    "answers": [
+      "Norway"
+    ],
+    "choices": [
+      "Norway",
+      "Sweden",
+      "Chile",
+      "Finland"
+    ],
+    "kind": "place",
+    "note": "A fjord-chewed west coast and a long northern arm: this silhouette keeps the mainland and drops Svalbard so the shape stays readable.",
+    "family": "maps:norway-outline",
+    "subtype": "map-country",
+    "image": "/maps/norway-outline.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "5fd2489add20",
+    "category": "Maps",
+    "difficulty": 5,
+    "prompt": "Identify the country in this unlabelled outline?",
+    "answers": [
+      "Vietnam"
+    ],
+    "choices": [
+      "Vietnam",
+      "Chile",
+      "Japan",
+      "Italy"
+    ],
+    "kind": "place",
+    "note": "A long S-curve down the South China Sea, fattening in the Red River and Mekong deltas.",
+    "family": "maps:vietnam-outline",
+    "subtype": "map-country",
+    "image": "/maps/vietnam-outline.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "032b0f306e14",
+    "category": "Maps",
+    "difficulty": 5,
+    "prompt": "Which river is the highlighted course on this map?",
+    "answers": [
+      "Danube",
+      "The Danube",
+      "River Danube"
+    ],
+    "choices": [
+      "Danube",
+      "Rhine",
+      "Elbe",
+      "Vistula"
+    ],
+    "kind": "place",
+    "note": "Europe's second-longest river, running from the Black Forest to a delta on the Black Sea and passing through ten countries.",
+    "family": "maps:danube-river",
+    "subtype": "map-river",
+    "image": "/maps/danube-river.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "f67696d35255",
+    "category": "Maps",
+    "difficulty": 5,
+    "prompt": "Which country is this blank outline of?",
+    "answers": [
+      "Madagascar"
+    ],
+    "choices": [
+      "Madagascar",
+      "Sri Lanka",
+      "Iceland",
+      "Cuba"
+    ],
+    "kind": "place",
+    "note": "The world's fourth-largest island, sitting in the Indian Ocean off Mozambique with a high plateau down its spine.",
+    "family": "maps:madagascar-outline",
+    "subtype": "map-country",
+    "image": "/maps/madagascar-outline.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "d81a1ef9fcf9",
+    "category": "Maps",
+    "difficulty": 6,
+    "prompt": "Which country is shown by this unlabelled coastline outline?",
+    "answers": [
+      "Greece"
+    ],
+    "choices": [
+      "Greece",
+      "Italy",
+      "Croatia",
+      "Turkey"
+    ],
+    "kind": "place",
+    "note": "A tangle of peninsulas and islands in the Aegean; Crete is the long island along the southern edge.",
+    "family": "maps:greece-outline",
+    "subtype": "map-country",
+    "image": "/maps/greece-outline.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "55ccb19c1899",
+    "category": "Maps",
+    "difficulty": 6,
+    "prompt": "Which country is this unlabelled island outline?",
+    "answers": [
+      "Iceland"
+    ],
+    "choices": [
+      "Iceland",
+      "Ireland",
+      "Sri Lanka",
+      "Cyprus"
+    ],
+    "kind": "place",
+    "note": "A volcanic slab in the North Atlantic, notched on the west by Faxaflói, where Reykjavík sits.",
+    "family": "maps:iceland-outline",
+    "subtype": "map-country",
+    "image": "/maps/iceland-outline.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "6a9de2bc1693",
+    "category": "Maps",
+    "difficulty": 6,
+    "prompt": "Which river is marked as the darker line on this map?",
+    "answers": [
+      "Ganges",
+      "Ganga",
+      "The Ganges"
+    ],
+    "choices": [
+      "Ganges",
+      "Indus",
+      "Brahmaputra",
+      "Yamuna"
+    ],
+    "kind": "place",
+    "note": "It flows south-east across the North Indian plain and joins the Brahmaputra in the Bengal delta.",
+    "family": "maps:ganges-river",
+    "subtype": "map-river",
+    "image": "/maps/ganges-river.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "08548766bdb6",
+    "category": "Maps",
+    "difficulty": 6,
+    "prompt": "Which of the Great Lakes is filled more darkly on this map?",
+    "answers": [
+      "Lake Superior",
+      "Superior"
+    ],
+    "choices": [
+      "Lake Superior",
+      "Lake Michigan",
+      "Lake Huron",
+      "Lake Ontario"
+    ],
+    "kind": "place",
+    "note": "The largest of the five by surface area, sitting furthest west and north, on the US–Canada border.",
+    "family": "maps:superior-lake",
+    "subtype": "map-lake",
+    "image": "/maps/superior-lake.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "c89f9e8b78c5",
+    "category": "Maps",
+    "difficulty": 7,
+    "prompt": "Which country is this unlabelled coastal outline?",
+    "answers": [
+      "Croatia"
+    ],
+    "choices": [
+      "Croatia",
+      "Greece",
+      "Italy",
+      "Norway"
+    ],
+    "kind": "place",
+    "note": "A crescent along the Adriatic with a shattered island fringe; the inland arm almost closes around Bosnia.",
+    "family": "maps:croatia-outline",
+    "subtype": "map-country",
+    "image": "/maps/croatia-outline.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "3b36ce31f773",
+    "category": "Maps",
+    "difficulty": 7,
+    "prompt": "Which river is highlighted running through Central Africa on this map?",
+    "answers": [
+      "Congo",
+      "Congo River",
+      "Zaire",
+      "Zaire River"
+    ],
+    "choices": [
+      "Congo",
+      "Nile",
+      "Niger",
+      "Zambezi"
+    ],
+    "kind": "place",
+    "note": "It crosses the equator twice and empties into the Atlantic after draining the world's second-largest rainforest.",
+    "family": "maps:congo-river",
+    "subtype": "map-river",
+    "image": "/maps/congo-river.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "3ec8db362a66",
+    "category": "Maps",
+    "difficulty": 7,
+    "prompt": "Which city sits at the marked point on this map?",
+    "answers": [
+      "Cape Town"
+    ],
+    "choices": [
+      "Cape Town",
+      "Johannesburg",
+      "Durban",
+      "Pretoria"
+    ],
+    "kind": "place",
+    "note": "The marker is at the south-western corner of the country, on Table Bay, with the Cape of Good Hope just to the south.",
+    "family": "maps:capetown-point",
+    "subtype": "map-city",
+    "image": "/maps/capetown-point.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "58e420bfe2e9",
+    "category": "Maps",
+    "difficulty": 8,
+    "prompt": "Which country is mapped in this unlabelled outline?",
+    "answers": [
+      "Finland"
+    ],
+    "choices": [
+      "Finland",
+      "Sweden",
+      "Norway",
+      "Estonia"
+    ],
+    "kind": "place",
+    "note": "A lakes-and-forest bulk between the Gulf of Bothnia and the Russian border, tapering into a northern arm toward Norway.",
+    "family": "maps:finland-outline",
+    "subtype": "map-country",
+    "image": "/maps/finland-outline.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "11cdc19828b9",
+    "category": "Maps",
+    "difficulty": 8,
+    "prompt": "Which country is highlighted on this map of its neighbours?",
+    "answers": [
+      "South Korea",
+      "Republic of Korea",
+      "Korea"
+    ],
+    "choices": [
+      "South Korea",
+      "North Korea",
+      "Japan",
+      "Taiwan"
+    ],
+    "kind": "place",
+    "note": "The southern half of the Korean Peninsula, with the DMZ as its land border and Japan across the Korea Strait.",
+    "family": "maps:skorea-highlight",
+    "subtype": "map-country",
+    "image": "/maps/skorea-highlight.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "48e605d87461",
+    "category": "Maps",
+    "difficulty": 8,
+    "prompt": "Which river is the highlighted line on this map?",
+    "answers": [
+      "Volga",
+      "The Volga",
+      "Volga River"
+    ],
+    "choices": [
+      "Volga",
+      "Don",
+      "Dnieper",
+      "Danube"
+    ],
+    "kind": "place",
+    "note": "Europe's longest river, wandering south-east through Russia to empty into the Caspian Sea.",
+    "family": "maps:volga-river",
+    "subtype": "map-river",
+    "image": "/maps/volga-river.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "4a94c0085b6e",
+    "category": "Maps",
+    "difficulty": 9,
+    "prompt": "Which landlocked country is shown in this unlabelled outline?",
+    "answers": [
+      "Bolivia"
+    ],
+    "choices": [
+      "Bolivia",
+      "Paraguay",
+      "Mongolia",
+      "Chad"
+    ],
+    "kind": "place",
+    "note": "A squat pentagon in the Andes and Amazon headwaters, with a panhandle pointing west toward the Pacific it lost in 1879.",
+    "family": "maps:bolivia-outline",
+    "subtype": "map-country",
+    "image": "/maps/bolivia-outline.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "b9b5386b3698",
+    "category": "Maps",
+    "difficulty": 9,
+    "prompt": "Which lake is the darker body of water on this map?",
+    "answers": [
+      "Lake Baikal",
+      "Baikal"
+    ],
+    "choices": [
+      "Lake Baikal",
+      "Lake Balkhash",
+      "Lake Ladoga",
+      "Great Slave Lake"
+    ],
+    "kind": "place",
+    "note": "A long crescent in southern Siberia: the world's deepest and most voluminous freshwater lake.",
+    "family": "maps:baikal-lake",
+    "subtype": "map-lake",
+    "image": "/maps/baikal-lake.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "e3744fa62955",
+    "category": "Maps",
+    "difficulty": 10,
+    "prompt": "Which Himalayan country is shown in this unlabelled outline?",
+    "answers": [
+      "Bhutan"
+    ],
+    "choices": [
+      "Bhutan",
+      "Nepal",
+      "Laos",
+      "Tajikistan"
+    ],
+    "kind": "place",
+    "note": "A compact rectangle of high valleys between India and China, smaller and more boxy than the long strip of Nepal.",
+    "family": "maps:bhutan-outline",
+    "subtype": "map-country",
+    "image": "/maps/bhutan-outline.svg",
+    "imageAlt": "Unlabelled map for this question"
+  },
+  {
+    "id": "efe715e21a9d",
+    "category": "Maps",
+    "difficulty": 10,
+    "prompt": "Which country is highlighted here, lying entirely inside its only neighbour?",
+    "answers": [
+      "Lesotho"
+    ],
+    "choices": [
+      "Lesotho",
+      "Eswatini",
+      "The Gambia",
+      "San Marino"
+    ],
+    "kind": "place",
+    "note": "An enclave high in the Drakensberg, wholly surrounded by South Africa—the only independent country on Earth with that property besides the Vatican and San Marino at city scale.",
+    "family": "maps:lesotho-highlight",
+    "subtype": "map-country",
+    "image": "/maps/lesotho-highlight.svg",
+    "imageAlt": "Unlabelled map for this question"
   }
 ]

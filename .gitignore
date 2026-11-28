@@ -25,6 +25,7 @@
 *.pem
 __pycache__/
 *.pyc
+scripts/source/*.geojson
 
 # debug
 npm-debug.log*

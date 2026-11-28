@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useRef, useState } from "react";
+import { MapFigure } from "@/components/map-figure";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -327,6 +328,7 @@ function Card({ question, showAnswers }: { question: Question; showAnswers: bool
         {difficultyLabel(question.difficulty)} · {question.kind}
       </p>
       <p className="mt-1 text-ink">{question.prompt}</p>
+      {question.image ? <MapFigure src={question.image} alt={question.imageAlt} compact /> : null}
       {showAnswers ? (
         <>
           <p className="mt-1 text-sm text-moss">{canonical}</p>

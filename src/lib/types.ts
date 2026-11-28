@@ -14,6 +14,7 @@ export const CATEGORIES = [
   "Technology",
   "Mathematics",
   "General Knowledge",
+  "Maps",
 ] as const;
 
 export type Category = (typeof CATEGORIES)[number];
@@ -42,6 +43,9 @@ export type Question = {
   subtype?: string;
   /** When false, a bare surname does not pass. Default true for names. */
   surname?: boolean;
+  /** Public path to an illustration, used by the Maps category. */
+  image?: string;
+  imageAlt?: string;
 };
 
 export type MatchVia =
