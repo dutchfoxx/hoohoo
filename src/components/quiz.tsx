@@ -511,7 +511,7 @@ export function Quiz() {
     <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col px-4 py-6 sm:px-6 sm:py-10">
       <header className="mb-6 flex items-center justify-between gap-3">
         <h1 className="font-display text-4xl leading-none text-chalk sm:text-5xl">The Snug</h1>
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-3">
           <HomeButton onClick={goHome} />
           <LanguageMenu />
         </div>

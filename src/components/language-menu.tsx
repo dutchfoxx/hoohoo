@@ -3,10 +3,20 @@
 import type { ReactNode } from "react";
 import { Popover } from "@base-ui/react/popover";
 
-function FlagFrame({ children, label }: { children: ReactNode; label: string }) {
+function FlagFrame({
+  children,
+  label,
+  size = "md",
+}: {
+  children: ReactNode;
+  label: string;
+  size?: "md" | "lg";
+}) {
   return (
     <span
-      className="relative block h-5 w-7 overflow-hidden rounded-[3px] ring-1 ring-black/15"
+      className={`relative block overflow-hidden rounded-[4px] ring-1 ring-black/20 ${
+        size === "lg" ? "h-6 w-[1.85rem]" : "h-5 w-7"
+      }`}
       role="img"
       aria-label={label}
     >
@@ -71,7 +81,15 @@ export function LanguageMenu() {
         aria-label="Language, English"
         className="chrome-circle"
       >
-        <FlagGb />
+        <FlagFrame label="United Kingdom" size="lg">
+          <svg viewBox="0 0 60 30" className="h-full w-full" aria-hidden>
+            <rect width="60" height="30" fill="#012169" />
+            <path d="M0 0 L60 30 M60 0 L0 30" stroke="#fff" strokeWidth="10" />
+            <path d="M0 0 L60 30 M60 0 L0 30" stroke="#C8102E" strokeWidth="6" />
+            <path d="M30 0 V30 M0 15 H60" stroke="#fff" strokeWidth="16" />
+            <path d="M30 0 V30 M0 15 H60" stroke="#C8102E" strokeWidth="10" />
+          </svg>
+        </FlagFrame>
       </Popover.Trigger>
       <Popover.Portal>
         <Popover.Positioner align="end" side="bottom" sideOffset={8} className="z-50">
