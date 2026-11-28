@@ -1,12 +1,10 @@
 export function MapFigure({
   src,
   alt,
-  credit,
   compact = false,
 }: {
   src: string;
   alt?: string;
-  credit?: string;
   compact?: boolean;
 }) {
   return (
@@ -21,9 +19,15 @@ export function MapFigure({
         alt={alt || "Picture for this question"}
         className={`mx-auto h-auto w-full ${compact ? "max-h-40" : "max-h-80"} object-contain`}
       />
-      {credit ? (
-        <figcaption className="px-3 py-2 text-center text-xs text-ink-soft">{credit}</figcaption>
-      ) : null}
     </figure>
+  );
+}
+
+export function MediaCredit({ text }: { text?: string }) {
+  if (!text) return null;
+  return (
+    <p className="mt-2 text-right text-[0.6875rem] leading-snug tracking-wide text-ink-soft">
+      {text}
+    </p>
   );
 }

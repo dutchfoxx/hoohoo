@@ -19,7 +19,7 @@ import bank from "@/data/questions.json";
 import { FunFact } from "@/components/fun-fact";
 import { HomeButton } from "@/components/home-button";
 import { LanguageMenu } from "@/components/language-menu";
-import { MapFigure } from "@/components/map-figure";
+import { MapFigure, MediaCredit } from "@/components/map-figure";
 import { SubjectChip } from "@/components/subject-chip";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -537,6 +537,7 @@ export function Quiz() {
       ) : null}
 
       {screen === "play" && question ? (
+        <div>
         <section className="paper rise overflow-hidden rounded-2xl">
           <div className="h-1.5 bg-paper-edge" aria-hidden>
             <div
@@ -577,11 +578,7 @@ export function Quiz() {
               {question.prompt}
             </h2>
             {question.image ? (
-              <MapFigure
-                src={question.image}
-                alt={question.imageAlt}
-                credit={question.imageCredit}
-              />
+              <MapFigure src={question.image} alt={question.imageAlt} />
             ) : null}
             {answerMode === "type" ? (
               <form onSubmit={onSubmit} className="mt-6">
@@ -673,6 +670,8 @@ export function Quiz() {
             {revealed ? <Reveal mark={revealed} /> : null}
           </div>
         </section>
+        <MediaCredit text={question.imageCredit} />
+        </div>
       ) : null}
 
       {screen === "results" ? (
@@ -1076,12 +1075,14 @@ function Results({
                 </p>
                 <p className="mt-1 text-ink">{mark.question.prompt}</p>
                 {mark.question.image ? (
-                  <MapFigure
-                    src={mark.question.image}
-                    alt={mark.question.imageAlt}
-                    credit={mark.question.imageCredit}
-                    compact
-                  />
+                  <>
+                    <MapFigure
+                      src={mark.question.image}
+                      alt={mark.question.imageAlt}
+                      compact
+                    />
+                    <MediaCredit text={mark.question.imageCredit} />
+                  </>
                 ) : null}
                 <p className={`mt-1 text-sm ${tone(mark.status)}`}>
                   {mark.status === "passed"
