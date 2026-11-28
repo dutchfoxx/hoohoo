@@ -6,7 +6,7 @@ import {
   type Question,
 } from "./types.ts";
 
-export type TimerSeconds = 0 | 5 | 10 | 15 | 20;
+export type TimerSeconds = 0 | 10 | 15 | 20;
 
 export type PlayMode = "single" | "multi";
 

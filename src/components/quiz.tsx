@@ -71,7 +71,6 @@ const REVEAL_AUTO_ADVANCE_SECONDS = 10;
 const ROUND_LENGTHS = [10, 20, 30, 40, 50] as const;
 const TIMERS: { seconds: TimerSeconds; label: string }[] = [
   { seconds: 0, label: "Off" },
-  { seconds: 5, label: "5s" },
   { seconds: 10, label: "10s" },
   { seconds: 15, label: "15s" },
   { seconds: 20, label: "20s" },
@@ -151,12 +150,11 @@ function parseSettings(raw: string): RoundSettings | null {
     const minDifficulty = Number(value.minDifficulty);
     const maxDifficulty = Number(value.maxDifficulty);
     const timerSeconds: TimerSeconds =
-      value.timerSeconds === 5 ||
-      value.timerSeconds === 10 ||
-      value.timerSeconds === 15 ||
-      value.timerSeconds === 20
+      value.timerSeconds === 10 || value.timerSeconds === 15 || value.timerSeconds === 20
         ? value.timerSeconds
-        : 0;
+        : value.timerSeconds === 5
+          ? 10
+          : 0;
     const playMode: PlayMode = value.playMode === "multi" ? "multi" : "single";
     const roundCount = snapRoundCount(count);
     if (
@@ -419,7 +417,7 @@ export function Quiz() {
   const [answerMode, setAnswerMode] = useState<AnswerMode>("type");
   const [choiceOptions, setChoiceOptions] = useState<string[]>([]);
   const [missedOnly, setMissedOnly] = useState(false);
-  const [timer, setTimer] = useState<{ id: string; seconds: number } | null>(null);
+  const [timer, setTimer] = useState<{ id: string; remaining: number; limit: number } | null>(null);
   const [revealCountdown, setRevealCountdown] = useState<number | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const nextRef = useRef<HTMLButtonElement>(null);
@@ -505,22 +503,30 @@ export function Quiz() {
 
   useEffect(() => {
     const limit = settings.timerSeconds ?? 0;
-    if (screen !== "play" || revealed || !question || limit <= 0) return;
+    if (screen !== "play" || revealed || !question || limit <= 0) {
+      setTimer(null);
+      return;
+    }
     const questionId = question.id;
     const end = Date.now() + limit * 1000;
-    const id = window.setInterval(() => {
-      const seconds = Math.max(0, Math.ceil((end - Date.now()) / 1000));
-      setTimer({ id: questionId, seconds });
-      if (Date.now() >= end) {
-        window.clearInterval(id);
+    const tick = () => {
+      const remaining = Math.max(0, (end - Date.now()) / 1000);
+      setTimer({ id: questionId, remaining, limit });
+      if (remaining <= 0) {
         setRevealed({
           question,
           input: "",
           status: "timed",
           mode: answerModeRef.current,
         });
+        return false;
       }
-    }, 100);
+      return true;
+    };
+    tick();
+    const id = window.setInterval(() => {
+      if (!tick()) window.clearInterval(id);
+    }, 80);
     return () => window.clearInterval(id);
   }, [screen, revealed, question, settings.timerSeconds]);
 
@@ -530,8 +536,13 @@ export function Quiz() {
   const streak = streakOf(settled);
   const remainingSeconds =
     timer && question && timer.id === question.id && screen === "play" && !revealed
-      ? timer.seconds
+      ? timer.remaining
       : null;
+  const timerLimit = timer && remainingSeconds !== null ? timer.limit : 0;
+  const timerUrgent =
+    remainingSeconds !== null && timerLimit > 0
+      ? remainingSeconds <= Math.max(4, timerLimit * 0.3)
+      : false;
 
   function updateSettings(next: RoundSettings | ((current: RoundSettings) => RoundSettings)) {
     commitSettings(typeof next === "function" ? next(settings) : next);
@@ -718,15 +729,7 @@ export function Quiz() {
                   ·
                 </span>
                 <span>{difficultyLabel(question.difficulty)}</span>
-                {remainingSeconds !== null ? (
-                  <span
-                    className={`font-sans tracking-normal ${
-                      remainingSeconds <= 3 ? "text-claret" : "text-ink-soft"
-                    }`}
-                  >
-                    {remainingSeconds}s
-                  </span>
-                ) : streak >= 2 ? (
+                {streak >= 2 ? (
                   <span className="font-sans tracking-normal text-moss">{streak} in a row</span>
                 ) : null}
               </div>
@@ -893,6 +896,34 @@ export function Quiz() {
             )}
           </div>
         </section>
+        {remainingSeconds !== null && timerLimit > 0 ? (
+          <div
+            className="relative mt-2 h-8 w-full overflow-hidden rounded-2xl bg-paper-edge"
+            role="timer"
+            aria-live="off"
+            aria-valuemin={0}
+            aria-valuemax={timerLimit}
+            aria-valuenow={Math.ceil(remainingSeconds)}
+            aria-valuetext={`${Math.ceil(remainingSeconds)} seconds left`}
+          >
+            <div
+              className={`absolute inset-y-0 left-0 ${timerUrgent ? "bg-claret" : "bg-brass-deep/90"}`}
+              style={{
+                width: `${Math.max(0, Math.min(100, (remainingSeconds / timerLimit) * 100))}%`,
+                transition: "width 80ms linear, background-color 350ms ease",
+              }}
+            />
+            <p className="relative z-10 flex h-full items-center justify-center px-3 text-center">
+              <span
+                className={`rounded bg-paper/92 px-2.5 py-0.5 text-[0.6875rem] font-sans tracking-normal shadow-sm ${
+                  timerUrgent ? "text-claret" : "text-ink"
+                }`}
+              >
+                {Math.ceil(remainingSeconds)}s
+              </span>
+            </p>
+          </div>
+        ) : null}
         {question.image ? <MediaCredit text={question.imageCredit} /> : null}
         </div>
       ) : null}

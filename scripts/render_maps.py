@@ -602,11 +602,63 @@ def render_city(
         f'fill-rule="evenodd" d="{d}"/>'
     )
     x, y = proj.xy(lon, lat)
+    body += capital_arrow(x, y, proj.width, proj.height)
     body += (
         f'<circle cx="{x:.1f}" cy="{y:.1f}" r="9" fill="{MARKER}" stroke="{PAPER}" stroke-width="3"/>'
         f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{PAPER}"/>'
     )
     return svg(body)
+
+
+def capital_arrow(x: float, y: float, width: float, height: float) -> str:
+    """Callout arrow that makes the capital marker read as a point, not the country fill."""
+    length = 86.0
+    directions = (
+        (0.0, -1.0),
+        (0.72, -0.7),
+        (-0.72, -0.7),
+        (1.0, 0.12),
+        (-1.0, 0.12),
+        (0.55, 0.84),
+        (-0.55, 0.84),
+        (0.0, 1.0),
+    )
+    ux, uy = directions[0]
+    for dx, dy in directions:
+        mag = math.hypot(dx, dy) or 1.0
+        cand_x, cand_y = dx / mag, dy / mag
+        sx = x + cand_x * length
+        sy = y + cand_y * length
+        if 22 <= sx <= width - 22 and 22 <= sy <= height - 22:
+            ux, uy = cand_x, cand_y
+            break
+    sx = min(width - 18, max(18, x + ux * length))
+    sy = min(height - 18, max(18, y + uy * length))
+    tip_gap = 17.0
+    tx = x + ux * tip_gap
+    ty = y + uy * tip_gap
+    vx, vy = tx - sx, ty - sy
+    mag = math.hypot(vx, vy) or 1.0
+    fx, fy = vx / mag, vy / mag
+    px, py = -fy, fx
+    head = 18.0
+    half = 9.6
+    base_x = tx - fx * head
+    base_y = ty - fy * head
+    shaft_x = tx - fx * (head - 1.2)
+    shaft_y = ty - fy * (head - 1.2)
+    left_x, left_y = base_x + px * half, base_y + py * half
+    right_x, right_y = base_x - px * half, base_y - py * half
+    return (
+        f'<g class="capital-arrow" pointer-events="none">'
+        f'<line x1="{sx:.1f}" y1="{sy:.1f}" x2="{shaft_x:.1f}" y2="{shaft_y:.1f}" '
+        f'stroke="{PAPER}" stroke-width="9" stroke-linecap="round"/>'
+        f'<line x1="{sx:.1f}" y1="{sy:.1f}" x2="{shaft_x:.1f}" y2="{shaft_y:.1f}" '
+        f'stroke="{MARKER}" stroke-width="4.4" stroke-linecap="round"/>'
+        f'<polygon points="{tx:.1f},{ty:.1f} {left_x:.1f},{left_y:.1f} {right_x:.1f},{right_y:.1f}" '
+        f'fill="{MARKER}" stroke="{PAPER}" stroke-width="2.2" stroke-linejoin="round"/>'
+        f"</g>"
+    )
 
 
 def _pin_clickable(feature: dict, continent: str) -> bool:
@@ -759,8 +811,9 @@ def main() -> None:
             continue
         dest = OUT / filename
         if dest.is_file() and spec.get("type") != "pin-capital":
-            rendered.add(filename)
-            continue
+            if spec.get("type") != "city" or "capital-arrow" in dest.read_text(encoding="utf-8"):
+                rendered.add(filename)
+                continue
         svg_text = render_spec(spec, layers)
         dest.write_text(svg_text, encoding="utf-8")
         written += 1

@@ -92,6 +92,15 @@ describe("question bank", () => {
     }
     const flags = images.filter((question) => question.topic === "Flags");
     assert.ok(flags.length >= 193, `Flags has only ${flags.length} countries`);
+    const capitals = maps.filter((question) => question.topic === "Capitals");
+    assert.ok(capitals.length >= 80, `Capitals has only ${capitals.length}`);
+    for (const question of capitals) {
+      const svgPath = join(publicRoot, (question.image ?? "").replace(/^\//, ""));
+      assert.ok(
+        readFileSync(svgPath, "utf8").includes("capital-arrow"),
+        `capital map missing arrow: ${question.family}`,
+      );
+    }
     const pins = maps.filter((question) => question.topic === "Pin the country");
     assert.ok(pins.length >= 80, `Pin the country has only ${pins.length} questions`);
     const pinCaps = maps.filter((question) => question.topic === "Pin the capital");
