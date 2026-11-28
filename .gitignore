@@ -30,6 +30,9 @@ scripts/source/*.geojson
 # Unpacked from scripts/maps.tar.gz
 /public/maps/*.svg
 
+# Built into src/data/questions.json — restore from tag bank-sources if you edit the bank.
+/scripts/bank/*.json
+
 # debug
 npm-debug.log*
 yarn-debug.log*
