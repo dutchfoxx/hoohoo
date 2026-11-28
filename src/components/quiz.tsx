@@ -249,7 +249,7 @@ function verdictPhrase(mark: Mark): string {
     return "Not a hoohoo.";
   }
   if (mark.status === "wrong") return "Hoohoo.";
-  if (mark.status === "close") return "Close.";
+  if (mark.status === "close") return "Close — no points.";
   if (mark.via === "typo") return "We'll accept it!";
   return "Not a hoohoo.";
 }
@@ -276,8 +276,7 @@ function VerdictPoints({ value }: { value: number }) {
     return () => cancelAnimationFrame(frame);
   }, [value]);
 
-  if (value === 0) return null;
-  const label = shown === 0 ? (value > 0 ? "+0" : "0") : formatSignedPoints(shown);
+  const label = shown === 0 && value > 0 ? "+0" : formatSignedPoints(shown);
   return (
     <span className={`verdict-points tabular-nums ${value > 0 ? "is-up" : "is-down"}`}>
       {label}
@@ -1333,7 +1332,7 @@ function Results({
                 ) : null}
                 <p className={`mt-1 text-sm ${tone(mark.status)}`}>
                   {verdictPhrase(mark)}
-                  {pointsOf(mark) !== 0 ? ` · ${formatSignedPoints(pointsOf(mark))} pts` : ""}.{" "}
+                  {` · ${formatSignedPoints(pointsOf(mark))} pts`}.{" "}
                   {mark.question.answers[0]}
                   {mark.input && mark.status !== "correct" && !isCapitalPin(mark.question)
                     ? ` You ${mark.mode === "pin" ? "tapped" : "wrote"} “${mark.input}”.`
