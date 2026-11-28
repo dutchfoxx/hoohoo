@@ -94,6 +94,20 @@ describe("question bank", () => {
     assert.ok(flags.length >= 193, `Flags has only ${flags.length} countries`);
     const pins = maps.filter((question) => question.topic === "Pin the country");
     assert.ok(pins.length >= 80, `Pin the country has only ${pins.length} questions`);
+    const pinCaps = maps.filter((question) => question.topic === "Pin the capital");
+    assert.ok(pinCaps.length >= 80 && pinCaps.length <= 100, `Pin the capital has ${pinCaps.length}`);
+    const obscureCaps = ["NRU", "TUV", "AND", "VAT", "SMR", "PLW", "KIR", "IOT", "FLK"];
+    for (const code of obscureCaps) {
+      assert.ok(
+        !pinCaps.some((question) => question.pinTarget === code),
+        `obscure pin-capital still in bank: ${code}`,
+      );
+    }
+    for (const question of pinCaps) {
+      assert.equal(question.pinMax, 100, `pin capital max: ${question.family}`);
+      assert.ok(question.pinTarget, `pin capital missing target: ${question.family}`);
+      assert.ok(question.image?.startsWith("/maps/pincap-"), question.family);
+    }
     const water = maps.filter((question) => question.topic === "Rivers & Lakes");
     assert.ok(water.length >= 80, `Rivers & Lakes has only ${water.length} questions`);
     const obscureLakes = ["Nettilling", "Kuyto", "Wholdaia", "Yathkyed", "Akkajaure"];

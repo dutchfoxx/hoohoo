@@ -1,10 +1,12 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import {
+  cardMaxPoints,
   formatPoints,
   formatSignedPoints,
   markPoints,
   maxPointsFor,
+  pinCapitalPoints,
   stakeColorTier,
   stakePoints,
   tierScore,
@@ -62,6 +64,18 @@ describe("scoring matrix", () => {
     assert.equal(stakePoints(5, "type"), 100);
     assert.equal(stakePoints(1, "choice"), 10);
     assert.equal(stakePoints(5, "choice"), 40);
+  });
+
+  it("scores pin-the-capital by distance with a 100-to-0 scale and no negatives", () => {
+    assert.equal(pinCapitalPoints(0, 200), 100);
+    assert.equal(pinCapitalPoints(4, 200), 100);
+    assert.equal(pinCapitalPoints(200, 200), 0);
+    assert.equal(pinCapitalPoints(400, 200), 0);
+    assert.equal(pinCapitalPoints(-1, 200), 0);
+    const mid = pinCapitalPoints(100, 200);
+    assert.ok(mid > 0 && mid < 100, `mid-distance should be partial, got ${mid}`);
+    assert.equal(cardMaxPoints({ difficulty: 2, pinMax: 100 }), 100);
+    assert.equal(cardMaxPoints({ difficulty: 2 }), 30);
   });
 
   it("formats signed point deltas for the verdict line", () => {

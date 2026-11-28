@@ -12,6 +12,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from map_difficulty import (  # noqa: E402
+    PIN_CAPITAL,
     capital_difficulty,
     country_difficulty,
     lake_difficulty,
@@ -491,6 +492,7 @@ def card(
     image_alt: str,
     spec: dict,
     pin_target: str | None = None,
+    pin_max: int | None = None,
 ) -> dict:
     item = {
         "difficulty": difficulty,
@@ -508,6 +510,8 @@ def card(
     }
     if pin_target:
         item["pinTarget"] = pin_target
+    if pin_max is not None:
+        item["pinMax"] = pin_max
     return item
 
 
@@ -749,6 +753,42 @@ def main() -> None:
             )
         )
 
+    by_code = {row[0]: row for row in capital_rows}
+    pin_capitals: list[tuple[str, str, list[str], int, str, list[str]]] = []
+    for code in PIN_CAPITAL:
+        row = by_code.get(code)
+        if row is None:
+            continue
+        pin_capitals.append(row)
+        if len(pin_capitals) == 100:
+            break
+    if len(pin_capitals) < 80:
+        raise SystemExit(f"Pin the capital only found {len(pin_capitals)} easy countries")
+
+    for code, name, aliases, difficulty, continent, also in pin_capitals:
+        extra = foils(code, continent, capital_pool)
+        spec = {"type": "pin-capital", "country": code}
+        if also:
+            spec["also"] = also
+        country_name = next((row[1] for row in country_rows if row[0] == code), code)
+        items.append(
+            card(
+                topic="Pin the capital",
+                difficulty=capital_difficulty(code, difficulty),
+                prompt=f"Where is {name} on this map of {country_name}?",
+                answers=[name, *aliases],
+                choices=[name, *extra],
+                note=capital_fact(code, name),
+                family=f"maps:pincap:{code.lower()}",
+                subtype="map-pin-capital",
+                image=f"/maps/pincap-{code.lower()}.svg",
+                image_alt=f"Unlabelled outline of {country_name}",
+                spec=spec,
+                pin_target=code,
+                pin_max=100,
+            )
+        )
+
     for key, answers, names, difficulty in river_rows:
         extra = foils(key, "", river_pool)
         items.append(
@@ -789,7 +829,10 @@ def main() -> None:
     print(f"Wrote {len(items)} maps to {OUT}")
     print("Topics:", dict(Counter(item["topic"] for item in items)))
     print("Difficulties:", dict(sorted(Counter(item["difficulty"] for item in items).items())))
-    print(f"Countries {len(country_rows)}, capitals {len(capital_rows)}, rivers {len(river_rows)}, lakes {len(lake_rows)}")
+    print(
+        f"Countries {len(country_rows)}, capitals {len(capital_rows)}, "
+        f"pin-capitals {len(pin_capitals)}, rivers {len(river_rows)}, lakes {len(lake_rows)}"
+    )
 
 
 if __name__ == "__main__":

@@ -174,6 +174,47 @@ def keep_nearby(feature: dict, pad_deg: float) -> list[list[list[list[float]]]]:
     return [poly for poly in parts if overlaps(poly_bbox(poly), main)]
 
 
+def _point_in_ring(lon: float, lat: float, ring: list[list[float]]) -> bool:
+    inside = False
+    if len(ring) < 3:
+        return False
+    j = len(ring) - 1
+    for i, point in enumerate(ring):
+        xi, yi = point[0], point[1]
+        xj, yj = ring[j][0], ring[j][1]
+        if (yi > lat) != (yj > lat) and lon < (xj - xi) * (lat - yi) / (yj - yi + 1e-18) + xi:
+            inside = not inside
+        j = i
+    return inside
+
+
+def keep_around_point(
+    feature: dict, lon: float, lat: float, pad_deg: float
+) -> list[list[list[list[float]]]]:
+    """Crop to the landmass that holds (or is nearest) a capital, not the largest scrap."""
+    parts = [poly for poly in polygons(feature["geometry"]) if poly and poly[0]]
+    if not parts:
+        return []
+
+    def part_area(poly: list[list[list[float]]]) -> float:
+        box = poly_bbox(poly)
+        return abs((box[2] - box[0]) * (box[3] - box[1]))
+
+    containing = [poly for poly in parts if _point_in_ring(lon, lat, poly[0])]
+    if containing:
+        containing.sort(key=part_area, reverse=True)
+        main = containing[0]
+    else:
+        parts.sort(
+            key=lambda poly: (lon - (poly_bbox(poly)[0] + poly_bbox(poly)[2]) / 2) ** 2
+            + (lat - (poly_bbox(poly)[1] + poly_bbox(poly)[3]) / 2) ** 2
+        )
+        main = parts[0]
+    frame = expand(poly_bbox(main), pad_deg)
+    nearby = [poly for poly in parts if overlaps(poly_bbox(poly), frame)]
+    return nearby or [main]
+
+
 def find_country(countries: list[dict], code: str) -> dict:
     for feature in countries:
         if country_code(feature) == code:
@@ -422,10 +463,11 @@ def path_lines(
     return "".join(chunks)
 
 
-def svg(body: str, width: float = 720, height: float = 520) -> str:
+def svg(body: str, width: float = 720, height: float = 520, attrs: str = "") -> str:
+    extra = f" {attrs.strip()}" if attrs.strip() else ""
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width:.0f} {height:.0f}" '
-        f'role="img" aria-hidden="true" overflow="hidden">'
+        f'role="img" aria-hidden="true" overflow="hidden"{extra}>'
         f'<rect width="100%" height="100%" fill="{PAPER}"/>'
         f"{body}</svg>\n"
     )
@@ -580,6 +622,35 @@ def _pin_clickable(feature: dict, continent: str) -> bool:
     return kind in {"Sovereign country", "Country", "Sovereignty", "Disputed"} or code == "PSX"
 
 
+def render_pin_capital(
+    countries: list[dict],
+    places: list[dict],
+    code: str,
+    also: list[str] | None = None,
+) -> str:
+    place = find_capital(places, code, also)
+    lon = float(place["properties"]["LONGITUDE"])
+    lat = float(place["properties"]["LATITUDE"])
+    feature = find_country(countries, code)
+    polys = keep_around_point(feature, lon, lat, 6)
+    box = expand(union_bbox([poly_bbox(poly) for poly in polys]), 1.5)
+    proj = Projector(box)
+    d = path_polygons(polys, proj)
+    body = (
+        f'<path fill="{LAND}" stroke="{LAND_EDGE}" stroke-width="2.2" stroke-linejoin="round" '
+        f'fill-rule="evenodd" d="{d}"/>'
+    )
+    cx, cy = proj.xy(lon, lat)
+    farthest = 24.0
+    for poly in polys:
+        for ring in poly:
+            for point in ring:
+                x, y = proj.xy(point[0], point[1])
+                farthest = max(farthest, math.hypot(x - cx, y - cy))
+    attrs = f'data-capital-x="{cx:.2f}" data-capital-y="{cy:.2f}" data-max-r="{farthest:.2f}"'
+    return svg(body, attrs=attrs)
+
+
 def render_pin(countries: list[dict], continent: str) -> str:
     box = CONTINENT_BOUNDS.get(continent)
     if box is None:
@@ -638,6 +709,13 @@ def render_spec(spec: dict, layers: dict[str, list[dict]]) -> str:
         )
     if kind == "pin":
         return render_pin(layers["countries"], spec["continent"])
+    if kind == "pin-capital":
+        return render_pin_capital(
+            layers["countries"],
+            layers["places"],
+            spec["country"],
+            spec.get("also") or [],
+        )
     raise SystemExit(f"Unknown map type {kind}")
 
 
@@ -678,8 +756,12 @@ def main() -> None:
         wanted.add(filename)
         if filename in rendered:
             continue
+        dest = OUT / filename
+        if dest.is_file() and spec.get("type") != "pin-capital":
+            rendered.add(filename)
+            continue
         svg_text = render_spec(spec, layers)
-        (OUT / filename).write_text(svg_text, encoding="utf-8")
+        dest.write_text(svg_text, encoding="utf-8")
         written += 1
         rendered.add(filename)
     for leftover in OUT.glob("*.svg"):

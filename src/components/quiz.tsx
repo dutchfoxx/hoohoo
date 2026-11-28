@@ -38,10 +38,10 @@ import {
   type TimerSeconds,
 } from "@/lib/quiz";
 import {
+  cardMaxPoints,
   formatPoints,
   formatSignedPoints,
   markPoints,
-  maxPointsFor,
   stakeColorTier,
   stakePoints,
   tierScore,
@@ -50,8 +50,10 @@ import {
 import {
   GENERAL_CATEGORIES,
   IMAGE_TOPICS,
+  MAP_TOPIC_ROWS,
   MAP_TOPICS,
   MAX_DIFFICULTY,
+  SUBJECT_ROWS,
   type Category,
   type ImageTopic,
   type MapTopic,
@@ -89,6 +91,8 @@ type Mark = {
   mode: AnswerMode;
   via?: MatchVia;
   matched?: string;
+  pinPoints?: number;
+  pinGuess?: { x: number; y: number };
 };
 
 const DEFAULTS: RoundSettings = {
@@ -225,6 +229,7 @@ function numbers(value: number | readonly number[]): number[] {
 }
 
 function pointsOf(mark: Mark): number {
+  if (typeof mark.pinPoints === "number") return mark.pinPoints;
   return markPoints({
     status: mark.status,
     mode: mark.mode,
@@ -284,8 +289,16 @@ function ptsLabel(value: number): string {
   return `${formatPoints(value)} pts`;
 }
 
-function isPinQuestion(question: Question): boolean {
+function isCountryPin(question: Question): boolean {
   return question.topic === "Pin the country";
+}
+
+function isCapitalPin(question: Question): boolean {
+  return question.topic === "Pin the capital";
+}
+
+function isPinPlay(question: Question): boolean {
+  return isCountryPin(question) || isCapitalPin(question);
 }
 
 const JACKPOT_STAKE = stakePoints(5, "type");
@@ -442,7 +455,7 @@ export function Quiz() {
     setDraft("");
     setRevealed(null);
     const next = round[index + 1];
-    setAnswerMode(next && isPinQuestion(next) ? "pin" : "type");
+    setAnswerMode(next && isPinPlay(next) ? "pin" : "type");
     setChoiceOptions([]);
   }
 
@@ -551,7 +564,7 @@ export function Quiz() {
     setMarks([]);
     setDraft("");
     setRevealed(null);
-    setAnswerMode(dealt[0] && isPinQuestion(dealt[0]) ? "pin" : "type");
+    setAnswerMode(dealt[0] && isPinPlay(dealt[0]) ? "pin" : "type");
     setChoiceOptions([]);
     setMissedOnly(false);
     setScreen("play");
@@ -566,6 +579,19 @@ export function Quiz() {
       status: code.toUpperCase() === target ? "correct" : "wrong",
       mode: "pin",
       matched: code,
+    });
+  }
+
+  function gradePinCapital(point: { x: number; y: number; points: number }) {
+    if (!question || revealed) return;
+    const points = Math.max(0, Math.min(100, point.points));
+    setRevealed({
+      question,
+      input: `${Math.round(point.x)},${Math.round(point.y)}`,
+      status: points >= 100 ? "correct" : points > 0 ? "close" : "wrong",
+      mode: "pin",
+      pinPoints: points,
+      pinGuess: { x: point.x, y: point.y },
     });
   }
 
@@ -616,7 +642,9 @@ export function Quiz() {
     window.scrollTo({ top: 0 });
   }
 
-  const typedStake = question ? stakePoints(question.difficulty, "type") : 0;
+  const typedStake = question
+    ? question.pinMax ?? stakePoints(question.difficulty, "type")
+    : 0;
   const mcqStake = question ? stakePoints(question.difficulty, "choice") : 0;
   const lastQuestion = index + 1 >= round.length;
   const SubjectIcon = question ? subjectIcon(question) : Map;
@@ -696,18 +724,21 @@ export function Quiz() {
             <h2 className="font-display mt-3 text-[1.375rem] leading-snug text-ink sm:mt-4 sm:text-[1.5rem]">
               {question.prompt}
             </h2>
-            {isPinQuestion(question) && question.image ? (
+            {isPinPlay(question) && question.image ? (
               <PinMap
                 src={question.image}
                 target={question.pinTarget ?? ""}
                 pickedCode={revealed?.matched}
                 disabled={Boolean(revealed)}
+                mode={isCapitalPin(question) ? "capital" : "country"}
+                guess={revealed?.pinGuess}
                 onPick={gradePin}
+                onDrop={gradePinCapital}
               />
             ) : question.image ? (
               <MapFigure src={question.image} badge={question.topic === "Brands"} />
             ) : null}
-            {!revealed && isPinQuestion(question) ? (
+            {!revealed && isPinPlay(question) ? (
               <div className="mt-4">
                 <p className="sr-only">
                   A correct tap scores {typedStake} points.
@@ -1076,15 +1107,19 @@ function Start({
             </button>
           </div>
         </div>
-        <div className="mt-3 flex flex-wrap gap-1.5 sm:gap-2">
-          {GENERAL_CATEGORIES.map((category) => (
-            <SubjectChip
-              key={category}
-              icon={CATEGORY_ICONS[category]}
-              label={category}
-              pressed={settings.categories.includes(category)}
-              onClick={() => onToggle(category)}
-            />
+        <div className="chip-rows mt-3">
+          {SUBJECT_ROWS.map((row) => (
+            <div key={row.join("|")} className="chip-row">
+              {row.map((category) => (
+                <SubjectChip
+                  key={category}
+                  icon={CATEGORY_ICONS[category]}
+                  label={category}
+                  pressed={settings.categories.includes(category)}
+                  onClick={() => onToggle(category)}
+                />
+              ))}
+            </div>
           ))}
         </div>
 
@@ -1138,15 +1173,19 @@ function Start({
             </button>
           </div>
         </div>
-        <div className="mt-3 flex flex-wrap gap-1.5 sm:gap-2">
-          {MAP_TOPICS.map((topic) => (
-            <SubjectChip
-              key={topic}
-              icon={MAP_TOPIC_ICONS[topic]}
-              label={topic}
-              pressed={settings.mapTopics.includes(topic)}
-              onClick={() => onToggleTopic(topic)}
-            />
+        <div className="chip-rows mt-3">
+          {MAP_TOPIC_ROWS.map((row) => (
+            <div key={row.join("|")} className="chip-row">
+              {row.map((topic) => (
+                <SubjectChip
+                  key={topic}
+                  icon={MAP_TOPIC_ICONS[topic]}
+                  label={topic}
+                  pressed={settings.mapTopics.includes(topic)}
+                  onClick={() => onToggleTopic(topic)}
+                />
+              ))}
+            </div>
           ))}
         </div>
 
@@ -1186,7 +1225,7 @@ function Reveal({ mark }: { mark: Mark }) {
         <VerdictPoints value={pointsOf(mark)} />
       </p>
       <p className="mt-1.5 text-sm leading-snug text-ink sm:text-base">{answer}</p>
-      {mark.input && mark.status !== "correct" ? (
+      {mark.input && mark.status !== "correct" && !isCapitalPin(mark.question) ? (
         <p className="mt-1 text-sm text-ink-soft">
           You {mark.mode === "pin" ? "tapped" : "wrote"} “{mark.input}”.
         </p>
@@ -1210,7 +1249,7 @@ function Results({
   onSetup: () => void;
 }) {
   const earned = marks.reduce((sum, mark) => sum + pointsOf(mark), 0);
-  const available = marks.reduce((sum, mark) => sum + maxPointsFor(mark.question.difficulty), 0);
+  const available = marks.reduce((sum, mark) => sum + cardMaxPoints(mark.question), 0);
   const visible = missedOnly ? marks.filter((mark) => mark.status !== "correct") : marks;
 
   return (
@@ -1255,7 +1294,7 @@ function Results({
                   {subjectLine(mark.question)} · {difficultyLabel(mark.question.difficulty)}
                 </p>
                 <p className="mt-1 text-ink">{mark.question.prompt}</p>
-                {isPinQuestion(mark.question) && mark.question.image ? (
+                {isPinPlay(mark.question) && mark.question.image ? (
                   <>
                     <PinMap
                       src={mark.question.image}
@@ -1263,6 +1302,8 @@ function Results({
                       pickedCode={mark.matched}
                       disabled
                       compact
+                      mode={isCapitalPin(mark.question) ? "capital" : "country"}
+                      guess={mark.pinGuess}
                     />
                     <MediaCredit text={mark.question.imageCredit} />
                   </>
@@ -1280,7 +1321,7 @@ function Results({
                   {verdictPhrase(mark)}
                   {pointsOf(mark) !== 0 ? ` · ${formatSignedPoints(pointsOf(mark))} pts` : ""}.{" "}
                   {mark.question.answers[0]}
-                  {mark.input && mark.status !== "correct"
+                  {mark.input && mark.status !== "correct" && !isCapitalPin(mark.question)
                     ? ` You ${mark.mode === "pin" ? "tapped" : "wrote"} “${mark.input}”.`
                     : ""}
                 </p>

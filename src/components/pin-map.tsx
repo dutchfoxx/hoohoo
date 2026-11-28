@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState, type PointerEvent as ReactPointerEvent, type WheelEvent } from "react";
 import { Minus, Plus } from "lucide-react";
+import { pinCapitalPoints } from "@/lib/scoring";
 
 type PinPath = {
   code: string;
@@ -16,12 +17,24 @@ type PinPath = {
 const MIN_ZOOM = 1;
 const MAX_ZOOM = 8;
 
-function parseSvg(markup: string): { viewBox: string; land: string[]; pins: PinPath[] } {
+function parseSvg(markup: string): {
+  viewBox: string;
+  land: string[];
+  pins: PinPath[];
+  capital?: { x: number; y: number; maxR: number };
+} {
   const doc = new DOMParser().parseFromString(markup, "image/svg+xml");
   const root = doc.documentElement;
   const viewBox = root.getAttribute("viewBox") || "0 0 900 640";
   const land: string[] = [];
   const pins: PinPath[] = [];
+  const capX = Number(root.getAttribute("data-capital-x") || "");
+  const capY = Number(root.getAttribute("data-capital-y") || "");
+  const maxR = Number(root.getAttribute("data-max-r") || "");
+  const capital =
+    Number.isFinite(capX) && Number.isFinite(capY) && Number.isFinite(maxR) && maxR > 0
+      ? { x: capX, y: capY, maxR }
+      : undefined;
   for (const node of Array.from(root.querySelectorAll("path, circle"))) {
     const code = node.getAttribute("data-code") || "";
     const name = node.getAttribute("data-name") || code;
@@ -42,7 +55,17 @@ function parseSvg(markup: string): { viewBox: string; land: string[]; pins: PinP
     if (code) pins.push({ code, name, d, kind: "path" });
     else land.push(d);
   }
-  return { viewBox, land, pins };
+  return { viewBox, land, pins, capital };
+}
+
+function svgPoint(svg: SVGSVGElement, clientX: number, clientY: number): { x: number; y: number } | null {
+  const ctm = svg.getScreenCTM();
+  if (!ctm) return null;
+  const point = svg.createSVGPoint();
+  point.x = clientX;
+  point.y = clientY;
+  const mapped = point.matrixTransform(ctm.inverse());
+  return { x: mapped.x, y: mapped.y };
 }
 
 export function PinMap({
@@ -51,14 +74,20 @@ export function PinMap({
   pickedCode,
   disabled = false,
   compact = false,
+  mode = "country",
+  guess,
   onPick,
+  onDrop,
 }: {
   src: string;
   target: string;
   pickedCode?: string;
   disabled?: boolean;
   compact?: boolean;
+  mode?: "country" | "capital";
+  guess?: { x: number; y: number };
   onPick?: (code: string, name: string) => void;
+  onDrop?: (point: { x: number; y: number; points: number }) => void;
 }) {
   const stageRef = useRef<HTMLDivElement>(null);
   const drag = useRef<{
@@ -69,9 +98,8 @@ export function PinMap({
     originY: number;
     moved: boolean;
   } | null>(null);
-  const [ready, setReady] = useState<{ viewBox: string; land: string[]; pins: PinPath[] } | null>(
-    null,
-  );
+  const svgRef = useRef<SVGSVGElement>(null);
+  const [ready, setReady] = useState<ReturnType<typeof parseSvg> | null>(null);
   const [failed, setFailed] = useState(false);
   const [zoom, setZoom] = useState(1);
   const [pan, setPan] = useState({ x: 0, y: 0 });
@@ -152,6 +180,16 @@ export function PinMap({
       event.currentTarget.releasePointerCapture(event.pointerId);
     }
     if (moved || disabled || compact) return;
+    if (mode === "capital") {
+      const svg = svgRef.current;
+      const capital = ready?.capital;
+      if (!svg || !capital) return;
+      const point = svgPoint(svg, event.clientX, event.clientY);
+      if (!point) return;
+      const distance = Math.hypot(point.x - capital.x, point.y - capital.y);
+      onDrop?.({ x: point.x, y: point.y, points: pinCapitalPoints(distance, capital.maxR) });
+      return;
+    }
     const node = document.elementFromPoint(event.clientX, event.clientY);
     const host = node instanceof Element ? node.closest("[data-code]") : null;
     const code = host?.getAttribute("data-code");
@@ -185,15 +223,27 @@ export function PinMap({
           <p className="pin-status">Loading map…</p>
         ) : (
           <svg
+            ref={svgRef}
             viewBox={ready.viewBox}
             className="pin-svg"
             role="img"
-            aria-label="Continent map"
+            aria-label={mode === "capital" ? "Country map" : "Continent map"}
             style={{ transform: `translate(${pan.x}px, ${pan.y}px) scale(${zoom})` }}
           >
             {ready.land.map((d) => (
               <path key={d.slice(0, 24)} d={d} className="pin-land" />
             ))}
+            {mode === "capital" && ready.capital && disabled ? (
+              <circle
+                className="pin-mark pin-mark-target"
+                cx={ready.capital.x}
+                cy={ready.capital.y}
+                r={7}
+              />
+            ) : null}
+            {mode === "capital" && guess ? (
+              <circle className="pin-mark pin-mark-guess" cx={guess.x} cy={guess.y} r={6} />
+            ) : null}
             {ready.pins.map((pin) => {
               const code = pin.code.toUpperCase();
               const state =
@@ -257,7 +307,11 @@ export function PinMap({
         )}
       </div>
       {compact ? null : (
-        <p className="pin-hint">Tap the country · drag to move · pinch or use + − to zoom</p>
+        <p className="pin-hint">
+          {mode === "capital"
+            ? "Tap the capital · drag to move · pinch or use + − to zoom"
+            : "Tap the country · drag to move · pinch or use + − to zoom"}
+        </p>
       )}
     </div>
   );

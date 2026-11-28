@@ -20365,6 +20365,2669 @@
     }
   },
   {
+    "difficulty": 2,
+    "prompt": "Where is Washington, D.C. on this map of United States?",
+    "answers": [
+      "Washington, D.C.",
+      "Washington DC",
+      "Washington",
+      "DC",
+      "D.C.",
+      "Washington D.C."
+    ],
+    "kind": "place",
+    "note": "Washington, D.C. was a compromise swamp on the Potomac, a district that is not a state so no one state could claim the capital.",
+    "family": "maps:pincap:usa",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Washington, D.C.",
+      "St. George's",
+      "Belmopan",
+      "Kingstown"
+    ],
+    "image": "/maps/pincap-usa.svg",
+    "imageAlt": "Unlabelled outline of United States",
+    "map": {
+      "type": "pin-capital",
+      "country": "USA"
+    },
+    "pinTarget": "USA",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Ottawa on this map of Canada?",
+    "answers": [
+      "Ottawa",
+      "Ottawa-Gatineau",
+      "Gatineau"
+    ],
+    "kind": "place",
+    "note": "Ottawa was a lumber town Queen Victoria picked in 1857 as a compromise between English and French Canada.",
+    "family": "maps:pincap:can",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Ottawa",
+      "Basseterre",
+      "Saint John's",
+      "Santo Domingo"
+    ],
+    "image": "/maps/pincap-can.svg",
+    "imageAlt": "Unlabelled outline of Canada",
+    "map": {
+      "type": "pin-capital",
+      "country": "CAN"
+    },
+    "pinTarget": "CAN",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Mexico City on this map of Mexico?",
+    "answers": [
+      "Mexico City",
+      "Ciudad de México",
+      "CDMX",
+      "Ciudad de M"
+    ],
+    "kind": "place",
+    "note": "Mexico City is built on the drained lake of Tenochtitlan, which is why some neighbourhoods are still sinking.",
+    "family": "maps:pincap:mex",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Mexico City",
+      "San Salvador",
+      "Havana",
+      "Basseterre"
+    ],
+    "image": "/maps/pincap-mex.svg",
+    "imageAlt": "Unlabelled outline of Mexico",
+    "map": {
+      "type": "pin-capital",
+      "country": "MEX"
+    },
+    "pinTarget": "MEX",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Brasília on this map of Brazil?",
+    "answers": [
+      "Brasília",
+      "Brasilia"
+    ],
+    "kind": "place",
+    "note": "Brasília was carved out of the cerrado in three years, a 1960s jet-age capital of Oscar Niemeyer curves.",
+    "family": "maps:pincap:bra",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Brasília",
+      "Sucre",
+      "Quito",
+      "Stanley"
+    ],
+    "image": "/maps/pincap-bra.svg",
+    "imageAlt": "Unlabelled outline of Brazil",
+    "map": {
+      "type": "pin-capital",
+      "country": "BRA"
+    },
+    "pinTarget": "BRA",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Buenos Aires on this map of Argentina?",
+    "answers": [
+      "Buenos Aires"
+    ],
+    "kind": "place",
+    "note": "Buenos Aires is a Spanish-founded port whose name means 'fair winds', now a metro of more than 15 million.",
+    "family": "maps:pincap:arg",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Buenos Aires",
+      "Asunción",
+      "Lima",
+      "Georgetown"
+    ],
+    "image": "/maps/pincap-arg.svg",
+    "imageAlt": "Unlabelled outline of Argentina",
+    "map": {
+      "type": "pin-capital",
+      "country": "ARG"
+    },
+    "pinTarget": "ARG",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Canberra on this map of Australia?",
+    "answers": [
+      "Canberra"
+    ],
+    "kind": "place",
+    "note": "Canberra was a compromise capital, planned from scratch after Sydney and Melbourne refused to let the other win.",
+    "family": "maps:pincap:aus",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Canberra",
+      "Apia",
+      "Wellington",
+      "Majuro"
+    ],
+    "image": "/maps/pincap-aus.svg",
+    "imageAlt": "Unlabelled outline of Australia",
+    "map": {
+      "type": "pin-capital",
+      "country": "AUS"
+    },
+    "pinTarget": "AUS",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Where is Beijing on this map of China?",
+    "answers": [
+      "Beijing",
+      "Peking"
+    ],
+    "kind": "place",
+    "note": "Beijing has been a capital on and off for 800 years; the Forbidden City alone has nearly 1,000 buildings.",
+    "family": "maps:pincap:chn",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Beijing",
+      "Seoul",
+      "Beirut",
+      "Tbilisi"
+    ],
+    "image": "/maps/pincap-chn.svg",
+    "imageAlt": "Unlabelled outline of China",
+    "map": {
+      "type": "pin-capital",
+      "country": "CHN"
+    },
+    "pinTarget": "CHN",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is New Delhi on this map of India?",
+    "answers": [
+      "New Delhi",
+      "Delhi"
+    ],
+    "kind": "place",
+    "note": "New Delhi was planned by Lutyens as an imperial capital and inaugurated in 1931, beside the much older Delhi.",
+    "family": "maps:pincap:ind",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "New Delhi",
+      "Beirut",
+      "Ramallah",
+      "Nicosia"
+    ],
+    "image": "/maps/pincap-ind.svg",
+    "imageAlt": "Unlabelled outline of India",
+    "map": {
+      "type": "pin-capital",
+      "country": "IND"
+    },
+    "pinTarget": "IND",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Where is Moscow on this map of Russia?",
+    "answers": [
+      "Moscow",
+      "Moskva"
+    ],
+    "kind": "place",
+    "note": "Moscow grew around a Kremlin on the Moskva; it has been Russia's capital except for a Petersburg interlude.",
+    "family": "maps:pincap:rus",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Moscow",
+      "Bern",
+      "Vaduz",
+      "Vilnius"
+    ],
+    "image": "/maps/pincap-rus.svg",
+    "imageAlt": "Unlabelled outline of Russia",
+    "map": {
+      "type": "pin-capital",
+      "country": "RUS"
+    },
+    "pinTarget": "RUS",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Where is London on this map of United Kingdom?",
+    "answers": [
+      "London",
+      "London2"
+    ],
+    "kind": "place",
+    "note": "London was Londinium to the Romans; it is a capital of a country and, still, of a language.",
+    "family": "maps:pincap:gbr",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "London",
+      "Rome",
+      "Vilnius",
+      "Copenhagen"
+    ],
+    "image": "/maps/pincap-gbr.svg",
+    "imageAlt": "Unlabelled outline of United Kingdom",
+    "map": {
+      "type": "pin-capital",
+      "country": "GBR"
+    },
+    "pinTarget": "GBR",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Where is Paris on this map of France?",
+    "answers": [
+      "Paris"
+    ],
+    "kind": "place",
+    "note": "Paris was Lutetia to the Romans; the city's official limits are still ringed by the Périphérique, a surprisingly sharp edge.",
+    "family": "maps:pincap:fra",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Paris",
+      "Brussels",
+      "Oslo",
+      "Warsaw"
+    ],
+    "image": "/maps/pincap-fra.svg",
+    "imageAlt": "Unlabelled outline of France",
+    "map": {
+      "type": "pin-capital",
+      "country": "FRA"
+    },
+    "pinTarget": "FRA",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Where is Madrid on this map of Spain?",
+    "answers": [
+      "Madrid"
+    ],
+    "kind": "place",
+    "note": "Madrid was a modest Castilian town until Philip II made it capital in 1561, roughly at Spain's geographic centre.",
+    "family": "maps:pincap:esp",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Madrid",
+      "Athens",
+      "Bratislava",
+      "Vaduz"
+    ],
+    "image": "/maps/pincap-esp.svg",
+    "imageAlt": "Unlabelled outline of Spain",
+    "map": {
+      "type": "pin-capital",
+      "country": "ESP"
+    },
+    "pinTarget": "ESP",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Where is Rome on this map of Italy?",
+    "answers": [
+      "Rome"
+    ],
+    "kind": "place",
+    "note": "Rome's mythic founding year is 753 BCE; it has been a capital of a kingdom, a republic, an empire, and a church.",
+    "family": "maps:pincap:ita",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Rome",
+      "Bratislava",
+      "Berlin",
+      "Tallinn"
+    ],
+    "image": "/maps/pincap-ita.svg",
+    "imageAlt": "Unlabelled outline of Italy",
+    "map": {
+      "type": "pin-capital",
+      "country": "ITA"
+    },
+    "pinTarget": "ITA",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Where is Berlin on this map of Germany?",
+    "answers": [
+      "Berlin"
+    ],
+    "kind": "place",
+    "note": "Berlin was a divided city for 28 years; the Brandenburg Gate sat in no-man's-land between the walls.",
+    "family": "maps:pincap:deu",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Berlin",
+      "Brussels",
+      "Monaco",
+      "Prague"
+    ],
+    "image": "/maps/pincap-deu.svg",
+    "imageAlt": "Unlabelled outline of Germany",
+    "map": {
+      "type": "pin-capital",
+      "country": "DEU"
+    },
+    "pinTarget": "DEU",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Where is Tokyo on this map of Japan?",
+    "answers": [
+      "Tokyo"
+    ],
+    "kind": "place",
+    "note": "Tokyo was Edo until 1868; it is the centre of the world's largest metro area, with more than 37 million people.",
+    "family": "maps:pincap:jpn",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Tokyo",
+      "Ashgabat",
+      "Hanoi",
+      "Thimphu"
+    ],
+    "image": "/maps/pincap-jpn.svg",
+    "imageAlt": "Unlabelled outline of Japan",
+    "map": {
+      "type": "pin-capital",
+      "country": "JPN"
+    },
+    "pinTarget": "JPN",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Where is Cairo on this map of Egypt?",
+    "answers": [
+      "Cairo",
+      "Al-Qahirah"
+    ],
+    "kind": "place",
+    "note": "Cairo is Africa's largest city, a megacity in the Nile valley whose name in Arabic, al-Qāhira, means 'the victorious'.",
+    "family": "maps:pincap:egy",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Cairo",
+      "Lilongwe",
+      "Brazzaville",
+      "Algiers"
+    ],
+    "image": "/maps/pincap-egy.svg",
+    "imageAlt": "Unlabelled outline of Egypt",
+    "map": {
+      "type": "pin-capital",
+      "country": "EGY"
+    },
+    "pinTarget": "EGY",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Pretoria on this map of South Africa?",
+    "answers": [
+      "Pretoria",
+      "Cape Town",
+      "Bloemfontein"
+    ],
+    "kind": "place",
+    "note": "Pretoria, or Tshwane, is the executive capital; the Union Buildings look over a city of jacarandas.",
+    "family": "maps:pincap:zaf",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Pretoria",
+      "Nairobi",
+      "Cotonou",
+      "Mbabane"
+    ],
+    "image": "/maps/pincap-zaf.svg",
+    "imageAlt": "Unlabelled outline of South Africa",
+    "map": {
+      "type": "pin-capital",
+      "country": "ZAF"
+    },
+    "pinTarget": "ZAF",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Ankara on this map of Turkey?",
+    "answers": [
+      "Ankara"
+    ],
+    "kind": "place",
+    "note": "Ankara replaced Istanbul as capital in 1923, an inland town Atatürk chose to break with the Ottoman seaboard.",
+    "family": "maps:pincap:tur",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Ankara",
+      "Vientiane",
+      "Singapore",
+      "Ramallah"
+    ],
+    "image": "/maps/pincap-tur.svg",
+    "imageAlt": "Unlabelled outline of Turkey",
+    "map": {
+      "type": "pin-capital",
+      "country": "TUR"
+    },
+    "pinTarget": "TUR",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Warsaw on this map of Poland?",
+    "answers": [
+      "Warsaw",
+      "Warszawa"
+    ],
+    "kind": "place",
+    "note": "Warsaw was systematically destroyed in 1944 and then rebuilt, including a painstaking replica of the old town.",
+    "family": "maps:pincap:pol",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Warsaw",
+      "Vatican City",
+      "Tirana",
+      "Brussels"
+    ],
+    "image": "/maps/pincap-pol.svg",
+    "imageAlt": "Unlabelled outline of Poland",
+    "map": {
+      "type": "pin-capital",
+      "country": "POL"
+    },
+    "pinTarget": "POL",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Stockholm on this map of Sweden?",
+    "answers": [
+      "Stockholm"
+    ],
+    "kind": "place",
+    "note": "Stockholm is spread across 14 islands where Lake Mälaren meets the Baltic, which is why it is called the Venice of the North.",
+    "family": "maps:pincap:swe",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Stockholm",
+      "Paris",
+      "Chișinău",
+      "Reykjavík"
+    ],
+    "image": "/maps/pincap-swe.svg",
+    "imageAlt": "Unlabelled outline of Sweden",
+    "map": {
+      "type": "pin-capital",
+      "country": "SWE"
+    },
+    "pinTarget": "SWE",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Oslo on this map of Norway?",
+    "answers": [
+      "Oslo"
+    ],
+    "kind": "place",
+    "note": "Oslo was Christiania for centuries; it sits at the head of a fjord that does not freeze, which is why the Vikings liked it.",
+    "family": "maps:pincap:nor",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Oslo",
+      "Lisbon",
+      "Minsk",
+      "Madrid"
+    ],
+    "image": "/maps/pincap-nor.svg",
+    "imageAlt": "Unlabelled outline of Norway",
+    "map": {
+      "type": "pin-capital",
+      "country": "NOR"
+    },
+    "pinTarget": "NOR",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Athens on this map of Greece?",
+    "answers": [
+      "Athens",
+      "Athenai",
+      "Athinai",
+      "Athens2"
+    ],
+    "kind": "place",
+    "note": "Athens kept its name through millennia; the Acropolis still looks down on a capital of more than three million.",
+    "family": "maps:pincap:grc",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Athens",
+      "Vienna",
+      "Dublin",
+      "Riga"
+    ],
+    "image": "/maps/pincap-grc.svg",
+    "imageAlt": "Unlabelled outline of Greece",
+    "map": {
+      "type": "pin-capital",
+      "country": "GRC"
+    },
+    "pinTarget": "GRC",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Amsterdam on this map of Netherlands?",
+    "answers": [
+      "Amsterdam",
+      "The Hague",
+      "Den Haag"
+    ],
+    "kind": "place",
+    "note": "Amsterdam is the constitutional capital; the government actually sits in The Hague, a split that confuses everyone.",
+    "family": "maps:pincap:nld",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Amsterdam",
+      "Vilnius",
+      "Pristina",
+      "Valletta"
+    ],
+    "image": "/maps/pincap-nld.svg",
+    "imageAlt": "Unlabelled outline of Netherlands",
+    "map": {
+      "type": "pin-capital",
+      "country": "NLD"
+    },
+    "pinTarget": "NLD",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Brussels on this map of Belgium?",
+    "answers": [
+      "Brussels",
+      "Bruxelles-Brussel",
+      "Bruxelles",
+      "Brussel"
+    ],
+    "kind": "place",
+    "note": "Brussels is Belgium's capital and the de facto capital of the European Union, a bilingual city in a three-language country.",
+    "family": "maps:pincap:bel",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Brussels",
+      "Belgrade",
+      "Vilnius",
+      "Moscow"
+    ],
+    "image": "/maps/pincap-bel.svg",
+    "imageAlt": "Unlabelled outline of Belgium",
+    "map": {
+      "type": "pin-capital",
+      "country": "BEL"
+    },
+    "pinTarget": "BEL",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Lisbon on this map of Portugal?",
+    "answers": [
+      "Lisbon",
+      "Lisboa"
+    ],
+    "kind": "place",
+    "note": "Lisbon was a Moorish then maritime capital; the 1755 earthquake flattened it and Voltaire put the disaster in Candide.",
+    "family": "maps:pincap:prt",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Lisbon",
+      "Sarajevo",
+      "Chișinău",
+      "Belgrade"
+    ],
+    "image": "/maps/pincap-prt.svg",
+    "imageAlt": "Unlabelled outline of Portugal",
+    "map": {
+      "type": "pin-capital",
+      "country": "PRT"
+    },
+    "pinTarget": "PRT",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Dublin on this map of Ireland?",
+    "answers": [
+      "Dublin",
+      "Dublin2"
+    ],
+    "kind": "place",
+    "note": "Dublin comes from Dubh Linn, 'black pool'; the official Irish name is Baile Átha Cliath, the town of the hurdled ford.",
+    "family": "maps:pincap:irl",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Dublin",
+      "Riga",
+      "Stockholm",
+      "Budapest"
+    ],
+    "image": "/maps/pincap-irl.svg",
+    "imageAlt": "Unlabelled outline of Ireland",
+    "map": {
+      "type": "pin-capital",
+      "country": "IRL"
+    },
+    "pinTarget": "IRL",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Bern on this map of Switzerland?",
+    "answers": [
+      "Bern"
+    ],
+    "kind": "place",
+    "note": "Bern was a compromise capital; the name is popularly linked to a bear, which still lives on the coat of arms.",
+    "family": "maps:pincap:che",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Bern",
+      "Prague",
+      "Vilnius",
+      "Andorra la Vella"
+    ],
+    "image": "/maps/pincap-che.svg",
+    "imageAlt": "Unlabelled outline of Switzerland",
+    "map": {
+      "type": "pin-capital",
+      "country": "CHE"
+    },
+    "pinTarget": "CHE",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Vienna on this map of Austria?",
+    "answers": [
+      "Vienna",
+      "Wien"
+    ],
+    "kind": "place",
+    "note": "Vienna was the Habsburg seat for centuries and is the only capital of a large empire that kept its opera-house skyline intact.",
+    "family": "maps:pincap:aut",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Vienna",
+      "Athens",
+      "Amsterdam",
+      "Bern"
+    ],
+    "image": "/maps/pincap-aut.svg",
+    "imageAlt": "Unlabelled outline of Austria",
+    "map": {
+      "type": "pin-capital",
+      "country": "AUT"
+    },
+    "pinTarget": "AUT",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Kyiv on this map of Ukraine?",
+    "answers": [
+      "Kyiv",
+      "Kiev"
+    ],
+    "kind": "place",
+    "note": "Kyiv sits on the Dnieper; Rus' princes made it a capital a thousand years before Ukraine's modern independence.",
+    "family": "maps:pincap:ukr",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Kyiv",
+      "Berlin",
+      "Brussels",
+      "Monaco"
+    ],
+    "image": "/maps/pincap-ukr.svg",
+    "imageAlt": "Unlabelled outline of Ukraine",
+    "map": {
+      "type": "pin-capital",
+      "country": "UKR"
+    },
+    "pinTarget": "UKR",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Riyadh on this map of Saudi Arabia?",
+    "answers": [
+      "Riyadh",
+      "Ar-Riyadh"
+    ],
+    "kind": "place",
+    "note": "Riyadh means 'gardens'; it was a small walled oasis until oil and Ibn Saud made it the kingdom's capital.",
+    "family": "maps:pincap:sau",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Riyadh",
+      "Kuwait City",
+      "Beijing",
+      "Bishkek"
+    ],
+    "image": "/maps/pincap-sau.svg",
+    "imageAlt": "Unlabelled outline of Saudi Arabia",
+    "map": {
+      "type": "pin-capital",
+      "country": "SAU"
+    },
+    "pinTarget": "SAU",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Tehran on this map of Iran?",
+    "answers": [
+      "Tehran"
+    ],
+    "kind": "place",
+    "note": "Tehran sits on the slopes of the Alborz; snow on Mount Tochal looks down on a city of more than nine million.",
+    "family": "maps:pincap:irn",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Tehran",
+      "Bishkek",
+      "Ramallah",
+      "Jakarta"
+    ],
+    "image": "/maps/pincap-irn.svg",
+    "imageAlt": "Unlabelled outline of Iran",
+    "map": {
+      "type": "pin-capital",
+      "country": "IRN"
+    },
+    "pinTarget": "IRN",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Baghdad on this map of Iraq?",
+    "answers": [
+      "Baghdad"
+    ],
+    "kind": "place",
+    "note": "Baghdad was founded in 762 as the round city of the Abbasids, a House of Wisdom that later became a proverb.",
+    "family": "maps:pincap:irq",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Baghdad",
+      "Ulaanbaatar",
+      "Seoul",
+      "Thimphu"
+    ],
+    "image": "/maps/pincap-irq.svg",
+    "imageAlt": "Unlabelled outline of Iraq",
+    "map": {
+      "type": "pin-capital",
+      "country": "IRQ"
+    },
+    "pinTarget": "IRQ",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Jerusalem on this map of Israel?",
+    "answers": [
+      "Jerusalem"
+    ],
+    "kind": "place",
+    "note": "Jerusalem is claimed as capital by Israel; most countries keep their embassies in Tel Aviv because the status is disputed.",
+    "family": "maps:pincap:isr",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Jerusalem",
+      "Sanaa",
+      "New Delhi",
+      "Bishkek"
+    ],
+    "image": "/maps/pincap-isr.svg",
+    "imageAlt": "Unlabelled outline of Israel",
+    "map": {
+      "type": "pin-capital",
+      "country": "ISR"
+    },
+    "pinTarget": "ISR",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Seoul on this map of South Korea?",
+    "answers": [
+      "Seoul"
+    ],
+    "kind": "place",
+    "note": "Seoul has been a capital for over 600 years; more than half of South Koreans live in its wider metro area.",
+    "family": "maps:pincap:kor",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Seoul",
+      "Yerevan",
+      "Kathmandu",
+      "Dhaka"
+    ],
+    "image": "/maps/pincap-kor.svg",
+    "imageAlt": "Unlabelled outline of South Korea",
+    "map": {
+      "type": "pin-capital",
+      "country": "KOR"
+    },
+    "pinTarget": "KOR",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Jakarta on this map of Indonesia?",
+    "answers": [
+      "Jakarta"
+    ],
+    "kind": "place",
+    "note": "Jakarta is a sinking, flooding megacity; Indonesia has begun building a new capital, Nusantara, on Borneo.",
+    "family": "maps:pincap:idn",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Jakarta",
+      "Dili",
+      "Nicosia",
+      "Islamabad"
+    ],
+    "image": "/maps/pincap-idn.svg",
+    "imageAlt": "Unlabelled outline of Indonesia",
+    "map": {
+      "type": "pin-capital",
+      "country": "IDN"
+    },
+    "pinTarget": "IDN",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Bangkok on this map of Thailand?",
+    "answers": [
+      "Bangkok",
+      "Krung Thep"
+    ],
+    "kind": "place",
+    "note": "Bangkok's ceremonial name is a 43-syllable poem; locals call the city Krung Thep, the city of angels.",
+    "family": "maps:pincap:tha",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Bangkok",
+      "Thimphu",
+      "Pyongyang",
+      "Baghdad"
+    ],
+    "image": "/maps/pincap-tha.svg",
+    "imageAlt": "Unlabelled outline of Thailand",
+    "map": {
+      "type": "pin-capital",
+      "country": "THA"
+    },
+    "pinTarget": "THA",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Hanoi on this map of Vietnam?",
+    "answers": [
+      "Hanoi",
+      "H"
+    ],
+    "kind": "place",
+    "note": "Hanoi means 'inside the river'; it has been a capital for most of a thousand years, with a pause when Huế and Saigon took turns.",
+    "family": "maps:pincap:vnm",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Hanoi",
+      "Amman",
+      "Muscat",
+      "Jerusalem"
+    ],
+    "image": "/maps/pincap-vnm.svg",
+    "imageAlt": "Unlabelled outline of Vietnam",
+    "map": {
+      "type": "pin-capital",
+      "country": "VNM"
+    },
+    "pinTarget": "VNM",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Manila on this map of Philippines?",
+    "answers": [
+      "Manila"
+    ],
+    "kind": "place",
+    "note": "Manila's name likely comes from a mangrove called nilad; Metro Manila is a jam of 16 cities pretending to be one.",
+    "family": "maps:pincap:phl",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Manila",
+      "Ulaanbaatar",
+      "Ramallah",
+      "Damascus"
+    ],
+    "image": "/maps/pincap-phl.svg",
+    "imageAlt": "Unlabelled outline of Philippines",
+    "map": {
+      "type": "pin-capital",
+      "country": "PHL"
+    },
+    "pinTarget": "PHL",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Islamabad on this map of Pakistan?",
+    "answers": [
+      "Islamabad"
+    ],
+    "kind": "place",
+    "note": "Islamabad was planned in the 1960s as a spacious new capital, leaving sweaty Karachi to remain the commercial giant.",
+    "family": "maps:pincap:pak",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Islamabad",
+      "Kabul",
+      "Dushanbe",
+      "Jerusalem"
+    ],
+    "image": "/maps/pincap-pak.svg",
+    "imageAlt": "Unlabelled outline of Pakistan",
+    "map": {
+      "type": "pin-capital",
+      "country": "PAK"
+    },
+    "pinTarget": "PAK",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Dhaka on this map of Bangladesh?",
+    "answers": [
+      "Dhaka"
+    ],
+    "kind": "place",
+    "note": "Dhaka is one of the world's most crowded capitals, a river-port city that was a Mughal muslin centre before it was a megacity.",
+    "family": "maps:pincap:bgd",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Dhaka",
+      "Astana",
+      "Abu Dhabi",
+      "Hanoi"
+    ],
+    "image": "/maps/pincap-bgd.svg",
+    "imageAlt": "Unlabelled outline of Bangladesh",
+    "map": {
+      "type": "pin-capital",
+      "country": "BGD"
+    },
+    "pinTarget": "BGD",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Abuja on this map of Nigeria?",
+    "answers": [
+      "Abuja"
+    ],
+    "kind": "place",
+    "note": "Abuja was purpose-built in the centre to replace coastal Lagos, officially becoming capital in 1991.",
+    "family": "maps:pincap:nga",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Abuja",
+      "Addis Ababa",
+      "Mbabane",
+      "São Tomé"
+    ],
+    "image": "/maps/pincap-nga.svg",
+    "imageAlt": "Unlabelled outline of Nigeria",
+    "map": {
+      "type": "pin-capital",
+      "country": "NGA"
+    },
+    "pinTarget": "NGA",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Nairobi on this map of Kenya?",
+    "answers": [
+      "Nairobi"
+    ],
+    "kind": "place",
+    "note": "Nairobi was a 1899 railway depot whose name means 'place of cool waters' in Maa; now it is East Africa's busiest city.",
+    "family": "maps:pincap:ken",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Nairobi",
+      "Kinshasa",
+      "Algiers",
+      "Bujumbura"
+    ],
+    "image": "/maps/pincap-ken.svg",
+    "imageAlt": "Unlabelled outline of Kenya",
+    "map": {
+      "type": "pin-capital",
+      "country": "KEN"
+    },
+    "pinTarget": "KEN",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Rabat on this map of Morocco?",
+    "answers": [
+      "Rabat"
+    ],
+    "kind": "place",
+    "note": "Rabat is a quiet official capital compared with Casablanca; the Hassan Tower has stood unfinished since 1199.",
+    "family": "maps:pincap:mar",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Rabat",
+      "Algiers",
+      "Yaoundé",
+      "Nairobi"
+    ],
+    "image": "/maps/pincap-mar.svg",
+    "imageAlt": "Unlabelled outline of Morocco",
+    "map": {
+      "type": "pin-capital",
+      "country": "MAR"
+    },
+    "pinTarget": "MAR",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Addis Ababa on this map of Ethiopia?",
+    "answers": [
+      "Addis Ababa"
+    ],
+    "kind": "place",
+    "note": "Addis Ababa means 'new flower'; founded in the 1880s, it hosts the African Union's headquarters.",
+    "family": "maps:pincap:eth",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Addis Ababa",
+      "Tripoli",
+      "Kinshasa",
+      "São Tomé"
+    ],
+    "image": "/maps/pincap-eth.svg",
+    "imageAlt": "Unlabelled outline of Ethiopia",
+    "map": {
+      "type": "pin-capital",
+      "country": "ETH"
+    },
+    "pinTarget": "ETH",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Algiers on this map of Algeria?",
+    "answers": [
+      "Algiers",
+      "El Djazacr"
+    ],
+    "kind": "place",
+    "note": "Algiers is the 'white city' on the Mediterranean, climbing a steep hillside above a harbour the Ottomans once used for corsairs.",
+    "family": "maps:pincap:dza",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Algiers",
+      "Libreville",
+      "Brazzaville",
+      "Juba"
+    ],
+    "image": "/maps/pincap-dza.svg",
+    "imageAlt": "Unlabelled outline of Algeria",
+    "map": {
+      "type": "pin-capital",
+      "country": "DZA"
+    },
+    "pinTarget": "DZA",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Lima on this map of Peru?",
+    "answers": [
+      "Lima",
+      "Lima2"
+    ],
+    "kind": "place",
+    "note": "Lima was the City of Kings, Pizarro's coastal capital, far from Inca Cusco but closer to Spain's ships.",
+    "family": "maps:pincap:per",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Lima",
+      "Buenos Aires",
+      "Quito",
+      "Brasília"
+    ],
+    "image": "/maps/pincap-per.svg",
+    "imageAlt": "Unlabelled outline of Peru",
+    "map": {
+      "type": "pin-capital",
+      "country": "PER"
+    },
+    "pinTarget": "PER",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Santiago on this map of Chile?",
+    "answers": [
+      "Santiago",
+      "Santiago3"
+    ],
+    "kind": "place",
+    "note": "Santiago sits in a smoggy Andean basin; the Pacific is only about 100 kilometres west, over the coastal range.",
+    "family": "maps:pincap:chl",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Santiago",
+      "Stanley",
+      "Bogotá",
+      "Asunción"
+    ],
+    "image": "/maps/pincap-chl.svg",
+    "imageAlt": "Unlabelled outline of Chile",
+    "map": {
+      "type": "pin-capital",
+      "country": "CHL"
+    },
+    "pinTarget": "CHL",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Bogotá on this map of Colombia?",
+    "answers": [
+      "Bogotá",
+      "Bogota"
+    ],
+    "kind": "place",
+    "note": "Bogotá sits at 2,640 metres on a plateau, one of the world's highest capitals of a large country.",
+    "family": "maps:pincap:col",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Bogotá",
+      "Santiago",
+      "Stanley",
+      "Paramaribo"
+    ],
+    "image": "/maps/pincap-col.svg",
+    "imageAlt": "Unlabelled outline of Colombia",
+    "map": {
+      "type": "pin-capital",
+      "country": "COL"
+    },
+    "pinTarget": "COL",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Wellington on this map of New Zealand?",
+    "answers": [
+      "Wellington"
+    ],
+    "kind": "place",
+    "note": "Wellington is the world's southernmost capital of a sovereign state, in a windy harbour the Māori call Te Whanganui-a-Tara.",
+    "family": "maps:pincap:nzl",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Wellington",
+      "Funafuti",
+      "Melekeok",
+      "Port Vila"
+    ],
+    "image": "/maps/pincap-nzl.svg",
+    "imageAlt": "Unlabelled outline of New Zealand",
+    "map": {
+      "type": "pin-capital",
+      "country": "NZL"
+    },
+    "pinTarget": "NZL",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Helsinki on this map of Finland?",
+    "answers": [
+      "Helsinki"
+    ],
+    "kind": "place",
+    "note": "Helsinki was a small Swedish town until Russia made it capital in 1812, pulling Finland's centre away from Turku.",
+    "family": "maps:pincap:fin",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Helsinki",
+      "Vatican City",
+      "Athens",
+      "Tirana"
+    ],
+    "image": "/maps/pincap-fin.svg",
+    "imageAlt": "Unlabelled outline of Finland",
+    "map": {
+      "type": "pin-capital",
+      "country": "FIN"
+    },
+    "pinTarget": "FIN",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Copenhagen on this map of Denmark?",
+    "answers": [
+      "Copenhagen",
+      "København",
+      "Kobenhavn"
+    ],
+    "kind": "place",
+    "note": "Copenhagen's name means 'merchants' harbour'; the Little Mermaid statue is smaller than most visitors expect.",
+    "family": "maps:pincap:dnk",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Copenhagen",
+      "Prague",
+      "Zagreb",
+      "Kyiv"
+    ],
+    "image": "/maps/pincap-dnk.svg",
+    "imageAlt": "Unlabelled outline of Denmark",
+    "map": {
+      "type": "pin-capital",
+      "country": "DNK"
+    },
+    "pinTarget": "DNK",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Prague on this map of Czechia?",
+    "answers": [
+      "Prague",
+      "Praha"
+    ],
+    "kind": "place",
+    "note": "Prague was barely bombed in the Second World War, which is why its medieval core looks almost unfairly intact.",
+    "family": "maps:pincap:cze",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Prague",
+      "Luxembourg",
+      "Bratislava",
+      "Reykjavík"
+    ],
+    "image": "/maps/pincap-cze.svg",
+    "imageAlt": "Unlabelled outline of Czechia",
+    "map": {
+      "type": "pin-capital",
+      "country": "CZE"
+    },
+    "pinTarget": "CZE",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Budapest on this map of Hungary?",
+    "answers": [
+      "Budapest"
+    ],
+    "kind": "place",
+    "note": "Budapest is Buda, Pest, and Óbuda fused in 1873, with the Danube as the seam.",
+    "family": "maps:pincap:hun",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Budapest",
+      "Zagreb",
+      "Belgrade",
+      "Vienna"
+    ],
+    "image": "/maps/pincap-hun.svg",
+    "imageAlt": "Unlabelled outline of Hungary",
+    "map": {
+      "type": "pin-capital",
+      "country": "HUN"
+    },
+    "pinTarget": "HUN",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Bucharest on this map of Romania?",
+    "answers": [
+      "Bucharest",
+      "Bucuresti"
+    ],
+    "kind": "place",
+    "note": "Bucharest was nicknamed Little Paris; Ceaușescu later punched a huge boulevard through the old city for his palace.",
+    "family": "maps:pincap:rou",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Bucharest",
+      "Chișinău",
+      "Lisbon",
+      "Sofia"
+    ],
+    "image": "/maps/pincap-rou.svg",
+    "imageAlt": "Unlabelled outline of Romania",
+    "map": {
+      "type": "pin-capital",
+      "country": "ROU"
+    },
+    "pinTarget": "ROU",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Havana on this map of Cuba?",
+    "answers": [
+      "Havana",
+      "La Habana"
+    ],
+    "kind": "place",
+    "note": "Havana's harbour was the assembly point for Spanish treasure fleets, which is why the Morro castle still watches the channel.",
+    "family": "maps:pincap:cub",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Havana",
+      "Basseterre",
+      "Nassau",
+      "Port of Spain"
+    ],
+    "image": "/maps/pincap-cub.svg",
+    "imageAlt": "Unlabelled outline of Cuba",
+    "map": {
+      "type": "pin-capital",
+      "country": "CUB"
+    },
+    "pinTarget": "CUB",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Caracas on this map of Venezuela?",
+    "answers": [
+      "Caracas"
+    ],
+    "kind": "place",
+    "note": "Caracas sits in a valley just inland of the Caribbean; the cable car up Mount Ávila looks down on a city of sudden drops.",
+    "family": "maps:pincap:ven",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Caracas",
+      "Asunción",
+      "Bogotá",
+      "Georgetown"
+    ],
+    "image": "/maps/pincap-ven.svg",
+    "imageAlt": "Unlabelled outline of Venezuela",
+    "map": {
+      "type": "pin-capital",
+      "country": "VEN"
+    },
+    "pinTarget": "VEN",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Kuala Lumpur on this map of Malaysia?",
+    "answers": [
+      "Kuala Lumpur"
+    ],
+    "kind": "place",
+    "note": "Kuala Lumpur means 'muddy confluence'; Putrajaya now handles much of the federal bureaucracy a short drive south.",
+    "family": "maps:pincap:mys",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Kuala Lumpur",
+      "Beijing",
+      "Yerevan",
+      "Kathmandu"
+    ],
+    "image": "/maps/pincap-mys.svg",
+    "imageAlt": "Unlabelled outline of Malaysia",
+    "map": {
+      "type": "pin-capital",
+      "country": "MYS"
+    },
+    "pinTarget": "MYS",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Where is Singapore on this map of Singapore?",
+    "answers": [
+      "Singapore"
+    ],
+    "kind": "place",
+    "note": "Singapore is a city, an island, and a country at once; the capital is the whole state.",
+    "family": "maps:pincap:sgp",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Singapore",
+      "Beijing",
+      "Tashkent",
+      "Ashgabat"
+    ],
+    "image": "/maps/pincap-sgp.svg",
+    "imageAlt": "Unlabelled outline of Singapore",
+    "map": {
+      "type": "pin-capital",
+      "country": "SGP"
+    },
+    "pinTarget": "SGP",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Abu Dhabi on this map of United Arab Emirates?",
+    "answers": [
+      "Abu Dhabi"
+    ],
+    "kind": "place",
+    "note": "Abu Dhabi occupies an island that oil turned from a pearling village into a federation's capital.",
+    "family": "maps:pincap:are",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Abu Dhabi",
+      "Kabul",
+      "Jakarta",
+      "Baghdad"
+    ],
+    "image": "/maps/pincap-are.svg",
+    "imageAlt": "Unlabelled outline of United Arab Emirates",
+    "map": {
+      "type": "pin-capital",
+      "country": "ARE"
+    },
+    "pinTarget": "ARE",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Kinshasa on this map of Democratic Republic of the Congo?",
+    "answers": [
+      "Kinshasa"
+    ],
+    "kind": "place",
+    "note": "Kinshasa is among Africa's largest cities, a sprawl on the Congo opposite Brazzaville.",
+    "family": "maps:pincap:cod",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Kinshasa",
+      "Accra",
+      "São Tomé",
+      "Tripoli"
+    ],
+    "image": "/maps/pincap-cod.svg",
+    "imageAlt": "Unlabelled outline of Democratic Republic of the Congo",
+    "map": {
+      "type": "pin-capital",
+      "country": "COD"
+    },
+    "pinTarget": "COD",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Accra on this map of Ghana?",
+    "answers": [
+      "Accra"
+    ],
+    "kind": "place",
+    "note": "Accra grew from coastal Ga towns; the name is linked to nkran, the black ants that once infested the area.",
+    "family": "maps:pincap:gha",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Accra",
+      "Harare",
+      "Banjul",
+      "Algiers"
+    ],
+    "image": "/maps/pincap-gha.svg",
+    "imageAlt": "Unlabelled outline of Ghana",
+    "map": {
+      "type": "pin-capital",
+      "country": "GHA"
+    },
+    "pinTarget": "GHA",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Dodoma on this map of Tanzania?",
+    "answers": [
+      "Dodoma",
+      "Dar es Salaam"
+    ],
+    "kind": "place",
+    "note": "Dodoma was declared capital in 1974 to move power inland, but Dar es Salaam still acts like one.",
+    "family": "maps:pincap:tza",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Dodoma",
+      "Accra",
+      "Kigali",
+      "Juba"
+    ],
+    "image": "/maps/pincap-tza.svg",
+    "imageAlt": "Unlabelled outline of Tanzania",
+    "map": {
+      "type": "pin-capital",
+      "country": "TZA"
+    },
+    "pinTarget": "TZA",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Where is Kabul on this map of Afghanistan?",
+    "answers": [
+      "Kabul"
+    ],
+    "kind": "place",
+    "note": "Kabul sits in a high valley at about 1,800 metres, a crossroads that invading armies have entered and left for centuries.",
+    "family": "maps:pincap:afg",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Kabul",
+      "Islamabad",
+      "Jakarta",
+      "Colombo"
+    ],
+    "image": "/maps/pincap-afg.svg",
+    "imageAlt": "Unlabelled outline of Afghanistan",
+    "map": {
+      "type": "pin-capital",
+      "country": "AFG"
+    },
+    "pinTarget": "AFG",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Pyongyang on this map of North Korea?",
+    "answers": [
+      "Pyongyang",
+      "P'yongyang"
+    ],
+    "kind": "place",
+    "note": "Pyongyang was flattened in the Korean War and rebuilt as a showcase of wide avenues and monuments.",
+    "family": "maps:pincap:prk",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Pyongyang",
+      "Tashkent",
+      "Muscat",
+      "Dhaka"
+    ],
+    "image": "/maps/pincap-prk.svg",
+    "imageAlt": "Unlabelled outline of North Korea",
+    "map": {
+      "type": "pin-capital",
+      "country": "PRK"
+    },
+    "pinTarget": "PRK",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Taipei on this map of Taiwan?",
+    "answers": [
+      "Taipei"
+    ],
+    "kind": "place",
+    "note": "Taipei sits in a basin at the island's north; the 101 skyscraper was once the world's tallest.",
+    "family": "maps:pincap:twn",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Taipei",
+      "Seoul",
+      "Bandar Seri Begawan",
+      "Islamabad"
+    ],
+    "image": "/maps/pincap-twn.svg",
+    "imageAlt": "Unlabelled outline of Taiwan",
+    "map": {
+      "type": "pin-capital",
+      "country": "TWN"
+    },
+    "pinTarget": "TWN",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Kathmandu on this map of Nepal?",
+    "answers": [
+      "Kathmandu"
+    ],
+    "kind": "place",
+    "note": "Kathmandu's valley was once a lake in legend; three royal cities — Kathmandu, Patan, and Bhaktapur — share it.",
+    "family": "maps:pincap:npl",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Kathmandu",
+      "Baghdad",
+      "Naypyidaw",
+      "Baku"
+    ],
+    "image": "/maps/pincap-npl.svg",
+    "imageAlt": "Unlabelled outline of Nepal",
+    "map": {
+      "type": "pin-capital",
+      "country": "NPL"
+    },
+    "pinTarget": "NPL",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Colombo on this map of Sri Lanka?",
+    "answers": [
+      "Colombo",
+      "Sri Jayawardenepura Kotte",
+      "Sri Jayawardenepura",
+      "Kotte"
+    ],
+    "kind": "place",
+    "note": "Sri Jayawardenepura Kotte is the official capital; most people still treat nearby Colombo as the real one.",
+    "family": "maps:pincap:lka",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Colombo",
+      "Astana",
+      "Jakarta",
+      "Ramallah"
+    ],
+    "image": "/maps/pincap-lka.svg",
+    "imageAlt": "Unlabelled outline of Sri Lanka",
+    "map": {
+      "type": "pin-capital",
+      "country": "LKA"
+    },
+    "pinTarget": "LKA",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Phnom Penh on this map of Cambodia?",
+    "answers": [
+      "Phnom Penh",
+      "Phnum Penh"
+    ],
+    "kind": "place",
+    "note": "Phnom Penh sits where the Mekong meets the Tonlé Sap River, a confluence Cambodians call the Four Faces.",
+    "family": "maps:pincap:khm",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Phnom Penh",
+      "Taipei",
+      "Kuala Lumpur",
+      "Bishkek"
+    ],
+    "image": "/maps/pincap-khm.svg",
+    "imageAlt": "Unlabelled outline of Cambodia",
+    "map": {
+      "type": "pin-capital",
+      "country": "KHM"
+    },
+    "pinTarget": "KHM",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Astana on this map of Kazakhstan?",
+    "answers": [
+      "Astana",
+      "Nur-Sultan"
+    ],
+    "kind": "place",
+    "note": "Astana has changed names more than once — Akmola, Astana, Nur-Sultan, Astana again — a futurist city on the steppe.",
+    "family": "maps:pincap:kaz",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Astana",
+      "Tashkent",
+      "Beirut",
+      "Baku"
+    ],
+    "image": "/maps/pincap-kaz.svg",
+    "imageAlt": "Unlabelled outline of Kazakhstan",
+    "map": {
+      "type": "pin-capital",
+      "country": "KAZ"
+    },
+    "pinTarget": "KAZ",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Tbilisi on this map of Georgia?",
+    "answers": [
+      "Tbilisi",
+      "T'Bilisi"
+    ],
+    "kind": "place",
+    "note": "Tbilisi means 'warm place', named for its sulphur baths; the old town still clings to the Kura's gorge.",
+    "family": "maps:pincap:geo",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Tbilisi",
+      "Yerevan",
+      "Tokyo",
+      "Sanaa"
+    ],
+    "image": "/maps/pincap-geo.svg",
+    "imageAlt": "Unlabelled outline of Georgia",
+    "map": {
+      "type": "pin-capital",
+      "country": "GEO"
+    },
+    "pinTarget": "GEO",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Yerevan on this map of Armenia?",
+    "answers": [
+      "Yerevan"
+    ],
+    "kind": "place",
+    "note": "Yerevan is one of the world's oldest continually inhabited cities, founded as Erebuni in 782 BCE, with Ararat often visible on a clear day.",
+    "family": "maps:pincap:arm",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Yerevan",
+      "Sanaa",
+      "Manama",
+      "Ankara"
+    ],
+    "image": "/maps/pincap-arm.svg",
+    "imageAlt": "Unlabelled outline of Armenia",
+    "map": {
+      "type": "pin-capital",
+      "country": "ARM"
+    },
+    "pinTarget": "ARM",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Minsk on this map of Belarus?",
+    "answers": [
+      "Minsk"
+    ],
+    "kind": "place",
+    "note": "Minsk was so thoroughly destroyed in the Second World War that today's broad Stalinist avenues are almost a new city.",
+    "family": "maps:pincap:blr",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Minsk",
+      "Vilnius",
+      "Amsterdam",
+      "Paris"
+    ],
+    "image": "/maps/pincap-blr.svg",
+    "imageAlt": "Unlabelled outline of Belarus",
+    "map": {
+      "type": "pin-capital",
+      "country": "BLR"
+    },
+    "pinTarget": "BLR",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Sofia on this map of Bulgaria?",
+    "answers": [
+      "Sofia"
+    ],
+    "kind": "place",
+    "note": "Sofia sits in a basin under Mount Vitosha; Bulgarians like to say it is a city that is 7,000 years old.",
+    "family": "maps:pincap:bgr",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Sofia",
+      "Riga",
+      "Zagreb",
+      "Paris"
+    ],
+    "image": "/maps/pincap-bgr.svg",
+    "imageAlt": "Unlabelled outline of Bulgaria",
+    "map": {
+      "type": "pin-capital",
+      "country": "BGR"
+    },
+    "pinTarget": "BGR",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Belgrade on this map of Serbia?",
+    "answers": [
+      "Belgrade",
+      "Beograd"
+    ],
+    "kind": "place",
+    "note": "Belgrade means 'white city'; it sits at the confluence of the Sava and Danube, a prize fought over in 115 recorded battles.",
+    "family": "maps:pincap:srb",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Belgrade",
+      "Dublin",
+      "Lisbon",
+      "Reykjavík"
+    ],
+    "image": "/maps/pincap-srb.svg",
+    "imageAlt": "Unlabelled outline of Serbia",
+    "map": {
+      "type": "pin-capital",
+      "country": "SRB"
+    },
+    "pinTarget": "SRB",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Zagreb on this map of Croatia?",
+    "answers": [
+      "Zagreb"
+    ],
+    "kind": "place",
+    "note": "Zagreb grew from two hill towns, Kaptol and Gradec, that spent centuries glaring at each other across a stream.",
+    "family": "maps:pincap:hrv",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Zagreb",
+      "London",
+      "Podgorica",
+      "Bucharest"
+    ],
+    "image": "/maps/pincap-hrv.svg",
+    "imageAlt": "Unlabelled outline of Croatia",
+    "map": {
+      "type": "pin-capital",
+      "country": "HRV"
+    },
+    "pinTarget": "HRV",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Bratislava on this map of Slovakia?",
+    "answers": [
+      "Bratislava"
+    ],
+    "kind": "place",
+    "note": "Bratislava sits on the Danube under a castle, almost in Austria; Vienna is closer than many Slovak towns.",
+    "family": "maps:pincap:svk",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Bratislava",
+      "Monaco",
+      "Amsterdam",
+      "Bucharest"
+    ],
+    "image": "/maps/pincap-svk.svg",
+    "imageAlt": "Unlabelled outline of Slovakia",
+    "map": {
+      "type": "pin-capital",
+      "country": "SVK"
+    },
+    "pinTarget": "SVK",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Ljubljana on this map of Slovenia?",
+    "answers": [
+      "Ljubljana"
+    ],
+    "kind": "place",
+    "note": "Ljubljana's dragon-guarded bridges span a river the locals treat as a salon; the name is older than anyone can agree on.",
+    "family": "maps:pincap:svn",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Ljubljana",
+      "Stockholm",
+      "Pristina",
+      "Lisbon"
+    ],
+    "image": "/maps/pincap-svn.svg",
+    "imageAlt": "Unlabelled outline of Slovenia",
+    "map": {
+      "type": "pin-capital",
+      "country": "SVN"
+    },
+    "pinTarget": "SVN",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Vilnius on this map of Lithuania?",
+    "answers": [
+      "Vilnius"
+    ],
+    "kind": "place",
+    "note": "Vilnius has one of Europe's largest surviving baroque old towns; it was a Jerusalem of the North for its Jewish scholarship.",
+    "family": "maps:pincap:ltu",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Vilnius",
+      "Athens",
+      "Sarajevo",
+      "Zagreb"
+    ],
+    "image": "/maps/pincap-ltu.svg",
+    "imageAlt": "Unlabelled outline of Lithuania",
+    "map": {
+      "type": "pin-capital",
+      "country": "LTU"
+    },
+    "pinTarget": "LTU",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Riga on this map of Latvia?",
+    "answers": [
+      "Riga"
+    ],
+    "kind": "place",
+    "note": "Riga was a Hanseatic boomtown; its art nouveau streets are among Europe's densest concentrations of that style.",
+    "family": "maps:pincap:lva",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Riga",
+      "Monaco",
+      "Reykjavík",
+      "Luxembourg"
+    ],
+    "image": "/maps/pincap-lva.svg",
+    "imageAlt": "Unlabelled outline of Latvia",
+    "map": {
+      "type": "pin-capital",
+      "country": "LVA"
+    },
+    "pinTarget": "LVA",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Tallinn on this map of Estonia?",
+    "answers": [
+      "Tallinn"
+    ],
+    "kind": "place",
+    "note": "Tallinn's medieval old town is so intact that it doubled as a stand-in for other European cities on film.",
+    "family": "maps:pincap:est",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Tallinn",
+      "Oslo",
+      "Ljubljana",
+      "Belgrade"
+    ],
+    "image": "/maps/pincap-est.svg",
+    "imageAlt": "Unlabelled outline of Estonia",
+    "map": {
+      "type": "pin-capital",
+      "country": "EST"
+    },
+    "pinTarget": "EST",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Reykjavík on this map of Iceland?",
+    "answers": [
+      "Reykjavík",
+      "Reykjavik"
+    ],
+    "kind": "place",
+    "note": "Reykjavík means 'smoky bay', named for steam from hot springs; it is the world's northernmost capital of a sovereign state.",
+    "family": "maps:pincap:isl",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Reykjavík",
+      "Berlin",
+      "Stockholm",
+      "Bern"
+    ],
+    "image": "/maps/pincap-isl.svg",
+    "imageAlt": "Unlabelled outline of Iceland",
+    "map": {
+      "type": "pin-capital",
+      "country": "ISL"
+    },
+    "pinTarget": "ISL",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Nicosia on this map of Cyprus?",
+    "answers": [
+      "Nicosia"
+    ],
+    "kind": "place",
+    "note": "Nicosia is Europe's last divided capital, with a UN buffer zone cutting through the old city.",
+    "family": "maps:pincap:cyp",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Nicosia",
+      "Tehran",
+      "Muscat",
+      "Bandar Seri Begawan"
+    ],
+    "image": "/maps/pincap-cyp.svg",
+    "imageAlt": "Unlabelled outline of Cyprus",
+    "map": {
+      "type": "pin-capital",
+      "country": "CYP"
+    },
+    "pinTarget": "CYP",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Luxembourg on this map of Luxembourg?",
+    "answers": [
+      "Luxembourg"
+    ],
+    "kind": "place",
+    "note": "Luxembourg City is built on spectacular gorges; the old fortress was once called the Gibraltar of the North.",
+    "family": "maps:pincap:lux",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Luxembourg",
+      "Sofia",
+      "Chișinău",
+      "Ljubljana"
+    ],
+    "image": "/maps/pincap-lux.svg",
+    "imageAlt": "Unlabelled outline of Luxembourg",
+    "map": {
+      "type": "pin-capital",
+      "country": "LUX"
+    },
+    "pinTarget": "LUX",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Valletta on this map of Malta?",
+    "answers": [
+      "Valletta"
+    ],
+    "kind": "place",
+    "note": "Valletta was built in a rush after the 1565 Great Siege, a grid of palaces on a peninsula between two harbours.",
+    "family": "maps:pincap:mlt",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Valletta",
+      "Prague",
+      "Warsaw",
+      "Zagreb"
+    ],
+    "image": "/maps/pincap-mlt.svg",
+    "imageAlt": "Unlabelled outline of Malta",
+    "map": {
+      "type": "pin-capital",
+      "country": "MLT"
+    },
+    "pinTarget": "MLT",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Tunis on this map of Tunisia?",
+    "answers": [
+      "Tunis"
+    ],
+    "kind": "place",
+    "note": "Tunis sits on a lagoon beside Carthage; the medina is a UNESCO maze behind the French-built Ville Nouvelle.",
+    "family": "maps:pincap:tun",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Tunis",
+      "Juba",
+      "Nouakchott",
+      "Freetown"
+    ],
+    "image": "/maps/pincap-tun.svg",
+    "imageAlt": "Unlabelled outline of Tunisia",
+    "map": {
+      "type": "pin-capital",
+      "country": "TUN"
+    },
+    "pinTarget": "TUN",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Antananarivo on this map of Madagascar?",
+    "answers": [
+      "Antananarivo"
+    ],
+    "kind": "place",
+    "note": "Antananarivo means 'city of a thousand'; it spills down twelve sacred hills that Merina kings once ruled.",
+    "family": "maps:pincap:mdg",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Antananarivo",
+      "Lilongwe",
+      "Harare",
+      "Abuja"
+    ],
+    "image": "/maps/pincap-mdg.svg",
+    "imageAlt": "Unlabelled outline of Madagascar",
+    "map": {
+      "type": "pin-capital",
+      "country": "MDG"
+    },
+    "pinTarget": "MDG",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Sucre on this map of Bolivia?",
+    "answers": [
+      "Sucre",
+      "La Paz"
+    ],
+    "kind": "place",
+    "note": "Sucre is the constitutional capital, a whitewashed highland city named for independence hero Antonio José de Sucre.",
+    "family": "maps:pincap:bol",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Sucre",
+      "Stanley",
+      "Buenos Aires",
+      "Caracas"
+    ],
+    "image": "/maps/pincap-bol.svg",
+    "imageAlt": "Unlabelled outline of Bolivia",
+    "map": {
+      "type": "pin-capital",
+      "country": "BOL"
+    },
+    "pinTarget": "BOL",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Quito on this map of Ecuador?",
+    "answers": [
+      "Quito"
+    ],
+    "kind": "place",
+    "note": "Quito sits only 25 kilometres from the Equator but at 2,850 metres, so nights are cool even in a tropical country.",
+    "family": "maps:pincap:ecu",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Quito",
+      "Georgetown",
+      "Buenos Aires",
+      "Caracas"
+    ],
+    "image": "/maps/pincap-ecu.svg",
+    "imageAlt": "Unlabelled outline of Ecuador",
+    "map": {
+      "type": "pin-capital",
+      "country": "ECU"
+    },
+    "pinTarget": "ECU",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Montevideo on this map of Uruguay?",
+    "answers": [
+      "Montevideo"
+    ],
+    "kind": "place",
+    "note": "Montevideo's name may come from a Portuguese sailor shouting 'I see a mountain'; the hill is Cerro, and it is not very high.",
+    "family": "maps:pincap:ury",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Montevideo",
+      "Sucre",
+      "Santiago",
+      "Asunción"
+    ],
+    "image": "/maps/pincap-ury.svg",
+    "imageAlt": "Unlabelled outline of Uruguay",
+    "map": {
+      "type": "pin-capital",
+      "country": "URY"
+    },
+    "pinTarget": "URY",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Panama City on this map of Panama?",
+    "answers": [
+      "Panama City",
+      "Ciudad de Panam",
+      "Panama",
+      "Panama City1"
+    ],
+    "kind": "place",
+    "note": "Panama City watches the Pacific entrance to the canal; the old Casco Viejo was rebuilt after the pirate Henry Morgan burned it.",
+    "family": "maps:pincap:pan",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Panama City",
+      "Belmopan",
+      "Havana",
+      "Ottawa"
+    ],
+    "image": "/maps/pincap-pan.svg",
+    "imageAlt": "Unlabelled outline of Panama",
+    "map": {
+      "type": "pin-capital",
+      "country": "PAN"
+    },
+    "pinTarget": "PAN",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is San José on this map of Costa Rica?",
+    "answers": [
+      "San José",
+      "San Jose",
+      "San Jose1"
+    ],
+    "kind": "place",
+    "note": "San José sits in the Central Valley, a spring-like basin that holds most of Costa Rica's people.",
+    "family": "maps:pincap:cri",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "San José",
+      "Tegucigalpa",
+      "Basseterre",
+      "Washington, D.C."
+    ],
+    "image": "/maps/pincap-cri.svg",
+    "imageAlt": "Unlabelled outline of Costa Rica",
+    "map": {
+      "type": "pin-capital",
+      "country": "CRI"
+    },
+    "pinTarget": "CRI",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Guatemala City on this map of Guatemala?",
+    "answers": [
+      "Guatemala City",
+      "Guatemala",
+      "Ciudad de Guatemala (Guatemala City)"
+    ],
+    "kind": "place",
+    "note": "Guatemala City replaced Antigua after a 1773 earthquake; the old capital's ruins became a tourist jewel.",
+    "family": "maps:pincap:gtm",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Guatemala City",
+      "San Salvador",
+      "Santo Domingo",
+      "Bridgetown"
+    ],
+    "image": "/maps/pincap-gtm.svg",
+    "imageAlt": "Unlabelled outline of Guatemala",
+    "map": {
+      "type": "pin-capital",
+      "country": "GTM"
+    },
+    "pinTarget": "GTM",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Santo Domingo on this map of Dominican Republic?",
+    "answers": [
+      "Santo Domingo"
+    ],
+    "kind": "place",
+    "note": "Santo Domingo is the oldest European-founded city in the Americas, laid out in 1498 on the Ozama.",
+    "family": "maps:pincap:dom",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Santo Domingo",
+      "Nassau",
+      "San José",
+      "Ottawa"
+    ],
+    "image": "/maps/pincap-dom.svg",
+    "imageAlt": "Unlabelled outline of Dominican Republic",
+    "map": {
+      "type": "pin-capital",
+      "country": "DOM"
+    },
+    "pinTarget": "DOM",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Kingston on this map of Jamaica?",
+    "answers": [
+      "Kingston",
+      "Kingston1"
+    ],
+    "kind": "place",
+    "note": "Kingston sits on a huge natural harbour; it replaced Spanish Town as capital after an earthquake wrecked Port Royal.",
+    "family": "maps:pincap:jam",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Kingston",
+      "Panama City",
+      "Saint John's",
+      "Managua"
+    ],
+    "image": "/maps/pincap-jam.svg",
+    "imageAlt": "Unlabelled outline of Jamaica",
+    "map": {
+      "type": "pin-capital",
+      "country": "JAM"
+    },
+    "pinTarget": "JAM",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Port-au-Prince on this map of Haiti?",
+    "answers": [
+      "Port-au-Prince"
+    ],
+    "kind": "place",
+    "note": "Port-au-Prince was founded in 1749; the 2010 earthquake flattened much of a capital already short of building codes.",
+    "family": "maps:pincap:hti",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Port-au-Prince",
+      "St. George's",
+      "Panama City",
+      "Basseterre"
+    ],
+    "image": "/maps/pincap-hti.svg",
+    "imageAlt": "Unlabelled outline of Haiti",
+    "map": {
+      "type": "pin-capital",
+      "country": "HTI"
+    },
+    "pinTarget": "HTI",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Suva on this map of Fiji?",
+    "answers": [
+      "Suva"
+    ],
+    "kind": "place",
+    "note": "Suva is a rainy harbour capital on Viti Levu, far wetter than the tourist islands to the west.",
+    "family": "maps:pincap:fji",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Suva",
+      "Majuro",
+      "Palikir",
+      "South Tarawa"
+    ],
+    "image": "/maps/pincap-fji.svg",
+    "imageAlt": "Unlabelled outline of Fiji",
+    "map": {
+      "type": "pin-capital",
+      "country": "FJI"
+    },
+    "pinTarget": "FJI",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Port Moresby on this map of Papua New Guinea?",
+    "answers": [
+      "Port Moresby"
+    ],
+    "kind": "place",
+    "note": "Port Moresby sits in a rain shadow and is drier than the rest of Papua New Guinea, which is why the capital feels dusty.",
+    "family": "maps:pincap:png",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Port Moresby",
+      "Suva",
+      "Canberra",
+      "Apia"
+    ],
+    "image": "/maps/pincap-png.svg",
+    "imageAlt": "Unlabelled outline of Papua New Guinea",
+    "map": {
+      "type": "pin-capital",
+      "country": "PNG"
+    },
+    "pinTarget": "PNG",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Ulaanbaatar on this map of Mongolia?",
+    "answers": [
+      "Ulaanbaatar"
+    ],
+    "kind": "place",
+    "note": "Ulaanbaatar means 'red hero'; it is the coldest capital of a sovereign country, often below −20°C in January.",
+    "family": "maps:pincap:mng",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Ulaanbaatar",
+      "Bishkek",
+      "Doha",
+      "Bangkok"
+    ],
+    "image": "/maps/pincap-mng.svg",
+    "imageAlt": "Unlabelled outline of Mongolia",
+    "map": {
+      "type": "pin-capital",
+      "country": "MNG"
+    },
+    "pinTarget": "MNG",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Amman on this map of Jordan?",
+    "answers": [
+      "Amman"
+    ],
+    "kind": "place",
+    "note": "Amman was the Ammonite capital Rabbath Ammon, then Philadelphia, then a quiet town until it became Jordan's capital.",
+    "family": "maps:pincap:jor",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Amman",
+      "Colombo",
+      "Bangkok",
+      "Doha"
+    ],
+    "image": "/maps/pincap-jor.svg",
+    "imageAlt": "Unlabelled outline of Jordan",
+    "map": {
+      "type": "pin-capital",
+      "country": "JOR"
+    },
+    "pinTarget": "JOR",
+    "pinMax": 100
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Where is Beirut on this map of Lebanon?",
+    "answers": [
+      "Beirut",
+      "Bayrut"
+    ],
+    "kind": "place",
+    "note": "Beirut was so often rebuilt after wars and earthquakes that Romans nicknamed it the city that wouldn't die.",
+    "family": "maps:pincap:lbn",
+    "subtype": "map-pin-capital",
+    "topic": "Pin the capital",
+    "choices": [
+      "Beirut",
+      "Tokyo",
+      "Tehran",
+      "Thimphu"
+    ],
+    "image": "/maps/pincap-lbn.svg",
+    "imageAlt": "Unlabelled outline of Lebanon",
+    "map": {
+      "type": "pin-capital",
+      "country": "LBN"
+    },
+    "pinTarget": "LBN",
+    "pinMax": 100
+  },
+  {
     "difficulty": 1,
     "prompt": "Which river is highlighted on this map?",
     "answers": [

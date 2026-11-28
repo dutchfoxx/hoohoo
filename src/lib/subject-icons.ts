@@ -12,6 +12,7 @@ import {
   Globe,
   Landmark,
   Languages,
+  MapPin,
   MapPinned,
   Leaf,
   Lightbulb,
@@ -50,8 +51,9 @@ export const MAP_TOPIC_ICONS: Record<MapTopic, LucideIcon> = {
   Countries: Globe,
   Outlines: SquareDashed,
   Capitals: Landmark,
-  "Pin the country": MapPinned,
   "Rivers & Lakes": WavesHorizontal,
+  "Pin the country": MapPinned,
+  "Pin the capital": MapPin,
 };
 
 export const CATEGORY_ICONS: Record<GeneralCategory, LucideIcon> = {

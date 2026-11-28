@@ -4,19 +4,27 @@ export const GENERAL_CATEGORIES = [
   "Politics",
   "Science & Astronomy",
   "Nature",
+  "Mathematics",
+  "Technology",
   "Literature",
-  "Film & Television",
-  "Music",
+  "Linguistics",
   "Art",
+  "Music",
+  "Film & Television",
   "Sports",
   "Gaming",
   "Food & Drink",
-  "Linguistics",
   "Mythology",
-  "Technology",
-  "Mathematics",
   "Miscellaneous",
 ] as const;
+
+/** Start-page chip rows: world, STEM, culture, play. */
+export const SUBJECT_ROWS: readonly (readonly (typeof GENERAL_CATEGORIES)[number][])[] = [
+  ["Geography", "History & Treaties", "Politics"],
+  ["Science & Astronomy", "Nature", "Mathematics", "Technology"],
+  ["Literature", "Linguistics", "Art", "Music", "Film & Television"],
+  ["Sports", "Gaming", "Food & Drink", "Mythology", "Miscellaneous"],
+];
 
 export const IMAGE_TOPICS = ["People", "Landmarks", "Flags", "Art pieces", "Brands", "Languages"] as const;
 
@@ -24,9 +32,15 @@ export const MAP_TOPICS = [
   "Countries",
   "Outlines",
   "Capitals",
-  "Pin the country",
   "Rivers & Lakes",
+  "Pin the country",
+  "Pin the capital",
 ] as const;
+
+export const MAP_TOPIC_ROWS: readonly (readonly (typeof MAP_TOPICS)[number][])[] = [
+  ["Countries", "Outlines", "Capitals", "Rivers & Lakes"],
+  ["Pin the country", "Pin the capital"],
+];
 
 export const CATEGORIES = [...GENERAL_CATEGORIES, "Images", "Maps"] as const;
 
@@ -70,6 +84,8 @@ export type Question = {
   imageCredit?: string;
   /** ISO A3 code of the country to tap, for Maps › Pin the country. */
   pinTarget?: string;
+  /** Cap for distance scoring (Pin the capital is 100). */
+  pinMax?: number;
 };
 
 export type MatchVia =
