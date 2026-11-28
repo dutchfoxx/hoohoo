@@ -220,9 +220,12 @@ function ptsLabel(value: number): string {
   return `${formatPoints(value)} pts`;
 }
 
-function stakePillClass(level: number): string {
+const JACKPOT_STAKE = stakePoints(5, "type");
+
+function stakePillClass(level: number, points: number): string {
   const clamped = Math.min(5, Math.max(1, Math.round(level)));
-  return `stake-pill stake-pill-compact stake-pill-${clamped}`;
+  const jackpot = points === JACKPOT_STAKE ? " stake-pill-jackpot" : "";
+  return `stake-pill stake-pill-compact stake-pill-${clamped}${jackpot}`;
 }
 
 function StakePill({
@@ -235,7 +238,9 @@ function StakePill({
   className?: string;
 }) {
   const label = points > 0 ? `${formatSignedPoints(points)} pts` : "0 pts";
-  return <span className={`${stakePillClass(difficulty)} tabular-nums ${className}`}>{label}</span>;
+  return (
+    <span className={`${stakePillClass(difficulty, points)} tabular-nums ${className}`}>{label}</span>
+  );
 }
 
 function subjectIcon(question: Question): LucideIcon {

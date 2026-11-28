@@ -214,14 +214,15 @@
 
 .stake-pill {
   display: inline-block;
-  border-radius: 9999px;
+  border-radius: var(--radius-md);
   border: 1px solid;
   line-height: 1.2;
   white-space: nowrap;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.5) inset;
 }
 
 .stake-pill-compact {
-  padding: 0.14rem 0.5rem;
+  padding: 0.2rem 0.5rem;
   font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
   font-size: 0.75rem;
   font-weight: 600;
@@ -291,34 +292,42 @@
 }
 
 .stake-pill-1 {
-  border-color: rgba(92, 83, 70, 0.28);
-  background: linear-gradient(180deg, #f6f0e4, #ddd0b6);
+  border-color: #d9cbb0;
+  background: rgba(255, 255, 255, 0.52);
   color: #5c5346;
 }
 
 .stake-pill-2 {
-  border-color: rgba(47, 107, 79, 0.38);
-  background: linear-gradient(180deg, #e4f0e8, #b7d4c3);
+  border-color: color-mix(in srgb, #2f6b4f 32%, #d9cbb0);
+  background: color-mix(in srgb, #2f6b4f 9%, #f3ead8);
   color: #2f6b4f;
 }
 
 .stake-pill-3 {
-  border-color: rgba(138, 106, 50, 0.42);
-  background: linear-gradient(180deg, #f6e6bf, #e2c48a);
-  color: #8a6a32;
+  border-color: color-mix(in srgb, #8a6a32 38%, #d9cbb0);
+  background: color-mix(in srgb, #e2c48a 32%, #f3ead8);
+  color: #6b4e1e;
 }
 
 .stake-pill-4 {
-  border-color: rgba(138, 106, 50, 0.7);
-  background: linear-gradient(180deg, #f0d27a, #c99a3c);
+  border-color: color-mix(in srgb, #8a6a32 55%, #c99a3c);
+  background: color-mix(in srgb, #e2c48a 48%, #f3ead8);
   color: #6b4e1e;
 }
 
 .stake-pill-5 {
-  border-color: rgba(141, 53, 66, 0.55);
-  background: linear-gradient(180deg, #efd0d4, #b04a58 55%, #8d3542);
+  border-color: color-mix(in srgb, #8d3542 42%, #d9cbb0);
+  background: color-mix(in srgb, #8d3542 11%, #f3ead8);
+  color: #8d3542;
+}
+
+.stake-pill-jackpot {
+  border-color: #6b2832;
+  background: #8d3542;
   color: #f4ecdf;
-  box-shadow: 0 0 8px rgba(141, 53, 66, 0.28);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.14) inset,
+    0 0 8px rgba(141, 53, 66, 0.22);
   animation: stake-glow 2.8s ease-in-out infinite;
 }
 
@@ -366,10 +375,10 @@
     animation: none;
     opacity: 0;
   }
-  .stake-pill-5 {
+  .stake-pill-jackpot {
     animation: none;
     box-shadow:
-      0 0 14px rgba(141, 53, 66, 0.45),
-      0 0 4px rgba(226, 196, 138, 0.4);
+      0 1px 0 rgba(255, 255, 255, 0.14) inset,
+      0 0 12px rgba(141, 53, 66, 0.38);
   }
 }
