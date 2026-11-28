@@ -787,7 +787,7 @@ function SegmentedSelector<T extends string | number>({
   ariaLabel: string;
 }) {
   const segment = (on: boolean) =>
-    `inline-flex min-h-9 flex-1 items-center justify-center rounded-full px-2 text-xs sm:text-sm transition-colors ${
+    `inline-flex h-8 flex-1 items-center justify-center rounded-full px-2 text-xs sm:text-sm transition-colors ${
       on ? "bg-ink text-paper shadow-sm" : "text-ink-soft hover:text-ink"
     }`;
 
@@ -821,7 +821,7 @@ function PlayModeToggle({
 }) {
   const single = (playMode ?? "single") === "single";
   const segment = (on: boolean) =>
-    `inline-flex min-h-9 flex-1 items-center justify-center gap-1.5 rounded-full px-3 text-xs sm:text-sm transition-colors ${
+    `inline-flex h-8 flex-1 items-center justify-center gap-1.5 rounded-full px-3 text-xs sm:text-sm transition-colors ${
       on ? "bg-ink text-paper shadow-sm" : "text-ink-soft hover:text-ink"
     }`;
 
@@ -853,10 +853,24 @@ function PlayModeToggle({
   );
 }
 
+const SETTING_ROW = "mt-5 flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4";
 const SETTING_LABEL =
-  "w-[5.25rem] shrink-0 pt-1.5 text-xs font-semibold tracking-[0.1em] text-ink-soft uppercase sm:w-24";
+  "w-[5.25rem] shrink-0 pt-2 text-xs font-semibold tracking-[0.1em] text-ink-soft uppercase sm:w-24 sm:pt-[0.6875rem]";
 const SETTING_FIELD = "min-w-0 w-full flex-1 sm:max-w-[17.5rem] sm:ml-auto";
 const SECTION_TITLE = "font-display text-lg text-ink sm:text-xl";
+
+/** Matches slider control rhythm: thumb row + room for thumb labels below. */
+function SettingInlineField({ children }: { children: React.ReactNode }) {
+  return (
+    <div className={`${SETTING_FIELD} pb-5`}>
+      <div className="flex w-full items-center py-1.5">{children}</div>
+    </div>
+  );
+}
+
+function SettingSliderField({ children }: { children: React.ReactNode }) {
+  return <div className={SETTING_FIELD}>{children}</div>;
+}
 
 function Start({
   settings,
@@ -883,19 +897,19 @@ function Start({
   return (
     <div className="flex flex-col gap-4">
       <section className="paper rounded-2xl p-4 sm:p-6">
-        <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4">
+        <div className={SETTING_ROW}>
           <Label className={SETTING_LABEL}>Mode</Label>
-          <div className={SETTING_FIELD}>
+          <SettingInlineField>
             <PlayModeToggle
               playMode={settings.playMode ?? "single"}
               onChange={(playMode) => onSettings((current) => ({ ...current, playMode }))}
             />
-          </div>
+          </SettingInlineField>
         </div>
 
-        <div className="mt-5 flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
+        <div className={SETTING_ROW}>
           <Label className={SETTING_LABEL}>Timer</Label>
-          <div className={SETTING_FIELD}>
+          <SettingInlineField>
             <SegmentedSelector
               value={timer}
               ariaLabel="Round timer"
@@ -904,12 +918,12 @@ function Start({
                 onSettings((current) => ({ ...current, timerSeconds: seconds }))
               }
             />
-          </div>
+          </SettingInlineField>
         </div>
 
-        <div className="mt-5 flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4">
+        <div className={SETTING_ROW}>
           <Label className={SETTING_LABEL}>Difficulty</Label>
-          <div className={SETTING_FIELD}>
+          <SettingSliderField>
             <Slider
               min={1}
               max={MAX_DIFFICULTY}
@@ -926,12 +940,12 @@ function Start({
               thumbLabels
               aria-label={`Difficulty ${low} to ${high}`}
             />
-          </div>
+          </SettingSliderField>
         </div>
 
-        <div className="mt-5 flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4">
+        <div className={SETTING_ROW}>
           <Label className={SETTING_LABEL}>Questions</Label>
-          <div className={SETTING_FIELD}>
+          <SettingSliderField>
             <Slider
               min={10}
               max={50}
@@ -945,7 +959,7 @@ function Start({
               thumbLabels
               aria-label={`${snapRoundCount(settings.count)} questions per round`}
             />
-          </div>
+          </SettingSliderField>
         </div>
 
         <hr className="mt-6 border-paper-edge" />
