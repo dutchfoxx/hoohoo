@@ -102,9 +102,16 @@ function parseSettings(raw: string): RoundSettings | null {
     const categories = (value.categories ?? []).filter((category): category is Category =>
       (GENERAL_CATEGORIES as readonly string[]).includes(category),
     );
-    const imageTopics = (value.imageTopics ?? []).filter((topic): topic is ImageTopic =>
+    let imageTopics = (value.imageTopics ?? []).filter((topic): topic is ImageTopic =>
       (IMAGE_TOPICS as readonly string[]).includes(topic),
     );
+    if (imageTopics.length > 0) {
+      for (const topic of IMAGE_TOPICS) {
+        if (!imageTopics.includes(topic)) imageTopics = [...imageTopics, topic];
+      }
+    } else if (value.imageTopics === undefined) {
+      imageTopics = [...IMAGE_TOPICS];
+    }
     const mapTopics = (value.mapTopics ?? []).filter((topic): topic is MapTopic =>
       (MAP_TOPICS as readonly string[]).includes(topic),
     );
@@ -213,9 +220,9 @@ function ptsLabel(value: number): string {
   return `${formatPoints(value)} pts`;
 }
 
-function stakePillClass(level: number): string {
+function stakePillClass(level: number, compact = false): string {
   const clamped = Math.min(5, Math.max(1, Math.round(level)));
-  return `stake-pill stake-pill-${clamped}`;
+  return `stake-pill stake-pill-${clamped}${compact ? " stake-pill-compact" : ""}`;
 }
 
 function subjectIcon(question: Question): LucideIcon {
@@ -243,7 +250,7 @@ function ScoreHud({ score, onCard = false }: { score: number; onCard?: boolean }
     const to = score;
     if (from === to) return;
     const change = to - from;
-    setFlash(change > 0 ? "up" : "down");
+     setFlash(change > 0 ? "up" : "down");
     setPop(change);
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduced) {
@@ -285,8 +292,10 @@ function ScoreHud({ score, onCard = false }: { score: number; onCard?: boolean }
   const pts = onCard ? "text-ink-soft" : "text-chalk/55";
 
   return (
-    <div className="relative min-w-20 text-right" aria-live="polite">
-      <p className={`font-display text-3xl leading-none tabular-nums transition-colors duration-300 sm:text-4xl ${idle}`}>
+    <div className="relative shrink-0 min-w-[4.5rem] text-right" aria-live="polite">
+      <p
+        className={`font-display text-2xl leading-none tabular-nums transition-colors duration-300 sm:text-3xl ${idle}`}
+      >
         {formatPoints(shown)}
         <span className={`ml-1.5 align-middle font-sans text-sm tracking-normal ${pts}`}>pts</span>
       </p>
@@ -526,8 +535,8 @@ export function Quiz() {
 
   return (
     <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col px-4 py-6 sm:px-6 sm:py-10">
-      <header className="mb-6 flex items-center justify-between gap-3">
-        <h1 className="font-display text-4xl leading-none text-chalk sm:text-5xl">The Snug</h1>
+      <header className="mb-5 flex items-center justify-between gap-3 sm:mb-6">
+        <h1 className="font-display text-3xl leading-none text-chalk sm:text-[2.65rem]">The Snug</h1>
         <div className="flex items-center gap-3">
           <HomeButton onClick={goHome} />
           <LanguageMenu />
@@ -567,18 +576,22 @@ export function Quiz() {
               </span>
             </p>
           </div>
-          <div className="p-5 sm:p-8">
-            <div className="flex items-start justify-between gap-3">
-              <div className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-2 text-xs tracking-[0.16em] text-brass-deep uppercase">
-                <span className="inline-flex items-center gap-1.5">
-                  <SubjectIcon aria-hidden className="size-4 shrink-0" strokeWidth={1.85} />
+          <div className="p-5 sm:p-7">
+            <div className="flex items-start justify-between gap-4">
+              <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-1.5 text-xs tracking-[0.14em] text-brass-deep uppercase">
+                <span className="inline-flex items-center gap-1.5 font-medium">
+                  <SubjectIcon aria-hidden className="size-3.5 shrink-0" strokeWidth={1.85} />
                   {subjectLine(question)}
                 </span>
-                <span aria-hidden>-</span>
+                <span className="text-ink-soft/70" aria-hidden>
+                  ·
+                </span>
                 <span>{difficultyLabel(question.difficulty)}</span>
-                <span aria-hidden>-</span>
-                <span className={stakePillClass(question.difficulty)}>
-                  For <span className="font-bold">{stake}</span> points
+                <span className="text-ink-soft/70" aria-hidden>
+                  ·
+                </span>
+                <span className={stakePillClass(question.difficulty, true)}>
+                  For {stake} pts
                 </span>
                 {remainingSeconds !== null ? (
                   <span
@@ -594,15 +607,13 @@ export function Quiz() {
               </div>
               <ScoreHud key={round[0]?.id ?? "score"} score={scoreSoFar} onCard />
             </div>
-            <h2 className="font-display mt-3 text-3xl leading-tight text-ink sm:text-4xl">
+            <h2 className="font-display mt-4 text-[1.65rem] leading-snug text-ink sm:text-[1.875rem]">
               {question.prompt}
             </h2>
-            {question.image ? (
-              <MapFigure src={question.image} />
-            ) : null}
+            {question.image ? <MapFigure src={question.image} /> : null}
             {!revealed ? (
               answerMode === "type" ? (
-                <form onSubmit={onSubmit} className="mt-6">
+                <form onSubmit={onSubmit} className="mt-5">
                   <Label htmlFor="answer" className="sr-only">
                     Your answer
                   </Label>
@@ -616,10 +627,10 @@ export function Quiz() {
                     enterKeyHint={draft.trim() ? "done" : "go"}
                     placeholder="Type the answer · Enter to pass"
                     onChange={(event) => setDraft(event.target.value)}
-                    className="h-24! min-h-24 bg-white/50 px-5 py-4 text-2xl! md:text-2xl!"
+                    className="min-h-[3.75rem]! h-auto! bg-white/50 px-4 py-3 text-xl! sm:min-h-[4.25rem]! sm:px-5 sm:py-4 sm:text-2xl!"
                   />
-                  <div className="mt-3 flex flex-col gap-2 sm:flex-row">
-                    <Button type="submit" className="h-12 flex-1 gap-2 text-base">
+                  <div className="mt-2.5 flex flex-col gap-2 sm:flex-row">
+                    <Button type="submit" className="h-11 flex-1 gap-2 text-base sm:h-12">
                       {draft.trim() ? (
                         <SendHorizontal className="size-5" />
                       ) : (
@@ -630,7 +641,7 @@ export function Quiz() {
                     <Button
                       type="button"
                       variant="outline"
-                      className="h-12 flex-1 gap-2 text-base sm:max-w-56"
+                      className="h-11 flex-1 gap-2 text-base sm:h-12 sm:max-w-52"
                       title={`Four answers · ${formatSignedPoints(tierScore(question.difficulty).mcqCorrect)} if you are right, ${formatSignedPoints(tierScore(question.difficulty).mcqWrong)} if not`}
                       onClick={switchToChoices}
                     >
@@ -640,7 +651,7 @@ export function Quiz() {
                   </div>
                 </form>
               ) : (
-                <div className="mt-6">
+                <div className="mt-5">
                   <p className="mb-2 text-xs tracking-wide text-ink-soft">
                     Pick one — right{" "}
                     <span className="font-medium text-moss">{formatSignedPoints(mcqStake)}</span>
@@ -684,12 +695,12 @@ export function Quiz() {
                 </div>
               )
             ) : (
-              <div className="mt-6">
+              <div className="mt-5">
                 <Reveal mark={revealed} />
                 <Button
                   ref={nextRef}
                   type="button"
-                  className="mt-4 h-12 w-full gap-2 text-base"
+                  className="reveal-advance mt-4 h-11 w-full gap-2 pb-3.5 text-base sm:h-12"
                   onClick={advance}
                 >
                   {lastQuestion ? <Trophy className="size-5" /> : <ArrowRight className="size-5" />}
@@ -697,6 +708,15 @@ export function Quiz() {
                   {revealCountdown !== null ? (
                     <span className="font-sans text-sm font-normal text-ink-soft">
                       · {revealCountdown}s
+                    </span>
+                  ) : null}
+                  {revealCountdown !== null ? (
+                    <span className="reveal-advance-bar" aria-hidden>
+                      <span
+                        style={{
+                          width: `${(revealCountdown / REVEAL_AUTO_ADVANCE_SECONDS) * 100}%`,
+                        }}
+                      />
                     </span>
                   ) : null}
                 </Button>
@@ -837,7 +857,7 @@ function Start({
 }) {
   const low = Math.min(settings.minDifficulty, settings.maxDifficulty);
   const high = Math.max(settings.minDifficulty, settings.maxDifficulty);
-  const deal = Math.min(settings.count, pool);
+  const deal = pool > 0 ? settings.count : 0;
   const timer = settings.timerSeconds ?? 0;
 
   return (
@@ -1024,16 +1044,9 @@ function Start({
           onClick={onStart}
         >
           {pool === 0
-            ? "Widen the mix"
-            : pool < settings.count
-              ? `Start with the ${deal} we have`
-              : `Start ${deal} question${deal === 1 ? "" : "s"}`}
+            ? "Choose at least one subject"
+            : `Start ${deal} question${deal === 1 ? "" : "s"}`}
         </Button>
-        {pool > 0 && pool < settings.count ? (
-          <p className="mt-3 text-center text-sm text-ink-soft">
-            {pool.toLocaleString("en-GB")} questions match those subjects and that difficulty.
-          </p>
-        ) : null}
       </section>
     </div>
   );
@@ -1043,9 +1056,9 @@ function Reveal({ mark }: { mark: Mark }) {
   const answer = mark.question.answers[0] ?? "";
 
   return (
-    <div className="rise border-t border-paper-edge pt-5" aria-live="polite">
-      <p className={`font-display text-2xl ${tone(mark.status)}`}>{verdictCopy(mark)}</p>
-      <p className="mt-2 text-lg text-ink">{answer}</p>
+    <div className="rise border-t border-paper-edge pt-4" aria-live="polite">
+      <p className={`font-display text-xl sm:text-2xl ${tone(mark.status)}`}>{verdictCopy(mark)}</p>
+      <p className="mt-2 text-base leading-snug text-ink sm:text-lg">{answer}</p>
       {mark.input && mark.status !== "correct" ? (
         <p className="mt-1 text-sm text-ink-soft">You wrote “{mark.input}”.</p>
       ) : null}

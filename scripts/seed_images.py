@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the Images bank: People, Landmarks, Flags, and Art picture cards."""
+"""Write the Images bank: People, Landmarks, Flags, Art, and Languages picture cards."""
 
 from __future__ import annotations
 
@@ -55,7 +55,7 @@ def people() -> list[dict]:
         (1, "Albert Einstein", ["Albert Einstein", "Einstein"], ["Albert Einstein", "Niels Bohr", "Max Planck", "Erwin Schrödinger"], "Albert Einstein Head.jpg", "His 1905 papers remade physics; the wild hair became shorthand for genius."),
         (1, "Abraham Lincoln", ["Abraham Lincoln", "Lincoln"], ["Abraham Lincoln", "Ulysses S. Grant", "Andrew Johnson", "James A. Garfield"], "Abraham Lincoln O-77 matte collodion print.jpg", "The 16th US president issued the Emancipation Proclamation and was shot at Ford's Theatre."),
         (1, "Charlie Chaplin", ["Charlie Chaplin", "Chaplin", "Charles Chaplin"], ["Charlie Chaplin", "Buster Keaton", "Harold Lloyd", "Stan Laurel"], "Charlie Chaplin.jpg", "The London-born silent-film clown built the Little Tramp into early Hollywood's most famous face."),
-        (1, "Marilyn Monroe", ["Marilyn Monroe", "Monroe", "Norma Jeane"], ["Marilyn Monroe", "Audrey Hepburn", "Grace Kelly", "Rita Hayworth"], "Marilyn Monroe, The Prince and the Showgirl 02.jpg", "Born Norma Jeane, she became Hollywood's blonde icon in Gentlemen Prefer Blondes and Some Like It Hot."),
+        (1, "Marilyn Monroe", ["Marilyn Monroe", "Monroe", "Norma Jeane"], ["Marilyn Monroe", "Audrey Hepburn", "Grace Kelly", "Rita Hayworth"], "Marilyn Monroe publicity photo.jpg", "Born Norma Jeane, she became Hollywood's blonde icon in Gentlemen Prefer Blondes and Some Like It Hot."),
         (1, "Elvis Presley", ["Elvis Presley", "Elvis"], ["Elvis Presley", "Buddy Holly", "Chuck Berry", "Little Richard"], "Elvis Presley promoting Jailhouse Rock.jpg", "The Mississippi-born singer mixed blues and country into rock and roll and was nicknamed the King."),
         (1, "Nelson Mandela", ["Nelson Mandela", "Mandela", "Madiba"], ["Nelson Mandela", "Desmond Tutu", "Thabo Mbeki", "Oliver Tambo"], "Nelson Mandela 1994.jpg", "After 27 years in prison he became South Africa's first Black president and a symbol of reconciliation."),
         (1, "Elizabeth II", ["Elizabeth II", "Queen Elizabeth II", "Queen Elizabeth"], ["Elizabeth II", "Victoria", "Mary of Teck", "Alexandra of Denmark"], "Queen Elizabeth II official portrait for 1959 tour.jpg", "She reigned over the United Kingdom for seventy years, the longest of any British monarch."),
@@ -64,18 +64,18 @@ def people() -> list[dict]:
         (2, "Mahatma Gandhi", ["Mahatma Gandhi", "Gandhi", "Mohandas Gandhi"], ["Mahatma Gandhi", "Jawaharlal Nehru", "Sardar Patel", "Subhas Chandra Bose"], "Mahatma-Gandhi, studio, 1931.jpg", "He led India to independence through non-violent civil disobedience and the Salt March."),
         (2, "Martin Luther King Jr.", ["Martin Luther King Jr.", "Martin Luther King", "MLK"], ["Martin Luther King Jr.", "Malcolm X", "Jesse Jackson", "John Lewis"], "Martin Luther King, Jr..jpg", "The Baptist minister's I Have a Dream speech defined the US civil rights movement."),
         (2, "Frida Kahlo", ["Frida Kahlo", "Kahlo"], ["Frida Kahlo", "Diego Rivera", "Georgia O'Keeffe", "Tamara de Lempicka"], "Frida Kahlo, by Guillermo Kahlo.jpg", "The Mexican painter's self-portraits, unibrow and all, made her one of the most recognisable artists of the century."),
-        (2, "Charles Darwin", ["Charles Darwin", "Darwin"], ["Charles Darwin", "Alfred Russel Wallace", "Thomas Huxley", "Joseph Hooker"], "Charles Darwin seated crop.jpg", "On the Origin of Species set out evolution by natural selection after the Beagle voyage."),
-        (2, "Marie Curie", ["Marie Curie", "Curie", "Maria Skłodowska-Curie"], ["Marie Curie", "Lise Meitner", "Rosalind Franklin", "Dorothy Hodgkin"], "Marie Curie c. 1920s.jpg", "She discovered polonium and radium and remains the only person with Nobel Prizes in both physics and chemistry."),
-        (2, "Neil Armstrong", ["Neil Armstrong", "Armstrong"], ["Neil Armstrong", "Buzz Aldrin", "Michael Collins", "John Glenn"], "Neil Armstrong pose.jpg", "The Apollo 11 commander was the first human to step onto the Moon, in July 1969."),
-        (2, "Audrey Hepburn", ["Audrey Hepburn", "Hepburn"], ["Audrey Hepburn", "Grace Kelly", "Ingrid Bergman", "Katharine Hepburn"], "Audrey Hepburn 1956.jpg", "The Breakfast at Tiffany's star later devoted herself to UNICEF; the little black dress became her silhouette."),
+        (2, "John Lennon", ["John Lennon", "Lennon"], ["John Lennon", "Paul McCartney", "George Harrison", "Ringo Starr"], "John Lennon, 1974 (border cropped).jpg", "A Beatle who wrote Imagine, he was shot outside the Dakota in New York in 1980."),
+        (2, "Che Guevara", ["Che Guevara", "Che", "Ernesto Guevara"], ["Che Guevara", "Fidel Castro", "Camilo Cienfuegos", "Raúl Castro"], "CheHigh.jpg", "The Argentine Marxist became the face of revolution after Korda's photograph at a Havana memorial."),
+        (2, "Malala Yousafzai", ["Malala Yousafzai", "Malala"], ["Malala Yousafzai", "Greta Thunberg", "Aung San Suu Kyi", "Nadiya Hussain"], "Malala Yousafzai at Girl Summit 2014.jpg", "Shot by the Taliban for going to school, she became the youngest Nobel Peace Prize laureate."),
+        (2, "Stephen Hawking", ["Stephen Hawking", "Hawking"], ["Stephen Hawking", "Roger Penrose", "Carl Sagan", "Richard Feynman"], "Stephen Hawking.StarChild.jpg", "The Cambridge cosmologist wrote A Brief History of Time and kept working after motor neurone disease took his speech."),
+        (3, "Charles Darwin", ["Charles Darwin", "Darwin"], ["Charles Darwin", "Alfred Russel Wallace", "Thomas Huxley", "Joseph Hooker"], "Charles Darwin seated crop.jpg", "On the Origin of Species set out evolution by natural selection after the Beagle voyage."),
+        (3, "Marie Curie", ["Marie Curie", "Curie", "Maria Skłodowska-Curie"], ["Marie Curie", "Lise Meitner", "Rosalind Franklin", "Dorothy Hodgkin"], "Marie Curie c. 1920s.jpg", "She discovered polonium and radium and remains the only person with Nobel Prizes in both physics and chemistry."),
+        (3, "Neil Armstrong", ["Neil Armstrong", "Armstrong"], ["Neil Armstrong", "Buzz Aldrin", "Michael Collins", "John Glenn"], "Neil Armstrong pose.jpg", "The Apollo 11 commander was the first human to step onto the Moon, in July 1969."),
+        (3, "Audrey Hepburn", ["Audrey Hepburn", "Hepburn"], ["Audrey Hepburn", "Grace Kelly", "Ingrid Bergman", "Katharine Hepburn"], "Audrey Hepburn 1956.jpg", "The Breakfast at Tiffany's star later devoted herself to UNICEF; the little black dress became her silhouette."),
         (3, "Nikola Tesla", ["Nikola Tesla", "Tesla"], ["Nikola Tesla", "Thomas Edison", "George Westinghouse", "Guglielmo Marconi"], "Tesla circa 1890.jpeg", "The Serbian-American inventor championed alternating current and dreamed of wireless power in Colorado Springs."),
         (3, "Rosa Parks", ["Rosa Parks", "Parks"], ["Rosa Parks", "Harriet Tubman", "Sojourner Truth", "Ida B. Wells"], "Rosaparks.jpg", "Her 1955 refusal to give up a Montgomery bus seat helped launch the boycott that made King a national figure."),
-        (3, "John Lennon", ["John Lennon", "Lennon"], ["John Lennon", "Paul McCartney", "George Harrison", "Ringo Starr"], "John Lennon, 1974 (border cropped).jpg", "A Beatle who wrote Imagine, he was shot outside the Dakota in New York in 1980."),
-        (3, "Che Guevara", ["Che Guevara", "Che", "Ernesto Guevara"], ["Che Guevara", "Fidel Castro", "Camilo Cienfuegos", "Raúl Castro"], "CheHigh.jpg", "The Argentine Marxist became the face of revolution after Korda's photograph at a Havana memorial."),
         (3, "Ada Lovelace", ["Ada Lovelace", "Lovelace"], ["Ada Lovelace", "Charles Babbage", "Grace Hopper", "Mary Somerville"], "Ada Lovelace portrait.jpg", "Byron's daughter wrote notes on Babbage's Analytical Engine that are often called the first computer program."),
         (3, "Ernest Hemingway", ["Ernest Hemingway", "Hemingway"], ["Ernest Hemingway", "F. Scott Fitzgerald", "John Steinbeck", "William Faulkner"], "Ernest Hemingway 1950.jpg", "The spare-prose novelist of The Old Man and the Sea won the Nobel Prize and made Key West and Havana his haunts."),
-        (3, "Malala Yousafzai", ["Malala Yousafzai", "Malala"], ["Malala Yousafzai", "Greta Thunberg", "Aung San Suu Kyi", "Nadiya Hussain"], "Malala Yousafzai at Girl Summit 2014.jpg", "Shot by the Taliban for going to school, she became the youngest Nobel Peace Prize laureate."),
-        (3, "Stephen Hawking", ["Stephen Hawking", "Hawking"], ["Stephen Hawking", "Roger Penrose", "Carl Sagan", "Richard Feynman"], "Stephen Hawking.StarChild.jpg", "The Cambridge cosmologist wrote A Brief History of Time and kept working after motor neurone disease took his speech."),
         (4, "Alan Turing", ["Alan Turing", "Turing"], ["Alan Turing", "John von Neumann", "Alonzo Church", "Claude Shannon"], "Alan Turing Aged 16.jpg", "He broke Enigma codes at Bletchley Park and set out the mathematical idea of a universal computing machine."),
         (4, "Simone de Beauvoir", ["Simone de Beauvoir", "de Beauvoir", "Beauvoir"], ["Simone de Beauvoir", "Jean-Paul Sartre", "Hannah Arendt", "Simone Weil"], "Simone de Beauvoir.jpg", "The Second Sex argued one is not born a woman but becomes one, a founding text of modern feminism."),
         (4, "Haile Selassie", ["Haile Selassie", "Selassie", "Ras Tafari"], ["Haile Selassie", "Menelik II", "Jomo Kenyatta", "Kwame Nkrumah"], "Haile Selassie in full dress.jpg", "Ethiopia's emperor addressed the League of Nations after the Italian invasion and is revered in Rastafari."),
@@ -198,10 +198,10 @@ def flags() -> list[dict]:
         (2, "ie", "Ireland", ["Ireland", "Republic of Ireland"], ["Ireland", "Italy", "Côte d'Ivoire", "India"]),
         (2, "se", "Sweden", ["Sweden"], ["Sweden", "Denmark", "Finland", "Norway"]),
         (2, "za", "South Africa", ["South Africa"], ["South Africa", "Seychelles", "Namibia", "Central African Republic"]),
-        (3, "gr", "Greece", ["Greece"], ["Greece", "Uruguay", "Israel", "Cuba"]),
-        (3, "tr", "Turkey", ["Turkey", "Türkiye"], ["Turkey", "Tunisia", "Algeria", "Pakistan"]),
-        (3, "ar", "Argentina", ["Argentina"], ["Argentina", "Uruguay", "Honduras", "El Salvador"]),
-        (3, "eg", "Egypt", ["Egypt"], ["Egypt", "Iraq", "Syria", "Yemen"]),
+        (5, "gr", "Greece", ["Greece"], ["Greece", "Uruguay", "Israel", "Cuba"]),
+        (5, "tr", "Turkey", ["Turkey", "Türkiye"], ["Turkey", "Tunisia", "Algeria", "Pakistan"]),
+        (5, "ar", "Argentina", ["Argentina"], ["Argentina", "Uruguay", "Honduras", "El Salvador"]),
+        (5, "eg", "Egypt", ["Egypt"], ["Egypt", "Iraq", "Syria", "Yemen"]),
         (3, "kr", "South Korea", ["South Korea", "Republic of Korea"], ["South Korea", "North Korea", "Japan", "Taiwan"]),
         (3, "no", "Norway", ["Norway"], ["Norway", "Iceland", "Denmark", "Faroe Islands"]),
         (3, "pt", "Portugal", ["Portugal"], ["Portugal", "Spain", "Morocco", "Ghana"]),
@@ -216,12 +216,12 @@ def flags() -> list[dict]:
         (4, "fi", "Finland", ["Finland"], ["Finland", "Sweden", "Norway", "Iceland"]),
         (5, "bt", "Bhutan", ["Bhutan"], ["Bhutan", "Tibet", "Sikkim", "Nepal"]),
         (5, "np", "Nepal", ["Nepal"], ["Nepal", "Switzerland", "Bhutan", "Tonga"]),
-        (5, "jm", "Jamaica", ["Jamaica"], ["Jamaica", "Tanzania", "Saint Kitts and Nevis", "Mozambique"]),
-        (5, "is", "Iceland", ["Iceland"], ["Iceland", "Norway", "Faroe Islands", "Shetland"]),
-        (5, "hr", "Croatia", ["Croatia"], ["Croatia", "Slovakia", "Serbia", "Slovenia"]),
         (5, "ee", "Estonia", ["Estonia"], ["Estonia", "Lithuania", "Finland", "Sierra Leone"]),
         (5, "bb", "Barbados", ["Barbados"], ["Barbados", "Saint Lucia", "Trinidad and Tobago", "Bahamas"]),
-        (5, "va", "Vatican City", ["Vatican City", "Vatican", "Holy See"], ["Vatican City", "Switzerland", "Monaco", "San Marino"]),
+        (3, "jm", "Jamaica", ["Jamaica"], ["Jamaica", "Tanzania", "Saint Kitts and Nevis", "Mozambique"]),
+        (3, "is", "Iceland", ["Iceland"], ["Iceland", "Norway", "Faroe Islands", "Shetland"]),
+        (3, "hr", "Croatia", ["Croatia"], ["Croatia", "Slovakia", "Serbia", "Slovenia"]),
+        (3, "va", "Vatican City", ["Vatican City", "Vatican", "Holy See"], ["Vatican City", "Switzerland", "Monaco", "San Marino"]),
     ]
     notes = {
         "us": "Fifty stars for the states and thirteen stripes for the original colonies, adopted in its current star count in 1960.",
@@ -351,8 +351,86 @@ def art() -> list[dict]:
     return out
 
 
+def language_card(
+    difficulty: int,
+    slug: str,
+    answers: list[str],
+    choices: list[str],
+    script: str,
+    font: str,
+    direction: str,
+    note: str,
+) -> dict:
+    return {
+        "difficulty": difficulty,
+        "prompt": "Which language is this?",
+        "answers": answers,
+        "kind": "text",
+        "note": note,
+        "family": f"img:language:{slug}",
+        "subtype": "image-language",
+        "topic": "Languages",
+        "choices": choices,
+        "image": "",
+        "scriptText": script,
+        "scriptFont": font,
+        "scriptDirection": direction,
+        "imageAlt": "",
+        "imageCredit": "Phrase rendered for The Snug",
+    }
+
+
+def languages() -> list[dict]:
+    rows = [
+        (1, "french", "French", ["French"], ["French", "Spanish", "Italian", "Portuguese"], "Merci", "latin", "ltr", "Romance languages share roots with Latin; merci comes from the medieval Latin merces for reward or thanks."),
+        (1, "spanish", "Spanish", ["Spanish"], ["Spanish", "French", "Catalan", "Portuguese"], "Gracias", "latin", "ltr", "Spanish spread with the empire of the Americas; gracias descends from Latin gratias like its Romance cousins."),
+        (1, "italian", "Italian", ["Italian"], ["Italian", "Spanish", "Romanian", "French"], "Grazie", "latin", "ltr", "Standard Italian is based on Tuscan dialect; grazie traces straight from the Latin gratias agere."),
+        (1, "german", "German", ["German"], ["German", "Dutch", "English", "Swedish"], "Danke", "latin", "ltr", "German is West Germanic; Danke is a short form of danke schön, widespread in every register from shops to parliament."),
+        (1, "portuguese", "Portuguese", ["Portuguese"], ["Portuguese", "Spanish", "Italian", "Galician"], "Obrigado", "latin", "ltr", "Brazil has more Portuguese speakers than Portugal; obrigado comes from obrigar, to owe someone a favour."),
+        (1, "dutch", "Dutch", ["Dutch"], ["Dutch", "German", "Afrikaans", "English"], "Dank je wel", "latin", "ltr", "Dutch sits between German and English; dank je wel is the familiar singular thank you across the Low Countries."),
+        (1, "swedish", "Swedish", ["Swedish"], ["Swedish", "Norwegian", "Danish", "Finnish"], "Tack", "latin", "ltr", "Swedish, Norwegian, and Danish are mutual enough that many signs say tack/takk/tak and still land."),
+        (1, "romanian", "Romanian", ["Romanian"], ["Romanian", "Italian", "Spanish", "Hungarian"], "Mulțumesc", "latin", "ltr", "Romanian is the eastern outlier of Romance; mulțumesc from Latin multumesc, I thank, keeps the Latin core vivid."),
+        (2, "polish", "Polish", ["Polish"], ["Polish", "Czech", "Slovak", "Russian"], "Dziękuję", "latin", "ltr", "Polish uses Latin script with ś, ą, ę; dziękuję is formal thank you, rooted in the noun dzięk for grace or mercy."),
+        (2, "czech", "Czech", ["Czech"], ["Czech", "Polish", "Slovak", "Croatian"], "Děkujeme", "latin", "ltr", "Prague was the capital of Bohemia; děkujeme is the polite we-thank-you you hear in shops and theatres."),
+        (2, "hungarian", "Hungarian", ["Hungarian"], ["Hungarian", "Finnish", "Estonian", "Turkish"], "Köszönöm", "latin", "ltr", "Hungarian is not Indo-European; köszönöm probably echoes Turkic roots but spells out like a European thank you today."),
+        (2, "turkish", "Turkish", ["Turkish"], ["Turkish", "Azerbaijani", "Uzbek", "Persian"], "Teşekkürler", "latin", "ltr", "Reformed Turkish uses Latin letters since 1928; teşekkürler comes from Arabic shukr, reshaped for everyday politeness."),
+        (2, "vietnamese", "Vietnamese", ["Vietnamese"], ["Vietnamese", "Thai", "Khmer", "Chinese"], "Cảm ơn", "latin", "ltr", "Vietnamese is tonal with a Latin-based script and tone marks; cảm ơn is the compact thank you you hear everywhere."),
+        (2, "indonesian", "Indonesian", ["Indonesian"], ["Indonesian", "Malay", "Tagalog", "Javanese"], "Terima kasih", "latin", "ltr", "Bahasa Indonesia is the archipelago's link language; terima kasih joins terima (receive) and kasih (love or affection)."),
+        (2, "filipino", "Filipino", ["Filipino", "Tagalog"], ["Filipino", "Indonesian", "Malay", "Cebuano"], "Salamat", "latin", "ltr", "Filipino and Tagalog are often treated as the same national language; salamat comes from Arabic salam, peace."),
+        (2, "swahili", "Swahili", ["Swahili"], ["Swahili", "Zulu", "Hausa", "Amharic"], "Asante", "latin", "ltr", "Swahili spread as a Bantu trade lingua franca on the East African coast; asante is thanks from ngano, to give."),
+        (3, "russian", "Russian", ["Russian"], ["Russian", "Bulgarian", "Ukrainian", "Belarusian"], "Спасибо", "cyrillic", "ltr", "Russian Cyrillic was reformed under Peter the Great; spasibo comes from a phrase about God saving you, worn down over centuries."),
+        (3, "ukrainian", "Ukrainian", ["Ukrainian"], ["Ukrainian", "Russian", "Polish", "Belarusian"], "Дякую", "cyrillic", "ltr", "Ukrainian Cyrillic has і, ї, and ґ; dyakuyu is a direct I thank you, heard on every tram and doorstep."),
+        (3, "greek", "Greek", ["Greek"], ["Greek", "Russian", "Bulgarian", "Armenian"], "Ευχαριστώ", "greek", "ltr", "Modern Greek keeps an alphabet unchanged in spirit since antiquity; efharistó sounds closer to ancient evcharisto than English guess."),
+        (3, "bulgarian", "Bulgarian", ["Bulgarian"], ["Bulgarian", "Russian", "Serbian", "Macedonian"], "Благодаря", "cyrillic", "ltr", "Bulgaria uses Cyrillic officially; blagodarya blends blago (good) and darya (give), an old Slavic thank you."),
+        (3, "serbian", "Serbian", ["Serbian"], ["Serbian", "Croatian", "Bosnian", "Bulgarian"], "Хвала", "cyrillic", "ltr", "Serbian may be written in Cyrillic or Latin; хвала is the quick thanks you hear in Belgrade cafés when Cyrillic is on display."),
+        (3, "belarusian", "Belarusian", ["Belarusian"], ["Belarusian", "Russian", "Ukrainian", "Polish"], "Дзякуй", "cyrillic", "ltr", "Belarusian Cyrillic added letters like ў; dzyakuy is a short spoken thank you, common in Minsk markets."),
+        (3, "macedonian", "Macedonian", ["Macedonian"], ["Macedonian", "Bulgarian", "Serbian", "Albanian"], "Благодарам", "cyrillic", "ltr", "North Macedonia's standard is South Slavic Cyrillic; blagodaram mirrors Bulgarian thanks with a Macedonian ending."),
+        (3, "kazakh", "Kazakh", ["Kazakh"], ["Kazakh", "Uzbek", "Kyrgyz", "Tatar"], "Рақмет", "cyrillic", "ltr", "Kazakh has moved between Arabic, Latin, and Cyrillic scripts in a century; рақмет is the everyday thank you on Kazakh Cyrillic signage today."),
+        (4, "arabic", "Arabic", ["Arabic"], ["Arabic", "Persian", "Urdu", "Hebrew"], "شكراً", "arabic", "rtl", "Arabic reads right to left; shukran is a compact thanks from shukr, gratitude, understood from Morocco to Oman."),
+        (4, "hebrew", "Hebrew", ["Hebrew"], ["Hebrew", "Arabic", "Yiddish", "Aramaic"], "תודה", "hebrew", "rtl", "Modern Hebrew revived a biblical language; toda is a quick thanks, familiar from street Hebrew and school textbooks alike."),
+        (4, "hindi", "Hindi", ["Hindi"], ["Hindi", "Urdu", "Bengali", "Punjabi"], "धन्यवाद", "devanagari", "ltr", "Hindi is usually written in Devanagari; dhanyavād joins dhanya (blessed) and vād (speech), a formal thank you."),
+        (4, "thai", "Thai", ["Thai"], ["Thai", "Lao", "Khmer", "Vietnamese"], "ขอบคุณ", "thai", "ltr", "Thai has no spaces and no capitals; khob khun is the everyday thanks, with khop jai as a gentler northern variant."),
+        (4, "korean", "Korean", ["Korean"], ["Korean", "Japanese", "Chinese", "Mongolian"], "감사합니다", "hangul", "ltr", "Hangul was designed in the 1440s as a phonetic alphabet; gamsahamnida is formal thank you, heard on every Korean greeting."),
+        (4, "japanese", "Japanese", ["Japanese"], ["Japanese", "Chinese", "Korean", "Ainu"], "ありがとう", "japanese", "ltr", "Japanese mixes hiragana, katakana, and kanji; arigatō was once arigatai, difficult to be, softened into gratitude."),
+        (4, "chinese", "Chinese", ["Chinese", "Mandarin"], ["Chinese", "Japanese", "Korean", "Vietnamese"], "谢谢", "chinese", "ltr", "Standard written Chinese uses simplified characters in the PRC; xièxie is the universal spoken thanks across Mandarin dialects."),
+        (4, "armenian", "Armenian", ["Armenian"], ["Armenian", "Georgian", "Greek", "Russian"], "Շնորհակալություն", "armenian", "ltr", "Armenian has its own alphabet from the early fifth century; shnorhakalutyun is formal thanks, often shortened to shnorhakal em."),
+        (5, "georgian", "Georgian", ["Georgian"], ["Georgian", "Armenian", "Russian", "Turkish"], "გმადლობთ", "georgian", "ltr", "Georgian script is a curving alphabet unique to the Caucasus; gmadlobt is polite you-thank in the address form tourists learn first."),
+        (5, "amharic", "Amharic", ["Amharic"], ["Amharic", "Swahili", "Arabic", "Tigrinya"], "አመሰግናለሁ", "ethiopic", "ltr", "Amharic uses the Ethiopic abugida, syllable by syllable; ameseginalehu is I thank you in Ethiopia's working language."),
+        (5, "burmese", "Burmese", ["Burmese", "Myanmar"], ["Burmese", "Thai", "Khmer", "Lao"], "ကျေးဇူးတင်ပါတယ်", "myanmar", "ltr", "Burmese script is circular and dense; kyay zu tin ba de is thanks heard from Yangon teashops to temple gates."),
+        (5, "khmer", "Khmer", ["Khmer", "Cambodian"], ["Khmer", "Thai", "Lao", "Vietnamese"], "សូមអរគុណ", "khmer", "ltr", "Khmer letters stack ornaments like Thai relatives; som arkoun is polite thank you, common on every Angkor ticket counter."),
+        (5, "tibetan", "Tibetan", ["Tibetan"], ["Tibetan", "Chinese", "Nepali", "Mongolian"], "ཐུགས་རྗེ་ཆེ", "tibetan", "ltr", "Tibetan vertical culture meets a horizontal script; thuk je che expresses deep thanks, not just casual politeness."),
+        (5, "sinhala", "Sinhala", ["Sinhala"], ["Sinhala", "Tamil", "Malayalam", "Bengali"], "ඔබට ස්තූතියි", "sinhala", "ltr", "Sinhala has looping letters peculiar to Sri Lanka; obata sthuthiyi is thanks to you in the island's majority language."),
+        (5, "lao", "Lao", ["Lao"], ["Lao", "Thai", "Khmer", "Vietnamese"], "ຂອບໃຈ", "lao", "ltr", "Lao script resembles Thai but with its own national standard; khop jai is the light thank you heard in Vientiane guesthouses."),
+        (5, "mongolian", "Mongolian", ["Mongolian"], ["Mongolian", "Russian", "Kazakh", "Chinese"], "Баярлалаа", "mongolian", "ltr", "Mongolia uses Cyrillic in daily life while traditional script lives on monuments; bayarlalaa is an everyday spoken thanks."),
+    ]
+    return [
+        language_card(difficulty, slug, answers, choices, script, font, direction, note)
+        for difficulty, slug, _name, answers, choices, script, font, direction, note in rows
+    ]
+
+
 def main() -> None:
-    items = people() + landmarks() + flags() + art()
+    items = people() + landmarks() + flags() + art() + languages()
     BANK.write_text(json.dumps(items, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     from collections import Counter
 

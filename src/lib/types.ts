@@ -17,7 +17,7 @@ export const GENERAL_CATEGORIES = [
   "Miscellaneous",
 ] as const;
 
-export const IMAGE_TOPICS = ["People", "Landmarks", "Flags", "Art"] as const;
+export const IMAGE_TOPICS = ["People", "Landmarks", "Flags", "Art", "Languages"] as const;
 
 export const MAP_TOPICS = ["Countries", "Outlines", "Capitals", "Rivers", "Lakes"] as const;
 

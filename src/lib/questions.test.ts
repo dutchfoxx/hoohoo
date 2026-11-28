@@ -60,7 +60,14 @@ describe("question bank", () => {
           question.prompt,
         );
         assert.ok(question.image, `Images card missing image: ${question.prompt}`);
-        assert.ok(/^https?:\/\//.test(question.image), `Images card needs a URL: ${question.prompt}`);
+        assert.ok(
+          question.image.startsWith("/images/"),
+          `Images card needs a local path: ${question.prompt}`,
+        );
+        assert.ok(
+          existsSync(join(publicRoot, question.image.replace(/^\//, ""))),
+          `missing file for ${question.image}`,
+        );
       }
     }
 

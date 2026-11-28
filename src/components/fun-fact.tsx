@@ -3,7 +3,7 @@ export function FunFact({ text }: { text?: string }) {
   if (!note) return null;
 
   return (
-    <aside className="mt-4 flex gap-3 rounded-xl border border-paper-edge bg-white/45 p-3">
+    <aside className="mt-3 flex gap-3 rounded-xl border border-paper-edge bg-white/45 p-3 sm:p-3.5">
       <span
         className="mt-0.5 flex size-7 shrink-0 items-center justify-center rounded-full border border-brass-deep/50 font-display text-sm leading-none text-brass-deep"
         aria-hidden

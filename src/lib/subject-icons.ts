@@ -31,6 +31,7 @@ export const IMAGE_TOPIC_ICONS: Record<ImageTopic, LucideIcon> = {
   Landmarks: Landmark,
   Flags: Flag,
   Art: Palette,
+  Languages: Languages,
 };
 
 export const MAP_TOPIC_ICONS: Record<MapTopic, LucideIcon> = {

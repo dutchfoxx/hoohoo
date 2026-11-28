@@ -85,7 +85,7 @@
       "Grace Kelly",
       "Rita Hayworth"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Marilyn%20Monroe%2C%20The%20Prince%20and%20the%20Showgirl%2002.jpg?width=800",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Marilyn%20Monroe%20publicity%20photo.jpg?width=800",
     "imageAlt": "Portrait of Marilyn Monroe",
     "imageCredit": "Wikimedia Commons"
   },
@@ -274,6 +274,95 @@
     "difficulty": 2,
     "prompt": "Who is this?",
     "answers": [
+      "John Lennon",
+      "Lennon"
+    ],
+    "kind": "name",
+    "note": "A Beatle who wrote Imagine, he was shot outside the Dakota in New York in 1980.",
+    "family": "img:person:john-lennon",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "John Lennon",
+      "Paul McCartney",
+      "George Harrison",
+      "Ringo Starr"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Lennon%2C%201974%20%28border%20cropped%29.jpg?width=800",
+    "imageAlt": "Portrait of John Lennon",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Che Guevara",
+      "Che",
+      "Ernesto Guevara"
+    ],
+    "kind": "name",
+    "note": "The Argentine Marxist became the face of revolution after Korda's photograph at a Havana memorial.",
+    "family": "img:person:che-guevara",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Che Guevara",
+      "Fidel Castro",
+      "Camilo Cienfuegos",
+      "Raúl Castro"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CheHigh.jpg?width=800",
+    "imageAlt": "Portrait of Che Guevara",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Malala Yousafzai",
+      "Malala"
+    ],
+    "kind": "name",
+    "note": "Shot by the Taliban for going to school, she became the youngest Nobel Peace Prize laureate.",
+    "family": "img:person:malala-yousafzai",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Malala Yousafzai",
+      "Greta Thunberg",
+      "Aung San Suu Kyi",
+      "Nadiya Hussain"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Malala%20Yousafzai%20at%20Girl%20Summit%202014.jpg?width=800",
+    "imageAlt": "Portrait of Malala Yousafzai",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Stephen Hawking",
+      "Hawking"
+    ],
+    "kind": "name",
+    "note": "The Cambridge cosmologist wrote A Brief History of Time and kept working after motor neurone disease took his speech.",
+    "family": "img:person:stephen-hawking",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Stephen Hawking",
+      "Roger Penrose",
+      "Carl Sagan",
+      "Richard Feynman"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stephen%20Hawking.StarChild.jpg?width=800",
+    "imageAlt": "Portrait of Stephen Hawking",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
       "Charles Darwin",
       "Darwin"
     ],
@@ -293,7 +382,7 @@
     "imageCredit": "Wikimedia Commons"
   },
   {
-    "difficulty": 2,
+    "difficulty": 3,
     "prompt": "Who is this?",
     "answers": [
       "Marie Curie",
@@ -316,7 +405,7 @@
     "imageCredit": "Wikimedia Commons"
   },
   {
-    "difficulty": 2,
+    "difficulty": 3,
     "prompt": "Who is this?",
     "answers": [
       "Neil Armstrong",
@@ -338,7 +427,7 @@
     "imageCredit": "Wikimedia Commons"
   },
   {
-    "difficulty": 2,
+    "difficulty": 3,
     "prompt": "Who is this?",
     "answers": [
       "Audrey Hepburn",
@@ -407,51 +496,6 @@
     "difficulty": 3,
     "prompt": "Who is this?",
     "answers": [
-      "John Lennon",
-      "Lennon"
-    ],
-    "kind": "name",
-    "note": "A Beatle who wrote Imagine, he was shot outside the Dakota in New York in 1980.",
-    "family": "img:person:john-lennon",
-    "subtype": "image-person",
-    "topic": "People",
-    "choices": [
-      "John Lennon",
-      "Paul McCartney",
-      "George Harrison",
-      "Ringo Starr"
-    ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Lennon%2C%201974%20%28border%20cropped%29.jpg?width=800",
-    "imageAlt": "Portrait of John Lennon",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "difficulty": 3,
-    "prompt": "Who is this?",
-    "answers": [
-      "Che Guevara",
-      "Che",
-      "Ernesto Guevara"
-    ],
-    "kind": "name",
-    "note": "The Argentine Marxist became the face of revolution after Korda's photograph at a Havana memorial.",
-    "family": "img:person:che-guevara",
-    "subtype": "image-person",
-    "topic": "People",
-    "choices": [
-      "Che Guevara",
-      "Fidel Castro",
-      "Camilo Cienfuegos",
-      "Raúl Castro"
-    ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CheHigh.jpg?width=800",
-    "imageAlt": "Portrait of Che Guevara",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "difficulty": 3,
-    "prompt": "Who is this?",
-    "answers": [
       "Ada Lovelace",
       "Lovelace"
     ],
@@ -490,50 +534,6 @@
     ],
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernest%20Hemingway%201950.jpg?width=800",
     "imageAlt": "Portrait of Ernest Hemingway",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "difficulty": 3,
-    "prompt": "Who is this?",
-    "answers": [
-      "Malala Yousafzai",
-      "Malala"
-    ],
-    "kind": "name",
-    "note": "Shot by the Taliban for going to school, she became the youngest Nobel Peace Prize laureate.",
-    "family": "img:person:malala-yousafzai",
-    "subtype": "image-person",
-    "topic": "People",
-    "choices": [
-      "Malala Yousafzai",
-      "Greta Thunberg",
-      "Aung San Suu Kyi",
-      "Nadiya Hussain"
-    ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Malala%20Yousafzai%20at%20Girl%20Summit%202014.jpg?width=800",
-    "imageAlt": "Portrait of Malala Yousafzai",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "difficulty": 3,
-    "prompt": "Who is this?",
-    "answers": [
-      "Stephen Hawking",
-      "Hawking"
-    ],
-    "kind": "name",
-    "note": "The Cambridge cosmologist wrote A Brief History of Time and kept working after motor neurone disease took his speech.",
-    "family": "img:person:stephen-hawking",
-    "subtype": "image-person",
-    "topic": "People",
-    "choices": [
-      "Stephen Hawking",
-      "Roger Penrose",
-      "Carl Sagan",
-      "Richard Feynman"
-    ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stephen%20Hawking.StarChild.jpg?width=800",
-    "imageAlt": "Portrait of Stephen Hawking",
     "imageCredit": "Wikimedia Commons"
   },
   {
@@ -2116,7 +2116,7 @@
     "imageCredit": "Flags via Flagcdn"
   },
   {
-    "difficulty": 3,
+    "difficulty": 5,
     "prompt": "Which country is this flag?",
     "answers": [
       "Greece"
@@ -2137,7 +2137,7 @@
     "imageCredit": "Flags via Flagcdn"
   },
   {
-    "difficulty": 3,
+    "difficulty": 5,
     "prompt": "Which country is this flag?",
     "answers": [
       "Turkey",
@@ -2159,7 +2159,7 @@
     "imageCredit": "Flags via Flagcdn"
   },
   {
-    "difficulty": 3,
+    "difficulty": 5,
     "prompt": "Which country is this flag?",
     "answers": [
       "Argentina"
@@ -2180,7 +2180,7 @@
     "imageCredit": "Flags via Flagcdn"
   },
   {
-    "difficulty": 3,
+    "difficulty": 5,
     "prompt": "Which country is this flag?",
     "answers": [
       "Egypt"
@@ -2499,69 +2499,6 @@
     "difficulty": 5,
     "prompt": "Which country is this flag?",
     "answers": [
-      "Jamaica"
-    ],
-    "kind": "place",
-    "note": "A gold saltire dividing green and black; it is the only national flag without red, white, or blue.",
-    "family": "img:flag:jm",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Jamaica",
-      "Tanzania",
-      "Saint Kitts and Nevis",
-      "Mozambique"
-    ],
-    "image": "https://flagcdn.com/w320/jm.png",
-    "imageAlt": "Flag of Jamaica",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 5,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Iceland"
-    ],
-    "kind": "place",
-    "note": "A red Nordic cross fimbriated in white on blue, the colours of fire, ice, and the North Atlantic.",
-    "family": "img:flag:is",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Iceland",
-      "Norway",
-      "Faroe Islands",
-      "Shetland"
-    ],
-    "image": "https://flagcdn.com/w320/is.png",
-    "imageAlt": "Flag of Iceland",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 5,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Croatia"
-    ],
-    "kind": "place",
-    "note": "Red-white-blue with a chequerboard shield, the šahovnica, that Croats have used for centuries.",
-    "family": "img:flag:hr",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Croatia",
-      "Slovakia",
-      "Serbia",
-      "Slovenia"
-    ],
-    "image": "https://flagcdn.com/w320/hr.png",
-    "imageAlt": "Flag of Croatia",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 5,
-    "prompt": "Which country is this flag?",
-    "answers": [
       "Estonia"
     ],
     "kind": "place",
@@ -2601,7 +2538,70 @@
     "imageCredit": "Flags via Flagcdn"
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Jamaica"
+    ],
+    "kind": "place",
+    "note": "A gold saltire dividing green and black; it is the only national flag without red, white, or blue.",
+    "family": "img:flag:jm",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Jamaica",
+      "Tanzania",
+      "Saint Kitts and Nevis",
+      "Mozambique"
+    ],
+    "image": "https://flagcdn.com/w320/jm.png",
+    "imageAlt": "Flag of Jamaica",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Iceland"
+    ],
+    "kind": "place",
+    "note": "A red Nordic cross fimbriated in white on blue, the colours of fire, ice, and the North Atlantic.",
+    "family": "img:flag:is",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Iceland",
+      "Norway",
+      "Faroe Islands",
+      "Shetland"
+    ],
+    "image": "https://flagcdn.com/w320/is.png",
+    "imageAlt": "Flag of Iceland",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Croatia"
+    ],
+    "kind": "place",
+    "note": "Red-white-blue with a chequerboard shield, the šahovnica, that Croats have used for centuries.",
+    "family": "img:flag:hr",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Croatia",
+      "Slovakia",
+      "Serbia",
+      "Slovenia"
+    ],
+    "image": "https://flagcdn.com/w320/hr.png",
+    "imageAlt": "Flag of Croatia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
     "prompt": "Which country is this flag?",
     "answers": [
       "Vatican City",
@@ -3477,5 +3477,969 @@
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Campbells%20Soup%20Cans%202.jpg?width=800",
     "imageAlt": "Painting: Campbell's Soup Cans",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which language is this?",
+    "answers": [
+      "French"
+    ],
+    "kind": "text",
+    "note": "Romance languages share roots with Latin; merci comes from the medieval Latin merces for reward or thanks.",
+    "family": "img:language:french",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "French",
+      "Spanish",
+      "Italian",
+      "Portuguese"
+    ],
+    "image": "/images/languages/french.webp",
+    "scriptText": "Merci",
+    "scriptFont": "latin",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Spanish"
+    ],
+    "kind": "text",
+    "note": "Spanish spread with the empire of the Americas; gracias descends from Latin gratias like its Romance cousins.",
+    "family": "img:language:spanish",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Spanish",
+      "French",
+      "Catalan",
+      "Portuguese"
+    ],
+    "image": "/images/languages/spanish.webp",
+    "scriptText": "Gracias",
+    "scriptFont": "latin",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Italian"
+    ],
+    "kind": "text",
+    "note": "Standard Italian is based on Tuscan dialect; grazie traces straight from the Latin gratias agere.",
+    "family": "img:language:italian",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Italian",
+      "Spanish",
+      "Romanian",
+      "French"
+    ],
+    "image": "/images/languages/italian.webp",
+    "scriptText": "Grazie",
+    "scriptFont": "latin",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which language is this?",
+    "answers": [
+      "German"
+    ],
+    "kind": "text",
+    "note": "German is West Germanic; Danke is a short form of danke schön, widespread in every register from shops to parliament.",
+    "family": "img:language:german",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "German",
+      "Dutch",
+      "English",
+      "Swedish"
+    ],
+    "image": "/images/languages/german.webp",
+    "scriptText": "Danke",
+    "scriptFont": "latin",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Portuguese"
+    ],
+    "kind": "text",
+    "note": "Brazil has more Portuguese speakers than Portugal; obrigado comes from obrigar, to owe someone a favour.",
+    "family": "img:language:portuguese",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Portuguese",
+      "Spanish",
+      "Italian",
+      "Galician"
+    ],
+    "image": "/images/languages/portuguese.webp",
+    "scriptText": "Obrigado",
+    "scriptFont": "latin",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Dutch"
+    ],
+    "kind": "text",
+    "note": "Dutch sits between German and English; dank je wel is the familiar singular thank you across the Low Countries.",
+    "family": "img:language:dutch",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Dutch",
+      "German",
+      "Afrikaans",
+      "English"
+    ],
+    "image": "/images/languages/dutch.webp",
+    "scriptText": "Dank je wel",
+    "scriptFont": "latin",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Swedish"
+    ],
+    "kind": "text",
+    "note": "Swedish, Norwegian, and Danish are mutual enough that many signs say tack/takk/tak and still land.",
+    "family": "img:language:swedish",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Swedish",
+      "Norwegian",
+      "Danish",
+      "Finnish"
+    ],
+    "image": "/images/languages/swedish.webp",
+    "scriptText": "Tack",
+    "scriptFont": "latin",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Romanian"
+    ],
+    "kind": "text",
+    "note": "Romanian is the eastern outlier of Romance; mulțumesc from Latin multumesc, I thank, keeps the Latin core vivid.",
+    "family": "img:language:romanian",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Romanian",
+      "Italian",
+      "Spanish",
+      "Hungarian"
+    ],
+    "image": "/images/languages/romanian.webp",
+    "scriptText": "Mulțumesc",
+    "scriptFont": "latin",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Polish"
+    ],
+    "kind": "text",
+    "note": "Polish uses Latin script with ś, ą, ę; dziękuję is formal thank you, rooted in the noun dzięk for grace or mercy.",
+    "family": "img:language:polish",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Polish",
+      "Czech",
+      "Slovak",
+      "Russian"
+    ],
+    "image": "/images/languages/polish.webp",
+    "scriptText": "Dziękuję",
+    "scriptFont": "latin",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Czech"
+    ],
+    "kind": "text",
+    "note": "Prague was the capital of Bohemia; děkujeme is the polite we-thank-you you hear in shops and theatres.",
+    "family": "img:language:czech",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Czech",
+      "Polish",
+      "Slovak",
+      "Croatian"
+    ],
+    "image": "/images/languages/czech.webp",
+    "scriptText": "Děkujeme",
+    "scriptFont": "latin",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Hungarian"
+    ],
+    "kind": "text",
+    "note": "Hungarian is not Indo-European; köszönöm probably echoes Turkic roots but spells out like a European thank you today.",
+    "family": "img:language:hungarian",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Hungarian",
+      "Finnish",
+      "Estonian",
+      "Turkish"
+    ],
+    "image": "/images/languages/hungarian.webp",
+    "scriptText": "Köszönöm",
+    "scriptFont": "latin",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Turkish"
+    ],
+    "kind": "text",
+    "note": "Reformed Turkish uses Latin letters since 1928; teşekkürler comes from Arabic shukr, reshaped for everyday politeness.",
+    "family": "img:language:turkish",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Turkish",
+      "Azerbaijani",
+      "Uzbek",
+      "Persian"
+    ],
+    "image": "/images/languages/turkish.webp",
+    "scriptText": "Teşekkürler",
+    "scriptFont": "latin",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Vietnamese"
+    ],
+    "kind": "text",
+    "note": "Vietnamese is tonal with a Latin-based script and tone marks; cảm ơn is the compact thank you you hear everywhere.",
+    "family": "img:language:vietnamese",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Vietnamese",
+      "Thai",
+      "Khmer",
+      "Chinese"
+    ],
+    "image": "/images/languages/vietnamese.webp",
+    "scriptText": "Cảm ơn",
+    "scriptFont": "latin",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Indonesian"
+    ],
+    "kind": "text",
+    "note": "Bahasa Indonesia is the archipelago's link language; terima kasih joins terima (receive) and kasih (love or affection).",
+    "family": "img:language:indonesian",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Indonesian",
+      "Malay",
+      "Tagalog",
+      "Javanese"
+    ],
+    "image": "/images/languages/indonesian.webp",
+    "scriptText": "Terima kasih",
+    "scriptFont": "latin",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Filipino",
+      "Tagalog"
+    ],
+    "kind": "text",
+    "note": "Filipino and Tagalog are often treated as the same national language; salamat comes from Arabic salam, peace.",
+    "family": "img:language:filipino",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Filipino",
+      "Indonesian",
+      "Malay",
+      "Cebuano"
+    ],
+    "image": "/images/languages/filipino.webp",
+    "scriptText": "Salamat",
+    "scriptFont": "latin",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Swahili"
+    ],
+    "kind": "text",
+    "note": "Swahili spread as a Bantu trade lingua franca on the East African coast; asante is thanks from ngano, to give.",
+    "family": "img:language:swahili",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Swahili",
+      "Zulu",
+      "Hausa",
+      "Amharic"
+    ],
+    "image": "/images/languages/swahili.webp",
+    "scriptText": "Asante",
+    "scriptFont": "latin",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Russian"
+    ],
+    "kind": "text",
+    "note": "Russian Cyrillic was reformed under Peter the Great; spasibo comes from a phrase about God saving you, worn down over centuries.",
+    "family": "img:language:russian",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Russian",
+      "Bulgarian",
+      "Ukrainian",
+      "Belarusian"
+    ],
+    "image": "/images/languages/russian.webp",
+    "scriptText": "Спасибо",
+    "scriptFont": "cyrillic",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Ukrainian"
+    ],
+    "kind": "text",
+    "note": "Ukrainian Cyrillic has і, ї, and ґ; dyakuyu is a direct I thank you, heard on every tram and doorstep.",
+    "family": "img:language:ukrainian",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Ukrainian",
+      "Russian",
+      "Polish",
+      "Belarusian"
+    ],
+    "image": "/images/languages/ukrainian.webp",
+    "scriptText": "Дякую",
+    "scriptFont": "cyrillic",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Greek"
+    ],
+    "kind": "text",
+    "note": "Modern Greek keeps an alphabet unchanged in spirit since antiquity; efharistó sounds closer to ancient evcharisto than English guess.",
+    "family": "img:language:greek",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Greek",
+      "Russian",
+      "Bulgarian",
+      "Armenian"
+    ],
+    "image": "/images/languages/greek.webp",
+    "scriptText": "Ευχαριστώ",
+    "scriptFont": "greek",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Bulgarian"
+    ],
+    "kind": "text",
+    "note": "Bulgaria uses Cyrillic officially; blagodarya blends blago (good) and darya (give), an old Slavic thank you.",
+    "family": "img:language:bulgarian",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Bulgarian",
+      "Russian",
+      "Serbian",
+      "Macedonian"
+    ],
+    "image": "/images/languages/bulgarian.webp",
+    "scriptText": "Благодаря",
+    "scriptFont": "cyrillic",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Serbian"
+    ],
+    "kind": "text",
+    "note": "Serbian may be written in Cyrillic or Latin; хвала is the quick thanks you hear in Belgrade cafés when Cyrillic is on display.",
+    "family": "img:language:serbian",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Serbian",
+      "Croatian",
+      "Bosnian",
+      "Bulgarian"
+    ],
+    "image": "/images/languages/serbian.webp",
+    "scriptText": "Хвала",
+    "scriptFont": "cyrillic",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Belarusian"
+    ],
+    "kind": "text",
+    "note": "Belarusian Cyrillic added letters like ў; dzyakuy is a short spoken thank you, common in Minsk markets.",
+    "family": "img:language:belarusian",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Belarusian",
+      "Russian",
+      "Ukrainian",
+      "Polish"
+    ],
+    "image": "/images/languages/belarusian.webp",
+    "scriptText": "Дзякуй",
+    "scriptFont": "cyrillic",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Macedonian"
+    ],
+    "kind": "text",
+    "note": "North Macedonia's standard is South Slavic Cyrillic; blagodaram mirrors Bulgarian thanks with a Macedonian ending.",
+    "family": "img:language:macedonian",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Macedonian",
+      "Bulgarian",
+      "Serbian",
+      "Albanian"
+    ],
+    "image": "/images/languages/macedonian.webp",
+    "scriptText": "Благодарам",
+    "scriptFont": "cyrillic",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Kazakh"
+    ],
+    "kind": "text",
+    "note": "Kazakh has moved between Arabic, Latin, and Cyrillic scripts in a century; рақмет is the everyday thank you on Kazakh Cyrillic signage today.",
+    "family": "img:language:kazakh",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Kazakh",
+      "Uzbek",
+      "Kyrgyz",
+      "Tatar"
+    ],
+    "image": "/images/languages/kazakh.webp",
+    "scriptText": "Рақмет",
+    "scriptFont": "cyrillic",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Arabic"
+    ],
+    "kind": "text",
+    "note": "Arabic reads right to left; shukran is a compact thanks from shukr, gratitude, understood from Morocco to Oman.",
+    "family": "img:language:arabic",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Arabic",
+      "Persian",
+      "Urdu",
+      "Hebrew"
+    ],
+    "image": "/images/languages/arabic.webp",
+    "scriptText": "شكراً",
+    "scriptFont": "arabic",
+    "scriptDirection": "rtl",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Hebrew"
+    ],
+    "kind": "text",
+    "note": "Modern Hebrew revived a biblical language; toda is a quick thanks, familiar from street Hebrew and school textbooks alike.",
+    "family": "img:language:hebrew",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Hebrew",
+      "Arabic",
+      "Yiddish",
+      "Aramaic"
+    ],
+    "image": "/images/languages/hebrew.webp",
+    "scriptText": "תודה",
+    "scriptFont": "hebrew",
+    "scriptDirection": "rtl",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Hindi"
+    ],
+    "kind": "text",
+    "note": "Hindi is usually written in Devanagari; dhanyavād joins dhanya (blessed) and vād (speech), a formal thank you.",
+    "family": "img:language:hindi",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Hindi",
+      "Urdu",
+      "Bengali",
+      "Punjabi"
+    ],
+    "image": "/images/languages/hindi.webp",
+    "scriptText": "धन्यवाद",
+    "scriptFont": "devanagari",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Thai"
+    ],
+    "kind": "text",
+    "note": "Thai has no spaces and no capitals; khob khun is the everyday thanks, with khop jai as a gentler northern variant.",
+    "family": "img:language:thai",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Thai",
+      "Lao",
+      "Khmer",
+      "Vietnamese"
+    ],
+    "image": "/images/languages/thai.webp",
+    "scriptText": "ขอบคุณ",
+    "scriptFont": "thai",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Korean"
+    ],
+    "kind": "text",
+    "note": "Hangul was designed in the 1440s as a phonetic alphabet; gamsahamnida is formal thank you, heard on every Korean greeting.",
+    "family": "img:language:korean",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Korean",
+      "Japanese",
+      "Chinese",
+      "Mongolian"
+    ],
+    "image": "/images/languages/korean.webp",
+    "scriptText": "감사합니다",
+    "scriptFont": "hangul",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Japanese"
+    ],
+    "kind": "text",
+    "note": "Japanese mixes hiragana, katakana, and kanji; arigatō was once arigatai, difficult to be, softened into gratitude.",
+    "family": "img:language:japanese",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Japanese",
+      "Chinese",
+      "Korean",
+      "Ainu"
+    ],
+    "image": "/images/languages/japanese.webp",
+    "scriptText": "ありがとう",
+    "scriptFont": "japanese",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Chinese",
+      "Mandarin"
+    ],
+    "kind": "text",
+    "note": "Standard written Chinese uses simplified characters in the PRC; xièxie is the universal spoken thanks across Mandarin dialects.",
+    "family": "img:language:chinese",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Chinese",
+      "Japanese",
+      "Korean",
+      "Vietnamese"
+    ],
+    "image": "/images/languages/chinese.webp",
+    "scriptText": "谢谢",
+    "scriptFont": "chinese",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Armenian"
+    ],
+    "kind": "text",
+    "note": "Armenian has its own alphabet from the early fifth century; shnorhakalutyun is formal thanks, often shortened to shnorhakal em.",
+    "family": "img:language:armenian",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Armenian",
+      "Georgian",
+      "Greek",
+      "Russian"
+    ],
+    "image": "/images/languages/armenian.webp",
+    "scriptText": "Շնորհակալություն",
+    "scriptFont": "armenian",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Georgian"
+    ],
+    "kind": "text",
+    "note": "Georgian script is a curving alphabet unique to the Caucasus; gmadlobt is polite you-thank in the address form tourists learn first.",
+    "family": "img:language:georgian",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Georgian",
+      "Armenian",
+      "Russian",
+      "Turkish"
+    ],
+    "image": "/images/languages/georgian.webp",
+    "scriptText": "გმადლობთ",
+    "scriptFont": "georgian",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Amharic"
+    ],
+    "kind": "text",
+    "note": "Amharic uses the Ethiopic abugida, syllable by syllable; ameseginalehu is I thank you in Ethiopia's working language.",
+    "family": "img:language:amharic",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Amharic",
+      "Swahili",
+      "Arabic",
+      "Tigrinya"
+    ],
+    "image": "/images/languages/amharic.webp",
+    "scriptText": "አመሰግናለሁ",
+    "scriptFont": "ethiopic",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Burmese",
+      "Myanmar"
+    ],
+    "kind": "text",
+    "note": "Burmese script is circular and dense; kyay zu tin ba de is thanks heard from Yangon teashops to temple gates.",
+    "family": "img:language:burmese",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Burmese",
+      "Thai",
+      "Khmer",
+      "Lao"
+    ],
+    "image": "/images/languages/burmese.webp",
+    "scriptText": "ကျေးဇူးတင်ပါတယ်",
+    "scriptFont": "myanmar",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Khmer",
+      "Cambodian"
+    ],
+    "kind": "text",
+    "note": "Khmer letters stack ornaments like Thai relatives; som arkoun is polite thank you, common on every Angkor ticket counter.",
+    "family": "img:language:khmer",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Khmer",
+      "Thai",
+      "Lao",
+      "Vietnamese"
+    ],
+    "image": "/images/languages/khmer.webp",
+    "scriptText": "សូមអរគុណ",
+    "scriptFont": "khmer",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Tibetan"
+    ],
+    "kind": "text",
+    "note": "Tibetan vertical culture meets a horizontal script; thuk je che expresses deep thanks, not just casual politeness.",
+    "family": "img:language:tibetan",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Tibetan",
+      "Chinese",
+      "Nepali",
+      "Mongolian"
+    ],
+    "image": "/images/languages/tibetan.webp",
+    "scriptText": "ཐུགས་རྗེ་ཆེ",
+    "scriptFont": "tibetan",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Sinhala"
+    ],
+    "kind": "text",
+    "note": "Sinhala has looping letters peculiar to Sri Lanka; obata sthuthiyi is thanks to you in the island's majority language.",
+    "family": "img:language:sinhala",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Sinhala",
+      "Tamil",
+      "Malayalam",
+      "Bengali"
+    ],
+    "image": "/images/languages/sinhala.webp",
+    "scriptText": "ඔබට ස්තූතියි",
+    "scriptFont": "sinhala",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Lao"
+    ],
+    "kind": "text",
+    "note": "Lao script resembles Thai but with its own national standard; khop jai is the light thank you heard in Vientiane guesthouses.",
+    "family": "img:language:lao",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Lao",
+      "Thai",
+      "Khmer",
+      "Vietnamese"
+    ],
+    "image": "/images/languages/lao.webp",
+    "scriptText": "ຂອບໃຈ",
+    "scriptFont": "lao",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Mongolian"
+    ],
+    "kind": "text",
+    "note": "Mongolia uses Cyrillic in daily life while traditional script lives on monuments; bayarlalaa is an everyday spoken thanks.",
+    "family": "img:language:mongolian",
+    "subtype": "image-language",
+    "topic": "Languages",
+    "choices": [
+      "Mongolian",
+      "Russian",
+      "Kazakh",
+      "Chinese"
+    ],
+    "image": "/images/languages/mongolian.webp",
+    "scriptText": "Баярлалаа",
+    "scriptFont": "mongolian",
+    "scriptDirection": "ltr",
+    "imageAlt": "",
+    "imageCredit": "Phrase rendered for The Snug"
   }
 ]

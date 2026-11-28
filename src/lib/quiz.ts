@@ -67,13 +67,18 @@ export function dealRound(
   settings: RoundSettings,
   random: () => number = Math.random,
 ): Question[] {
-  const remaining = shuffle(poolFor(questions, settings), random);
+  const pool = poolFor(questions, settings);
+  if (pool.length === 0) return [];
+  let remaining = shuffle(pool, random);
   const picked: Question[] = [];
   const families = new Map<string, number>();
   const subtypes = new Map<string, number>();
   const buckets = new Map<string, number>();
 
-  while (picked.length < settings.count && remaining.length > 0) {
+  while (picked.length < settings.count) {
+    if (remaining.length === 0) {
+      remaining = shuffle(pool, random);
+    }
     let best = 0;
     let bestRank: [number, number, number] | null = null;
     for (let index = 0; index < remaining.length; index++) {
@@ -121,7 +126,7 @@ export function difficultyLabel(level: number): string {
 
 export function subjectLine(question: Question): string {
   if ((question.category === "Maps" || question.category === "Images") && question.topic) {
-    return `${question.category} · ${question.topic}`;
+    return question.topic;
   }
   return question.category;
 }
