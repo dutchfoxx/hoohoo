@@ -858,7 +858,7 @@ const SETTINGS_GRID =
 const SETTING_LABEL =
   "text-xs font-semibold tracking-[0.1em] text-ink-soft uppercase";
 const SETTING_LABEL_SLIDER = `${SETTING_LABEL} pt-0 sm:self-start sm:pt-[0.5625rem]`;
-const SETTING_FIELD = "flex w-full min-w-0 items-center [&_.w-full]:w-full";
+const SETTING_FIELD = "flex w-full min-w-0 items-center";
 const SECTION_TITLE = "font-display text-lg text-ink sm:text-xl";
 
 function Start({

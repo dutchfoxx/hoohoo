@@ -34,7 +34,7 @@ function Slider({
     >
       <SliderPrimitive.Control
         className={cn(
-          "relative flex w-full touch-none items-center select-none data-disabled:opacity-50 data-vertical:h-full data-vertical:min-h-40 data-vertical:w-auto data-vertical:flex-col",
+          "relative flex w-full touch-none items-center px-2 select-none data-disabled:opacity-50 data-vertical:h-full data-vertical:min-h-40 data-vertical:w-auto data-vertical:flex-col data-vertical:px-0",
           thumbLabels ? "py-1.5 pb-5" : "py-1.5",
         )}
       >
