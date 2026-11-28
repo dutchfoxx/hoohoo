@@ -587,12 +587,6 @@ export function Quiz() {
                   ·
                 </span>
                 <span>{difficultyLabel(question.difficulty)}</span>
-                <span className="text-ink-soft/70" aria-hidden>
-                  ·
-                </span>
-                <span className={stakePillClass(question.difficulty, true)}>
-                  For {stake} pts
-                </span>
                 {remainingSeconds !== null ? (
                   <span
                     className={`font-sans tracking-normal ${
@@ -615,20 +609,32 @@ export function Quiz() {
               answerMode === "type" ? (
                 <form onSubmit={onSubmit} className="mt-5">
                   <Label htmlFor="answer" className="sr-only">
-                    Your answer
+                    Your answer — {typedStake} points if correct
                   </Label>
-                  <Input
-                    ref={inputRef}
-                    id="answer"
-                    value={draft}
-                    autoComplete="off"
-                    autoCapitalize="off"
-                    spellCheck={false}
-                    enterKeyHint={draft.trim() ? "done" : "go"}
-                    placeholder="Type the answer · Enter to pass"
-                    onChange={(event) => setDraft(event.target.value)}
-                    className="min-h-[3.75rem]! h-auto! bg-white/50 px-4 py-3 text-xl! sm:min-h-[4.25rem]! sm:px-5 sm:py-4 sm:text-2xl!"
-                  />
+                  <div className="relative">
+                    <span
+                      className={`pointer-events-none absolute top-1/2 right-3 z-10 -translate-y-1/2 select-none sm:right-4 ${stakePillClass(question.difficulty, true)}`}
+                      aria-hidden
+                    >
+                      {stake} pts
+                    </span>
+                    <Input
+                      ref={inputRef}
+                      id="answer"
+                      value={draft}
+                      autoComplete="off"
+                      autoCapitalize="off"
+                      spellCheck={false}
+                      enterKeyHint={draft.trim() ? "done" : "go"}
+                      placeholder="Type the answer · Enter to pass"
+                      onChange={(event) => setDraft(event.target.value)}
+                      aria-describedby="answer-stake"
+                      className="min-h-[3.75rem]! h-auto! bg-white/50 py-3 pr-[6.5rem] pl-4 text-xl! sm:min-h-[4.25rem]! sm:py-4 sm:pr-36 sm:pl-5 sm:text-2xl!"
+                    />
+                    <span id="answer-stake" className="sr-only">
+                      A correct typed answer scores {typedStake} points.
+                    </span>
+                  </div>
                   <div className="mt-2.5 flex flex-col gap-2 sm:flex-row">
                     <Button type="submit" className="h-11 flex-1 gap-2 text-base sm:h-12">
                       {draft.trim() ? (
@@ -652,6 +658,14 @@ export function Quiz() {
                 </form>
               ) : (
                 <div className="mt-5">
+                  <div className="relative mb-3 flex min-h-[3.75rem] items-center rounded-lg border border-input bg-white/50 px-4 sm:min-h-[4.25rem] sm:px-5">
+                    <span className="text-sm text-ink-soft sm:text-base">Pick an answer below</span>
+                    <span
+                      className={`absolute top-1/2 right-3 -translate-y-1/2 sm:right-4 ${stakePillClass(question.difficulty, true)}`}
+                    >
+                      {stake} pts
+                    </span>
+                  </div>
                   <p className="mb-2 text-xs tracking-wide text-ink-soft">
                     Pick one — right{" "}
                     <span className="font-medium text-moss">{formatSignedPoints(mcqStake)}</span>
