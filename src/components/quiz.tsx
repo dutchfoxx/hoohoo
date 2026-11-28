@@ -787,13 +787,13 @@ function SegmentedSelector<T extends string | number>({
   ariaLabel: string;
 }) {
   const segment = (on: boolean) =>
-    `inline-flex h-8 flex-1 items-center justify-center rounded-full px-2 text-xs sm:text-sm transition-colors ${
+    `inline-flex h-7 flex-1 items-center justify-center rounded-full px-2 text-xs transition-colors ${
       on ? "bg-ink text-paper shadow-sm" : "text-ink-soft hover:text-ink"
     }`;
 
   return (
     <div
-      className="inline-flex w-full rounded-full border border-paper-edge bg-white/40 p-0.5"
+      className="inline-flex w-full rounded-full border border-paper-edge bg-white/40 p-px"
       role="group"
       aria-label={ariaLabel}
     >
@@ -821,13 +821,13 @@ function PlayModeToggle({
 }) {
   const single = (playMode ?? "single") === "single";
   const segment = (on: boolean) =>
-    `inline-flex h-8 flex-1 items-center justify-center gap-1.5 rounded-full px-3 text-xs sm:text-sm transition-colors ${
+    `inline-flex h-7 flex-1 items-center justify-center gap-1 rounded-full px-2.5 text-xs transition-colors ${
       on ? "bg-ink text-paper shadow-sm" : "text-ink-soft hover:text-ink"
     }`;
 
   return (
     <div
-      className="inline-flex w-full rounded-full border border-paper-edge bg-white/40 p-0.5"
+      className="inline-flex w-full rounded-full border border-paper-edge bg-white/40 p-px"
       role="group"
       aria-label="Play mode"
     >
@@ -853,24 +853,17 @@ function PlayModeToggle({
   );
 }
 
-const SETTING_ROW = "mt-5 flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4";
+const SETTING_ROW = "mt-4 flex flex-col gap-1.5 sm:flex-row sm:gap-4";
+const SETTING_ROW_SLIDER = `${SETTING_ROW} sm:items-start`;
+const SETTING_ROW_INLINE = `${SETTING_ROW} sm:items-center`;
 const SETTING_LABEL =
-  "w-[5.25rem] shrink-0 pt-2 text-xs font-semibold tracking-[0.1em] text-ink-soft uppercase sm:w-24 sm:pt-[0.6875rem]";
+  "w-[5.25rem] shrink-0 text-xs font-semibold tracking-[0.1em] text-ink-soft uppercase sm:w-24";
+const SETTING_LABEL_SLIDER = `${SETTING_LABEL} pt-2 sm:pt-[0.5625rem]`;
+const SETTING_LABEL_INLINE = `${SETTING_LABEL} sm:min-h-7 sm:py-0 sm:flex sm:items-center`;
 const SETTING_FIELD = "min-w-0 w-full flex-1 sm:max-w-[17.5rem] sm:ml-auto";
+const SETTING_FIELD_INLINE =
+  "flex min-h-7 w-full min-w-0 flex-1 items-center sm:max-w-[17.5rem] sm:ml-auto";
 const SECTION_TITLE = "font-display text-lg text-ink sm:text-xl";
-
-/** Matches slider control rhythm: thumb row + room for thumb labels below. */
-function SettingInlineField({ children }: { children: React.ReactNode }) {
-  return (
-    <div className={`${SETTING_FIELD} pb-5`}>
-      <div className="flex w-full items-center py-1.5">{children}</div>
-    </div>
-  );
-}
-
-function SettingSliderField({ children }: { children: React.ReactNode }) {
-  return <div className={SETTING_FIELD}>{children}</div>;
-}
 
 function Start({
   settings,
@@ -897,19 +890,19 @@ function Start({
   return (
     <div className="flex flex-col gap-4">
       <section className="paper rounded-2xl p-4 sm:p-6">
-        <div className={SETTING_ROW}>
-          <Label className={SETTING_LABEL}>Mode</Label>
-          <SettingInlineField>
+        <div className={SETTING_ROW_INLINE}>
+          <Label className={SETTING_LABEL_INLINE}>Mode</Label>
+          <div className={SETTING_FIELD_INLINE}>
             <PlayModeToggle
               playMode={settings.playMode ?? "single"}
               onChange={(playMode) => onSettings((current) => ({ ...current, playMode }))}
             />
-          </SettingInlineField>
+          </div>
         </div>
 
-        <div className={SETTING_ROW}>
-          <Label className={SETTING_LABEL}>Timer</Label>
-          <SettingInlineField>
+        <div className={SETTING_ROW_INLINE}>
+          <Label className={SETTING_LABEL_INLINE}>Timer</Label>
+          <div className={SETTING_FIELD_INLINE}>
             <SegmentedSelector
               value={timer}
               ariaLabel="Round timer"
@@ -918,12 +911,12 @@ function Start({
                 onSettings((current) => ({ ...current, timerSeconds: seconds }))
               }
             />
-          </SettingInlineField>
+          </div>
         </div>
 
-        <div className={SETTING_ROW}>
-          <Label className={SETTING_LABEL}>Difficulty</Label>
-          <SettingSliderField>
+        <div className={SETTING_ROW_SLIDER}>
+          <Label className={SETTING_LABEL_SLIDER}>Difficulty</Label>
+          <div className={SETTING_FIELD}>
             <Slider
               min={1}
               max={MAX_DIFFICULTY}
@@ -940,12 +933,12 @@ function Start({
               thumbLabels
               aria-label={`Difficulty ${low} to ${high}`}
             />
-          </SettingSliderField>
+          </div>
         </div>
 
-        <div className={SETTING_ROW}>
-          <Label className={SETTING_LABEL}>Questions</Label>
-          <SettingSliderField>
+        <div className={SETTING_ROW_SLIDER}>
+          <Label className={SETTING_LABEL_SLIDER}>Questions</Label>
+          <div className={SETTING_FIELD}>
             <Slider
               min={10}
               max={50}
@@ -959,7 +952,7 @@ function Start({
               thumbLabels
               aria-label={`${snapRoundCount(settings.count)} questions per round`}
             />
-          </SettingSliderField>
+          </div>
         </div>
 
         <hr className="mt-6 border-paper-edge" />
