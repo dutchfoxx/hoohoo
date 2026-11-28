@@ -17,7 +17,8 @@ FONT_ROOT = Path("/usr/share/fonts")
 
 PAPER = (243, 234, 216)
 INK = (29, 26, 21)
-CANVAS = (720, 220)
+CANVAS = (760, 280)
+TEXT_WIDTH = 680
 
 FONT_FILES = {
     "latin": "NotoSans-Regular.ttf",
@@ -71,14 +72,44 @@ def resolve_font(key: str) -> Path:
 
 
 def font_size_for_text(text: str) -> int:
-    length = len(text)
-    if length <= 6:
-        return 76
-    if length <= 12:
-        return 64
+    length = max(len(text), len(text.split()))
     if length <= 24:
         return 52
-    return 44
+    if length <= 48:
+        return 40
+    if length <= 80:
+        return 34
+    return 28
+
+
+def wrap_phrase(text: str, draw: ImageDraw.ImageDraw, font: ImageFont.FreeTypeFont) -> str:
+    if " " not in text.strip():
+        chunks: list[str] = []
+        line = ""
+        for char in text:
+            trial = line + char
+            if draw.textlength(trial, font=font) <= TEXT_WIDTH:
+                line = trial
+            else:
+                if line:
+                    chunks.append(line)
+                line = char
+        if line:
+            chunks.append(line)
+        return "\n".join(chunks)
+
+    words = text.split()
+    lines: list[str] = []
+    current = words[0]
+    for word in words[1:]:
+        trial = f"{current} {word}"
+        if draw.textlength(trial, font=font) <= TEXT_WIDTH:
+            current = trial
+        else:
+            lines.append(current)
+            current = word
+    lines.append(current)
+    return "\n".join(lines)
 
 
 def render_phrase(text: str, font_key: str, direction: str) -> Image.Image:
@@ -87,14 +118,20 @@ def render_phrase(text: str, font_key: str, direction: str) -> Image.Image:
     font = ImageFont.truetype(str(font_path), size=size)
     image = Image.new("RGB", CANVAS, PAPER)
     draw = ImageDraw.Draw(image)
-    bbox = draw.multiline_textbbox((0, 0), text, font=font, align="center")
-    width = bbox[2] - bbox[0]
-    height = bbox[3] - bbox[1]
-    x = (CANVAS[0] - width) / 2 - bbox[0]
-    y = (CANVAS[1] - height) / 2 - bbox[1]
-    if direction == "rtl":
-        x = CANVAS[0] - x - width
-    draw.text((x, y), text, fill=INK, font=font, direction=direction)
+    wrapped = wrap_phrase(text, draw, font)
+    anchor = "ra" if direction == "rtl" else "mm"
+    x = CANVAS[0] / 2 if direction != "rtl" else CANVAS[0] - 40
+    y = CANVAS[1] / 2
+    draw.multiline_text(
+        (x, y),
+        wrapped,
+        fill=INK,
+        font=font,
+        direction=direction,
+        align="center",
+        anchor=anchor,
+        spacing=8,
+    )
     return image
 
 

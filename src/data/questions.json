@@ -16893,7 +16893,7 @@
       "Portuguese"
     ],
     "kind": "text",
-    "note": "Romance languages share roots with Latin; merci comes from the medieval Latin merces for reward or thanks.",
+    "note": "French spread with the monarchy and Revolution; Parisian French became the school standard spoken from Dakar to Quebec.",
     "family": "img:language:french",
     "subtype": "image-language",
     "topic": "Languages",
@@ -16915,7 +16915,7 @@
       "Portuguese"
     ],
     "kind": "text",
-    "note": "Spanish spread with the empire of the Americas; gracias descends from Latin gratias like its Romance cousins.",
+    "note": "Spanish carries more than 500 million speakers; the Real Academia still guards grammar from Madrid while Latin America remade the vocabulary.",
     "family": "img:language:spanish",
     "subtype": "image-language",
     "topic": "Languages",
@@ -16937,7 +16937,7 @@
       "French"
     ],
     "kind": "text",
-    "note": "Standard Italian is based on Tuscan dialect; grazie traces straight from the Latin gratias agere.",
+    "note": "Modern Italian grew from Tuscan used by Dante and Petrarch; the Accademia della Crusca in Florence has watched the language since 1583.",
     "family": "img:language:italian",
     "subtype": "image-language",
     "topic": "Languages",
@@ -16959,7 +16959,7 @@
       "Swedish"
     ],
     "kind": "text",
-    "note": "German is West Germanic; Danke is a short form of danke schön, widespread in every register from shops to parliament.",
+    "note": "German is the most spoken mother tongue in the European Union; Hochdeutsch was forged by printers, Luther's Bible, and school reform.",
     "family": "img:language:german",
     "subtype": "image-language",
     "topic": "Languages",
@@ -16981,7 +16981,7 @@
       "Galician"
     ],
     "kind": "text",
-    "note": "Brazil has more Portuguese speakers than Portugal; obrigado comes from obrigar, to owe someone a favour.",
+    "note": "Portuguese sailed with explorers; Brazil alone has more speakers than Portugal, Angola, and Mozambique combined.",
     "family": "img:language:portuguese",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17003,7 +17003,7 @@
       "English"
     ],
     "kind": "text",
-    "note": "Dutch sits between German and English; dank je wel is the familiar singular thank you across the Low Countries.",
+    "note": "Dutch straddles German and English; Afrikaans split off from Cape Dutch and is still close enough for careful readers to follow.",
     "family": "img:language:dutch",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17025,7 +17025,7 @@
       "Finnish"
     ],
     "kind": "text",
-    "note": "Swedish, Norwegian, and Danish are mutual enough that many signs say tack/takk/tak and still land.",
+    "note": "Swedish is East Scandinavian; Norway and Denmark can follow Swedish media without subtitles more often than the other way around.",
     "family": "img:language:swedish",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17047,7 +17047,7 @@
       "Hungarian"
     ],
     "kind": "text",
-    "note": "Romanian is the eastern outlier of Romance; mulțumesc from Latin multumesc, I thank, keeps the Latin core vivid.",
+    "note": "Romanian is the easternmost major Romance language, surrounded by Slavic and Hungarian neighbours yet still plainly Latin at its core.",
     "family": "img:language:romanian",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17069,7 +17069,7 @@
       "Russian"
     ],
     "kind": "text",
-    "note": "Polish uses Latin script with ś, ą, ę; dziękuję is formal thank you, rooted in the noun dzięk for grace or mercy.",
+    "note": "Polish uses Latin script with diacritics; the language kept Church Slavonic borrowings and a stubborn consonant clusters reputation.",
     "family": "img:language:polish",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17091,7 +17091,7 @@
       "Croatian"
     ],
     "kind": "text",
-    "note": "Prague was the capital of Bohemia; děkujeme is the polite we-thank-you you hear in shops and theatres.",
+    "note": "Czech and Slovak were one literary tradition for centuries; Czech split into a national standard when Bohemia joined the Austrian empire.",
     "family": "img:language:czech",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17113,7 +17113,7 @@
       "Turkish"
     ],
     "kind": "text",
-    "note": "Hungarian is not Indo-European; köszönöm probably echoes Turkic roots but spells out like a European thank you today.",
+    "note": "Hungarian is Finno-Ugric, not Indo-European; Magyar stands alone in Central Europe with vowel harmony and agglutinative grammar.",
     "family": "img:language:hungarian",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17135,7 +17135,7 @@
       "Persian"
     ],
     "kind": "text",
-    "note": "Reformed Turkish uses Latin letters since 1928; teşekkürler comes from Arabic shukr, reshaped for everyday politeness.",
+    "note": "Turkish shifted from Arabic to Latin letters in the 1920s; Atatürk's alphabet reform aimed to boost literacy almost overnight.",
     "family": "img:language:turkish",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17157,7 +17157,7 @@
       "Chinese"
     ],
     "kind": "text",
-    "note": "Vietnamese is tonal with a Latin-based script and tone marks; cảm ơn is the compact thank you you hear everywhere.",
+    "note": "Vietnamese is tonal and now uses a Latin-based script with tone marks; French missionaries and courts shaped the modern spelling.",
     "family": "img:language:vietnamese",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17179,7 +17179,7 @@
       "Javanese"
     ],
     "kind": "text",
-    "note": "Bahasa Indonesia is the archipelago's link language; terima kasih joins terima (receive) and kasih (love or affection).",
+    "note": "Bahasa Indonesia was agreed as a national language in 1928; it is Malay at heart, understood across thousands of islands.",
     "family": "img:language:indonesian",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17202,7 +17202,7 @@
       "Cebuano"
     ],
     "kind": "text",
-    "note": "Filipino and Tagalog are often treated as the same national language; salamat comes from Arabic salam, peace.",
+    "note": "Filipino is built on Tagalog with vocabulary from Spanish, English, and other Philippine languages; the capital is its anchor.",
     "family": "img:language:filipino",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17224,7 +17224,7 @@
       "Amharic"
     ],
     "kind": "text",
-    "note": "Swahili spread as a Bantu trade lingua franca on the East African coast; asante is thanks from ngano, to give.",
+    "note": "Swahili spread as a coastal trade language on the Indian Ocean; Arabic loanwords sit on a Bantu grammar frame.",
     "family": "img:language:swahili",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17246,7 +17246,7 @@
       "Belarusian"
     ],
     "kind": "text",
-    "note": "Russian Cyrillic was reformed under Peter the Great; spasibo comes from a phrase about God saving you, worn down over centuries.",
+    "note": "Russian Cyrillic came from monks; Peter the Great trimmed letters and the 1918 reform cut more still.",
     "family": "img:language:russian",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17268,7 +17268,7 @@
       "Belarusian"
     ],
     "kind": "text",
-    "note": "Ukrainian Cyrillic has і, ї, and ґ; dyakuyu is a direct I thank you, heard on every tram and doorstep.",
+    "note": "Ukrainian has the letters ґ, ї, and і that mark it off from Russian; the literary standard rose in the nineteenth century.",
     "family": "img:language:ukrainian",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17290,7 +17290,7 @@
       "Armenian"
     ],
     "kind": "text",
-    "note": "Modern Greek keeps an alphabet unchanged in spirit since antiquity; efharistó sounds closer to ancient evcharisto than English guess.",
+    "note": "Modern Greek simplifies classical accent and spelling; the alphabet has been stable in spirit since classical Athens.",
     "family": "img:language:greek",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17312,7 +17312,7 @@
       "Macedonian"
     ],
     "kind": "text",
-    "note": "Bulgaria uses Cyrillic officially; blagodarya blends blago (good) and darya (give), an old Slavic thank you.",
+    "note": "Bulgaria adopted Cyrillic early; Bulgarian is the Slavic language that keeps definite articles as suffixes.",
     "family": "img:language:bulgarian",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17334,7 +17334,7 @@
       "Bulgarian"
     ],
     "kind": "text",
-    "note": "Serbian may be written in Cyrillic or Latin; хвала is the quick thanks you hear in Belgrade cafés when Cyrillic is on display.",
+    "note": "Serbian is one language with two official scripts; schools may teach Cyrillic or Latin, and both appear on the same street signs.",
     "family": "img:language:serbian",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17356,7 +17356,7 @@
       "Polish"
     ],
     "kind": "text",
-    "note": "Belarusian Cyrillic added letters like ў; dzyakuy is a short spoken thank you, common in Minsk markets.",
+    "note": "Belarusian has the letter ў and a softer sound than Russian; it was standard in schools before Soviet policy pushed Russian harder.",
     "family": "img:language:belarusian",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17378,7 +17378,7 @@
       "Albanian"
     ],
     "kind": "text",
-    "note": "North Macedonia's standard is South Slavic Cyrillic; blagodaram mirrors Bulgarian thanks with a Macedonian ending.",
+    "note": "Macedonian was codified in the twentieth century; it is South Slavic with its own academy and standard Cyrillic.",
     "family": "img:language:macedonian",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17400,7 +17400,7 @@
       "Tatar"
     ],
     "kind": "text",
-    "note": "Kazakh has moved between Arabic, Latin, and Cyrillic scripts in a century; рақмет is the everyday thank you on Kazakh Cyrillic signage today.",
+    "note": "Kazakh has toggled between Arabic, Latin, and Cyrillic scripts in a century; the country plans another Latin shift for the future.",
     "family": "img:language:kazakh",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17422,7 +17422,7 @@
       "Hebrew"
     ],
     "kind": "text",
-    "note": "Arabic reads right to left; shukran is a compact thanks from shukr, gratitude, understood from Morocco to Oman.",
+    "note": "Arabic is written right to left and has dozens of dialects; Modern Standard Arabic is the formal thread tying news from Rabat to Baghdad.",
     "family": "img:language:arabic",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17444,7 +17444,7 @@
       "Aramaic"
     ],
     "kind": "text",
-    "note": "Modern Hebrew revived a biblical language; toda is a quick thanks, familiar from street Hebrew and school textbooks alike.",
+    "note": "Modern Hebrew was revived for daily life in the twentieth century; biblical grammar returned as a spoken national language.",
     "family": "img:language:hebrew",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17466,7 +17466,7 @@
       "Punjabi"
     ],
     "kind": "text",
-    "note": "Hindi is usually written in Devanagari; dhanyavād joins dhanya (blessed) and vād (speech), a formal thank you.",
+    "note": "Hindi in Devanagari is India's most spoken official language; Urdu shares much grammar but usually writes in Perso-Arabic script.",
     "family": "img:language:hindi",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17488,7 +17488,7 @@
       "Vietnamese"
     ],
     "kind": "text",
-    "note": "Thai has no spaces and no capitals; khob khun is the everyday thanks, with khop jai as a gentler northern variant.",
+    "note": "Thai has no spaces between words and no capital letters; tone and politeness particles do much of the social work.",
     "family": "img:language:thai",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17510,7 +17510,7 @@
       "Mongolian"
     ],
     "kind": "text",
-    "note": "Hangul was designed in the 1440s as a phonetic alphabet; gamsahamnida is formal thank you, heard on every Korean greeting.",
+    "note": "Hangul was designed in the 1440s with letter shapes that echo mouth position; South Korea still celebrates its inventor, King Sejong.",
     "family": "img:language:korean",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17532,7 +17532,7 @@
       "Ainu"
     ],
     "kind": "text",
-    "note": "Japanese mixes hiragana, katakana, and kanji; arigatō was once arigatai, difficult to be, softened into gratitude.",
+    "note": "Japanese mixes hiragana, katakana, and kanji; a single sentence may jump between all three without changing sound.",
     "family": "img:language:japanese",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17555,7 +17555,7 @@
       "Vietnamese"
     ],
     "kind": "text",
-    "note": "Standard written Chinese uses simplified characters in the PRC; xièxie is the universal spoken thanks across Mandarin dialects.",
+    "note": "Mandarin is the official standard; simplified characters are used in mainland China while Taiwan and Hong Kong often prefer traditional forms.",
     "family": "img:language:chinese",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17577,7 +17577,7 @@
       "Russian"
     ],
     "kind": "text",
-    "note": "Armenian has its own alphabet from the early fifth century; shnorhakalutyun is formal thanks, often shortened to shnorhakal em.",
+    "note": "Armenian has had its own alphabet since about 405 CE; eastern and western dialects diverged across empires and diaspora.",
     "family": "img:language:armenian",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17599,7 +17599,7 @@
       "Turkish"
     ],
     "kind": "text",
-    "note": "Georgian script is a curving alphabet unique to the Caucasus; gmadlobt is polite you-thank in the address form tourists learn first.",
+    "note": "Georgian script is curvilinear and unique to the Caucasus; the language sits in its own Kartvelian family beside Svan and Mingrelian.",
     "family": "img:language:georgian",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17621,7 +17621,7 @@
       "Tigrinya"
     ],
     "kind": "text",
-    "note": "Amharic uses the Ethiopic abugida, syllable by syllable; ameseginalehu is I thank you in Ethiopia's working language.",
+    "note": "Amharic uses the Ethiopic syllabary; it is Ethiopia's working language and has been an imperial court tongue for centuries.",
     "family": "img:language:amharic",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17644,7 +17644,7 @@
       "Lao"
     ],
     "kind": "text",
-    "note": "Burmese script is circular and dense; kyay zu tin ba de is thanks heard from Yangon teashops to temple gates.",
+    "note": "Burmese is written in a circular script with no spaces; Myanmar is the political name, but the language is still called Burmese in linguistics.",
     "family": "img:language:burmese",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17667,7 +17667,7 @@
       "Vietnamese"
     ],
     "kind": "text",
-    "note": "Khmer letters stack ornaments like Thai relatives; som arkoun is polite thank you, common on every Angkor ticket counter.",
+    "note": "Khmer script carries ornate vowel signs; Cambodia's classical literature flowed through palm-leaf manuscripts at Angkor.",
     "family": "img:language:khmer",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17689,7 +17689,7 @@
       "Mongolian"
     ],
     "kind": "text",
-    "note": "Tibetan vertical culture meets a horizontal script; thuk je che expresses deep thanks, not just casual politeness.",
+    "note": "Tibetan is written in an abugida; Lhasa dialect is the prestige form, while Amdo and Khams sound very different to outsiders.",
     "family": "img:language:tibetan",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17711,7 +17711,7 @@
       "Bengali"
     ],
     "kind": "text",
-    "note": "Sinhala has looping letters peculiar to Sri Lanka; obata sthuthiyi is thanks to you in the island's majority language.",
+    "note": "Sinhala has looping letters unlike Tamil on the same island; Sri Lanka's majority language grew from Pali Buddhist scholarship.",
     "family": "img:language:sinhala",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17733,7 +17733,7 @@
       "Vietnamese"
     ],
     "kind": "text",
-    "note": "Lao script resembles Thai but with its own national standard; khop jai is the light thank you heard in Vientiane guesthouses.",
+    "note": "Lao script resembles Thai with national spelling rules; Laos and Thailand share a long border and many cognates.",
     "family": "img:language:lao",
     "subtype": "image-language",
     "topic": "Languages",
@@ -17755,7 +17755,7 @@
       "Chinese"
     ],
     "kind": "text",
-    "note": "Mongolia uses Cyrillic in daily life while traditional script lives on monuments; bayarlalaa is an everyday spoken thanks.",
+    "note": "Mongolia writes in Cyrillic in daily life; the traditional vertical script survives on monuments and in Inner Mongolia.",
     "family": "img:language:mongolian",
     "subtype": "image-language",
     "topic": "Languages",
