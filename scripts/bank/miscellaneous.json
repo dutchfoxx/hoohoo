@@ -750,5 +750,931 @@
       "Studiolo",
       "Panopticon"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "How many interlocking rings appear on the Olympic flag?",
+    "answers": [
+      "5"
+    ],
+    "kind": "number",
+    "note": "Pierre de Coubertin designed them in 1913; the five rings stand for inhabited continents, and the six colours including the white field cover every national flag of the time.",
+    "family": "gk:olympic-rings-five",
+    "choices": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which prehistoric stone circle on Salisbury Plain is aligned roughly with the midsummer sunrise?",
+    "answers": [
+      "Stonehenge"
+    ],
+    "kind": "place",
+    "note": "Sarsens and smaller bluestones make the rings; it is not a Druid building, however often modern robes turn up at dawn.",
+    "family": "gk:stonehenge-plain",
+    "choices": [
+      "Stonehenge",
+      "Avebury",
+      "Carnac",
+      "Callanish"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which white marble mausoleum in Agra was built by Shah Jahan for his wife Mumtaz Mahal?",
+    "answers": [
+      "Taj Mahal"
+    ],
+    "kind": "place",
+    "note": "Work began in the 1630s on the Yamuna; the four minarets lean slightly outward so they would fall away from the tomb in an earthquake.",
+    "family": "gk:taj-mahal-agra",
+    "choices": [
+      "Taj Mahal",
+      "Red Fort",
+      "Humayun's Tomb",
+      "Jama Masjid"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which elliptical Roman amphitheatre, also called the Flavian Amphitheatre, could flood for mock sea battles in its early years?",
+    "answers": [
+      "Colosseum",
+      "Coliseum",
+      "Flavian Amphitheatre"
+    ],
+    "kind": "place",
+    "note": "Vespasian began it and Titus opened it; the name comes from a colossal statue of Nero that once stood nearby.",
+    "family": "gk:colosseum-rome",
+    "choices": [
+      "Colosseum",
+      "Pantheon",
+      "Circus Maximus",
+      "Theatre of Marcellus"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which defensive wall, much of the tourist stretch rebuilt in the Ming dynasty, winds across northern China?",
+    "answers": [
+      "Great Wall of China",
+      "the Great Wall"
+    ],
+    "kind": "place",
+    "note": "It is not a single wall and it is not visible from the Moon with the naked eye; watchtowers and rammed earth do most of the surviving work.",
+    "family": "gk:great-wall-china",
+    "choices": [
+      "Great Wall of China",
+      "Hadrian's Wall",
+      "Berlin Wall",
+      "Antonine Wall"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Sydney performing-arts building, designed by Jørn Utzon, is famous for its white shell roofs?",
+    "answers": [
+      "Sydney Opera House"
+    ],
+    "kind": "place",
+    "note": "It opened in 1973 after a bitter construction saga; the shells are spherical triangles clad in white and cream tiles.",
+    "family": "gk:sydney-opera-house",
+    "choices": [
+      "Sydney Opera House",
+      "Sydney Harbour Bridge",
+      "Walt Disney Concert Hall",
+      "Oslo Opera House"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "How many cards are there in a standard modern pack of French-suited playing cards, excluding jokers?",
+    "answers": [
+      "52"
+    ],
+    "kind": "number",
+    "note": "Four suits of thirteen ranks; add two jokers and advertisers can print their logo on the extras.",
+    "family": "gk:cards-fifty-two",
+    "choices": [
+      "52",
+      "54",
+      "48",
+      "36"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which stacking-block party game, whose name comes from a Swahili verb meaning 'to build', was created by Leslie Scott?",
+    "answers": [
+      "Jenga"
+    ],
+    "kind": "text",
+    "note": "Fifty-four wooden blocks make the tower; pulling from below and placing on top is how evenings get quiet and then loud.",
+    "family": "gk:jenga-blocks",
+    "choices": [
+      "Jenga",
+      "Kapla",
+      "Uno Stacko",
+      "KerPlunk"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which murder-mystery board game, known as Clue in the United States, is set in a mansion with a candlestick and a lead pipe?",
+    "answers": [
+      "Cluedo"
+    ],
+    "kind": "text",
+    "note": "Anthony E. Pratt invented it in the 1940s; Dr Black, or Mr Boddy in America, is the body in the study.",
+    "family": "gk:cluedo-mansion",
+    "choices": [
+      "Cluedo",
+      "Guess Who?",
+      "Mystery Date",
+      "221B Baker Street"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which London crossing over the Thames, opened in 1894, has twin towers and bascules that lift for shipping, and is not the same as London Bridge?",
+    "answers": [
+      "Tower Bridge"
+    ],
+    "kind": "place",
+    "note": "The high-level walkways were once a haunt of pickpockets; the bascules still open for tall ships on a published schedule.",
+    "family": "gk:tower-bridge-thames",
+    "choices": [
+      "Tower Bridge",
+      "London Bridge",
+      "Westminster Bridge",
+      "Millennium Bridge"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 1937 suspension bridge, painted international orange, spans the strait between San Francisco and Marin County?",
+    "answers": [
+      "Golden Gate Bridge"
+    ],
+    "kind": "place",
+    "note": "Joseph Strauss was the chief engineer; the colour was meant as a primer and then stayed because it reads against sea fog.",
+    "family": "gk:golden-gate-bridge",
+    "choices": [
+      "Golden Gate Bridge",
+      "Bay Bridge",
+      "Brooklyn Bridge",
+      "George Washington Bridge"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Dubai skyscraper, opened in 2010, is the world's tallest building at 828 metres to the tip?",
+    "answers": [
+      "Burj Khalifa"
+    ],
+    "kind": "place",
+    "note": "It was named for the president of the UAE; the mixed-use tower sits on a piled raft in former military land.",
+    "family": "gk:burj-khalifa-dubai",
+    "choices": [
+      "Burj Khalifa",
+      "Shanghai Tower",
+      "Abraj Al Bait",
+      "One World Trade Center"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which White Star liner sank on her maiden voyage in 1912 after hitting an iceberg in the North Atlantic?",
+    "answers": [
+      "Titanic",
+      "RMS Titanic"
+    ],
+    "kind": "text",
+    "note": "More than 1,500 people died; the wreck was found in 1985, split in two on the seabed.",
+    "family": "gk:titanic-1912",
+    "choices": [
+      "Titanic",
+      "Lusitania",
+      "Britannic",
+      "Olympic"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Anglo-French supersonic airliner cruised at about Mach 2 from 1976 until retirement in 2003?",
+    "answers": [
+      "Concorde"
+    ],
+    "kind": "text",
+    "note": "A 2000 crash at Gonesse ended the charmed life; the last scheduled flights were London and Paris to New York.",
+    "family": "gk:concorde-mach-two",
+    "choices": [
+      "Concorde",
+      "Tupolev Tu-144",
+      "Boeing 2707",
+      "Lockheed L-2000"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In chess, what word, from Persian for a king being helpless, names the position that ends the game?",
+    "answers": [
+      "Checkmate",
+      "Mate"
+    ],
+    "kind": "text",
+    "note": "Shah mat meant the king is helpless or dead; a stalemate, by contrast, is a draw because the king is not in check.",
+    "family": "gk:checkmate-chess",
+    "choices": [
+      "Checkmate",
+      "Stalemate",
+      "Check",
+      "Resign"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 15th-century Inca citadel sits on a ridge above the Urubamba valley in Peru and was brought to global notice by Hiram Bingham in 1911?",
+    "answers": [
+      "Machu Picchu"
+    ],
+    "kind": "place",
+    "note": "Local families already knew the ruins; Bingham's Yale expedition put them on magazine covers and later on the tourist trail.",
+    "family": "gk:machu-picchu-inca",
+    "choices": [
+      "Machu Picchu",
+      "Choquequirao",
+      "Ollantaytambo",
+      "Sacsayhuamán"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Nabataean rock-cut city in Jordan, famed for the Treasury façade, is also called the rose-red city?",
+    "answers": [
+      "Petra"
+    ],
+    "kind": "place",
+    "note": "Al-Khazneh was a tomb, not a bank; Siq canyon is the theatrical way in, and UNESCO listed the site in 1985.",
+    "family": "gk:petra-nabataean",
+    "choices": [
+      "Petra",
+      "Palmyra",
+      "Jerash",
+      "Hegra"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What name is given to the monumental human figures of Rapa Nui, whose heads sit on buried bodies and whose coral eyes were once inlaid?",
+    "answers": [
+      "Moai"
+    ],
+    "kind": "text",
+    "note": "They face inland, not the sea; the 1990s excavations showed the 'heads' had torsos under the slope of soil.",
+    "family": "gk:moai-rapa-nui",
+    "choices": [
+      "Moai",
+      "Tiki",
+      "Olmec colossal heads",
+      "Kouroi"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which South Dakota mountain sculpture, carved by Gutzon Borglum, shows Washington, Jefferson, Roosevelt and Lincoln?",
+    "answers": [
+      "Mount Rushmore",
+      "Mount Rushmore National Memorial"
+    ],
+    "kind": "place",
+    "note": "The granite faces are 60 feet high; the site is also sacred to the Lakota, which is the argument the souvenir shops skip.",
+    "family": "gk:mount-rushmore-faces",
+    "choices": [
+      "Mount Rushmore",
+      "Crazy Horse Memorial",
+      "Stone Mountain",
+      "Mount Rushmore of the South"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Paris museum, a former royal palace, houses the Mona Lisa and a glass pyramid designed by I. M. Pei?",
+    "answers": [
+      "Louvre",
+      "Musée du Louvre",
+      "the Louvre"
+    ],
+    "kind": "place",
+    "note": "It opened as a public museum in 1793; the pyramid of 1989 was hated, then photographed into affection.",
+    "family": "gk:louvre-pyramid",
+    "choices": [
+      "Louvre",
+      "Musée d'Orsay",
+      "Centre Pompidou",
+      "Grand Palais"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which canal, completed in 1914, uses locks to take ships between the Atlantic and Pacific across Panama?",
+    "answers": [
+      "Panama Canal"
+    ],
+    "kind": "place",
+    "note": "The French attempt under de Lesseps failed; the United States finished it, and Panama took control at the end of 1999.",
+    "family": "gk:panama-canal-locks",
+    "choices": [
+      "Panama Canal",
+      "Suez Canal",
+      "Kiel Canal",
+      "Corinth Canal"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which sea-level canal, opened in 1869, links the Mediterranean to the Red Sea without locks?",
+    "answers": [
+      "Suez Canal"
+    ],
+    "kind": "place",
+    "note": "Ferdinand de Lesseps organised the cut; it has been closed by war more than once, most famously in 1956 and 1967–75.",
+    "family": "gk:suez-canal-1869",
+    "choices": [
+      "Suez Canal",
+      "Panama Canal",
+      "Kiel Canal",
+      "White Sea–Baltic Canal"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which undersea rail link between Folkestone and Coquelles opened in 1994 and is often nicknamed the Chunnel?",
+    "answers": [
+      "Channel Tunnel",
+      "Chunnel",
+      "Eurotunnel"
+    ],
+    "kind": "place",
+    "note": "Three tunnels run under the Strait of Dover; shuttle trains take cars, and Eurostar takes people who used to take ferries.",
+    "family": "gk:channel-tunnel-1994",
+    "choices": [
+      "Channel Tunnel",
+      "Seikan Tunnel",
+      "Gotthard Base Tunnel",
+      "Øresund Bridge"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which German passenger airship burst into flames at Lakehurst, New Jersey, in 1937, ending the age of transatlantic zeppelins?",
+    "answers": [
+      "Hindenburg",
+      "LZ 129 Hindenburg"
+    ],
+    "kind": "text",
+    "note": "Hydrogen, not helium, filled the cells; radio reporter Herbert Morrison's 'oh, the humanity' became the soundtrack.",
+    "family": "gk:hindenburg-lakehurst",
+    "choices": [
+      "Hindenburg",
+      "Graf Zeppelin",
+      "R101",
+      "Shenandoah"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "In which year did the Wright brothers make the first powered, sustained and controlled aeroplane flights at Kill Devil Hills, North Carolina?",
+    "answers": [
+      "1903"
+    ],
+    "kind": "year",
+    "note": "The Flyer managed 12 seconds on the first hop; a later flight that day covered 852 feet with Orville and Wilbur taking turns.",
+    "family": "gk:wright-1903",
+    "choices": [
+      "1903",
+      "1899",
+      "1908",
+      "1914"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which road-stud invention of Percy Shaw in 1934, named for a feline gleam, reflects headlights to mark lanes at night?",
+    "answers": [
+      "Cat's eye",
+      "Cats eye",
+      "Catseye"
+    ],
+    "kind": "text",
+    "note": "The Halifax inventor was inspired by tramlines and actual cats; rubber and a cast-iron housing make them survive being run over.",
+    "family": "gk:cats-eye-shaw",
+    "choices": [
+      "Cat's eye",
+      "Botts' dots",
+      "Rumble strip",
+      "Corner cube"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which unit of mass for gemstones is equal to 200 milligrams, and should not be confused with the purity measure for gold?",
+    "answers": [
+      "Carat"
+    ],
+    "kind": "text",
+    "note": "The gold purity unit is spelled karat in American usage; a metric carat replaced older local carats in the early 20th century.",
+    "family": "gk:carat-gems",
+    "choices": [
+      "Carat",
+      "Karat",
+      "Troy ounce",
+      "Grain"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which nautical unit of depth is equal to six feet, originally the span of a sailor's outstretched arms?",
+    "answers": [
+      "Fathom"
+    ],
+    "kind": "text",
+    "note": "Lead lines were marked in them; to fathom something is to sound its depth, which is the metaphor doing extra work.",
+    "family": "gk:fathom-six-feet",
+    "choices": [
+      "Fathom",
+      "Cable",
+      "League",
+      "Furlong"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which imperial unit of distance, still used in horse racing, is equal to 220 yards or one-eighth of a mile?",
+    "answers": [
+      "Furlong"
+    ],
+    "kind": "text",
+    "note": "It was a furrow's length in an open field; a five-furlong sprint is a short, noisy trip down the track.",
+    "family": "gk:furlong-racing",
+    "choices": [
+      "Furlong",
+      "Chain",
+      "Fathom",
+      "Rod"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What English word for a period of two weeks comes from 'fourteen nights'?",
+    "answers": [
+      "Fortnight"
+    ],
+    "kind": "text",
+    "note": "A sennight was seven nights and has almost died; payrolls and Australian news still keep the fortnight in work.",
+    "family": "gk:fortnight-two-weeks",
+    "choices": [
+      "Fortnight",
+      "Sennight",
+      "Lustrum",
+      "Olympiad"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "How many animals make up the repeating cycle of the Chinese zodiac, beginning with the Rat?",
+    "answers": [
+      "12"
+    ],
+    "kind": "number",
+    "note": "Each year is an animal; the story of the Jade Emperor's race explains why the cat is missing and the ox was pipped at the post.",
+    "family": "gk:chinese-zodiac-twelve",
+    "choices": [
+      "12",
+      "10",
+      "8",
+      "24"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "In poker, what name is given to the unbeatable five-card hand of ace, king, queen, jack and ten all in the same suit?",
+    "answers": [
+      "Royal flush"
+    ],
+    "kind": "text",
+    "note": "It is a straight flush that happens to start at 10; the odds in five-card draw are about 650,000 to one.",
+    "family": "gk:royal-flush-poker",
+    "choices": [
+      "Royal flush",
+      "Straight flush",
+      "Four of a kind",
+      "Full house"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which board game of territory, played with black and white stones on a 19-by-19 grid, originated in China as weiqi?",
+    "answers": [
+      "Go",
+      "Weiqi",
+      "Baduk"
+    ],
+    "kind": "text",
+    "note": "Japan and Korea made it a professional sport; AlphaGo's 2016 matches were the first time a computer truly frightened the top players.",
+    "family": "gk:go-weiqi-board",
+    "choices": [
+      "Go",
+      "Gomoku",
+      "Reversi",
+      "Xiangqi"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Chinese tile game, usually played with 144 tiles, mixes suits of bamboos, characters and dots with winds and dragons?",
+    "answers": [
+      "Mahjong",
+      "Mah-jongg"
+    ],
+    "kind": "text",
+    "note": "A 1920s Western craze added flowers and rules arguments; the clack of shuffling tiles is still a parlour soundtrack.",
+    "family": "gk:mahjong-tiles",
+    "choices": [
+      "Mahjong",
+      "Dominoes",
+      "Rummikub",
+      "Pai gow"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which race-and-hit board game, one of the world's oldest, uses fifteen checkers per side and a doubling cube in the modern version?",
+    "answers": [
+      "Backgammon"
+    ],
+    "kind": "text",
+    "note": "The Royal Game of Ur is a cousin; the doubling cube, from 1920s New York clubs, turned a race into a gambling instrument.",
+    "family": "gk:backgammon-checkers",
+    "choices": [
+      "Backgammon",
+      "Pachisi",
+      "Ludo",
+      "Trictrac"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which signalling system spells letters with two handheld flags, each held at a distinct angle around the body?",
+    "answers": [
+      "Semaphore",
+      "Flag semaphore"
+    ],
+    "kind": "text",
+    "note": "Chappe's earlier French semaphore used towers; the maritime two-flag code is what scouts and navies still drill.",
+    "family": "gk:semaphore-flags",
+    "choices": [
+      "Semaphore",
+      "Morse code",
+      "Wigwag",
+      "International Code of Signals"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What name is given to the official stamps struck on British gold and silver to certify fineness, overseen by the assay offices?",
+    "answers": [
+      "Hallmark",
+      "Hallmarks"
+    ],
+    "kind": "text",
+    "note": "The leopard's head is London's mark; a date letter and a sponsor's mark complete the set that antique dealers read like a diary.",
+    "family": "gk:hallmark-assay",
+    "choices": [
+      "Hallmark",
+      "Maker's mark",
+      "Touchmark",
+      "Standard mark"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which ounce, about 31.1 grams, is the standard unit for weighing gold, silver and platinum, named after a French market town?",
+    "answers": [
+      "Troy ounce"
+    ],
+    "kind": "text",
+    "note": "Troyes in Champagne lent the name; 12 troy ounces make a troy pound, which is why bullion quotes look slightly off to grocers.",
+    "family": "gk:troy-ounce-bullion",
+    "choices": [
+      "Troy ounce",
+      "Avoirdupois ounce",
+      "Apothecaries' ounce",
+      "Fluid ounce"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which traditional cask measure for beer is equal to 54 imperial gallons, larger than a barrel and smaller than a butt?",
+    "answers": [
+      "Hogshead"
+    ],
+    "kind": "text",
+    "note": "Wine hogsheads were a different size again; pub cellars still talk in firkins, kilderkins and these larger cousins.",
+    "family": "gk:hogshead-cask",
+    "choices": [
+      "Hogshead",
+      "Firkin",
+      "Kilderkin",
+      "Puncheon"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which surveying chain of 66 feet, invented by Edmund Gunter, has 100 links and makes ten square chains an acre?",
+    "answers": [
+      "Gunter's chain",
+      "Gunter chain"
+    ],
+    "kind": "text",
+    "note": "A furlong is ten chains; American townships still hide this arithmetic in the 640-acre section.",
+    "family": "gk:gunter-chain-66",
+    "choices": [
+      "Gunter's chain",
+      "Engineer's chain",
+      "Ramsden's chain",
+      "Surveyor's tape"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 19-year cycle, named for an Athenian astronomer, almost equals 235 lunar months and underpins many Easter calculations?",
+    "answers": [
+      "Metonic cycle",
+      "Metonic cycle of 19 years"
+    ],
+    "kind": "text",
+    "note": "Meton of Athens announced it in 432 BC; the golden number in a prayer book is your year in this cycle.",
+    "family": "gk:metonic-cycle-19",
+    "choices": [
+      "Metonic cycle",
+      "Callippic cycle",
+      "Saros cycle",
+      "Indiction cycle"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Revolutionary calendar of 1793, with ten-day weeks and months such as Vendémiaire and Thermidor, was abolished by Napoleon?",
+    "answers": [
+      "French Republican calendar",
+      "French Revolutionary calendar"
+    ],
+    "kind": "text",
+    "note": "Each month had three décades; poets named the days after plants, animals and tools, which is why there is a day of the watering-can.",
+    "family": "gk:french-republican-calendar",
+    "choices": [
+      "French Republican calendar",
+      "Julian calendar",
+      "Coptic calendar",
+      "Soviet calendar"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which high-visibility reddish-orange, used on the Golden Gate Bridge and on many aerospace objects, is specified for being seen against sea and sky?",
+    "answers": [
+      "International orange"
+    ],
+    "kind": "text",
+    "note": "Several slightly different recipes exist for NASA, the bridge and the military; none of them is quite the same as safety orange on a hunting vest.",
+    "family": "gk:international-orange",
+    "choices": [
+      "International orange",
+      "Safety orange",
+      "International Klein Blue",
+      "Cadmium orange"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which extremely black coating of vertically aligned carbon nanotubes, developed by Surrey NanoSystems, absorbs almost all visible light?",
+    "answers": [
+      "Vantablack"
+    ],
+    "kind": "text",
+    "note": "The name is from Vertically Aligned NanoTube Arrays; an exclusive art licence to Anish Kapoor started a very public feud with other sculptors.",
+    "family": "gk:vantablack-nanotubes",
+    "choices": [
+      "Vantablack",
+      "Musou black",
+      "Anish Kapoor black",
+      "Lampblack"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which bricklaying pattern alternates headers and stretchers in every course, giving a wall a spotted look of ends and lengths?",
+    "answers": [
+      "Flemish bond"
+    ],
+    "kind": "text",
+    "note": "English bond stacks a whole header course then a stretcher course; Flemish mixes them in the same row and needs more skill.",
+    "family": "gk:flemish-bond-brick",
+    "choices": [
+      "Flemish bond",
+      "English bond",
+      "Stretcher bond",
+      "Header bond"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "In an arch, what name is given to the wedge-shaped centre stone that locks the other voussoirs in place?",
+    "answers": [
+      "Keystone"
+    ],
+    "kind": "text",
+    "note": "It is the last piece set and the first one a cartoon villain would pull; a flattened arch still needs some version of it.",
+    "family": "gk:keystone-arch",
+    "choices": [
+      "Keystone",
+      "Springer",
+      "Impost",
+      "Skewback"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which late-medieval roof type uses projecting beams, often with carved angels, to support a hammer-beam roof as in Westminster Hall?",
+    "answers": [
+      "Hammerbeam",
+      "Hammer-beam roof",
+      "Hammer beam"
+    ],
+    "kind": "text",
+    "note": "The beams do not meet as a tie; they throw the load in a series of short cantilevers, which looks impossible from the floor.",
+    "family": "gk:hammerbeam-roof",
+    "choices": [
+      "Hammerbeam",
+      "King post",
+      "Queen post",
+      "Cruck"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which medieval English timber frame uses a pair of curved blades, often split from one tree, that rise from ground to ridge?",
+    "answers": [
+      "Cruck",
+      "Cruck frame"
+    ],
+    "kind": "text",
+    "note": "True crucks sit on the ground or a padstone; a raised cruck starts from the walls, which is how later barns cheat.",
+    "family": "gk:cruck-timber",
+    "choices": [
+      "Cruck",
+      "Box frame",
+      "Balloon frame",
+      "Post and beam"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which traditional wall infill weaves hazel or willow sticks between timber uprights and then daubs the web with clay, dung and straw?",
+    "answers": [
+      "Wattle and daub",
+      "Wattle-and-daub"
+    ],
+    "kind": "text",
+    "note": "The wattle is the basketwork; the daub cracks and is limewashed, which is why old cottages look slightly patchwork close up.",
+    "family": "gk:wattle-and-daub",
+    "choices": [
+      "Wattle and daub",
+      "Cob",
+      "Adobe",
+      "Rammed earth"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which dark green, associated with British motor racing from the 1900s, became the national racing colour in the sport's coded era?",
+    "answers": [
+      "British racing green"
+    ],
+    "kind": "text",
+    "note": "Shades vary from olive to almost black; Italian racing red and French blue were the companion national liveries.",
+    "family": "gk:british-racing-green",
+    "choices": [
+      "British racing green",
+      "British racing blue",
+      "Racing green",
+      "Jaguar green"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which sliding fastener, improved by Gideon Sundback after Whitcomb Judson's clasp locker, was named by B.F. Goodrich on rubber boots?",
+    "answers": [
+      "Zipper",
+      "Zip",
+      "Zip fastener"
+    ],
+    "kind": "text",
+    "note": "Judson's 1890s version jammed; Sundback's 1913 interlocking-tooth design is the one in your jeans, and the onomatopoeic name stuck.",
+    "family": "gk:zipper-sundback",
+    "choices": [
+      "Zipper",
+      "Press stud",
+      "Hook-and-eye",
+      "Velcro"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which polyethylene food-storage bowls, invented by Earl Tupper, were sold through party plans organised by Brownie Wise?",
+    "answers": [
+      "Tupperware"
+    ],
+    "kind": "text",
+    "note": "The burping seal was the trick; Wise's home parties in the 1950s moved the boxes out of hardware aisles and into living rooms.",
+    "family": "gk:tupperware-parties",
+    "choices": [
+      "Tupperware",
+      "Pyrex",
+      "Rubbermaid",
+      "Lock & Lock"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What British canal-slang word names a person who idly watches boats and locks, a waterside loiterer with no particular task?",
+    "answers": [
+      "Gongoozler"
+    ],
+    "kind": "text",
+    "note": "The word is attested on the waterways from the early 20th century; hire-boat holidaymakers still get stared at by professionals of the art.",
+    "family": "gk:gongoozler-canal",
+    "choices": [
+      "Gongoozler",
+      "Lock-keeper",
+      "Legger",
+      "Number one"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "In church furniture, what name is given to the hinged choir-stall ledge that supports a standing cleric, often with a carved comic scene underneath?",
+    "answers": [
+      "Misericord"
+    ],
+    "kind": "text",
+    "note": "The word means mercy: a little shelf for tired legs during long offices; medieval carvers hid wyverns, mermaids and rude husbands on the underside.",
+    "family": "gk:misericord-stall",
+    "choices": [
+      "Misericord",
+      "Piscina",
+      "Sedilia",
+      "Reredos"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What architectural term, also called a squint, names a small opening cut through a church wall so worshippers in an aisle or leper chapel could see the altar?",
+    "answers": [
+      "Hagioscope",
+      "Squint"
+    ],
+    "kind": "text",
+    "note": "The Greek roots mean holy-seeing; some point at a side altar, and some are aimed so a hermit could follow the Mass without entering the nave.",
+    "family": "gk:hagioscope-squint",
+    "choices": [
+      "Hagioscope",
+      "Oculus",
+      "Triforium",
+      "Clerestory"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What French phrase, coined from Diderot, names the witty reply you only think of once you are on the staircase leaving the party?",
+    "answers": [
+      "L'esprit de l'escalier",
+      "Esprit d'escalier",
+      "Staircase wit"
+    ],
+    "kind": "text",
+    "note": "Paradoxe sur le comédien supplies the image; German Treppenwitz is the cousin, and neither helps you in the room itself.",
+    "family": "gk:esprit-escalier",
+    "choices": [
+      "L'esprit de l'escalier",
+      "Joie de vivre",
+      "L'appel du vide",
+      "Esprit de corps"
+    ]
   }
 ]

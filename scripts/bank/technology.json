@@ -724,5 +724,950 @@
       "Pascaline",
       "Stepped Reckoner"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which company, founded by Bill Gates and Paul Allen in 1975, makes the Windows operating system and Office software?",
+    "answers": [
+      "Microsoft"
+    ],
+    "kind": "text",
+    "note": "It began in Albuquerque writing BASIC for the Altair; a 1980s deal to supply IBM with MS-DOS made the fortune.",
+    "family": "tech:microsoft-windows",
+    "choices": [
+      "Microsoft",
+      "Apple",
+      "IBM",
+      "Oracle"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which American computing giant, nicknamed Big Blue, took the name International Business Machines in 1924?",
+    "answers": [
+      "IBM",
+      "International Business Machines"
+    ],
+    "kind": "text",
+    "note": "Thomas J. Watson Sr. built the culture of dark suits; its mainframes and the 1981 PC shaped offices worldwide.",
+    "family": "tech:ibm-big-blue",
+    "choices": [
+      "IBM",
+      "Honeywell",
+      "Unisys",
+      "Hewlett-Packard"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Silicon Valley chipmaker, founded in 1968 by Robert Noyce and Gordon Moore, still makes many of the world's PC processors?",
+    "answers": [
+      "Intel"
+    ],
+    "kind": "text",
+    "note": "The name blends integrated electronics; the 4004 and then the 8086 family put x86 on every desk.",
+    "family": "tech:intel-chips",
+    "choices": [
+      "Intel",
+      "AMD",
+      "NVIDIA",
+      "Qualcomm"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What do the letters HTML stand for in the language used to structure pages on the World Wide Web?",
+    "answers": [
+      "HyperText Markup Language"
+    ],
+    "kind": "text",
+    "note": "Tim Berners-Lee wrote the first version at CERN; tags such as p and a still show the document's bones.",
+    "family": "tech:html-markup",
+    "choices": [
+      "HyperText Markup Language",
+      "Hyperlink Text Management Language",
+      "High Tech Machine Language",
+      "Home Tool Markup Language"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which programming language, created by Brendan Eich at Netscape in 1995, runs in web browsers and is not the same as Java?",
+    "answers": [
+      "JavaScript",
+      "JS"
+    ],
+    "kind": "text",
+    "note": "Eich sketched it in about ten days; the Java-like name was a marketing mash-up that still confuses newcomers.",
+    "family": "tech:javascript-eich",
+    "choices": [
+      "JavaScript",
+      "Java",
+      "TypeScript",
+      "CoffeeScript"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Google mobile operating system, based on a Linux kernel, powers most of the world's smartphones?",
+    "answers": [
+      "Android"
+    ],
+    "kind": "text",
+    "note": "Google bought Android Inc. in 2005; dessert code-names from Cupcake to Pie were a long-running in-joke.",
+    "family": "tech:android-google",
+    "choices": [
+      "Android",
+      "iOS",
+      "HarmonyOS",
+      "Windows Phone"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which video-sharing website, launched in 2005 by Chad Hurley, Steve Chen and Jawed Karim, was bought by Google the next year?",
+    "answers": [
+      "YouTube"
+    ],
+    "kind": "text",
+    "note": "The first upload was 'Me at the zoo'; a 2006 acquisition turned bedroom clips into the web's default television.",
+    "family": "tech:youtube-video",
+    "choices": [
+      "YouTube",
+      "Vimeo",
+      "Dailymotion",
+      "Twitch"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What three-letter format, introduced by Adobe in 1993, freezes a document's layout so it looks the same on any printer or screen?",
+    "answers": [
+      "PDF",
+      "Portable Document Format"
+    ],
+    "kind": "short",
+    "note": "Portable Document Format was a bet that paper layouts could travel; ISO later standardised it as ISO 32000.",
+    "family": "tech:pdf-adobe",
+    "choices": [
+      "PDF",
+      "DOC",
+      "RTF",
+      "EPS"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which lossy image format, named for the Joint Photographic Experts Group, is the usual way to store digital photos on the web?",
+    "answers": [
+      "JPEG",
+      "JPG"
+    ],
+    "kind": "short",
+    "note": "It throws away detail the eye is bad at seeing; a too-low quality setting produces the familiar blocky artefacts.",
+    "family": "tech:jpeg-photos",
+    "choices": [
+      "JPEG",
+      "PNG",
+      "GIF",
+      "TIFF"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In computing, what do the letters CPU stand for?",
+    "answers": [
+      "Central Processing Unit"
+    ],
+    "kind": "text",
+    "note": "It is the chip that executes instructions; clock speed in gigahertz became a 1990s marketing arms race.",
+    "family": "tech:cpu-central",
+    "choices": [
+      "Central Processing Unit",
+      "Computer Primary Utility",
+      "Core Peripheral Unit",
+      "Central Program Utility"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In computing, what do the letters RAM stand for, the working memory that is wiped when you power off?",
+    "answers": [
+      "Random Access Memory"
+    ],
+    "kind": "text",
+    "note": "Random access means any location can be reached in roughly the same time, unlike a tape you must rewind.",
+    "family": "tech:ram-memory",
+    "choices": [
+      "Random Access Memory",
+      "Readily Available Memory",
+      "Runtime Allocation Memory",
+      "Read Always Memory"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which pointing device, pioneered by Douglas Engelbart in the 1960s, moved from a wooden shell to every laptop trackpad's ancestor?",
+    "answers": [
+      "Mouse",
+      "Computer mouse"
+    ],
+    "kind": "text",
+    "note": "Engelbart's 1968 demo showed it beside hypertext; Xerox PARC and then Apple made the rodent a desk fixture.",
+    "family": "tech:computer-mouse",
+    "choices": [
+      "Mouse",
+      "Trackball",
+      "Light pen",
+      "Joystick"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In which year did Apple unveil the first iPhone, a widescreen iPod with touch controls and a phone, at Macworld?",
+    "answers": [
+      "2007"
+    ],
+    "kind": "year",
+    "note": "Steve Jobs's January keynote mixed calls, mail and a web browser; AT&T had US exclusivity when it shipped that June.",
+    "family": "tech:iphone-2007",
+    "choices": [
+      "2007",
+      "2005",
+      "2008",
+      "2010"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What device, whose name is an acronym for Light Amplification by Stimulated Emission of Radiation, produces a narrow beam of coherent light?",
+    "answers": [
+      "Laser"
+    ],
+    "kind": "text",
+    "note": "Theodore Maiman demonstrated the first working laser in 1960; barcode scanners and Blu-ray discs are everyday descendants.",
+    "family": "tech:laser-beam",
+    "choices": [
+      "Laser",
+      "Maser",
+      "LED",
+      "Klystron"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which wired local-network technology, invented at Xerox PARC by Robert Metcalfe, still names the sockets on most routers?",
+    "answers": [
+      "Ethernet"
+    ],
+    "kind": "text",
+    "note": "It was named for the old luminiferous ether; collision detection and later switches took it from 3 megabits to many gigabits.",
+    "family": "tech:ethernet-parc",
+    "choices": [
+      "Ethernet",
+      "Token Ring",
+      "ATM",
+      "USB"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Seattle company, founded by Jeff Bezos in 1994 as an online bookstore, later became a cloud-computing giant?",
+    "answers": [
+      "Amazon"
+    ],
+    "kind": "text",
+    "note": "The garage start-up expanded from books to everything; Amazon Web Services now rents the computers behind much of the internet.",
+    "family": "tech:amazon-bezos",
+    "choices": [
+      "Amazon",
+      "eBay",
+      "Alibaba",
+      "Walmart"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which programming language, created by James Gosling at Sun Microsystems in the 1990s, promised 'write once, run anywhere' on a virtual machine?",
+    "answers": [
+      "Java"
+    ],
+    "kind": "text",
+    "note": "It was named for coffee, not the island's software scene; Android later made it the default tongue of phone apps.",
+    "family": "tech:java-gosling",
+    "choices": [
+      "Java",
+      "JavaScript",
+      "C#",
+      "Kotlin"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which language for querying databases, originally SEQUEL at IBM, is usually abbreviated to three letters?",
+    "answers": [
+      "SQL",
+      "Structured Query Language"
+    ],
+    "kind": "short",
+    "note": "Donald Chamberlin and Raymond Boyce designed it; SELECT, FROM and WHERE still dominate spreadsheet-to-warehouse work.",
+    "family": "tech:sql-query",
+    "choices": [
+      "SQL",
+      "HTML",
+      "JSON",
+      "XML"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which internet system, designed by Paul Mockapetris in 1983, translates human-readable names such as example.com into numeric addresses?",
+    "answers": [
+      "DNS",
+      "Domain Name System"
+    ],
+    "kind": "text",
+    "note": "Without it you would type IP numbers; resolvers walk from root servers down to the zone that owns the name.",
+    "family": "tech:dns-names",
+    "choices": [
+      "DNS",
+      "DHCP",
+      "ARP",
+      "NAT"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What name is given to ordinary web traffic wrapped in TLS encryption, shown as a padlock in the browser?",
+    "answers": [
+      "HTTPS",
+      "Hypertext Transfer Protocol Secure"
+    ],
+    "kind": "text",
+    "note": "The S is for secure; certificate authorities vouch that you are talking to the site you think you are.",
+    "family": "tech:https-tls",
+    "choices": [
+      "HTTPS",
+      "HTTP",
+      "SSH",
+      "VPN"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which cryptocurrency, proposed in a 2008 paper by Satoshi Nakamoto, created a peer-to-peer electronic cash system?",
+    "answers": [
+      "Bitcoin"
+    ],
+    "kind": "text",
+    "note": "The genesis block was mined in January 2009; a 21-million coin cap and proof-of-work are the protocol's hard politics.",
+    "family": "tech:bitcoin-satoshi",
+    "choices": [
+      "Bitcoin",
+      "Ethereum",
+      "Litecoin",
+      "Dogecoin"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What word, derived from the name of mathematician al-Khwarizmi, means a step-by-step procedure a computer can follow?",
+    "answers": [
+      "Algorithm"
+    ],
+    "kind": "text",
+    "note": "Euclid's method for a greatest common divisor is an ancient one; search engines turned the word into a public argument.",
+    "family": "tech:algorithm-steps",
+    "choices": [
+      "Algorithm",
+      "Heuristic",
+      "Protocol",
+      "Firmware"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which free-software project, launched by Richard Stallman in 1983, has a recursive name meaning 'GNU's Not Unix'?",
+    "answers": [
+      "GNU"
+    ],
+    "kind": "text",
+    "note": "Copyleft licences such as the GPL were the legal engine; Linux later supplied the missing kernel and the pairing stuck.",
+    "family": "tech:gnu-stallman",
+    "choices": [
+      "GNU",
+      "Linux",
+      "BSD",
+      "Minix"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "In which year did Apple launch the Macintosh, advertised with a famous Super Bowl commercial directed by Ridley Scott?",
+    "answers": [
+      "1984"
+    ],
+    "kind": "year",
+    "note": "The Orwellian advert aired once nationally; the beige box with a mouse made graphical computing a desk product.",
+    "family": "tech:macintosh-1984",
+    "choices": [
+      "1984",
+      "1981",
+      "1986",
+      "1977"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1982 home computer by Commodore, with SID sound and VIC-II graphics, became the best-selling single computer model?",
+    "answers": [
+      "Commodore 64",
+      "C64"
+    ],
+    "kind": "text",
+    "note": "It rode a price war to dominance; bedroom coders on tape decks later staffed the 1990s games industry.",
+    "family": "tech:commodore-64",
+    "choices": [
+      "Commodore 64",
+      "ZX Spectrum",
+      "BBC Micro",
+      "Amiga 500"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which early high-level programming language, whose name is short for Formula Translation, was developed at IBM by John Backus's team?",
+    "answers": [
+      "FORTRAN",
+      "Formula Translation"
+    ],
+    "kind": "text",
+    "note": "The 1957 compiler astonished programmers used to assembler; scientific computing still speaks dialects of it.",
+    "family": "tech:fortran-backus",
+    "choices": [
+      "FORTRAN",
+      "COBOL",
+      "ALGOL",
+      "LISP"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which programming language, created by Dennis Ritchie at Bell Labs around 1972, was used to rewrite Unix and still underpins operating systems?",
+    "answers": [
+      "C"
+    ],
+    "kind": "text",
+    "note": "Kernighan and Ritchie's book taught a generation; curly braces and pointers leaked into almost every later language.",
+    "family": "tech:c-ritchie",
+    "choices": [
+      "C",
+      "C++",
+      "Pascal",
+      "B"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "In which year did Microsoft release Windows 95, the version that made the Start button a household object?",
+    "answers": [
+      "1995"
+    ],
+    "kind": "year",
+    "note": "The Rolling Stones licensed 'Start Me Up'; Plug and Play and a 32-bit kernel underneath made DOS look suddenly old.",
+    "family": "tech:windows-95-year",
+    "choices": [
+      "1995",
+      "1992",
+      "1998",
+      "2001"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What portmanteau names the smallest addressable dot of a digital image, a contraction of 'picture element'?",
+    "answers": [
+      "Pixel"
+    ],
+    "kind": "text",
+    "note": "Resolution counts them; a megapixel is a million, which camera adverts treated as a scoreboard for a decade.",
+    "family": "tech:pixel-dot",
+    "choices": [
+      "Pixel",
+      "Voxel",
+      "Texel",
+      "Bit"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which branch of algebra, named for George Boole, treats truth values with AND, OR and NOT as the logic of circuits?",
+    "answers": [
+      "Boolean algebra",
+      "Boolean logic",
+      "Boolean"
+    ],
+    "kind": "text",
+    "note": "Shannon noticed that relays could compute it; every CPU is still a cathedral of those three operations.",
+    "family": "tech:boolean-logic",
+    "choices": [
+      "Boolean algebra",
+      "Linear algebra",
+      "Modular arithmetic",
+      "Fuzzy logic"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "In software, what do the letters API stand for, the documented way for one program to talk to another?",
+    "answers": [
+      "Application Programming Interface"
+    ],
+    "kind": "text",
+    "note": "Public APIs turned websites into platforms; a breaking change in one is how other people's apps go dark.",
+    "family": "tech:api-interface",
+    "choices": [
+      "Application Programming Interface",
+      "Applied Program Instruction",
+      "Application Process Integration",
+      "Automated Protocol Interface"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What two-word term describes software whose source code is published and can be inspected, modified and shared?",
+    "answers": [
+      "Open source",
+      "Open-source"
+    ],
+    "kind": "text",
+    "note": "The Open Source Initiative coined the phrase in 1998 as a business-friendly cousin of Stallman's free software.",
+    "family": "tech:open-source-code",
+    "choices": [
+      "Open source",
+      "Closed source",
+      "Public domain",
+      "Shared software"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which removable magnetic disk, later in a 3.5-inch hard shell, was the everyday way to carry files before USB sticks?",
+    "answers": [
+      "Floppy disk",
+      "Floppy",
+      "Floppy diskette"
+    ],
+    "kind": "text",
+    "note": "IBM's 8-inch original shrank to 5.25 and then 3.5 inches; the save icon is still a picture of the last of those.",
+    "family": "tech:floppy-disk",
+    "choices": [
+      "Floppy disk",
+      "Zip disk",
+      "CD-ROM",
+      "Punch card"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which image format, created by CompuServe in 1987, is limited to 256 colours and became the web's first popular animation format?",
+    "answers": [
+      "GIF",
+      "Graphics Interchange Format"
+    ],
+    "kind": "short",
+    "note": "Steve Wilhite insisted it is pronounced jif; the 2010s memes ignored him and the patent wars alike.",
+    "family": "tech:gif-animation",
+    "choices": [
+      "GIF",
+      "PNG",
+      "JPEG",
+      "WebP"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which compressed audio format, short for MPEG-1 Audio Layer III, shrank songs enough to fill early iPods?",
+    "answers": [
+      "MP3"
+    ],
+    "kind": "short",
+    "note": "Fraunhofer's researchers led the standard; a lawsuit-era internet then made ripping CDs a household verb.",
+    "family": "tech:mp3-audio",
+    "choices": [
+      "MP3",
+      "WAV",
+      "AAC",
+      "FLAC"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What three-letter abbreviation names a private, encrypted tunnel across a public network, used to hide traffic or join a remote office?",
+    "answers": [
+      "VPN",
+      "Virtual Private Network"
+    ],
+    "kind": "text",
+    "note": "Companies first used them to join branch offices; consumer apps later sold the same idea as a privacy cloak.",
+    "family": "tech:vpn-tunnel",
+    "choices": [
+      "VPN",
+      "NAT",
+      "SSH",
+      "Tor"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which public-key encryption system, named for Rivest, Shamir and Adleman, rests on the difficulty of factoring large numbers?",
+    "answers": [
+      "RSA"
+    ],
+    "kind": "text",
+    "note": "They published it in 1977; GCHQ's earlier secret work by Cocks covered similar ground that nobody could then say out loud.",
+    "family": "tech:rsa-encryption",
+    "choices": [
+      "RSA",
+      "AES",
+      "Diffie–Hellman",
+      "ECC"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1976 key-exchange method, named for Whitfield Diffie and Martin Hellman, lets two parties agree a secret over an open line?",
+    "answers": [
+      "Diffie–Hellman",
+      "Diffie-Hellman"
+    ],
+    "kind": "text",
+    "note": "Ralph Merkle's puzzles were part of the same breakthrough; HTTPS handshakes still use descendants of the idea.",
+    "family": "tech:diffie-hellman",
+    "choices": [
+      "Diffie–Hellman",
+      "RSA",
+      "ElGamal",
+      "Kerberos"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which block cipher, standardised by NIST in 2001 after a public contest, is the Advanced Encryption Standard and was originally called Rijndael?",
+    "answers": [
+      "AES",
+      "Advanced Encryption Standard",
+      "Rijndael"
+    ],
+    "kind": "text",
+    "note": "Belgian cryptographers Vincent Rijmen and Joan Daemen won; it replaced ageing DES in almost every protocol.",
+    "family": "tech:aes-rijndael",
+    "choices": [
+      "AES",
+      "DES",
+      "Blowfish",
+      "Twofish"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What computer-architecture philosophy, championed at Berkeley and Stanford, uses a small, fast set of simple instructions?",
+    "answers": [
+      "RISC",
+      "Reduced Instruction Set Computer"
+    ],
+    "kind": "text",
+    "note": "Patterson and Hennessy popularised it; ARM later put the idea in billions of phones, which is the real victory.",
+    "family": "tech:risc-architecture",
+    "choices": [
+      "RISC",
+      "CISC",
+      "VLIW",
+      "EPIC"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1976 supercomputer, designed by Seymour Cray and shaped like a C, became the poster child of vector computing?",
+    "answers": [
+      "Cray-1"
+    ],
+    "kind": "text",
+    "note": "The bench around it hid the cooling; Los Alamos took the first, and the name Cray still means fastest in the building.",
+    "family": "tech:cray-1",
+    "choices": [
+      "Cray-1",
+      "CDC 6600",
+      "IBM Blue Gene",
+      "Connection Machine"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which DeepMind program beat 18-time Go champion Lee Sedol in 2016, a milestone once thought a decade away?",
+    "answers": [
+      "AlphaGo"
+    ],
+    "kind": "text",
+    "note": "Move 37 in game two startled commentators; a later AlphaGo Zero learned the game from scratch with no human games.",
+    "family": "tech:alphago-sedol",
+    "choices": [
+      "AlphaGo",
+      "Deep Blue",
+      "Watson",
+      "AlphaZero"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What nickname is given to Douglas Engelbart's 1968 San Francisco demonstration of the mouse, hypertext and video conferencing?",
+    "answers": [
+      "The Mother of All Demos",
+      "Mother of All Demos"
+    ],
+    "kind": "text",
+    "note": "It ran on the SDS 940 from Menlo Park over a leased line; the audience saw the office of 1984 about sixteen years early.",
+    "family": "tech:mother-of-all-demos",
+    "choices": [
+      "The Mother of All Demos",
+      "The Demo of Demos",
+      "The Alto unveiling",
+      "Macworld 1984"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which American thinker coined the word 'hypertext' in the 1960s and spent decades on the unfinished Project Xanadu?",
+    "answers": [
+      "Ted Nelson",
+      "Theodor Holm Nelson"
+    ],
+    "kind": "name",
+    "note": "Literary Machines set out the vision; the web that arrived was simpler, one-way, and not the docuverse he wanted.",
+    "family": "tech:ted-nelson-xanadu",
+    "choices": [
+      "Ted Nelson",
+      "Vannevar Bush",
+      "Tim Berners-Lee",
+      "Douglas Engelbart"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which pre-web internet protocol from the University of Minnesota, launched in 1991, organised information as nested menus of files?",
+    "answers": [
+      "Gopher"
+    ],
+    "kind": "text",
+    "note": "It was simpler than HTTP and briefly everywhere on campus; the web's graphics and hyperlinks then ate its lunch.",
+    "family": "tech:gopher-menus",
+    "choices": [
+      "Gopher",
+      "FTP",
+      "WAIS",
+      "Usenet"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which worldwide distributed discussion system, begun in 1979 at Duke, is organised into newsgroups such as rec.arts.sf?",
+    "answers": [
+      "Usenet"
+    ],
+    "kind": "text",
+    "note": "UUCP bang paths gave way to NNTP; FAQs, trolls and the September that never ended all grew in those hierarchies.",
+    "family": "tech:usenet-news",
+    "choices": [
+      "Usenet",
+      "FidoNet",
+      "BITNET",
+      "IRC"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which real-time chat protocol, created by Jarkko Oikarinen in Finland in 1988, organises users into channels with hash-sign names?",
+    "answers": [
+      "IRC",
+      "Internet Relay Chat"
+    ],
+    "kind": "text",
+    "note": "Netsplit became a vocabulary item; EFNet, Libera and a thousand small nets still keep the slash-command religion.",
+    "family": "tech:irc-chat",
+    "choices": [
+      "IRC",
+      "XMPP",
+      "SILC",
+      "MUD"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which programming language, invented by John McCarthy in 1958, is built around lists and gave artificial intelligence its first lingua franca?",
+    "answers": [
+      "Lisp",
+      "LISt Processor"
+    ],
+    "kind": "text",
+    "note": "The name is from LISt Processor; parentheses, garbage collection and homoiconicity all showed up here first.",
+    "family": "tech:lisp-mccarthy",
+    "choices": [
+      "Lisp",
+      "Prolog",
+      "Fortran",
+      "Smalltalk"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which business-oriented language of 1959, strongly associated with Grace Hopper's evangelism, still runs on many mainframes?",
+    "answers": [
+      "COBOL"
+    ],
+    "kind": "text",
+    "note": "The name is COmmon Business-Oriented Language; the Y2K panic and later COVID unemployment systems revealed how much of it remains.",
+    "family": "tech:cobol-business",
+    "choices": [
+      "COBOL",
+      "FORTRAN",
+      "ALGOL",
+      "PL/I"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 8-bit microprocessor, designed by Chuck Peddle at MOS Technology in 1975, powered the Apple II, Commodore 64 and NES?",
+    "answers": [
+      "MOS 6502",
+      "6502"
+    ],
+    "kind": "text",
+    "note": "It undercut the 6800 on price; a cheap chip is why 1980s bedrooms could afford a computer at all.",
+    "family": "tech:mos-6502",
+    "choices": [
+      "MOS 6502",
+      "Zilog Z80",
+      "Intel 8080",
+      "Motorola 68000"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1985 Commodore home computer, designed around Jay Miner's custom chips, offered preemptive multitasking and a famous bouncing ball demo?",
+    "answers": [
+      "Amiga",
+      "Commodore Amiga"
+    ],
+    "kind": "text",
+    "note": "Agnus, Denise and Paula were the chipset's nicknames; video Toaster later made it a TV-studio secret weapon.",
+    "family": "tech:amiga-commodore",
+    "choices": [
+      "Amiga",
+      "Atari ST",
+      "Macintosh",
+      "Acorn Archimedes"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1991 encryption program by Phil Zimmermann, whose name is Pretty Good Privacy, brought public-key mail to activists and journalists?",
+    "answers": [
+      "PGP",
+      "Pretty Good Privacy"
+    ],
+    "kind": "text",
+    "note": "Zimmermann posted it as a human-rights tool and then fought a munitions-export investigation; OpenPGP is the later standard.",
+    "family": "tech:pgp-zimmermann",
+    "choices": [
+      "PGP",
+      "GPG",
+      "SSL",
+      "S/MIME"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which anonymity network, short for The Onion Router, bounces traffic through volunteer relays so no single hop sees both ends?",
+    "answers": [
+      "Tor",
+      "The Onion Router"
+    ],
+    "kind": "text",
+    "note": "The idea began in a US Naval Research Lab paper; a browser bundle later made onion routing a journalist's habit.",
+    "family": "tech:tor-onion",
+    "choices": [
+      "Tor",
+      "I2P",
+      "VPN",
+      "Freenet"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1941 electromechanical computer by Konrad Zuse in Berlin is often called the first working programmable, Turing-complete digital machine?",
+    "answers": [
+      "Z3",
+      "Zuse Z3"
+    ],
+    "kind": "text",
+    "note": "It used relays rather than valves; Allied bombs destroyed the original, and a replica later showed that the program control really did work.",
+    "family": "tech:zuse-z3",
+    "choices": [
+      "Z3",
+      "Z1",
+      "Colossus",
+      "Harvard Mark I"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1948 Manchester machine, officially the Small-Scale Experimental Machine, ran the first stored-program electronic computation?",
+    "answers": [
+      "Manchester Baby",
+      "SSEM",
+      "Baby"
+    ],
+    "kind": "text",
+    "note": "Freddie Williams and Tom Kilburn's cathode-ray tube stored the bits; a 21 June 1948 program found the highest factor of a number.",
+    "family": "tech:manchester-baby",
+    "choices": [
+      "Manchester Baby",
+      "EDSAC",
+      "EDVAC",
+      "UNIVAC"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1963 Ivan Sutherland program on MIT's TX-2, controlled with a light pen, is considered the ancestor of computer-aided design?",
+    "answers": [
+      "Sketchpad"
+    ],
+    "kind": "text",
+    "note": "It introduced constraints, instance drawing and the idea of a graphical user sitting at a screen rather than a printer.",
+    "family": "tech:sketchpad-sutherland",
+    "choices": [
+      "Sketchpad",
+      "AutoCAD",
+      "NLS",
+      "Smalltalk"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1973 Xerox PARC workstation, never sold to the public, combined a bitmapped GUI, mouse and Ethernet and later inspired the Macintosh?",
+    "answers": [
+      "Alto",
+      "Xerox Alto"
+    ],
+    "kind": "text",
+    "note": "Only a couple of thousand were built for researchers; Jobs's 1979 visit to PARC is the founding myth of the Lisa and Mac.",
+    "family": "tech:xerox-alto",
+    "choices": [
+      "Alto",
+      "Xerox Star",
+      "Lisa",
+      "Apollo"
+    ]
   }
 ]

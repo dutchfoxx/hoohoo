@@ -4,9 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev --hostname 0.0.0.0 --port 4721",
-    "predev": "python3 scripts/unpack_maps.py",
-    "prebuild": "python3 scripts/unpack_maps.py",
-    "pretest": "python3 scripts/unpack_maps.py",
+    "predev": "node scripts/unpack-maps.mjs",
+    "prebuild": "node scripts/unpack-maps.mjs",
+    "pretest": "node scripts/unpack-maps.mjs",
     "build": "next build",
     "start": "next start --hostname 0.0.0.0 --port 4721",
     "lint": "eslint",

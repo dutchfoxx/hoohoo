@@ -744,5 +744,936 @@
       "Beau Travail",
       "Cléo from 5 to 7"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which 1939 musical sends Dorothy Gale over the rainbow to the Emerald City along a yellow brick road?",
+    "answers": [
+      "The Wizard of Oz",
+      "Wizard of Oz"
+    ],
+    "kind": "text",
+    "note": "The ruby slippers were silver in the book. MGM changed them because red photographed better in the new Technicolor.",
+    "family": "film:wizard-of-oz",
+    "choices": [
+      "The Wizard of Oz",
+      "Mary Poppins",
+      "Labyrinth",
+      "The NeverEnding Story"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 1997 James Cameron film about the sinking of an ocean liner was the first to gross a billion dollars?",
+    "answers": [
+      "Titanic"
+    ],
+    "kind": "text",
+    "note": "The ship broke in two on the seafloor; the film broke records until Cameron beat himself with 'Avatar'.",
+    "family": "film:titanic",
+    "choices": [
+      "Titanic",
+      "Pearl Harbor",
+      "The Poseidon Adventure",
+      "A Night to Remember"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 1972 Francis Ford Coppola crime saga opens with a wedding and a request made on the day of a daughter's marriage?",
+    "answers": [
+      "The Godfather"
+    ],
+    "kind": "text",
+    "note": "Brando stuffed his cheeks with cotton for the screen test. The studio wanted almost anyone else; the horse later argued back.",
+    "family": "film:godfather",
+    "choices": [
+      "The Godfather",
+      "Goodfellas",
+      "Scarface",
+      "Once Upon a Time in America"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 1994 Robert Zemeckis film follows a slow-talking Alabaman through decades of American history on a park bench?",
+    "answers": [
+      "Forrest Gump"
+    ],
+    "kind": "text",
+    "note": "The CGI ping-pong and presidential handshakes were magic tricks. The box of chocolates line was not in Winston Groom's novel.",
+    "family": "film:forrest-gump",
+    "choices": [
+      "Forrest Gump",
+      "Rain Man",
+      "Big",
+      "The Green Mile"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 1990 John Hughes comedy strands a boy in a Chicago suburb defending the house from two bungling burglars?",
+    "answers": [
+      "Home Alone"
+    ],
+    "kind": "text",
+    "note": "The studio thought the budget was madness for a kids' film. Macaulay Culkin's scream then paid for a lot of tarantulas.",
+    "family": "film:home-alone",
+    "choices": [
+      "Home Alone",
+      "Uncle Buck",
+      "Mrs. Doubtfire",
+      "Dennis the Menace"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In 'Star Trek', what is the name of the starship commanded by Captain James T. Kirk?",
+    "answers": [
+      "USS Enterprise",
+      "Enterprise",
+      "The Enterprise"
+    ],
+    "kind": "text",
+    "note": "NCC-1701 was designed to look unlike aeroplanes or rockets. Gene Roddenberry wanted a wagon train to the stars.",
+    "family": "film:enterprise",
+    "choices": [
+      "USS Enterprise",
+      "USS Voyager",
+      "USS Defiant",
+      "Battlestar Galactica"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In which fictional city does Batman protect the citizens from the Joker, Penguin, and other villains?",
+    "answers": [
+      "Gotham City",
+      "Gotham"
+    ],
+    "kind": "place",
+    "note": "The name was borrowed from a comic nickname for New York. Tim Burton later made it look like a cathedral that had a nightmare.",
+    "family": "film:gotham",
+    "choices": [
+      "Gotham City",
+      "Metropolis",
+      "Star City",
+      "Central City"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Peter Jackson film trilogy, adapted from J. R. R. Tolkien, follows a hobbit's quest to destroy a ring in Mount Doom?",
+    "answers": [
+      "The Lord of the Rings",
+      "Lord of the Rings"
+    ],
+    "kind": "text",
+    "note": "New Zealand became Middle-earth for a generation. The trilogy's eleven Oscars for 'Return of the King' arrived in a single night.",
+    "family": "film:lotr-films",
+    "choices": [
+      "The Lord of the Rings",
+      "The Hobbit",
+      "Willow",
+      "The Chronicles of Narnia"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who directed both 'Titanic' and 'Avatar', two of the highest-grossing films ever made?",
+    "answers": [
+      "James Cameron",
+      "Cameron"
+    ],
+    "kind": "name",
+    "note": "He also went to the real Titanic in a submersible, because apparently the fake ship was not wet enough.",
+    "family": "film:james-cameron",
+    "choices": [
+      "James Cameron",
+      "Steven Spielberg",
+      "Christopher Nolan",
+      "Ridley Scott"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 1979 Ridley Scott science-fiction horror film follows warrant officer Ellen Ripley against a creature on the Nostromo?",
+    "answers": [
+      "Alien"
+    ],
+    "kind": "text",
+    "note": "The xenomorph was designed by H. R. Giger. A studio executive wanted a more upbeat ending; Ripley and the cat declined.",
+    "family": "film:alien",
+    "choices": [
+      "Alien",
+      "The Thing",
+      "Predator",
+      "Event Horizon"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 1984 James Cameron film stars Arnold Schwarzenegger as a cyborg assassin sent back from a machine-ruled future?",
+    "answers": [
+      "The Terminator"
+    ],
+    "kind": "text",
+    "note": "The glowing-eye chrome skeleton was so expensive they hid it until the end, accidentally inventing a franchise's best teaser.",
+    "family": "film:terminator",
+    "choices": [
+      "The Terminator",
+      "RoboCop",
+      "Total Recall",
+      "Predator"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which HBO fantasy series, adapted from George R. R. Martin's books, fights over the Iron Throne of Westeros?",
+    "answers": [
+      "Game of Thrones"
+    ],
+    "kind": "text",
+    "note": "The show outran the novels and then improvised an ending that still starts arguments in pubs that otherwise get along.",
+    "family": "film:game-of-thrones",
+    "choices": [
+      "Game of Thrones",
+      "The Witcher",
+      "House of the Dragon",
+      "Vikings"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 2013 Disney film features the ice queen Elsa and the earworm anthem 'Let It Go'?",
+    "answers": [
+      "Frozen"
+    ],
+    "kind": "text",
+    "note": "Idina Menzel recorded the vocal in a single heroic session. Parents of small children have not forgiven the film since.",
+    "family": "film:frozen",
+    "choices": [
+      "Frozen",
+      "Tangled",
+      "Brave",
+      "Moana"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 1988 John McTiernan action film strands New York cop John McClane in a Los Angeles skyscraper on Christmas Eve?",
+    "answers": [
+      "Die Hard"
+    ],
+    "kind": "text",
+    "note": "Fox wanted to title it 'Die Hard' after Roderick Thorp's novel. Bruce Willis was then a comedy star, which made the explosions funnier.",
+    "family": "film:die-hard",
+    "choices": [
+      "Die Hard",
+      "Lethal Weapon",
+      "Speed",
+      "The Towering Inferno"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 1976 boxing film, written by and starring Sylvester Stallone, follows a Philadelphia underdog to a title shot?",
+    "answers": [
+      "Rocky"
+    ],
+    "kind": "text",
+    "note": "Stallone refused to sell the script unless he could star. The museum steps later became a tourist gym.",
+    "family": "film:rocky",
+    "choices": [
+      "Rocky",
+      "Raging Bull",
+      "The Fighter",
+      "Creed"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In which year was the original 'Star Wars' film first released in cinemas?",
+    "answers": [
+      "1977"
+    ],
+    "kind": "year",
+    "note": "20th Century Fox was so unsure that it sold merchandising cheap. The queues then ate a summer and invented modern fandom.",
+    "family": "film:star-wars-year",
+    "choices": [
+      "1977",
+      "1975",
+      "1980",
+      "1983"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1982 Ridley Scott film, based on Philip K. Dick, follows blade runner Rick Deckard hunting replicants in rainy Los Angeles?",
+    "answers": [
+      "Blade Runner"
+    ],
+    "kind": "text",
+    "note": "The voice-over and ending were fought over for decades. 'Tears in rain' survived every cut because it is almost too good.",
+    "family": "film:blade-runner",
+    "choices": [
+      "Blade Runner",
+      "Total Recall",
+      "Gattaca",
+      "Minority Report"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1979 Francis Ford Coppola Vietnam War film, loosely inspired by 'Heart of Darkness', sends Captain Willard upriver to Colonel Kurtz?",
+    "answers": [
+      "Apocalypse Now"
+    ],
+    "kind": "text",
+    "note": "The shoot in the Philippines went insane, Marlon Brando arrived overweight, and a water buffalo was really slaughtered on camera.",
+    "family": "film:apocalypse-now",
+    "choices": [
+      "Apocalypse Now",
+      "Platoon",
+      "Full Metal Jacket",
+      "The Deer Hunter"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1990 Martin Scorsese film follows Henry Hill from the Lucchese family to the witness protection programme?",
+    "answers": [
+      "Goodfellas"
+    ],
+    "kind": "text",
+    "note": "The Copacabana tracking shot was done in a real nightclub. Joe Pesci's 'funny how' scene was based on a true scare.",
+    "family": "film:goodfellas",
+    "choices": [
+      "Goodfellas",
+      "Casino",
+      "Donnie Brasco",
+      "Mean Streets"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 2001 Jean-Pierre Jeunet film follows a Parisian waitress who decides to fix the lives around her?",
+    "answers": [
+      "Amélie",
+      "Le Fabuleux Destin d'Amélie Poulain",
+      "Amelie"
+    ],
+    "kind": "text",
+    "note": "Montmartre has been trying to live up to the colour grade ever since. The gnome travels farther than most backpackers.",
+    "family": "film:amelie",
+    "choices": [
+      "Amélie",
+      "The Intouchables",
+      "Amour",
+      "Paris, je t'aime"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 2000 Ang Lee wuxia romance made flying swordsmen and a bamboo-forest duel a global art-house hit?",
+    "answers": [
+      "Crouching Tiger, Hidden Dragon"
+    ],
+    "kind": "text",
+    "note": "Chow Yun-fat and Michelle Yeoh trained for months. The English title is a Chinese idiom for hidden masters, not wildlife.",
+    "family": "film:crouching-tiger",
+    "choices": [
+      "Crouching Tiger, Hidden Dragon",
+      "Hero",
+      "House of Flying Daggers",
+      "The Grandmaster"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 2006 Guillermo del Toro film follows a girl who meets a faun in fascist Spain and is given three fairy-tale tasks?",
+    "answers": [
+      "Pan's Labyrinth",
+      "El laberinto del fauno"
+    ],
+    "kind": "text",
+    "note": "The Pale Man's eyes-in-hands still ruin dinners. Del Toro called it a parable about disobedience as a moral duty.",
+    "family": "film:pans-labyrinth",
+    "choices": [
+      "Pan's Labyrinth",
+      "The Devil's Backbone",
+      "The Shape of Water",
+      "Crimson Peak"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1957 Ingmar Bergman film has a knight play chess with Death on a Swedish shore during the plague?",
+    "answers": [
+      "The Seventh Seal",
+      "Det sjunde inseglet"
+    ],
+    "kind": "text",
+    "note": "Bergman shot the chess game quickly because a cloud was moving. It became the most parodied serious scene in cinema.",
+    "family": "film:seventh-seal",
+    "choices": [
+      "The Seventh Seal",
+      "Wild Strawberries",
+      "Persona",
+      "Fanny and Alexander"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1948 Vittorio De Sica neorealist film follows a poor Roman whose bicycle, essential to his job, is stolen?",
+    "answers": [
+      "Bicycle Thieves",
+      "The Bicycle Thief",
+      "Ladri di biciclette"
+    ],
+    "kind": "text",
+    "note": "De Sica cast non-professionals. The boy Ricci is the film's conscience, and the last shot still refuses a tidy moral.",
+    "family": "film:bicycle-thieves",
+    "choices": [
+      "Bicycle Thieves",
+      "Umberto D.",
+      "Rome, Open City",
+      "La Strada"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 2002 Brazilian film, directed by Fernando Meirelles, follows Rocket growing up amid drug gangs in a Rio favela?",
+    "answers": [
+      "City of God",
+      "Cidade de Deus"
+    ],
+    "kind": "text",
+    "note": "Many actors were first-timers from the favelas. The chicken-chase opening is funny until you realise it is a war film.",
+    "family": "film:city-of-god",
+    "choices": [
+      "City of God",
+      "Elite Squad",
+      "Pixote",
+      "Central Station"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1955 Satyajit Ray film, the first of the Apu Trilogy, follows a boy in a Bengali village as poverty closes in?",
+    "answers": [
+      "Pather Panchali"
+    ],
+    "kind": "text",
+    "note": "Ray pawned his wife's jewellery to finish it. The train through the fields later became Indian cinema's visiting card.",
+    "family": "film:pather-panchali",
+    "choices": [
+      "Pather Panchali",
+      "Aparajito",
+      "The World of Apu",
+      "Charulata"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1953 Yasujirō Ozu film follows an ageing couple's disappointing visit to their busy children in Tokyo?",
+    "answers": [
+      "Tokyo Story",
+      "Tokyo Monogatari"
+    ],
+    "kind": "text",
+    "note": "Ozu shot from a tatami-mat height and cut without dissolves. The gentle style is a trap: the ending is quietly ruthless.",
+    "family": "film:tokyo-story",
+    "choices": [
+      "Tokyo Story",
+      "Late Spring",
+      "An Autumn Afternoon",
+      "Good Morning"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1963 Federico Fellini film about a blocked director, titled after how many features he had made, blurs dreams and sets?",
+    "answers": [
+      "8½",
+      "Eight and a Half",
+      "Otto e mezzo"
+    ],
+    "kind": "text",
+    "note": "The title counts seven features and two shorts. Marcello Mastroianni's hat and the traffic jam still mean 'director in crisis'.",
+    "family": "film:eight-and-a-half",
+    "choices": [
+      "8½",
+      "La Dolce Vita",
+      "Amarcord",
+      "And the Ship Sails On"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 2017 Jordan Peele horror film turns a meet-the-parents weekend into a satire of liberal racism?",
+    "answers": [
+      "Get Out"
+    ],
+    "kind": "text",
+    "note": "The Sunken Place became a meme and a thesis. Peele's script held the twist until the auction, then made the laugh catch.",
+    "family": "film:get-out",
+    "choices": [
+      "Get Out",
+      "Us",
+      "Nope",
+      "Candyman"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1996 Coen brothers crime comedy, set in frozen Minnesota, follows a pregnant police chief and a botched kidnapping?",
+    "answers": [
+      "Fargo"
+    ],
+    "kind": "text",
+    "note": "The 'true story' caption was a fib. Frances McDormand's Marge became the rare detective whose appetite is the point.",
+    "family": "film:fargo",
+    "choices": [
+      "Fargo",
+      "No Country for Old Men",
+      "Blood Simple",
+      "Miller's Crossing"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 2004 Michel Gondry film, written by Charlie Kaufman, lets a couple erase each other from their memories?",
+    "answers": [
+      "Eternal Sunshine of the Spotless Mind"
+    ],
+    "kind": "text",
+    "note": "The title is from Alexander Pope. Jim Carrey underplayed for once, and the beach house falling apart is the breakup.",
+    "family": "film:eternal-sunshine",
+    "choices": [
+      "Eternal Sunshine of the Spotless Mind",
+      "Being John Malkovich",
+      "Adaptation",
+      "Synecdoche, New York"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1993 Jane Campion film stars Holly Hunter as a mute Scotswoman whose piano arrives on a New Zealand beach?",
+    "answers": [
+      "The Piano"
+    ],
+    "kind": "text",
+    "note": "Hunter learned the pieces and stayed silent for the shoot. The finger, the sea, and the blue piano still start arguments.",
+    "family": "film:the-piano",
+    "choices": [
+      "The Piano",
+      "Portrait of a Lady on Fire",
+      "The Power of the Dog",
+      "Bright Star"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 2002 Niki Caro film, adapted from a Witi Ihimaera novel, follows a Māori girl who is destined to ride a whale?",
+    "answers": [
+      "Whale Rider"
+    ],
+    "kind": "text",
+    "note": "Keisha Castle-Hughes was twelve and later an Oscar nominee. The ending on the water still wrecks dry-eyed uncles.",
+    "family": "film:whale-rider",
+    "choices": [
+      "Whale Rider",
+      "Once Were Warriors",
+      "The Piano",
+      "Hunt for the Wilderpeople"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 2006 German film follows a Stasi agent who begins to protect the playwright he is assigned to watch?",
+    "answers": [
+      "The Lives of Others",
+      "Das Leben der Anderen"
+    ],
+    "kind": "text",
+    "note": "Ulrich Mühe's quiet face did more than gadgets. The final dedication in the bookshop is a punchline earned the hard way.",
+    "family": "film:lives-of-others",
+    "choices": [
+      "The Lives of Others",
+      "Good Bye, Lenin!",
+      "The Baader Meinhof Complex",
+      "Never Look Away"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1962 David Lean epic follows T. E. Lawrence across the Arab Revolt, with a desert that becomes a character?",
+    "answers": [
+      "Lawrence of Arabia"
+    ],
+    "kind": "text",
+    "note": "Peter O'Toole's blue eyes were helped by makeup. Noël Coward joked he should have been called Florence of Arabia.",
+    "family": "film:lawrence-of-arabia",
+    "choices": [
+      "Lawrence of Arabia",
+      "Doctor Zhivago",
+      "The Bridge on the River Kwai",
+      "Ryan's Daughter"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1925 Sergei Eisenstein silent film is famous for the Odessa Steps massacre sequence?",
+    "answers": [
+      "Battleship Potemkin",
+      "The Battleship Potemkin",
+      "Bronenosets Potyomkin"
+    ],
+    "kind": "text",
+    "note": "The pram bouncing down the steps has been quoted from 'The Untouchables' to 'The Godfather Part II'. The mutiny was real; the steps were cinema.",
+    "family": "film:battleship-potemkin",
+    "choices": [
+      "Battleship Potemkin",
+      "October",
+      "Strike",
+      "Man with a Movie Camera"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1928 Carl Theodor Dreyer silent film is built almost entirely from close-ups of Maria Falconetti as Joan of Arc?",
+    "answers": [
+      "The Passion of Joan of Arc",
+      "La Passion de Jeanne d'Arc"
+    ],
+    "kind": "text",
+    "note": "The original negative was lost in a fire, then a print turned up in a Danish mental hospital in the 1980s, because of course it did.",
+    "family": "film:passion-of-joan",
+    "choices": [
+      "The Passion of Joan of Arc",
+      "Ordet",
+      "Day of Wrath",
+      "Vampyr"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1966 Ingmar Bergman film merges two women's faces and identities in a house by the sea?",
+    "answers": [
+      "Persona"
+    ],
+    "kind": "text",
+    "note": "Liv Ullmann and Bibi Andersson share a close-up that still looks like a magic trick. Bergman called it a poem, not a puzzle.",
+    "family": "film:persona",
+    "choices": [
+      "Persona",
+      "Cries and Whispers",
+      "Hour of the Wolf",
+      "Through a Glass Darkly"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1979 Andrei Tarkovsky film follows three men into a forbidden Zone to reach a room that grants wishes?",
+    "answers": [
+      "Stalker"
+    ],
+    "kind": "text",
+    "note": "The poisoned locations near Tallinn may have killed crew later. The Zone is soggy, industrial, and somehow sacred.",
+    "family": "film:stalker",
+    "choices": [
+      "Stalker",
+      "Solaris",
+      "The Mirror",
+      "Andrei Rublev"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1966 Gillo Pontecorvo film reconstructs the FLN's fight against French paratroopers with a newsreel look?",
+    "answers": [
+      "The Battle of Algiers",
+      "La battaglia di Algeri"
+    ],
+    "kind": "text",
+    "note": "It was banned in France for years and later studied by armies and revolutionaries alike, which is a grim kind of film school.",
+    "family": "film:battle-of-algiers",
+    "choices": [
+      "The Battle of Algiers",
+      "Z",
+      "The Battle of Chile",
+      "Burn!"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 2000 Wong Kar-wai film follows two neighbours in 1960s Hong Kong who never quite have an affair?",
+    "answers": [
+      "In the Mood for Love",
+      "Fa yeung nin wah"
+    ],
+    "kind": "text",
+    "note": "Maggie Cheung's cheongsams and Shigeru Umebayashi's waltz do most of the talking. The whisper into the Angkor ruin is the ending.",
+    "family": "film:in-the-mood-for-love",
+    "choices": [
+      "In the Mood for Love",
+      "Chungking Express",
+      "Happy Together",
+      "2046"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1985 Elem Klimov film drags a Belarusian boy through Nazi occupation until his hair has gone white?",
+    "answers": [
+      "Come and See",
+      "Idi i smotri"
+    ],
+    "kind": "text",
+    "note": "Klimov used live ammunition and a hypnotist for the young lead. It is less a war film than a refusal to look away.",
+    "family": "film:come-and-see",
+    "choices": [
+      "Come and See",
+      "Ivan's Childhood",
+      "The Ascent",
+      "Ballad of a Soldier"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1969 Sergei Parajanov film is a series of tableau vivants about the Armenian bard Sayat-Nova?",
+    "answers": [
+      "The Colour of Pomegranates",
+      "The Color of Pomegranates",
+      "Sayat-Nova"
+    ],
+    "kind": "text",
+    "note": "Books bleed, peacocks pose, and linear story is politely shown the door. Soviet censors were not amused; artists still are.",
+    "family": "film:colour-of-pomegranates",
+    "choices": [
+      "The Colour of Pomegranates",
+      "Shadows of Forgotten Ancestors",
+      "Andrei Rublev",
+      "The Legend of Suram Fortress"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1990 Abbas Kiarostami film restages a real trial of a man who impersonated a famous Iranian director?",
+    "answers": [
+      "Close-Up",
+      "Nema-ye Nazdik"
+    ],
+    "kind": "text",
+    "note": "Hossain Sabzian plays himself, as do the family he fooled. Kiarostami turns a fraud case into a hymn to cinephilia.",
+    "family": "film:close-up",
+    "choices": [
+      "Close-Up",
+      "Taste of Cherry",
+      "Where Is the Friend's House?",
+      "The Salesman"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1964 Hiroshi Teshigahara film, from a Kōbō Abe novel, traps a man in a sand pit with a widow who must shovel or be buried?",
+    "answers": [
+      "Woman in the Dunes",
+      "Suna no onna"
+    ],
+    "kind": "text",
+    "note": "The sand gets everywhere, including the soundtrack. It is an erotic desert and a labour camp in the same dune.",
+    "family": "film:woman-in-the-dunes",
+    "choices": [
+      "Woman in the Dunes",
+      "The Face of Another",
+      "Pitfall",
+      "Onibaba"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1973 Víctor Erice film follows a Castilian girl who meets a wounded Republican soldier and thinks he is Frankenstein's monster?",
+    "answers": [
+      "The Spirit of the Beehive",
+      "El espíritu de la colmena"
+    ],
+    "kind": "text",
+    "note": "Ana Torrent's stare is the whole Civil War in miniature. The beehive windows of the house hum with a dictatorship's quiet.",
+    "family": "film:spirit-of-the-beehive",
+    "choices": [
+      "The Spirit of the Beehive",
+      "Cría Cuervos",
+      "The Hunt",
+      "Cria"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1999 Claire Denis film transposes Melville's 'Billy Budd' to French Foreign Legionnaires in Djibouti?",
+    "answers": [
+      "Beau Travail"
+    ],
+    "kind": "text",
+    "note": "Denis Lavant's closing dance to 'The Rhythm of the Night' is one of cinema's great afterlives: the body keeps the score.",
+    "family": "film:beau-travail",
+    "choices": [
+      "Beau Travail",
+      "White Material",
+      "Chocolat",
+      "35 Shots of Rum"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 2010 Palme d'Or winner by Apichatpong Weerasethakul follows a Thai man who can recall his past lives, including as a buffalo and a ghost?",
+    "answers": [
+      "Uncle Boonmee Who Can Recall His Past Lives",
+      "Uncle Boonmee",
+      "Loong Boonmee raleuk chat"
+    ],
+    "kind": "text",
+    "note": "A princess has an encounter with a catfish and a monkey ghost sits down to dinner. It is gentler than that sentence sounds.",
+    "family": "film:uncle-boonmee",
+    "choices": [
+      "Uncle Boonmee Who Can Recall His Past Lives",
+      "Tropical Malady",
+      "Cemetery of Splendour",
+      "Memoria"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 2000 Edward Yang film follows a Taipei family through a year of weddings, a shooting, and a child's camera?",
+    "answers": [
+      "Yi Yi",
+      "A One and a Two"
+    ],
+    "kind": "text",
+    "note": "NJ's reunion with an old flame in Japan is almost a second film. Yang died too soon; this one feels like a whole life.",
+    "family": "film:yi-yi",
+    "choices": [
+      "Yi Yi",
+      "A Brighter Summer Day",
+      "Taipei Story",
+      "The Terrorizers"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1948 Powell and Pressburger film follows a ballerina torn between love and a pair of enchanted crimson slippers?",
+    "answers": [
+      "The Red Shoes"
+    ],
+    "kind": "text",
+    "note": "Moira Shearer was a real dancer. The ballet-within-the-film is seventeen minutes of pure cinema, and then the railway.",
+    "family": "film:red-shoes",
+    "choices": [
+      "The Red Shoes",
+      "Black Narcissus",
+      "The Tales of Hoffmann",
+      "A Matter of Life and Death"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1955 Carl Theodor Dreyer film of faith and resurrection is set in a Jutland parish and ends with a miracle some still debate?",
+    "answers": [
+      "Ordet",
+      "The Word"
+    ],
+    "kind": "text",
+    "note": "The camera barely blinks. When Inger sits up, even sceptics have been known to go quiet in the aisle.",
+    "family": "film:ordet",
+    "choices": [
+      "Ordet",
+      "Day of Wrath",
+      "Gertrud",
+      "The Passion of Joan of Arc"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1989 Hou Hsiao-hsien film, the first to address Taiwan's White Terror on screen, follows the Lin family around the 228 Incident?",
+    "answers": [
+      "A City of Sadness",
+      "Beiqing chengshi"
+    ],
+    "kind": "text",
+    "note": "Tony Leung's deaf photographer cannot speak Mandarin, a political fact made flesh. Hou shoots history from the next room.",
+    "family": "film:city-of-sadness",
+    "choices": [
+      "A City of Sadness",
+      "The Puppetmaster",
+      "A Time to Live, a Time to Die",
+      "Goodbye South Goodbye"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1994 Béla Tarr film, adapted from László Krasznahorkai, runs more than seven hours through rain, drunkenness, and a spider-like doctor?",
+    "answers": [
+      "Sátántangó",
+      "Satantango"
+    ],
+    "kind": "text",
+    "note": "The cat scene is infamous. Tarr later said he wanted viewers to feel time as a physical weight, and he succeeded meanly.",
+    "family": "film:satantango",
+    "choices": [
+      "Sátántangó",
+      "Werckmeister Harmonies",
+      "Damnation",
+      "The Turin Horse"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1943 Maya Deren and Alexander Hammid short loops a woman, a key, a knife, and a flower in a Los Angeles bungalow?",
+    "answers": [
+      "Meshes of the Afternoon"
+    ],
+    "kind": "text",
+    "note": "A multiple-exposure figure with a mirror face still haunts student film clubs. It is American avant-garde's original earworm.",
+    "family": "film:meshes-afternoon",
+    "choices": [
+      "Meshes of the Afternoon",
+      "At Land",
+      "Ritual in Transfigured Time",
+      "Wavelength"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1967 Jacques Tati comedy rebuilds Paris as a glass maze called Tativille so that Monsieur Hulot can get lost in modernity?",
+    "answers": [
+      "Playtime",
+      "Play Time"
+    ],
+    "kind": "text",
+    "note": "Tati spent a fortune on the set and nearly went broke. The restaurant climax is choreographed chaos in 70 millimetre.",
+    "family": "film:playtime",
+    "choices": [
+      "Playtime",
+      "Mon Oncle",
+      "Monsieur Hulot's Holiday",
+      "Trafic"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1967 Michael Snow structural film is, for forty-five minutes, a slow zoom across a New York loft toward a photograph on the wall?",
+    "answers": [
+      "Wavelength"
+    ],
+    "kind": "text",
+    "note": "There is a murder in there somewhere, and a sine wave. Snow turned duration into a plot and dared you to stay.",
+    "family": "film:wavelength",
+    "choices": [
+      "Wavelength",
+      "La Région Centrale",
+      "Back and Forth",
+      "So Is This"
+    ]
   }
 ]
