@@ -1,7 +1,8 @@
-import { CATEGORIES, type Category, type Question } from "./types.ts";
+import { CATEGORIES, MAP_TOPICS, MAX_DIFFICULTY, type Category, type MapTopic, type Question } from "./types.ts";
 
 export type BrowseFilters = {
   category: Category | "all";
+  topic: MapTopic | "all";
   query: string;
   minDifficulty: number;
   maxDifficulty: number;
@@ -9,14 +10,17 @@ export type BrowseFilters = {
 
 export const OPEN_FILTERS: BrowseFilters = {
   category: "all",
+  topic: "all",
   query: "",
   minDifficulty: 1,
-  maxDifficulty: 10,
+  maxDifficulty: MAX_DIFFICULTY,
 };
 
 const CATEGORY_ORDER = new Map<Category, number>(
   CATEGORIES.map((category, index) => [category, index]),
 );
+
+const TOPIC_ORDER = new Map<MapTopic, number>(MAP_TOPICS.map((topic, index) => [topic, index]));
 
 export function difficultyBounds(min: number, max: number): { low: number; high: number } {
   return { low: Math.min(min, max), high: Math.max(min, max) };
@@ -24,11 +28,20 @@ export function difficultyBounds(min: number, max: number): { low: number; high:
 
 export function isFullBank(filters: BrowseFilters): boolean {
   const { low, high } = difficultyBounds(filters.minDifficulty, filters.maxDifficulty);
-  return filters.category === "all" && filters.query.trim() === "" && low === 1 && high === 10;
+  return (
+    filters.category === "all" &&
+    filters.topic === "all" &&
+    filters.query.trim() === "" &&
+    low === 1 &&
+    high === MAX_DIFFICULTY
+  );
 }
 
 function matches(question: Question, filters: BrowseFilters, query: string, low: number, high: number): boolean {
   if (filters.category !== "all" && question.category !== filters.category) return false;
+  if (filters.topic !== "all") {
+    if (question.category !== "Maps" || question.topic !== filters.topic) return false;
+  }
   if (question.difficulty < low || question.difficulty > high) return false;
   if (!query) return true;
   if (question.prompt.toLowerCase().includes(query)) return true;
@@ -39,6 +52,11 @@ function matches(question: Question, filters: BrowseFilters, query: string, low:
 function byCard(a: Question, b: Question): number {
   const category = (CATEGORY_ORDER.get(a.category) ?? 0) - (CATEGORY_ORDER.get(b.category) ?? 0);
   if (category !== 0) return category;
+  if (a.category === "Maps" && b.category === "Maps") {
+    const topic =
+      (TOPIC_ORDER.get(a.topic as MapTopic) ?? 0) - (TOPIC_ORDER.get(b.topic as MapTopic) ?? 0);
+    if (topic !== 0) return topic;
+  }
   if (a.difficulty !== b.difficulty) return a.difficulty - b.difficulty;
   return a.prompt.localeCompare(b.prompt, "en");
 }
@@ -63,9 +81,25 @@ export function categoryCounts(
   >;
   const query = filters.query.trim().toLowerCase();
   const { low, high } = difficultyBounds(filters.minDifficulty, filters.maxDifficulty);
-  const prepared: BrowseFilters = { ...filters, category: "all" };
+  const prepared: BrowseFilters = { ...filters, category: "all", topic: "all" };
   for (const question of questions) {
     if (matches(question, prepared, query, low, high)) counts[question.category] += 1;
+  }
+  return counts;
+}
+
+export function topicCounts(
+  questions: Question[],
+  filters: Pick<BrowseFilters, "query" | "minDifficulty" | "maxDifficulty">,
+): Record<MapTopic, number> {
+  const counts = Object.fromEntries(MAP_TOPICS.map((topic) => [topic, 0])) as Record<MapTopic, number>;
+  const query = filters.query.trim().toLowerCase();
+  const { low, high } = difficultyBounds(filters.minDifficulty, filters.maxDifficulty);
+  const prepared: BrowseFilters = { ...filters, category: "Maps", topic: "all" };
+  for (const question of questions) {
+    if (question.topic && matches(question, prepared, query, low, high)) {
+      counts[question.topic] += 1;
+    }
   }
   return counts;
 }
@@ -73,6 +107,7 @@ export function categoryCounts(
 const CSV_COLUMNS = [
   "id",
   "category",
+  "topic",
   "difficulty",
   "kind",
   "subtype",
@@ -95,6 +130,7 @@ export function questionsToCsv(questions: Question[]): string {
     const row = [
       question.id,
       question.category,
+      question.topic ?? "",
       String(question.difficulty),
       question.kind,
       question.subtype ?? "",
@@ -126,6 +162,7 @@ export function exportBasename(filters: BrowseFilters): string {
   const { low, high } = difficultyBounds(filters.minDifficulty, filters.maxDifficulty);
   const parts = ["the-snug", filters.category === "all" ? "all" : slug(filters.category)];
   if (filters.query.trim()) parts.push("search");
-  if (low !== 1 || high !== 10) parts.push(`d${low}-${high}`);
+  if (low !== 1 || high !== MAX_DIFFICULTY) parts.push(`d${low}-${high}`);
+  if (filters.topic !== "all") parts.push(slug(filters.topic));
   return parts.join("-");
 }

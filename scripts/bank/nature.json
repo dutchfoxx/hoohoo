@@ -2,298 +2,547 @@
   {
     "difficulty": 1,
     "prompt": "Which black-and-white bear native to central China lives almost entirely on a diet of bamboo?",
-    "answers": ["Giant panda", "Panda", "Panda bear"],
+    "answers": [
+      "Giant panda",
+      "Panda",
+      "Panda bear"
+    ],
     "kind": "text",
     "note": "Despite eating bamboo all day, pandas still have the short digestive tract of a carnivore—so they have to eat up to 12 hours a day.",
     "family": "nat:panda",
-    "choices": ["Giant panda", "Asiatic black bear", "Sloth bear", "Sun bear"]
+    "choices": [
+      "Giant panda",
+      "Asiatic black bear",
+      "Sloth bear",
+      "Sun bear"
+    ]
   },
   {
     "difficulty": 1,
     "prompt": "Which big cat is the fastest land animal on Earth, capable of sprinting over 100 km/h in short bursts?",
-    "answers": ["Cheetah"],
+    "answers": [
+      "Cheetah"
+    ],
     "kind": "text",
     "note": "Unlike lions and tigers, cheetahs cannot roar—they chirp, purr, and meow like oversized house cats.",
     "family": "nat:cheetah",
-    "choices": ["Cheetah", "Leopard", "Cougar", "Jaguar"]
+    "choices": [
+      "Cheetah",
+      "Leopard",
+      "Cougar",
+      "Jaguar"
+    ]
   },
   {
     "difficulty": 1,
     "prompt": "Which tall African mammal uses its long neck and prehensile purple tongue to browse leaves from acacia trees?",
-    "answers": ["Giraffe"],
+    "answers": [
+      "Giraffe"
+    ],
     "kind": "text",
     "note": "Despite their towering necks, giraffes have the exact same number of neck vertebrae as humans: seven.",
     "family": "nat:giraffe",
-    "choices": ["Giraffe", "Okapi", "Gerenuk", "Greater kudu"]
+    "choices": [
+      "Giraffe",
+      "Okapi",
+      "Gerenuk",
+      "Greater kudu"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "What is the largest animal ever known to have lived on Earth, dwarfing even the biggest dinosaurs?",
-    "answers": ["Blue whale", "The blue whale"],
+    "answers": [
+      "Blue whale",
+      "The blue whale"
+    ],
     "kind": "text",
     "note": "Its tongue alone can weigh as much as an elephant, and its heart is roughly the size of a small car.",
     "family": "nat:blue-whale",
-    "choices": ["Blue whale", "Fin whale", "Sperm whale", "Humpback whale"]
+    "choices": [
+      "Blue whale",
+      "Fin whale",
+      "Sperm whale",
+      "Humpback whale"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which marine creature has eight arms, three hearts, and blue copper-based blood?",
-    "answers": ["Octopus"],
+    "answers": [
+      "Octopus"
+    ],
     "kind": "text",
     "note": "Two hearts pump blood to the gills while the third pumps it to the rest of the body—and stops beating when the octopus swims.",
     "family": "nat:octopus",
-    "choices": ["Octopus", "Squid", "Cuttlefish", "Nautilus"]
+    "choices": [
+      "Octopus",
+      "Squid",
+      "Cuttlefish",
+      "Nautilus"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which bird is the largest living species of bird in the world, unable to fly but able to outrun a horse?",
-    "answers": ["Ostrich"],
+    "answers": [
+      "Ostrich"
+    ],
     "kind": "text",
     "note": "An ostrich's eye is roughly the size of a billiard ball—larger than its own brain.",
     "family": "nat:ostrich",
-    "choices": ["Ostrich", "Emu", "Cassowary", "Rhea"]
+    "choices": [
+      "Ostrich",
+      "Emu",
+      "Cassowary",
+      "Rhea"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which tall wading bird hatches grey-white and gradually turns bright pink from the algae and shrimp in its diet?",
-    "answers": ["Flamingo"],
+    "answers": [
+      "Flamingo"
+    ],
     "kind": "text",
     "note": "The pink comes from carotenoid pigments—the same family of pigments that makes carrots orange.",
     "family": "nat:flamingo",
-    "choices": ["Flamingo", "Roseate spoonbill", "Scarlet ibis", "Glossy ibis"]
+    "choices": [
+      "Flamingo",
+      "Roseate spoonbill",
+      "Scarlet ibis",
+      "Glossy ibis"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which famous colour-changing reptile can swivel its two eyes independently in different directions?",
-    "answers": ["Chameleon"],
+    "answers": [
+      "Chameleon"
+    ],
     "kind": "text",
     "note": "They mostly shift colour for social signalling and temperature control rather than pure camouflage.",
     "family": "nat:chameleon",
-    "choices": ["Chameleon", "Anole", "Gecko", "Iguana"]
+    "choices": [
+      "Chameleon",
+      "Anole",
+      "Gecko",
+      "Iguana"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "What is the only group of mammals capable of true, sustained powered flight?",
-    "answers": ["Bats", "Bat"],
+    "answers": [
+      "Bats",
+      "Bat"
+    ],
     "kind": "text",
     "note": "Flying squirrels and sugar gliders only glide; bats make up around a fifth of all mammal species on Earth.",
     "family": "nat:bats",
-    "choices": ["Bats", "Flying squirrels", "Sugar gliders", "Colugos"]
+    "choices": [
+      "Bats",
+      "Flying squirrels",
+      "Sugar gliders",
+      "Colugos"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which tiny bird family is the only one able to fly backwards and hover upside down?",
-    "answers": ["Hummingbird", "Hummingbirds"],
+    "answers": [
+      "Hummingbird",
+      "Hummingbirds"
+    ],
     "kind": "text",
     "note": "Some species flap their wings up to 80 times a second, burning so much energy they enter mini-hibernation every night.",
     "family": "nat:hummingbird",
-    "choices": ["Hummingbird", "Swift", "Sunbird", "Kingfisher"]
+    "choices": [
+      "Hummingbird",
+      "Swift",
+      "Sunbird",
+      "Kingfisher"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which Australian egg-laying mammal has a duck-like bill, webbed feet, and venomous spurs on the males' hind legs?",
-    "answers": ["Platypus", "Duck-billed platypus"],
+    "answers": [
+      "Platypus",
+      "Duck-billed platypus"
+    ],
     "kind": "text",
     "note": "When the first specimen arrived in London in 1799, British naturalists tried to pry the bill off, convinced it was a prank.",
     "family": "nat:platypus",
-    "choices": ["Platypus", "Echidna", "Numbat", "Quoll"]
+    "choices": [
+      "Platypus",
+      "Echidna",
+      "Numbat",
+      "Quoll"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which slow-moving marsupial sleeps up to 20 hours a day and has fingerprints almost indistinguishable from a human's?",
-    "answers": ["Koala", "Koala bear"],
+    "answers": [
+      "Koala",
+      "Koala bear"
+    ],
     "kind": "text",
     "note": "Their eucalyptus diet is toxic and low in calories, which explains all that napping.",
     "family": "nat:koala",
-    "choices": ["Koala", "Wombat", "Tree kangaroo", "Greater glider"]
+    "choices": [
+      "Koala",
+      "Wombat",
+      "Tree kangaroo",
+      "Greater glider"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "What is the famous collective noun for a group of crows?",
-    "answers": ["Murder", "A murder"],
+    "answers": [
+      "Murder",
+      "A murder"
+    ],
     "kind": "text",
     "note": "The poetic term dates back to 15th-century English hunting books—and crows are clever enough to hold grudges against human faces.",
     "family": "nat:murder-crows",
-    "choices": ["Murder", "Unkindness", "Parliament", "Murmuration"]
+    "choices": [
+      "Murder",
+      "Unkindness",
+      "Parliament",
+      "Murmuration"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which burrowing Australian marsupial famously produces cube-shaped droppings?",
-    "answers": ["Wombat"],
+    "answers": [
+      "Wombat"
+    ],
     "kind": "text",
     "note": "The flat sides stop their poo from rolling off rocks and logs, where wombats stack them to mark territory.",
     "family": "nat:wombat",
-    "choices": ["Wombat", "Bandicoot", "Bilby", "Quokka"]
+    "choices": [
+      "Wombat",
+      "Bandicoot",
+      "Bilby",
+      "Quokka"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "In which ocean creature does the male carry the fertilised eggs in a belly pouch and give birth to live young?",
-    "answers": ["Seahorse", "Sea horse"],
+    "answers": [
+      "Seahorse",
+      "Sea horse"
+    ],
     "kind": "text",
     "note": "Seahorses are also among the slowest swimming fish in the sea—and have no stomach, so they graze almost constantly.",
     "family": "nat:seahorse",
-    "choices": ["Seahorse", "Cardinalfish", "Leafy seadragon", "Weedy seadragon"]
+    "choices": [
+      "Seahorse",
+      "Cardinalfish",
+      "Leafy seadragon",
+      "Weedy seadragon"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "What is the world's largest living lizard, native to a handful of Indonesian islands?",
-    "answers": ["Komodo dragon"],
+    "answers": [
+      "Komodo dragon"
+    ],
     "kind": "text",
     "note": "Growing up to three metres long, they pack both serrated teeth and venom glands in their lower jaw.",
     "family": "nat:komodo",
-    "choices": ["Komodo dragon", "Water monitor", "Timor monitor", "Earless monitor"]
+    "choices": [
+      "Komodo dragon",
+      "Water monitor",
+      "Timor monitor",
+      "Earless monitor"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "Which Arctic whale is famous for the long spiral tusk protruding from its head—which is actually an overgrown tooth?",
-    "answers": ["Narwhal"],
+    "answers": [
+      "Narwhal"
+    ],
     "kind": "text",
     "note": "Medieval traders used to sell narwhal tusks across Europe as genuine unicorn horns for astronomical sums.",
     "family": "nat:narwhal",
-    "choices": ["Narwhal", "Beluga", "Bowhead whale", "Right whale"]
+    "choices": [
+      "Narwhal",
+      "Beluga",
+      "Bowhead whale",
+      "Right whale"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "What is the largest living species of rodent in the world, native to South America and famously chilled-out around other animals?",
-    "answers": ["Capybara"],
+    "answers": [
+      "Capybara"
+    ],
     "kind": "text",
     "note": "Related to guinea pigs, capybaras are semi-aquatic and can stay submerged underwater for up to five minutes.",
     "family": "nat:capybara",
-    "choices": ["Capybara", "Mara", "Paca", "Coypu"]
+    "choices": [
+      "Capybara",
+      "Mara",
+      "Paca",
+      "Coypu"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "Which carnivorous plant snaps its hinged lobes shut in a fraction of a second when an insect brushes its trigger hairs twice?",
-    "answers": ["Venus flytrap"],
+    "answers": [
+      "Venus flytrap"
+    ],
     "kind": "text",
     "note": "Waiting for two touches within about 20 seconds stops the plant wasting energy on raindrops or blowing leaves.",
     "family": "nat:venus-flytrap",
-    "choices": ["Venus flytrap", "Pitcher plant", "Sundew", "Bladderwort"]
+    "choices": [
+      "Venus flytrap",
+      "Pitcher plant",
+      "Sundew",
+      "Bladderwort"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "Which microscopic eight-legged animal, nicknamed the 'water bear', can survive boiling heat, freezing cold, and the vacuum of space?",
-    "answers": ["Tardigrade", "Tardigrades"],
+    "answers": [
+      "Tardigrade",
+      "Tardigrades"
+    ],
     "kind": "text",
     "note": "When dried out, they curl into an almost indestructible glass-like state called a tun.",
     "family": "nat:tardigrade",
-    "choices": ["Tardigrade", "Rotifer", "Nematode", "Copepod"]
+    "choices": [
+      "Tardigrade",
+      "Rotifer",
+      "Nematode",
+      "Copepod"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "Which critically endangered Mexican salamander is famous for staying in its feathery-gilled juvenile form for life and regrowing entire limbs?",
-    "answers": ["Axolotl"],
+    "answers": [
+      "Axolotl"
+    ],
     "kind": "text",
     "note": "Wild axolotls survive only in the remnants of Lake Xochimilco near Mexico City, though millions live in labs and aquariums.",
     "family": "nat:axolotl",
-    "choices": ["Axolotl", "Olm", "Mudpuppy", "Greater siren"]
+    "choices": [
+      "Axolotl",
+      "Olm",
+      "Mudpuppy",
+      "Greater siren"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "Which bird holds the record for the longest annual migration on Earth, flying from the Arctic to the Antarctic and back every year?",
-    "answers": ["Arctic tern"],
+    "answers": [
+      "Arctic tern"
+    ],
     "kind": "text",
     "note": "Over a 30-year lifetime, a single Arctic tern flies roughly the equivalent of three round trips to the Moon.",
     "family": "nat:arctic-tern",
-    "choices": ["Arctic tern", "Antarctic tern", "Arctic skua", "South Polar skua"]
+    "choices": [
+      "Arctic tern",
+      "Antarctic tern",
+      "Arctic skua",
+      "South Polar skua"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "Which scaly, ant-eating mammal curls into an armoured ball when threatened and is the world's most trafficked mammal?",
-    "answers": ["Pangolin"],
+    "answers": [
+      "Pangolin"
+    ],
     "kind": "text",
     "note": "Its overlapping scales are made of keratin—the exact same protein as human fingernails.",
     "family": "nat:pangolin",
-    "choices": ["Pangolin", "Armadillo", "Anteater", "Aardvark"]
+    "choices": [
+      "Pangolin",
+      "Armadillo",
+      "Anteater",
+      "Aardvark"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "What is the common two-word name of the towering Indonesian flower that smells like rotting flesh to attract carrion beetles and flies?",
-    "answers": ["Corpse flower", "Titan arum", "Amorphophallus titanum", "Rafflesia"],
+    "answers": [
+      "Corpse flower",
+      "Titan arum",
+      "Amorphophallus titanum",
+      "Rafflesia"
+    ],
     "kind": "text",
     "note": "Both Titan arum (tallest unbranched bloom) and Rafflesia arnoldii (largest single flower) earn the corpse-flower nickname in Sumatra.",
     "family": "nat:corpse-flower",
-    "choices": ["Corpse flower", "Starfish flower", "Stink lily", "Dead-horse arum"]
+    "choices": [
+      "Corpse flower",
+      "Starfish flower",
+      "Stink lily",
+      "Dead-horse arum"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "Which flightless nocturnal parrot from New Zealand is the world's heaviest parrot?",
-    "answers": ["Kakapo", "Kākāpō"],
+    "answers": [
+      "Kakapo",
+      "Kākāpō"
+    ],
     "kind": "text",
     "note": "Males boom like a foghorn from shallow bowls dug into hillsides to attract mates across kilometres of forest.",
     "family": "nat:kakapo",
-    "choices": ["Kakapo", "Kea", "Kaka", "Kakariki"]
+    "choices": [
+      "Kakapo",
+      "Kea",
+      "Kaka",
+      "Kakariki"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "What is the name of the ancient lobe-finned fish thought extinct for 66 million years until one was caught off South Africa in 1938?",
-    "answers": ["Coelacanth"],
+    "answers": [
+      "Coelacanth"
+    ],
     "kind": "text",
     "note": "Museum curator Marjorie Courtenay-Latimer spotted its bizarre blue fins on a local fishing trawler's deck.",
     "family": "nat:coelacanth",
-    "choices": ["Coelacanth", "Lungfish", "Bichir", "Sturgeon"]
+    "choices": [
+      "Coelacanth",
+      "Lungfish",
+      "Bichir",
+      "Sturgeon"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "Which marine crustacean punches its prey so fast that it boils the surrounding water into a light-flashing cavitation bubble?",
-    "answers": ["Mantis shrimp", "Peacock mantis shrimp"],
+    "answers": [
+      "Mantis shrimp",
+      "Peacock mantis shrimp"
+    ],
     "kind": "text",
     "note": "Its strike accelerates like a .22-calibre bullet and can crack right through aquarium glass.",
     "family": "nat:mantis-shrimp",
-    "choices": ["Mantis shrimp", "Pistol shrimp", "Boxer crab", "Harlequin shrimp"]
+    "choices": [
+      "Mantis shrimp",
+      "Pistol shrimp",
+      "Boxer crab",
+      "Harlequin shrimp"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "Which deep-sea shark is the longest-lived vertebrate known to science, with individuals estimated to live past 400 years?",
-    "answers": ["Greenland shark"],
+    "answers": [
+      "Greenland shark"
+    ],
     "kind": "text",
     "note": "Radiocarbon dating of eye-lens proteins revealed they may not even reach sexual maturity until age 150.",
     "family": "nat:greenland-shark",
-    "choices": ["Greenland shark", "Pacific sleeper shark", "Goblin shark", "Frilled shark"]
+    "choices": [
+      "Greenland shark",
+      "Pacific sleeper shark",
+      "Goblin shark",
+      "Frilled shark"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "Which nocturnal Madagascan lemur uses a freakishly long, skeletal middle finger to tap hollow branches and fish out grubs?",
-    "answers": ["Aye-aye", "Aye aye"],
+    "answers": [
+      "Aye-aye",
+      "Aye aye"
+    ],
     "kind": "text",
     "note": "It is the world's largest nocturnal primate and fills the ecological niche of a woodpecker on Madagascar.",
     "family": "nat:aye-aye",
-    "choices": ["Aye-aye", "Sifaka", "Indri", "Mouse lemur"]
+    "choices": [
+      "Aye-aye",
+      "Sifaka",
+      "Indri",
+      "Mouse lemur"
+    ]
   },
   {
-    "difficulty": 9,
+    "difficulty": 5,
     "prompt": "What is the name of the massive clonal quaking aspen colony in Utah that is one of the oldest and heaviest living organisms on Earth?",
-    "answers": ["Pando"],
+    "answers": [
+      "Pando"
+    ],
     "kind": "text",
     "note": "Its 47,000 trunks look like a forest but all sprout from one interconnected underground root system.",
     "family": "nat:pando",
-    "choices": ["Pando", "Old Tjikko", "Methuselah", "General Sherman"]
+    "choices": [
+      "Pando",
+      "Old Tjikko",
+      "Methuselah",
+      "General Sherman"
+    ]
   },
   {
-    "difficulty": 9,
+    "difficulty": 5,
     "prompt": "What is the name of the imaginary biogeographical boundary through Indonesia that separates Asian animal species from Australian ones?",
-    "answers": ["Wallace Line", "The Wallace Line"],
+    "answers": [
+      "Wallace Line",
+      "The Wallace Line"
+    ],
     "kind": "text",
     "note": "Alfred Russel Wallace noticed that islands only 35 kilometres apart, like Bali and Lombok, hosted completely different wildlife.",
     "family": "nat:wallace-line",
-    "choices": ["Wallace Line", "Weber Line", "Lydekker Line", "Huxley Line"]
+    "choices": [
+      "Wallace Line",
+      "Weber Line",
+      "Lydekker Line",
+      "Huxley Line"
+    ]
   },
   {
-    "difficulty": 10,
+    "difficulty": 5,
     "prompt": "Which tiny Mediterranean jellyfish species is nicknamed the 'immortal jellyfish' because it can revert its adult cells back into a youthful polyp?",
-    "answers": ["Turritopsis dohrnii", "Turritopsis"],
+    "answers": [
+      "Turritopsis dohrnii",
+      "Turritopsis"
+    ],
     "kind": "text",
     "note": "When injured or starved, it hits reset on its entire life cycle—though predators can still eat it.",
     "family": "nat:immortal-jellyfish",
-    "choices": ["Turritopsis dohrnii", "Pelagia noctiluca", "Aurelia aurita", "Cotylorhiza tuberculata"]
+    "choices": [
+      "Turritopsis dohrnii",
+      "Pelagia noctiluca",
+      "Aurelia aurita",
+      "Cotylorhiza tuberculata"
+    ]
   },
   {
-    "difficulty": 10,
+    "difficulty": 5,
     "prompt": "What two-word term describes the biological phenomenon in which trees of the same species leave neat, puzzle-like gaps between their upper canopies?",
-    "answers": ["Crown shyness"],
+    "answers": [
+      "Crown shyness"
+    ],
     "kind": "text",
     "note": "Botanists think the channels reduce wind-whipped branch breakage and stop leaf-eating insects jumping tree to tree.",
     "family": "nat:crown-shyness",
-    "choices": ["Crown shyness", "Shade avoidance", "Apical dominance", "Leaf mosaic"]
+    "choices": [
+      "Crown shyness",
+      "Shade avoidance",
+      "Apical dominance",
+      "Leaf mosaic"
+    ]
   }
 ]

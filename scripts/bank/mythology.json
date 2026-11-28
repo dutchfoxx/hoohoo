@@ -2,299 +2,543 @@
   {
     "difficulty": 1,
     "prompt": "In Greek mythology, who was the king of the Olympian gods who wielded a thunderbolt?",
-    "answers": ["Zeus"],
+    "answers": [
+      "Zeus"
+    ],
     "kind": "name",
     "note": "His Roman counterpart was Jupiter, which is why the largest planet in our Solar System shares his name.",
     "family": "myth:zeus",
-    "choices": ["Zeus", "Poseidon", "Hades", "Apollo"]
+    "choices": [
+      "Zeus",
+      "Poseidon",
+      "Hades",
+      "Apollo"
+    ]
   },
   {
     "difficulty": 1,
     "prompt": "In Norse mythology, which hammer-wielding god of thunder gave his name to Thursday?",
-    "answers": ["Thor"],
+    "answers": [
+      "Thor"
+    ],
     "kind": "name",
     "note": "Wednesday, Thursday, and Friday are all named after Norse and Germanic gods: Odin (Woden), Thor, and Frigg.",
     "family": "myth:thor",
-    "choices": ["Thor", "Odin", "Tyr", "Freyr"]
+    "choices": [
+      "Thor",
+      "Odin",
+      "Tyr",
+      "Freyr"
+    ]
   },
   {
     "difficulty": 1,
     "prompt": "In Greek myth, which curious woman opened a forbidden box (originally a jar) and released all the world's evils, leaving only Hope inside?",
-    "answers": ["Pandora"],
+    "answers": [
+      "Pandora"
+    ],
     "kind": "name",
     "note": "Erasmus mistranslated the Greek 'pithos' (storage jar) as 'pyxis' (box) in the 16th century, and the mistake stuck forever.",
     "family": "myth:pandora",
-    "choices": ["Pandora", "Psyche", "Europa", "Ariadne"]
+    "choices": [
+      "Pandora",
+      "Psyche",
+      "Europa",
+      "Ariadne"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which monstrous Greek Gorgon had venomous snakes for hair and turned anyone who met her gaze straight into stone?",
-    "answers": ["Medusa"],
+    "answers": [
+      "Medusa"
+    ],
     "kind": "name",
     "note": "The hero Perseus defeated her by looking only at her reflection in his polished bronze shield.",
     "family": "myth:medusa",
-    "choices": ["Medusa", "Lamia", "Echidna", "Scylla"]
+    "choices": [
+      "Medusa",
+      "Lamia",
+      "Echidna",
+      "Scylla"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which legendary Greek warrior of the Trojan War had only a single vulnerable spot on the back of his heel?",
-    "answers": ["Achilles"],
+    "answers": [
+      "Achilles"
+    ],
     "kind": "name",
     "note": "His mother Thetis dipped him into the River Styx for invulnerability, holding him tightly by that one dry heel.",
     "family": "myth:achilles",
-    "choices": ["Achilles", "Ajax", "Diomedes", "Odysseus"]
+    "choices": [
+      "Achilles",
+      "Ajax",
+      "Diomedes",
+      "Odysseus"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "In Arthurian legend, what is the name of King Arthur's magical sword?",
-    "answers": ["Excalibur"],
+    "answers": [
+      "Excalibur"
+    ],
     "kind": "text",
     "note": "Depending on the medieval retelling, he either pulled it from a stone or received it from the Lady of the Lake.",
     "family": "myth:excalibur",
-    "choices": ["Excalibur", "Clarent", "Arondight", "Galatine"]
+    "choices": [
+      "Excalibur",
+      "Clarent",
+      "Arondight",
+      "Galatine"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which winged horse of Greek mythology sprang forth when Perseus beheaded Medusa?",
-    "answers": ["Pegasus"],
+    "answers": [
+      "Pegasus"
+    ],
     "kind": "name",
     "note": "Every time Pegasus struck Mount Helicon with a hoof, a sacred spring of poetic inspiration bubbled up.",
     "family": "myth:pegasus",
-    "choices": ["Pegasus", "Arion", "Balius", "Xanthus"]
+    "choices": [
+      "Pegasus",
+      "Arion",
+      "Balius",
+      "Xanthus"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Who flew too close to the Sun on wings made of feathers and wax, plummeting into the Aegean Sea?",
-    "answers": ["Icarus"],
+    "answers": [
+      "Icarus"
+    ],
     "kind": "name",
     "note": "His father Daedalus had built both pairs of wings to escape King Minos's imprisonment on Crete.",
     "family": "myth:icarus",
-    "choices": ["Icarus", "Phaethon", "Bellerophon", "Perseus"]
+    "choices": [
+      "Icarus",
+      "Phaethon",
+      "Bellerophon",
+      "Perseus"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "What was the name of the half-man, half-bull monster trapped at the heart of the Cretan Labyrinth?",
-    "answers": ["Minotaur", "The Minotaur"],
+    "answers": [
+      "Minotaur",
+      "The Minotaur"
+    ],
     "kind": "text",
     "note": "Theseus found his way back out of the maze using a ball of thread given to him by Princess Ariadne.",
     "family": "myth:minotaur",
-    "choices": ["Minotaur", "Centaur", "Satyr", "Sphinx"]
+    "choices": [
+      "Minotaur",
+      "Centaur",
+      "Satyr",
+      "Sphinx"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "In ancient Egyptian mythology, which jackal-headed god guided souls into the afterlife and weighed their hearts against a feather?",
-    "answers": ["Anubis"],
+    "answers": [
+      "Anubis"
+    ],
     "kind": "name",
     "note": "If a soul's heart weighed heavier than the feather of truth (Ma'at), the crocodile-headed Ammit devoured it.",
     "family": "myth:anubis",
-    "choices": ["Anubis", "Osiris", "Thoth", "Horus"]
+    "choices": [
+      "Anubis",
+      "Osiris",
+      "Thoth",
+      "Horus"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "What is the name of the three-headed hound who guards the gates of the Greek underworld?",
-    "answers": ["Cerberus"],
+    "answers": [
+      "Cerberus"
+    ],
     "kind": "name",
     "note": "Orpheus famously lulled him to sleep with his lyre, while Heracles simply wrestled him into submission for his twelfth labour.",
     "family": "myth:cerberus",
-    "choices": ["Cerberus", "Orthrus", "Laelaps", "Argos"]
+    "choices": [
+      "Cerberus",
+      "Orthrus",
+      "Laelaps",
+      "Argos"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "In Norse mythology, what is the name of the great hall where warriors who die bravely in battle feast with Odin?",
-    "answers": ["Valhalla"],
+    "answers": [
+      "Valhalla"
+    ],
     "kind": "place",
     "note": "Every day they fight each other to the death in the courtyard, wake up unharmed, and drink endless mead at night.",
     "family": "myth:valhalla",
-    "choices": ["Valhalla", "Gladsheim", "Sessrumnir", "Bilskirnir"]
+    "choices": [
+      "Valhalla",
+      "Gladsheim",
+      "Sessrumnir",
+      "Bilskirnir"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which greedy Phrygian king wished that everything he touched would turn to gold—only to regret it when his food and drink turned solid too?",
-    "answers": ["King Midas", "Midas"],
+    "answers": [
+      "King Midas",
+      "Midas"
+    ],
     "kind": "name",
     "note": "In another myth, Apollo also cursed Midas with donkey ears after he judged a music contest against the god.",
     "family": "myth:midas",
-    "choices": ["King Midas", "King Croesus", "King Minos", "King Priam"]
+    "choices": [
+      "King Midas",
+      "King Croesus",
+      "King Minos",
+      "King Priam"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which Greek Titan was chained to a rock to have his liver eaten daily by an eagle as punishment for stealing fire for humanity?",
-    "answers": ["Prometheus"],
+    "answers": [
+      "Prometheus"
+    ],
     "kind": "name",
     "note": "Mary Shelley's 'Frankenstein' even carries the subtitle 'The Modern Prometheus'.",
     "family": "myth:prometheus",
-    "choices": ["Prometheus", "Atlas", "Epimetheus", "Cronus"]
+    "choices": [
+      "Prometheus",
+      "Atlas",
+      "Epimetheus",
+      "Cronus"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "In Greek myth, which cunning king was condemned to roll a massive boulder up a steep hill for eternity, only for it to roll back down every time?",
-    "answers": ["Sisyphus"],
+    "answers": [
+      "Sisyphus"
+    ],
     "kind": "name",
     "note": "He earned the punishment by cheating death twice—once even trapping Thanatos, the personification of Death, in his own chains.",
     "family": "myth:sisyphus",
-    "choices": ["Sisyphus", "Tantalus", "Ixion", "Tityos"]
+    "choices": [
+      "Sisyphus",
+      "Tantalus",
+      "Ixion",
+      "Tityos"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "In Norse mythology, what is the name of Thor's enchanted hammer, forged by dwarves and always returning to his hand?",
-    "answers": ["Mjölnir", "Mjolnir"],
+    "answers": [
+      "Mjölnir",
+      "Mjolnir"
+    ],
     "kind": "text",
     "note": "Its handle came out unusually short because Loki disguised himself as a gadfly and bit the dwarf Brokkr on the eyelid while he worked the bellows.",
     "family": "myth:mjolnir",
-    "choices": ["Mjölnir", "Gungnir", "Gram", "Tyrfing"]
+    "choices": [
+      "Mjölnir",
+      "Gungnir",
+      "Gram",
+      "Tyrfing"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "Which Hindu god of wisdom and new beginnings is instantly recognisable by his elephant head?",
-    "answers": ["Ganesha", "Ganesh"],
+    "answers": [
+      "Ganesha",
+      "Ganesh"
+    ],
     "kind": "name",
     "note": "He is also the patron of writers—tradition says he broke off one of his own tusks to use as a pen while transcribing the Mahabharata.",
     "family": "myth:ganesha",
-    "choices": ["Ganesha", "Kartikeya", "Hanuman", "Narasimha"]
+    "choices": [
+      "Ganesha",
+      "Kartikeya",
+      "Hanuman",
+      "Narasimha"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "Which vain Greek youth fell hopelessly in love with his own reflection in a forest pool and wasted away beside it?",
-    "answers": ["Narcissus"],
+    "answers": [
+      "Narcissus"
+    ],
     "kind": "name",
     "note": "A white-and-gold daffodil—the narcissus flower—sprang up on the exact spot where he pined away.",
     "family": "myth:narcissus",
-    "choices": ["Narcissus", "Hyacinthus", "Adonis", "Endymion"]
+    "choices": [
+      "Narcissus",
+      "Hyacinthus",
+      "Adonis",
+      "Endymion"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "In Polynesian mythology, which trickster demigod slowed down the Sun with a lasso and fished up the North Island of New Zealand with a magic jawbone hook?",
-    "answers": ["Māui", "Maui"],
+    "answers": [
+      "Māui",
+      "Maui"
+    ],
     "kind": "name",
     "note": "The Māori name for New Zealand's North Island is 'Te Ika-a-Māui'—literally 'the fish of Māui'.",
     "family": "myth:maui",
-    "choices": ["Māui", "Tāwhaki", "Rata", "Kupe"]
+    "choices": [
+      "Māui",
+      "Tāwhaki",
+      "Rata",
+      "Kupe"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "In Greek mythology, who was the ferryman who rowed dead souls across the River Styx in exchange for a coin?",
-    "answers": ["Charon"],
+    "answers": [
+      "Charon"
+    ],
     "kind": "name",
     "note": "Ancient Greeks tucked an obol coin under a deceased person's tongue so they wouldn't be left wandering the riverbank for a century.",
     "family": "myth:charon",
-    "choices": ["Charon", "Thanatos", "Hermes", "Minos"]
+    "choices": [
+      "Charon",
+      "Thanatos",
+      "Hermes",
+      "Minos"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "What is the name of the colossal cosmic ash tree that connects all Nine Worlds in Norse mythology?",
-    "answers": ["Yggdrasil"],
+    "answers": [
+      "Yggdrasil"
+    ],
     "kind": "text",
     "note": "Its branches stretch across the heavens while its three mighty roots reach into Asgard, Jotunheim, and Niflheim.",
     "family": "myth:yggdrasil",
-    "choices": ["Yggdrasil", "Glasir", "Barnstokkr", "Hoddmimis holt"]
+    "choices": [
+      "Yggdrasil",
+      "Glasir",
+      "Barnstokkr",
+      "Hoddmimis holt"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "In Greek mythology, which queen of the underworld bound herself to spend part of every year below ground by eating pomegranate seeds?",
-    "answers": ["Persephone", "Kore"],
+    "answers": [
+      "Persephone",
+      "Kore"
+    ],
     "kind": "name",
     "note": "Her grieving mother Demeter's annual sorrow when Persephone descends explains the arrival of autumn and winter.",
     "family": "myth:persephone",
-    "choices": ["Persephone", "Hecate", "Nyx", "Melinoe"]
+    "choices": [
+      "Persephone",
+      "Hecate",
+      "Nyx",
+      "Melinoe"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "Which Roman god of doorways, beginnings, and transitions is depicted with two faces looking simultaneously forward and backward?",
-    "answers": ["Janus"],
+    "answers": [
+      "Janus"
+    ],
     "kind": "name",
     "note": "The month of January is named after him, looking back at the old year and ahead to the new one.",
     "family": "myth:janus",
-    "choices": ["Janus", "Portunus", "Terminus", "Saturn"]
+    "choices": [
+      "Janus",
+      "Portunus",
+      "Terminus",
+      "Saturn"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "In Slavic folklore, what is the name of the fearsome forest witch who flies through the sky in a mortar and lives in a hut perched on chicken legs?",
-    "answers": ["Baba Yaga"],
+    "answers": [
+      "Baba Yaga"
+    ],
     "kind": "name",
     "surname": false,
     "note": "Rather than a broomstick, she steers with a pestle and sweeps away her tracks behind her with a silver birch broom.",
     "family": "myth:baba-yaga",
-    "choices": ["Baba Yaga", "Kikimora", "Rusalka", "Baba Roga"]
+    "choices": [
+      "Baba Yaga",
+      "Kikimora",
+      "Rusalka",
+      "Baba Roga"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "Which Trojan princess was gifted the power of true prophecy by Apollo, yet cursed so that nobody would ever believe a single word she said?",
-    "answers": ["Cassandra"],
+    "answers": [
+      "Cassandra"
+    ],
     "kind": "name",
     "note": "She warned the Trojans about the Wooden Horse right up to the moment they wheeled it through the gates.",
     "family": "myth:cassandra",
-    "choices": ["Cassandra", "Andromache", "Polyxena", "Hecuba"]
+    "choices": [
+      "Cassandra",
+      "Andromache",
+      "Polyxena",
+      "Hecuba"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "In Greek myth, which king was punished in Tartarus by standing in a pool of water beneath fruit branches that always pulled just out of reach—giving English a familiar verb?",
-    "answers": ["Tantalus"],
+    "answers": [
+      "Tantalus"
+    ],
     "kind": "name",
     "note": "His eternal frustration directly gave English the word 'tantalise'.",
     "family": "myth:tantalus",
-    "choices": ["Tantalus", "Sisyphus", "Ixion", "Tityos"]
+    "choices": [
+      "Tantalus",
+      "Sisyphus",
+      "Ixion",
+      "Tityos"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "In Mesoamerican mythology, what is the name of the major Aztec feathered-serpent god of wind and learning?",
-    "answers": ["Quetzalcoatl"],
+    "answers": [
+      "Quetzalcoatl"
+    ],
     "kind": "name",
     "note": "His name blends the green quetzal bird with 'coatl' (serpent), and the Maya worshipped his counterpart Kukulkan.",
     "family": "myth:quetzalcoatl",
-    "choices": ["Quetzalcoatl", "Tezcatlipoca", "Huitzilopochtli", "Tlaloc"]
+    "choices": [
+      "Quetzalcoatl",
+      "Tezcatlipoca",
+      "Huitzilopochtli",
+      "Tlaloc"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "In West African and Caribbean folklore, which clever trickster spirit most famously takes the shape of a spider?",
-    "answers": ["Anansi", "Kwaku Anansi"],
+    "answers": [
+      "Anansi",
+      "Kwaku Anansi"
+    ],
     "kind": "name",
     "note": "Originating with the Akan people of Ghana, Anansi won all the world's stories from the sky god Nyame through sheer wit.",
     "family": "myth:anansi",
-    "choices": ["Anansi", "Eshu", "Legba", "Ijapa"]
+    "choices": [
+      "Anansi",
+      "Eshu",
+      "Legba",
+      "Ijapa"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "In Scottish folklore, what shapeshifting water horse lurks by lochs and rivers, tempting weary travellers onto its sticky back before dragging them underwater?",
-    "answers": ["Kelpie", "A kelpie"],
+    "answers": [
+      "Kelpie",
+      "A kelpie"
+    ],
     "kind": "text",
     "note": "Two towering 30-metre steel horse-head sculptures called The Kelpies now stand near Falkirk in honour of Scotland's working horses and myth.",
     "family": "myth:kelpie",
-    "choices": ["Kelpie", "Each-uisge", "Nuggle", "Shoopiltee"]
+    "choices": [
+      "Kelpie",
+      "Each-uisge",
+      "Nuggle",
+      "Shoopiltee"
+    ]
   },
   {
-    "difficulty": 9,
+    "difficulty": 5,
     "prompt": "In Japanese Shinto mythology, who is the supreme goddess of the Sun who once hid inside a cave, plunging the entire world into darkness?",
-    "answers": ["Amaterasu", "Amaterasu-ōmikami"],
+    "answers": [
+      "Amaterasu",
+      "Amaterasu-ōmikami"
+    ],
     "kind": "name",
     "note": "The other gods coaxed her out by hanging a shiny bronze mirror outside the cave so she peered out curiously at her own radiance.",
     "family": "myth:amaterasu",
-    "choices": ["Amaterasu", "Tsukuyomi", "Susanoo", "Izanami"]
+    "choices": [
+      "Amaterasu",
+      "Tsukuyomi",
+      "Susanoo",
+      "Izanami"
+    ]
   },
   {
-    "difficulty": 9,
+    "difficulty": 5,
     "prompt": "In Norse mythology, Odin has two ravens—meaning 'Thought' and 'Memory'—who fly across the world each day to bring him news: what is the name of either one?",
-    "answers": ["Huginn", "Muninn", "Hugin", "Munin"],
+    "answers": [
+      "Huginn",
+      "Muninn",
+      "Hugin",
+      "Munin"
+    ],
     "kind": "name",
     "note": "Odin once remarked that he feared Huginn (Thought) might fail to return, yet feared even more for Muninn (Memory).",
     "family": "myth:odin-ravens",
-    "choices": ["Huginn", "Vedrfolnir", "Gullinkambi", "Fjalar"]
+    "choices": [
+      "Huginn",
+      "Vedrfolnir",
+      "Gullinkambi",
+      "Fjalar"
+    ]
   },
   {
-    "difficulty": 10,
+    "difficulty": 5,
     "prompt": "In Greek mythology, what was the name of the giant bronze automaton built by Hephaestus to patrol Crete and hurl boulders at invading ships?",
-    "answers": ["Talos"],
+    "answers": [
+      "Talos"
+    ],
     "kind": "name",
     "note": "Often called history's first fictional robot, he had a single vein running down to a bronze nail in his ankle—which Medea tricked him into unplugging.",
     "family": "myth:talos",
-    "choices": ["Talos", "Orion", "Geryon", "Argus"]
+    "choices": [
+      "Talos",
+      "Orion",
+      "Geryon",
+      "Argus"
+    ]
   },
   {
-    "difficulty": 10,
+    "difficulty": 5,
     "prompt": "In Norse mythology, what is the name of the mischievous squirrel who scurries up and down the world tree Yggdrasil carrying insults between an eagle at the top and a dragon at the roots?",
-    "answers": ["Ratatoskr", "Ratatosk"],
+    "answers": [
+      "Ratatoskr",
+      "Ratatosk"
+    ],
     "kind": "name",
     "note": "His name roughly translates as 'drill-tooth' or 'bore-tooth', and his sole cosmic job is stirring up gossip between the two beasts.",
     "family": "myth:ratatoskr",
-    "choices": ["Ratatoskr", "Eikthyrnir", "Heidrun", "Duneyrr"]
+    "choices": [
+      "Ratatoskr",
+      "Eikthyrnir",
+      "Heidrun",
+      "Duneyrr"
+    ]
   }
 ]

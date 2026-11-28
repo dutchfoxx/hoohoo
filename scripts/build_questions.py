@@ -35,7 +35,10 @@ CATEGORY_FILES: list[tuple[str, str]] = [
 ]
 
 KINDS = {"text", "name", "place", "year", "number", "formula", "short"}
-TARGET_TOTAL = 534
+MAP_TOPICS = {"Countries", "Capitals", "Rivers", "Lakes"}
+MAX_DIFFICULTY = 5
+GENERAL_TOTAL = 500
+MAPS_MINIMUM = 120
 
 
 def clean_answers(raw: list[str]) -> list[str]:
@@ -59,7 +62,7 @@ def validate_entry(category: str, index: int, entry: dict) -> dict:
         raise SystemExit(f"{category}[{index}]: prompt must end with '?': {prompt!r}")
 
     difficulty = entry.get("difficulty")
-    if not isinstance(difficulty, int) or not 1 <= difficulty <= 10:
+    if not isinstance(difficulty, int) or not 1 <= difficulty <= MAX_DIFFICULTY:
         raise SystemExit(f"{category}[{index}]: bad difficulty {difficulty!r} for {prompt!r}")
 
     kind = entry.get("kind")
@@ -119,9 +122,10 @@ def validate_entry(category: str, index: int, entry: dict) -> dict:
     if not note:
         raise SystemExit(f"{category}[{index}]: missing note for {prompt!r}")
 
-    norm_prompt = prompt.casefold()
+    family = str(entry.get("family", "")).strip()
+    id_source = family if family else prompt.casefold()
     item: dict = {
-        "id": hashlib.sha1(norm_prompt.encode("utf-8")).hexdigest()[:12],
+        "id": hashlib.sha1(id_source.encode("utf-8")).hexdigest()[:12],
         "category": category,
         "difficulty": difficulty,
         "prompt": prompt,
@@ -130,12 +134,18 @@ def validate_entry(category: str, index: int, entry: dict) -> dict:
         "kind": kind,
         "note": note,
     }
-    family = str(entry.get("family", "")).strip()
     if family:
         item["family"] = family
     subtype = str(entry.get("subtype", "")).strip()
     if subtype:
         item["subtype"] = subtype
+    topic = str(entry.get("topic", "")).strip()
+    if topic:
+        if topic not in MAP_TOPICS:
+            raise SystemExit(f"{category}[{index}]: bad map topic {topic!r}")
+        item["topic"] = topic
+    elif category == "Maps":
+        raise SystemExit(f"{category}[{index}]: Maps questions need a topic")
     if kind == "name" and entry.get("surname") is False:
         item["surname"] = False
     image = str(entry.get("image", "")).strip()
@@ -169,11 +179,12 @@ def main() -> None:
         for index, entry in enumerate(raw_items):
             item = validate_entry(category, index, entry)
             norm = item["prompt"].casefold()
-            if norm in seen_prompts:
-                raise SystemExit(f"Duplicate prompt: {item['prompt']!r}")
+            if category != "Maps":
+                if norm in seen_prompts:
+                    raise SystemExit(f"Duplicate prompt: {item['prompt']!r}")
+                seen_prompts.add(norm)
             if item["id"] in seen_ids:
                 raise SystemExit(f"Duplicate id: {item['id']!r}")
-            seen_prompts.add(norm)
             seen_ids.add(item["id"])
             if "family" in item:
                 if item["family"] in seen_families:
@@ -182,14 +193,22 @@ def main() -> None:
             cat_diffs[item["difficulty"]] += 1
             questions.append(item)
 
-        if not 33 <= len(raw_items) <= 34:
+        if category == "Maps":
+            if len(raw_items) < MAPS_MINIMUM:
+                raise SystemExit(f"Maps has {len(raw_items)} questions; expected at least {MAPS_MINIMUM}")
+            topics = Counter(item.get("topic") for item in questions if item["category"] == "Maps")
+            for topic in MAP_TOPICS:
+                if topics[topic] < 8:
+                    raise SystemExit(f"Maps topic {topic} has only {topics[topic]} questions")
+        elif not 33 <= len(raw_items) <= 34:
             raise SystemExit(f"{category} has {len(raw_items)} questions; expected 33 or 34")
-        for level in range(1, 11):
+        for level in range(1, MAX_DIFFICULTY + 1):
             if cat_diffs[level] < 2:
                 raise SystemExit(f"{category} has only {cat_diffs[level]} questions at difficulty {level}")
 
-    if len(questions) != TARGET_TOTAL:
-        raise SystemExit(f"Expected exactly {TARGET_TOTAL} questions, got {len(questions)}")
+    general = sum(1 for question in questions if question["category"] != "Maps")
+    if general != GENERAL_TOTAL:
+        raise SystemExit(f"Expected {GENERAL_TOTAL} general questions, got {general}")
 
     assign_subtypes(questions)
 

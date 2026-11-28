@@ -2,309 +2,569 @@
   {
     "difficulty": 1,
     "prompt": "Which European country is famous for its unmistakable map shape resembling a high-heeled boot?",
-    "answers": ["Italy"],
+    "answers": [
+      "Italy"
+    ],
     "kind": "place",
     "note": "Sicily sits just off the toe, looking like a football about to be kicked.",
     "family": "geo:italy",
-    "choices": ["Italy", "Greece", "Portugal", "Croatia"]
+    "choices": [
+      "Italy",
+      "Greece",
+      "Portugal",
+      "Croatia"
+    ]
   },
   {
     "difficulty": 1,
     "prompt": "In which country would you visit the ancient Great Pyramids of Giza?",
-    "answers": ["Egypt"],
+    "answers": [
+      "Egypt"
+    ],
     "kind": "place",
     "note": "They stand on the Giza Plateau on the outskirts of Greater Cairo.",
     "family": "geo:egypt",
-    "choices": ["Egypt", "Sudan", "Mexico", "Peru"]
+    "choices": [
+      "Egypt",
+      "Sudan",
+      "Mexico",
+      "Peru"
+    ]
   },
   {
     "difficulty": 1,
     "prompt": "Which Asian mountain range is home to Mount Everest?",
-    "answers": ["The Himalayas", "Himalayas", "Himalaya"],
+    "answers": [
+      "The Himalayas",
+      "Himalayas",
+      "Himalaya"
+    ],
     "kind": "place",
     "note": "The name comes from Sanskrit meaning 'abode of snow'.",
     "family": "geo:himalayas",
-    "choices": ["The Himalayas", "The Karakoram", "The Hindu Kush", "The Kunlun"]
+    "choices": [
+      "The Himalayas",
+      "The Karakoram",
+      "The Hindu Kush",
+      "The Kunlun"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which South American country contains the majority of the Amazon rainforest?",
-    "answers": ["Brazil"],
+    "answers": [
+      "Brazil"
+    ],
     "kind": "place",
     "note": "Roughly 60% of the Amazon lies within Brazil's borders.",
     "family": "geo:brazil-amazon",
-    "choices": ["Brazil", "Peru", "Colombia", "Venezuela"]
+    "choices": [
+      "Brazil",
+      "Peru",
+      "Colombia",
+      "Venezuela"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "In which Californian city does the Golden Gate Bridge span the entrance to the bay?",
-    "answers": ["San Francisco"],
+    "answers": [
+      "San Francisco"
+    ],
     "kind": "place",
     "note": "Despite the name, its official paint colour is 'International Orange'.",
     "family": "geo:san-francisco",
-    "choices": ["San Francisco", "Oakland", "Sausalito", "San Jose"]
+    "choices": [
+      "San Francisco",
+      "Oakland",
+      "Sausalito",
+      "San Jose"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which island nation is home to the snow-capped volcano Mount Fuji?",
-    "answers": ["Japan"],
+    "answers": [
+      "Japan"
+    ],
     "kind": "place",
     "note": "Fuji last erupted in 1707 and sits about 100 kilometres southwest of Tokyo.",
     "family": "geo:japan-fuji",
-    "choices": ["Japan", "Indonesia", "Taiwan", "Philippines"]
+    "choices": [
+      "Japan",
+      "Indonesia",
+      "Taiwan",
+      "Philippines"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which vast body of water is the largest and deepest ocean on Earth?",
-    "answers": ["Pacific Ocean", "Pacific", "The Pacific"],
+    "answers": [
+      "Pacific Ocean",
+      "Pacific",
+      "The Pacific"
+    ],
     "kind": "place",
     "note": "It covers more surface area than all of Earth's landmasses combined.",
     "family": "geo:pacific",
-    "choices": ["Pacific Ocean", "Atlantic Ocean", "Indian Ocean", "Arctic Ocean"]
+    "choices": [
+      "Pacific Ocean",
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "What is the capital city of Australia, chosen as a compromise between Sydney and Melbourne?",
-    "answers": ["Canberra"],
+    "answers": [
+      "Canberra"
+    ],
     "kind": "place",
     "note": "Construction began in 1913 after an international design competition won by Walter and Marion Griffin.",
     "family": "geo:canberra",
     "subtype": "capital",
-    "choices": ["Canberra", "Sydney", "Melbourne", "Brisbane"]
+    "choices": [
+      "Canberra",
+      "Sydney",
+      "Melbourne",
+      "Brisbane"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which narrow strait separates southern Spain from northern Morocco?",
-    "answers": ["Strait of Gibraltar", "Gibraltar"],
+    "answers": [
+      "Strait of Gibraltar",
+      "Gibraltar"
+    ],
     "kind": "place",
     "note": "At its narrowest point, Europe and Africa are only about 14 kilometres apart.",
     "family": "geo:gibraltar",
-    "choices": ["Strait of Gibraltar", "Strait of Messina", "Strait of Sicily", "Strait of Bonifacio"]
+    "choices": [
+      "Strait of Gibraltar",
+      "Strait of Messina",
+      "Strait of Sicily",
+      "Strait of Bonifacio"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which country has the longest coastline in the world?",
-    "answers": ["Canada"],
+    "answers": [
+      "Canada"
+    ],
     "kind": "place",
     "note": "Counting its tens of thousands of Arctic islands, it stretches over 200,000 kilometres.",
     "family": "geo:canada-coast",
-    "choices": ["Canada", "Russia", "Norway", "Indonesia"]
+    "choices": [
+      "Canada",
+      "Russia",
+      "Norway",
+      "Indonesia"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Mount Kilimanjaro, Africa's highest mountain, stands in which country?",
-    "answers": ["Tanzania"],
+    "answers": [
+      "Tanzania"
+    ],
     "kind": "place",
     "note": "It is a dormant volcano and the tallest free-standing mountain in the world.",
     "family": "geo:kilimanjaro",
-    "choices": ["Tanzania", "Kenya", "Uganda", "Ethiopia"]
+    "choices": [
+      "Tanzania",
+      "Kenya",
+      "Uganda",
+      "Ethiopia"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which major city straddles both Europe and Asia across the Bosphorus strait?",
-    "answers": ["Istanbul"],
+    "answers": [
+      "Istanbul"
+    ],
     "kind": "place",
     "note": "Previously known as Byzantium and Constantinople, it is Turkey's largest city—though Ankara is the capital.",
     "family": "geo:istanbul",
-    "choices": ["Istanbul", "Ankara", "Izmir", "Bursa"]
+    "choices": [
+      "Istanbul",
+      "Ankara",
+      "Izmir",
+      "Bursa"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which Himalayan nation is the only country in the world with a non-rectangular national flag?",
-    "answers": ["Nepal"],
+    "answers": [
+      "Nepal"
+    ],
     "kind": "place",
     "note": "Its double-pennant crimson flag represents the Himalayas as well as Hinduism and Buddhism.",
     "family": "geo:nepal-flag",
-    "choices": ["Nepal", "Bhutan", "India", "Pakistan"]
+    "choices": [
+      "Nepal",
+      "Bhutan",
+      "India",
+      "Pakistan"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Including its overseas territories, which country spans the most time zones in the world, with twelve?",
-    "answers": ["France"],
+    "answers": [
+      "France"
+    ],
     "kind": "place",
     "note": "Territories from French Polynesia to Réunion stretch French clocks all the way around the globe.",
     "family": "geo:france-timezones",
-    "choices": ["France", "Russia", "United States", "United Kingdom"]
+    "choices": [
+      "France",
+      "Russia",
+      "United States",
+      "United Kingdom"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which river flows through ten countries—more than any other river on Earth—including Austria, Hungary, and Romania?",
-    "answers": ["The Danube", "Danube", "Danube River"],
+    "answers": [
+      "The Danube",
+      "Danube",
+      "Danube River"
+    ],
     "kind": "place",
     "note": "It also passes through four national capitals: Vienna, Bratislava, Budapest, and Belgrade.",
     "family": "geo:danube",
-    "choices": ["The Danube", "The Rhine", "The Elbe", "The Vistula"]
+    "choices": [
+      "The Danube",
+      "The Rhine",
+      "The Elbe",
+      "The Vistula"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "What is the smallest independent country in the world by land area?",
-    "answers": ["Vatican City", "The Vatican", "Holy See"],
+    "answers": [
+      "Vatican City",
+      "The Vatican",
+      "Holy See"
+    ],
     "kind": "place",
     "note": "At just 0.49 square kilometres, you can walk around its entire border in under an hour.",
     "family": "geo:vatican",
-    "choices": ["Vatican City", "Monaco", "San Marino", "Nauru"]
+    "choices": [
+      "Vatican City",
+      "Monaco",
+      "San Marino",
+      "Nauru"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "In which Middle Eastern country would you find the ancient rose-red rock-carved city of Petra?",
-    "answers": ["Jordan"],
+    "answers": [
+      "Jordan"
+    ],
     "kind": "place",
     "note": "Built by the Nabataeans, Petra's Treasury facade famously stood in for the Canyon of the Crescent Moon in Indiana Jones.",
     "family": "geo:petra",
-    "choices": ["Jordan", "Israel", "Saudi Arabia", "Syria"]
+    "choices": [
+      "Jordan",
+      "Israel",
+      "Saudi Arabia",
+      "Syria"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "What is the only sea on Earth with no land coastline, bounded entirely by ocean currents in the North Atlantic?",
-    "answers": ["Sargasso Sea", "The Sargasso Sea", "Sargasso"],
+    "answers": [
+      "Sargasso Sea",
+      "The Sargasso Sea",
+      "Sargasso"
+    ],
     "kind": "place",
     "note": "It is named after the floating golden-brown Sargassum seaweed that blankets its calm waters.",
     "family": "geo:sargasso",
-    "choices": ["Sargasso Sea", "Labrador Sea", "Irminger Sea", "Celtic Sea"]
+    "choices": [
+      "Sargasso Sea",
+      "Labrador Sea",
+      "Irminger Sea",
+      "Celtic Sea"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "Which mountainous African kingdom is completely surrounded by South Africa?",
-    "answers": ["Lesotho"],
+    "answers": [
+      "Lesotho"
+    ],
     "kind": "place",
     "note": "Every point in Lesotho sits at least 1,400 metres above sea level, earning it the nickname 'Kingdom in the Sky'.",
     "family": "geo:lesotho",
-    "choices": ["Lesotho", "Eswatini", "Botswana", "Namibia"]
+    "choices": [
+      "Lesotho",
+      "Eswatini",
+      "Botswana",
+      "Namibia"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "Which city was purpose-built from scratch in the rough shape of an aeroplane to become Brazil's capital in 1960?",
-    "answers": ["Brasília", "Brasilia"],
+    "answers": [
+      "Brasília",
+      "Brasilia"
+    ],
     "kind": "place",
     "note": "Urban planner Lúcio Costa and architect Oscar Niemeyer completed its core in just 41 months.",
     "family": "geo:brasilia",
     "subtype": "capital",
-    "choices": ["Brasília", "Rio de Janeiro", "São Paulo", "Salvador"]
+    "choices": [
+      "Brasília",
+      "Rio de Janeiro",
+      "São Paulo",
+      "Salvador"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "Lake Baikal, the deepest freshwater lake on Earth, lies in which vast Russian region?",
-    "answers": ["Siberia"],
+    "answers": [
+      "Siberia"
+    ],
     "kind": "place",
     "note": "It holds roughly a fifth of all unfrozen freshwater on the planet's surface.",
     "family": "geo:baikal",
-    "choices": ["Siberia", "Kamchatka", "Yakutia", "Caucasus"]
+    "choices": [
+      "Siberia",
+      "Kamchatka",
+      "Yakutia",
+      "Caucasus"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "Which European country is known to its own citizens as 'Suomi'?",
-    "answers": ["Finland"],
+    "answers": [
+      "Finland"
+    ],
     "kind": "place",
     "note": "Finnish belongs to the Uralic language family, making it a distant cousin of Hungarian and Estonian rather than Swedish.",
     "family": "geo:finland-suomi",
-    "choices": ["Finland", "Estonia", "Sweden", "Hungary"]
+    "choices": [
+      "Finland",
+      "Estonia",
+      "Sweden",
+      "Hungary"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "Because its Aleutian Islands cross the 180th meridian, which US state is simultaneously the northernmost, westernmost, and easternmost?",
-    "answers": ["Alaska"],
+    "answers": [
+      "Alaska"
+    ],
     "kind": "place",
     "note": "Semisopochnoi Island lies in the Eastern Hemisphere, technically beating Maine for easternmost longitude.",
     "family": "geo:alaska-meridian",
-    "choices": ["Alaska", "Hawaii", "Maine", "California"]
+    "choices": [
+      "Alaska",
+      "Hawaii",
+      "Maine",
+      "California"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "What is the world's highest navigable lake, sitting high in the Andes on the border of Peru and Bolivia?",
-    "answers": ["Lake Titicaca", "Titicaca"],
+    "answers": [
+      "Lake Titicaca",
+      "Titicaca"
+    ],
     "kind": "place",
     "note": "It sits at 3,812 metres above sea level, where the Uros people famously build floating islands from totora reeds.",
     "family": "geo:titicaca",
-    "choices": ["Lake Titicaca", "Lake Poopó", "Lake Junín", "Lake Chungará"]
+    "choices": [
+      "Lake Titicaca",
+      "Lake Poopó",
+      "Lake Junín",
+      "Lake Chungará"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "Which coastal desert in northern Chile is the driest non-polar desert on Earth?",
-    "answers": ["Atacama Desert", "Atacama", "The Atacama"],
+    "answers": [
+      "Atacama Desert",
+      "Atacama",
+      "The Atacama"
+    ],
     "kind": "place",
     "note": "Some weather stations there have gone decades without recording a single drop of rain.",
     "family": "geo:atacama",
-    "choices": ["Atacama Desert", "Sechura Desert", "Patagonian Desert", "Monte Desert"]
+    "choices": [
+      "Atacama Desert",
+      "Sechura Desert",
+      "Patagonian Desert",
+      "Monte Desert"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "Only two countries on Earth are doubly landlocked—meaning you must cross two borders to reach an ocean. One is Liechtenstein; what is the other?",
-    "answers": ["Uzbekistan"],
+    "answers": [
+      "Uzbekistan"
+    ],
     "kind": "place",
     "note": "All five of its neighbours are themselves landlocked, though the Caspian Sea is technically an inland basin.",
     "family": "geo:uzbekistan",
-    "choices": ["Uzbekistan", "Kazakhstan", "Kyrgyzstan", "Tajikistan"]
+    "choices": [
+      "Uzbekistan",
+      "Kazakhstan",
+      "Kyrgyzstan",
+      "Tajikistan"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "Because Earth bulges at the equator, Mount Chimborazo's summit is the point on land farthest from the planet's centre. Which country is it in?",
-    "answers": ["Ecuador"],
+    "answers": [
+      "Ecuador"
+    ],
     "kind": "place",
     "note": "Even though Everest is taller above sea level, Chimborazo's peak sticks out over two kilometres farther into space.",
     "family": "geo:chimborazo",
-    "choices": ["Ecuador", "Peru", "Colombia", "Bolivia"]
+    "choices": [
+      "Ecuador",
+      "Peru",
+      "Colombia",
+      "Bolivia"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "What two-word name is given to the oceanic pole of inaccessibility in the South Pacific, farther from land than anywhere else on Earth?",
-    "answers": ["Point Nemo"],
+    "answers": [
+      "Point Nemo"
+    ],
     "kind": "place",
     "note": "Named after Jules Verne's Captain Nemo, the nearest humans to it are often astronauts aboard the International Space Station.",
     "family": "geo:point-nemo",
-    "choices": ["Point Nemo", "Easter Island", "Pitcairn Island", "Cape Horn"]
+    "choices": [
+      "Point Nemo",
+      "Easter Island",
+      "Pitcairn Island",
+      "Cape Horn"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "Which mighty African river is the only major river in the world to cross the equator twice?",
-    "answers": ["Congo River", "The Congo", "Congo"],
+    "answers": [
+      "Congo River",
+      "The Congo",
+      "Congo"
+    ],
     "kind": "place",
     "note": "It is also the deepest measured river on Earth, plunging over 220 metres in places.",
     "family": "geo:congo-river",
-    "choices": ["Congo River", "Nile River", "Niger River", "Zambezi River"]
+    "choices": [
+      "Congo River",
+      "Nile River",
+      "Niger River",
+      "Zambezi River"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "Which busy shipping strait separates the Malay Peninsula from the Indonesian island of Sumatra?",
-    "answers": ["Strait of Malacca", "Malacca Strait", "Malacca"],
+    "answers": [
+      "Strait of Malacca",
+      "Malacca Strait",
+      "Malacca"
+    ],
     "kind": "place",
     "note": "Roughly a quarter of the world's traded goods pass through this narrow channel each year.",
     "family": "geo:malacca",
-    "choices": ["Strait of Malacca", "Strait of Sunda", "Strait of Singapore", "Strait of Makassar"]
+    "choices": [
+      "Strait of Malacca",
+      "Strait of Sunda",
+      "Strait of Singapore",
+      "Strait of Makassar"
+    ]
   },
   {
-    "difficulty": 9,
+    "difficulty": 5,
     "prompt": "The Darvaza gas crater—nicknamed the 'Door to Hell', burning in the Karakum Desert since the 1970s—is in which Central Asian country?",
-    "answers": ["Turkmenistan"],
+    "answers": [
+      "Turkmenistan"
+    ],
     "kind": "place",
     "note": "Soviet geologists reportedly lit the collapsing gas pocket expecting it to burn out in weeks.",
     "family": "geo:turkmenistan-darvaza",
-    "choices": ["Turkmenistan", "Kyrgyzstan", "Kazakhstan", "Tajikistan"]
+    "choices": [
+      "Turkmenistan",
+      "Kyrgyzstan",
+      "Kazakhstan",
+      "Tajikistan"
+    ]
   },
   {
-    "difficulty": 9,
+    "difficulty": 5,
     "prompt": "On which Norwegian Arctic archipelago is the Global Seed Vault buried inside a permafrost mountain?",
-    "answers": ["Svalbard", "Spitsbergen"],
+    "answers": [
+      "Svalbard",
+      "Spitsbergen"
+    ],
     "kind": "place",
     "note": "Located on the island of Spitsbergen, the vault safeguards over a million backup crop seed samples.",
     "family": "geo:svalbard",
-    "choices": ["Svalbard", "Jan Mayen", "Lofoten", "Vesterålen"]
+    "choices": [
+      "Svalbard",
+      "Jan Mayen",
+      "Lofoten",
+      "Vesterålen"
+    ]
   },
   {
-    "difficulty": 10,
+    "difficulty": 5,
     "prompt": "Pheasant Island, an uninhabited river island that swaps sovereignty between France and Spain every six months, sits in which border river?",
-    "answers": ["Bidasoa", "Bidasoa River", "The Bidasoa"],
+    "answers": [
+      "Bidasoa",
+      "Bidasoa River",
+      "The Bidasoa"
+    ],
     "kind": "place",
     "note": "It is the world's smallest condominium, changing hands quietly every February and August since 1659.",
     "family": "geo:pheasant-island",
-    "choices": ["Bidasoa", "Nivelle", "Adour", "Garonne"]
+    "choices": [
+      "Bidasoa",
+      "Nivelle",
+      "Adour",
+      "Garonne"
+    ]
   },
   {
-    "difficulty": 10,
+    "difficulty": 5,
     "prompt": "What is the name of the 2,060-square-kilometre wedge of desert between Egypt and Sudan that neither country claims?",
-    "answers": ["Bir Tawil"],
+    "answers": [
+      "Bir Tawil"
+    ],
     "kind": "place",
     "note": "Claiming it would mean giving up the far larger, coastal Hala'ib Triangle—so both nations leave Bir Tawil unclaimed.",
     "family": "geo:bir-tawil",
-    "choices": ["Bir Tawil", "Hala'ib Triangle", "Ilemi Triangle", "Abyei Area"]
+    "choices": [
+      "Bir Tawil",
+      "Hala'ib Triangle",
+      "Ilemi Triangle",
+      "Abyei Area"
+    ]
   }
 ]

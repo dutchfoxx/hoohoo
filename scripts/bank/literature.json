@@ -2,301 +2,554 @@
   {
     "difficulty": 1,
     "prompt": "Which famous fictional detective lives at 221B Baker Street in London?",
-    "answers": ["Sherlock Holmes", "Holmes"],
+    "answers": [
+      "Sherlock Holmes",
+      "Holmes"
+    ],
     "kind": "name",
     "note": "Curiously, Arthur Conan Doyle never actually had him say the exact phrase 'Elementary, my dear Watson' in any book.",
     "family": "lit:sherlock",
-    "choices": ["Sherlock Holmes", "Father Brown", "Lord Peter Wimsey", "Albert Campion"]
+    "choices": [
+      "Sherlock Holmes",
+      "Father Brown",
+      "Lord Peter Wimsey",
+      "Albert Campion"
+    ]
   },
   {
     "difficulty": 1,
     "prompt": "Which English playwright from Stratford-upon-Avon wrote 'Romeo and Juliet', 'Macbeth', and 'Hamlet'?",
-    "answers": ["William Shakespeare"],
+    "answers": [
+      "William Shakespeare"
+    ],
     "kind": "name",
     "note": "He died on 23 April 1616—traditionally believed to be his 52nd birthday as well.",
     "family": "lit:shakespeare",
-    "choices": ["William Shakespeare", "Christopher Marlowe", "Ben Jonson", "John Webster"]
+    "choices": [
+      "William Shakespeare",
+      "Christopher Marlowe",
+      "Ben Jonson",
+      "John Webster"
+    ]
   },
   {
     "difficulty": 1,
     "prompt": "What is the name of the magical wizarding school attended by Harry Potter?",
-    "answers": ["Hogwarts", "Hogwarts School of Witchcraft and Wizardry"],
+    "answers": [
+      "Hogwarts",
+      "Hogwarts School of Witchcraft and Wizardry"
+    ],
     "kind": "place",
     "note": "J.K. Rowling later said the name may have lodged in her memory from a plant called hogwort she saw at Kew Gardens.",
     "family": "lit:hogwarts",
-    "choices": ["Hogwarts", "Beauxbatons", "Durmstrang", "Ilvermorny"]
+    "choices": [
+      "Hogwarts",
+      "Beauxbatons",
+      "Durmstrang",
+      "Ilvermorny"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "In Lewis Carroll's fantasy classic, which creature does Alice follow down a hole into Wonderland?",
-    "answers": ["White Rabbit", "The White Rabbit", "Rabbit"],
+    "answers": [
+      "White Rabbit",
+      "The White Rabbit",
+      "Rabbit"
+    ],
     "kind": "text",
     "note": "He is muttering 'Oh dear! Oh dear! I shall be late!' while checking his waistcoat pocket watch.",
     "family": "lit:alice",
-    "choices": ["White Rabbit", "Cheshire Cat", "March Hare", "Caterpillar"]
+    "choices": [
+      "White Rabbit",
+      "Cheshire Cat",
+      "March Hare",
+      "Caterpillar"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Who wrote 'The Hobbit' and 'The Lord of the Rings'?",
-    "answers": ["J.R.R. Tolkien", "Tolkien", "John Ronald Reuel Tolkien"],
+    "answers": [
+      "J.R.R. Tolkien",
+      "Tolkien",
+      "John Ronald Reuel Tolkien"
+    ],
     "kind": "name",
     "note": "He famously jotted 'In a hole in the ground there lived a hobbit' on a blank page while grading exam papers at Oxford.",
     "family": "lit:tolkien",
-    "choices": ["J.R.R. Tolkien", "C.S. Lewis", "George R.R. Martin", "Terry Pratchett"]
+    "choices": [
+      "J.R.R. Tolkien",
+      "C.S. Lewis",
+      "George R.R. Martin",
+      "Terry Pratchett"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which beloved Roald Dahl book features five golden tickets hidden inside Wonka chocolate bars?",
-    "answers": ["Charlie and the Chocolate Factory"],
+    "answers": [
+      "Charlie and the Chocolate Factory"
+    ],
     "kind": "text",
     "note": "Dahl drew on his schoolboy days at Repton, where Cadbury sent boxes of experimental chocolates for pupils to taste-test.",
     "family": "lit:charlie-chocolate",
-    "choices": ["Charlie and the Chocolate Factory", "James and the Giant Peach", "The BFG", "Matilda"]
+    "choices": [
+      "Charlie and the Chocolate Factory",
+      "James and the Giant Peach",
+      "The BFG",
+      "Matilda"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "What is the name of the obsessive sea captain hunting a great white whale in Herman Melville's 'Moby-Dick'?",
-    "answers": ["Captain Ahab", "Ahab"],
+    "answers": [
+      "Captain Ahab",
+      "Ahab"
+    ],
     "kind": "name",
     "note": "The novel actually opens with the narrator's iconic line: 'Call me Ishmael.'",
     "family": "lit:moby-dick",
-    "choices": ["Captain Ahab", "Captain Peleg", "Captain Bildad", "Captain Boomer"]
+    "choices": [
+      "Captain Ahab",
+      "Captain Peleg",
+      "Captain Bildad",
+      "Captain Boomer"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which Transylvanian vampire was created by Irish author Bram Stoker in 1897?",
-    "answers": ["Count Dracula", "Dracula"],
+    "answers": [
+      "Count Dracula",
+      "Dracula"
+    ],
     "kind": "name",
     "note": "Stoker never visited Transylvania in his life—he researched the region in London libraries.",
     "family": "lit:dracula",
-    "choices": ["Count Dracula", "Van Helsing", "Jonathan Harker", "Renfield"]
+    "choices": [
+      "Count Dracula",
+      "Van Helsing",
+      "Jonathan Harker",
+      "Renfield"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Who was just 18 years old when she began writing 'Frankenstein' during a rainy Swiss summer ghost-story contest?",
-    "answers": ["Mary Shelley"],
+    "answers": [
+      "Mary Shelley"
+    ],
     "kind": "name",
     "surname": false,
     "note": "Lord Byron proposed the contest at Villa Diodati in 1816, the 'Year Without a Summer' caused by Mount Tambora's eruption.",
     "family": "lit:frankenstein",
-    "choices": ["Mary Shelley", "Percy Bysshe Shelley", "Lord Byron", "John Polidori"]
+    "choices": [
+      "Mary Shelley",
+      "Percy Bysshe Shelley",
+      "Lord Byron",
+      "John Polidori"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which English novelist wrote 'Pride and Prejudice', opening with the famous line about a single man in possession of a good fortune?",
-    "answers": ["Jane Austen"],
+    "answers": [
+      "Jane Austen"
+    ],
     "kind": "name",
     "note": "Her novels were originally published anonymously—'Sense and Sensibility' simply read 'By a Lady'.",
     "family": "lit:austen",
-    "choices": ["Jane Austen", "Charlotte Brontë", "George Eliot", "Elizabeth Gaskell"]
+    "choices": [
+      "Jane Austen",
+      "Charlotte Brontë",
+      "George Eliot",
+      "Elizabeth Gaskell"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "In George Orwell's '1984', what is the name of the totalitarian leader whose face stares down from posters everywhere?",
-    "answers": ["Big Brother"],
+    "answers": [
+      "Big Brother"
+    ],
     "kind": "text",
     "note": "Orwell wrote the novel while gravely ill with tuberculosis on the remote Scottish island of Jura.",
     "family": "lit:1984",
-    "choices": ["Big Brother", "Emmanuel Goldstein", "O'Brien", "Syme"]
+    "choices": [
+      "Big Brother",
+      "Emmanuel Goldstein",
+      "O'Brien",
+      "Syme"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which Belgian detective with an immaculate moustache was created by Agatha Christie?",
-    "answers": ["Hercule Poirot", "Poirot"],
+    "answers": [
+      "Hercule Poirot",
+      "Poirot"
+    ],
     "kind": "name",
     "note": "When Christie killed him off in 'Curtain' in 1975, The New York Times ran a front-page obituary for him.",
     "family": "lit:poirot",
-    "choices": ["Hercule Poirot", "Jules Maigret", "C. Auguste Dupin", "Arsène Lupin"]
+    "choices": [
+      "Hercule Poirot",
+      "Jules Maigret",
+      "C. Auguste Dupin",
+      "Arsène Lupin"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "In 'The Hitchhiker's Guide to the Galaxy', what number does the supercomputer Deep Thought give as the Answer to Life, the Universe, and Everything?",
-    "answers": ["42"],
+    "answers": [
+      "42"
+    ],
     "kind": "number",
     "note": "Douglas Adams insisted it was completely arbitrary—he stared out into his garden and thought '42 will do.'",
     "family": "lit:hitchhiker-42",
-    "choices": ["42", "24", "37", "54"]
+    "choices": [
+      "42",
+      "24",
+      "37",
+      "54"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which novel by Harper Lee is narrated by a young girl nicknamed Scout in Depression-era Alabama?",
-    "answers": ["To Kill a Mockingbird"],
+    "answers": [
+      "To Kill a Mockingbird"
+    ],
     "kind": "text",
     "note": "It won the Pulitzer Prize in 1961 and remained her only published novel for more than half a century.",
     "family": "lit:mockingbird",
-    "choices": ["To Kill a Mockingbird", "Go Set a Watchman", "The Heart Is a Lonely Hunter", "The Sound and the Fury"]
+    "choices": [
+      "To Kill a Mockingbird",
+      "Go Set a Watchman",
+      "The Heart Is a Lonely Hunter",
+      "The Sound and the Fury"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "In Miguel de Cervantes's 'Don Quixote', what everyday structures does the deluded knight famously charge at, mistaking them for giants?",
-    "answers": ["Windmills", "Windmill"],
+    "answers": [
+      "Windmills",
+      "Windmill"
+    ],
     "kind": "text",
     "note": "That single chapter gave English the idiom 'tilting at windmills' for fighting imaginary enemies.",
     "family": "lit:quixote",
-    "choices": ["Windmills", "Inns", "Fulling mills", "Castles"]
+    "choices": [
+      "Windmills",
+      "Inns",
+      "Fulling mills",
+      "Castles"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "Who wrote the 1965 science-fiction epic 'Dune', set on the desert planet Arrakis?",
-    "answers": ["Frank Herbert"],
+    "answers": [
+      "Frank Herbert"
+    ],
     "kind": "name",
     "note": "Over twenty publishers rejected the manuscript before Chilton—best known for car repair manuals—took a chance on it.",
     "family": "lit:dune",
-    "choices": ["Frank Herbert", "Isaac Asimov", "Arthur C. Clarke", "Robert A. Heinlein"]
+    "choices": [
+      "Frank Herbert",
+      "Isaac Asimov",
+      "Arthur C. Clarke",
+      "Robert A. Heinlein"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "Which Russian author wrote both the sprawling epic 'War and Peace' and 'Anna Karenina'?",
-    "answers": ["Leo Tolstoy"],
+    "answers": [
+      "Leo Tolstoy"
+    ],
     "kind": "name",
     "note": "His wife Sophia hand-copied the entire 1,200-page manuscript of 'War and Peace' seven separate times by candlelight.",
     "family": "lit:tolstoy",
-    "choices": ["Leo Tolstoy", "Fyodor Dostoevsky", "Ivan Turgenev", "Nikolai Gogol"]
+    "choices": [
+      "Leo Tolstoy",
+      "Fyodor Dostoevsky",
+      "Ivan Turgenev",
+      "Nikolai Gogol"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "In 'The Great Gatsby', what colour is the mysterious light at the end of Daisy Buchanan's dock?",
-    "answers": ["Green"],
+    "answers": [
+      "Green"
+    ],
     "kind": "text",
     "note": "F. Scott Fitzgerald's novel sold modestly during his lifetime; it became an American classic after 150,000 paperback copies were shipped to WWII troops.",
     "family": "lit:gatsby-light",
-    "choices": ["Green", "Yellow", "White", "Blue"]
+    "choices": [
+      "Green",
+      "Yellow",
+      "White",
+      "Blue"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "Who wrote the dystopian 1932 novel 'Brave New World', taking its title from Miranda's line in Shakespeare's 'The Tempest'?",
-    "answers": ["Aldous Huxley"],
+    "answers": [
+      "Aldous Huxley"
+    ],
     "kind": "name",
     "note": "Huxley died on 22 November 1963—the exact same day as both C.S. Lewis and President John F. Kennedy.",
     "family": "lit:brave-new-world",
-    "choices": ["Aldous Huxley", "George Orwell", "Ray Bradbury", "Yevgeny Zamyatin"]
+    "choices": [
+      "Aldous Huxley",
+      "George Orwell",
+      "Ray Bradbury",
+      "Yevgeny Zamyatin"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "Which Irish playwright wrote 'Waiting for Godot', in which two tramps wait endlessly for someone who never arrives?",
-    "answers": ["Samuel Beckett"],
+    "answers": [
+      "Samuel Beckett"
+    ],
     "kind": "name",
     "note": "Beckett originally wrote the play in French ('En attendant Godot') because he said it forced him to write 'without style'.",
     "family": "lit:godot",
-    "choices": ["Samuel Beckett", "Oscar Wilde", "Sean O'Casey", "J.M. Synge"]
+    "choices": [
+      "Samuel Beckett",
+      "Oscar Wilde",
+      "Sean O'Casey",
+      "J.M. Synge"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "Which Colombian Nobel laureate wrote 'One Hundred Years of Solitude', chronicling seven generations of the Buendía family in Macondo?",
-    "answers": ["Gabriel García Márquez", "Gabriel Garcia Marquez", "Garcia Marquez"],
+    "answers": [
+      "Gabriel García Márquez",
+      "Gabriel Garcia Marquez",
+      "Garcia Marquez"
+    ],
     "kind": "name",
     "note": "To pay the postage for sending the finished manuscript to his publisher, he had to mail it in two halves—and sent the second half first by mistake.",
     "family": "lit:macondo",
-    "choices": ["Gabriel García Márquez", "Álvaro Mutis", "José Eustasio Rivera", "Jorge Isaacs"]
+    "choices": [
+      "Gabriel García Márquez",
+      "Álvaro Mutis",
+      "José Eustasio Rivera",
+      "Jorge Isaacs"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "What is the name of the satirical fantasy realm set on a flat disc resting on four elephants atop a giant turtle, created by Terry Pratchett?",
-    "answers": ["Discworld", "The Discworld"],
+    "answers": [
+      "Discworld",
+      "The Discworld"
+    ],
     "kind": "text",
     "note": "The giant star turtle is named Great A'Tuin, and the series ran to 41 novels.",
     "family": "lit:discworld",
-    "choices": ["Discworld", "Ringworld", "Flatland", "Mid-World"]
+    "choices": [
+      "Discworld",
+      "Ringworld",
+      "Flatland",
+      "Mid-World"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "Which reclusive American poet lived almost her entire life in Amherst, Massachusetts, leaving nearly 1,800 poems mostly unpublished until after her death?",
-    "answers": ["Emily Dickinson"],
+    "answers": [
+      "Emily Dickinson"
+    ],
     "kind": "name",
     "note": "Almost all of her poems fit common hymn metre—meaning you can sing them to the tune of 'Amazing Grace' or 'The Yellow Rose of Texas'.",
     "family": "lit:dickinson",
-    "choices": ["Emily Dickinson", "Henry Wadsworth Longfellow", "Ralph Waldo Emerson", "John Greenleaf Whittier"]
+    "choices": [
+      "Emily Dickinson",
+      "Henry Wadsworth Longfellow",
+      "Ralph Waldo Emerson",
+      "John Greenleaf Whittier"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "George Orwell was a pen name; what was the real birth name of the author of '1984' and 'Animal Farm'?",
-    "answers": ["Eric Blair", "Eric Arthur Blair"],
+    "answers": [
+      "Eric Blair",
+      "Eric Arthur Blair"
+    ],
     "kind": "name",
     "surname": false,
     "note": "He picked 'George Orwell' in 1933 after King George V and the River Orwell in Suffolk.",
     "family": "lit:orwell-realname",
-    "choices": ["Eric Blair", "Samuel Clemens", "Charles Dodgson", "David Cornwell"]
+    "choices": [
+      "Eric Blair",
+      "Samuel Clemens",
+      "Charles Dodgson",
+      "David Cornwell"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "Which sprawling 1922 modernist novel by James Joyce follows Leopold Bloom through a single ordinary day in Dublin, 16 June 1904?",
-    "answers": ["Ulysses"],
+    "answers": [
+      "Ulysses"
+    ],
     "kind": "text",
     "note": "Fans around the world celebrate 'Bloomsday' every 16 June—the date Joyce first went on a walk with his future wife, Nora Barnacle.",
     "family": "lit:ulysses",
-    "choices": ["Ulysses", "Finnegans Wake", "A Portrait of the Artist as a Young Man", "Dubliners"]
+    "choices": [
+      "Ulysses",
+      "Finnegans Wake",
+      "A Portrait of the Artist as a Young Man",
+      "Dubliners"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "Which ancient Mesopotamian epic poem, inscribed on clay tablets around 2100 BC, is the oldest surviving great work of literature?",
-    "answers": ["Epic of Gilgamesh", "The Epic of Gilgamesh", "Gilgamesh"],
+    "answers": [
+      "Epic of Gilgamesh",
+      "The Epic of Gilgamesh",
+      "Gilgamesh"
+    ],
     "kind": "text",
     "note": "Its eleventh tablet contains a striking flood myth closely resembling the biblical story of Noah's Ark.",
     "family": "lit:gilgamesh",
-    "choices": ["Epic of Gilgamesh", "Enuma Elish", "Epic of Atrahasis", "Descent of Inanna"]
+    "choices": [
+      "Epic of Gilgamesh",
+      "Enuma Elish",
+      "Epic of Atrahasis",
+      "Descent of Inanna"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "What was the title of the 1920 Czech science-fiction play by Karel Čapek that introduced the word 'robot' to the world?",
-    "answers": ["R.U.R.", "RUR", "Rossum's Universal Robots"],
+    "answers": [
+      "R.U.R.",
+      "RUR",
+      "Rossum's Universal Robots"
+    ],
     "kind": "text",
     "note": "Karel's brother Josef actually coined the word from the Czech 'robota', meaning forced labour.",
     "family": "lit:rur-robot",
-    "choices": ["R.U.R.", "The Insect Play", "The Makropulos Affair", "The White Plague"]
+    "choices": [
+      "R.U.R.",
+      "The Insect Play",
+      "The Makropulos Affair",
+      "The White Plague"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "Often considered the world's first novel, 'The Tale of Genji' was written in 11th-century Japan by which noblewoman?",
-    "answers": ["Murasaki Shikibu", "Lady Murasaki"],
+    "answers": [
+      "Murasaki Shikibu",
+      "Lady Murasaki"
+    ],
     "kind": "name",
     "surname": false,
     "note": "Running over 1,000 pages in modern translations, it follows the courtly romances of Prince Genji.",
     "family": "lit:genji",
-    "choices": ["Murasaki Shikibu", "Sei Shōnagon", "Izumi Shikibu", "Michitsuna no Haha"]
+    "choices": [
+      "Murasaki Shikibu",
+      "Sei Shōnagon",
+      "Izumi Shikibu",
+      "Michitsuna no Haha"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "Which Russian author wrote 'The Master and Margarita', featuring the Devil visiting Soviet Moscow alongside a giant gun-toting black cat named Behemoth?",
-    "answers": ["Mikhail Bulgakov"],
+    "answers": [
+      "Mikhail Bulgakov"
+    ],
     "kind": "name",
     "note": "Bulgakov burned an early draft in a stove before rewriting it; the novel was finally published 26 years after his death.",
     "family": "lit:bulgakov",
-    "choices": ["Mikhail Bulgakov", "Boris Pasternak", "Isaac Babel", "Yevgeny Zamyatin"]
+    "choices": [
+      "Mikhail Bulgakov",
+      "Boris Pasternak",
+      "Isaac Babel",
+      "Yevgeny Zamyatin"
+    ]
   },
   {
-    "difficulty": 9,
+    "difficulty": 5,
     "prompt": "Which 1969 French novel by Georges Perec was famously written entirely without using the letter 'E'?",
-    "answers": ["A Void", "La Disparition"],
+    "answers": [
+      "A Void",
+      "La Disparition"
+    ],
     "kind": "text",
     "note": "Even more astonishingly, Gilbert Adair translated it into English in 1994—still without a single letter 'E'.",
     "family": "lit:a-void",
-    "choices": ["A Void", "Life: A User's Manual", "W, or the Memory of Childhood", "Things: A Story of the Sixties"]
+    "choices": [
+      "A Void",
+      "Life: A User's Manual",
+      "W, or the Memory of Childhood",
+      "Things: A Story of the Sixties"
+    ]
   },
   {
-    "difficulty": 9,
+    "difficulty": 5,
     "prompt": "Which Argentine master of labyrinthine short stories—author of 'The Library of Babel' and 'Ficciones'—went completely blind shortly after becoming director of his country's National Library?",
-    "answers": ["Jorge Luis Borges", "Borges"],
+    "answers": [
+      "Jorge Luis Borges",
+      "Borges"
+    ],
     "kind": "name",
     "note": "He called the irony 'God's magnificent irony, giving me at once 800,000 books and darkness.'",
     "family": "lit:borges",
-    "choices": ["Jorge Luis Borges", "Julio Cortázar", "Adolfo Bioy Casares", "Ernesto Sábato"]
+    "choices": [
+      "Jorge Luis Borges",
+      "Julio Cortázar",
+      "Adolfo Bioy Casares",
+      "Ernesto Sábato"
+    ]
   },
   {
-    "difficulty": 10,
+    "difficulty": 5,
     "prompt": "What was the title of the 1939 English-language novel by Ernest Vincent Wright that contains over 50,000 words without a single letter 'E'?",
-    "answers": ["Gadsby"],
+    "answers": [
+      "Gadsby"
+    ],
     "kind": "text",
     "note": "Wright reportedly tied down the 'E' key on his typewriter so his fingers couldn't slip.",
     "family": "lit:gadsby",
-    "choices": ["Gadsby", "Ella Minnow Pea", "Eunoia", "The Wonderful O"]
+    "choices": [
+      "Gadsby",
+      "Ella Minnow Pea",
+      "Eunoia",
+      "The Wonderful O"
+    ]
   },
   {
-    "difficulty": 10,
+    "difficulty": 5,
     "prompt": "Which 18th-century Irish-born novelist wrote the gleefully experimental comic masterpiece 'Tristram Shandy', complete with a solid black page, a blank page, and marbled paper?",
-    "answers": ["Laurence Sterne", "Sterne"],
+    "answers": [
+      "Laurence Sterne",
+      "Sterne"
+    ],
     "kind": "name",
     "note": "Tristram's digressions are so relentless that he does not even manage to get himself born until Volume III.",
     "family": "lit:tristram-shandy",
-    "choices": ["Laurence Sterne", "Oliver Goldsmith", "Jonathan Swift", "Henry Brooke"]
+    "choices": [
+      "Laurence Sterne",
+      "Oliver Goldsmith",
+      "Jonathan Swift",
+      "Henry Brooke"
+    ]
   }
 ]

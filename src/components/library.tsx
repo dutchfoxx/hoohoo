@@ -15,19 +15,20 @@ import {
   OPEN_FILTERS,
   questionsToCsv,
   questionsToJson,
+  topicCounts,
   type BrowseFilters,
 } from "@/lib/browse";
-import { difficultyLabel } from "@/lib/quiz";
-import { CATEGORIES, type Question } from "@/lib/types";
+import { difficultyLabel, subjectLine } from "@/lib/quiz";
+import { GENERAL_CATEGORIES, MAP_TOPICS, MAX_DIFFICULTY, type Question } from "@/lib/types";
 
 const PAGE_SIZE = 20;
 
 const BANDS: { label: string; min: number; max: number }[] = [
-  { label: "Gentle", min: 1, max: 3 },
-  { label: "Pub", min: 2, max: 6 },
-  { label: "Keen", min: 5, max: 8 },
-  { label: "Fiendish", min: 8, max: 10 },
-  { label: "The lot", min: 1, max: 10 },
+  { label: "Gentle", min: 1, max: 2 },
+  { label: "Pub", min: 2, max: 3 },
+  { label: "Keen", min: 3, max: 4 },
+  { label: "Fiendish", min: 4, max: 5 },
+  { label: "The lot", min: 1, max: 5 },
 ];
 
 function numbers(value: number | readonly number[]): number[] {
@@ -48,7 +49,7 @@ function saveFile(filename: string, contents: string, type: string) {
 
 function bandText(min: number, max: number): string {
   const { low, high } = difficultyBounds(min, max);
-  if (low === 1 && high === 10) return "Any difficulty";
+  if (low === 1 && high === MAX_DIFFICULTY) return "Any difficulty";
   if (low === high) return `${difficultyLabel(low)} only`;
   return `${difficultyLabel(low)} through ${difficultyLabel(high)}`;
 }
@@ -58,10 +59,11 @@ function viewLine(count: number, filters: BrowseFilters): string {
   if (isFullBank(filters)) return `${amount}, filed by subject.`;
   const { low, high } = difficultyBounds(filters.minDifficulty, filters.maxDifficulty);
   const bits: string[] = [];
-  if (filters.category !== "all") bits.push(filters.category);
+  if (filters.category === "Maps" && filters.topic !== "all") bits.push(`Maps · ${filters.topic}`);
+  else if (filters.category !== "all") bits.push(filters.category);
   const query = filters.query.trim();
   if (query) bits.push(`matching “${query}”`);
-  if (low !== 1 || high !== 10) bits.push(bandText(low, high).toLowerCase());
+  if (low !== 1 || high !== MAX_DIFFICULTY) bits.push(bandText(low, high).toLowerCase());
   if (bits.length === 0) return `${amount}.`;
   return `${amount} · ${bits.join(" · ")}.`;
 }
@@ -87,8 +89,17 @@ export function Library({ questions }: { questions: Question[] }) {
   const pageCount = Math.max(1, Math.ceil(totalInView / PAGE_SIZE));
   const safePage = Math.min(page, pageCount - 1);
   const visible = matched.slice(safePage * PAGE_SIZE, (safePage + 1) * PAGE_SIZE);
+  const maps = useMemo(
+    () =>
+      topicCounts(questions, {
+        query: filters.query,
+        minDifficulty: filters.minDifficulty,
+        maxDifficulty: filters.maxDifficulty,
+      }),
+    [questions, filters.query, filters.minDifficulty, filters.maxDifficulty],
+  );
   const { low, high } = difficultyBounds(filters.minDifficulty, filters.maxDifficulty);
-  const matchCount = CATEGORIES.reduce((sum, category) => sum + counts[category], 0);
+  const matchCount = GENERAL_CATEGORIES.reduce((sum, category) => sum + counts[category], 0);
 
   function patch(next: Partial<BrowseFilters>) {
     setFilters((current) => ({ ...current, ...next }));
@@ -125,7 +136,7 @@ export function Library({ questions }: { questions: Question[] }) {
 
       <section className="paper rounded-2xl p-5 sm:p-7">
         <div className="flex items-baseline justify-between gap-3">
-          <h3 className="font-display text-2xl text-ink">Subjects</h3>
+          <h3 className="font-display text-2xl text-ink">Maps</h3>
           {full ? null : (
             <button
               type="button"
@@ -141,16 +152,35 @@ export function Library({ questions }: { questions: Question[] }) {
         </div>
         <div className="mt-4 flex flex-wrap gap-2">
           <SubjectChip
+            label={`All maps · ${counts.Maps.toLocaleString("en-GB")}`}
+            pressed={filters.category === "Maps" && filters.topic === "all"}
+            onClick={() => patch({ category: "Maps", topic: "all" })}
+          />
+          {MAP_TOPICS.map((topic) => (
+            <SubjectChip
+              key={topic}
+              label={`${topic} · ${maps[topic].toLocaleString("en-GB")}`}
+              pressed={filters.category === "Maps" && filters.topic === topic}
+              onClick={() => patch({ category: "Maps", topic })}
+            />
+          ))}
+        </div>
+
+        <div className="mt-8 flex items-baseline justify-between gap-3">
+          <h3 className="font-display text-2xl text-ink">General</h3>
+        </div>
+        <div className="mt-4 flex flex-wrap gap-2">
+          <SubjectChip
             label={`All · ${matchCount.toLocaleString("en-GB")}`}
             pressed={filters.category === "all"}
-            onClick={() => patch({ category: "all" })}
+            onClick={() => patch({ category: "all", topic: "all" })}
           />
-          {CATEGORIES.map((category) => (
+          {GENERAL_CATEGORIES.map((category) => (
             <SubjectChip
               key={category}
               label={`${category} · ${counts[category].toLocaleString("en-GB")}`}
               pressed={filters.category === category}
-              onClick={() => patch({ category })}
+              onClick={() => patch({ category, topic: "all" })}
             />
           ))}
         </div>
@@ -180,7 +210,7 @@ export function Library({ questions }: { questions: Question[] }) {
           </div>
           <Slider
             min={1}
-            max={10}
+            max={MAX_DIFFICULTY}
             step={1}
             minStepsBetweenValues={0}
             value={[low, high]}
@@ -193,7 +223,7 @@ export function Library({ questions }: { questions: Question[] }) {
           />
           <div className="mt-4 flex justify-between text-xs text-ink-soft">
             <span>1 Opening</span>
-            <span>10 Wipeout</span>
+            <span>5 Wipeout</span>
           </div>
           <div className="mt-3 flex flex-wrap gap-2">
             {BANDS.map((band) => {
@@ -276,11 +306,11 @@ export function Library({ questions }: { questions: Question[] }) {
             <ol className="mt-2 divide-y divide-paper-edge">
               {visible.map((question, index) => {
                 const previous = visible[index - 1];
-                const heading = !previous || previous.category !== question.category;
+                const heading = !previous || subjectLine(previous) !== subjectLine(question);
                 return (
                   <li key={question.id} className="py-4">
                     {heading ? (
-                      <h4 className="font-display mb-2 text-xl text-ink">{question.category}</h4>
+                      <h4 className="font-display mb-2 text-xl text-ink">{subjectLine(question)}</h4>
                     ) : null}
                     <Card question={question} showAnswers={showAnswers} />
                   </li>

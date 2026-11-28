@@ -35,11 +35,22 @@ const sample: Question[] = [
   {
     id: "c",
     category: "Geography",
-    difficulty: 8,
+    difficulty: 5,
     prompt: "River?",
     answers: ["Nile"],
     choices: ["Nile", "Amazon", "Yangtze", "Congo"],
     kind: "place",
+  },
+  {
+    id: "d",
+    category: "Maps",
+    difficulty: 2,
+    prompt: "Which river is shown?",
+    answers: ["Nile"],
+    choices: ["Nile", "Amazon", "Yangtze", "Congo"],
+    kind: "place",
+    topic: "Rivers",
+    image: "/maps/river-nile.svg",
   },
 ];
 
@@ -56,7 +67,7 @@ describe("browse", () => {
       order,
     );
 
-    const swapped = filterQuestions(sample, { ...OPEN_FILTERS, minDifficulty: 8, maxDifficulty: 3 });
+    const swapped = filterQuestions(sample, { ...OPEN_FILTERS, minDifficulty: 5, maxDifficulty: 3 });
     assert.deepEqual(
       swapped.map((question) => question.id),
       ["c", "b"],
@@ -71,6 +82,12 @@ describe("browse", () => {
     assert.deepEqual(
       fromNote.map((question) => question.id),
       ["b"],
+    );
+
+    const rivers = filterQuestions(sample, { ...OPEN_FILTERS, category: "Maps", topic: "Rivers" });
+    assert.deepEqual(
+      rivers.map((question) => question.id),
+      ["d"],
     );
   });
 
@@ -95,7 +112,7 @@ describe("browse", () => {
     const [header, history, geography] = csv.trimEnd().split("\n");
     assert.equal(
       header,
-      "id,category,difficulty,kind,subtype,prompt,answers,note,family,surname,image",
+      "id,category,topic,difficulty,kind,subtype,prompt,answers,note,family,surname,image",
     );
     assert.match(history ?? "", /Ada \| Lovelace/);
     assert.match(history ?? "", /"A note, with a comma"/);
@@ -108,11 +125,12 @@ describe("browse", () => {
     assert.equal(
       exportBasename({
         category: "Film & Television",
+        topic: "all",
         query: "bond",
-        minDifficulty: 10,
-        maxDifficulty: 8,
+        minDifficulty: 5,
+        maxDifficulty: 4,
       }),
-      "the-snug-film-and-television-search-d8-10",
+      "the-snug-film-and-television-search-d4-5",
     );
     assert.equal(isFullBank({ ...OPEN_FILTERS, query: " " }), true);
   });

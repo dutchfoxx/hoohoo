@@ -1,4 +1,4 @@
-export const CATEGORIES = [
+export const GENERAL_CATEGORIES = [
   "Geography",
   "History",
   "Science",
@@ -14,10 +14,17 @@ export const CATEGORIES = [
   "Technology",
   "Mathematics",
   "General Knowledge",
-  "Maps",
 ] as const;
 
+export const MAP_TOPICS = ["Countries", "Capitals", "Rivers", "Lakes"] as const;
+
+export const CATEGORIES = [...GENERAL_CATEGORIES, "Maps"] as const;
+
+export type GeneralCategory = (typeof GENERAL_CATEGORIES)[number];
+export type MapTopic = (typeof MAP_TOPICS)[number];
 export type Category = (typeof CATEGORIES)[number];
+
+export const MAX_DIFFICULTY = 5;
 
 export type AnswerKind =
   | "text"
@@ -41,6 +48,8 @@ export type Question = {
   family?: string;
   /** Question shape, such as an ISO code or an atomic number. A round spends each shape once before repeating it. */
   subtype?: string;
+  /** Maps subsection: countries, capitals, rivers, or lakes. */
+  topic?: MapTopic;
   /** When false, a bare surname does not pass. Default true for names. */
   surname?: boolean;
   /** Public path to an illustration, used by the Maps category. */

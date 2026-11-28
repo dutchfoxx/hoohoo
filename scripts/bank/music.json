@@ -2,301 +2,554 @@
   {
     "difficulty": 1,
     "prompt": "Which British rock band from Liverpool featured John Lennon, Paul McCartney, George Harrison, and Ringo Starr?",
-    "answers": ["The Beatles", "Beatles"],
+    "answers": [
+      "The Beatles",
+      "Beatles"
+    ],
     "kind": "text",
     "note": "Their 1969 album 'Abbey Road' took its cover photo on a zebra crossing outside the studio in just ten minutes.",
     "family": "mus:beatles",
-    "choices": ["The Beatles", "The Rolling Stones", "The Who", "The Kinks"]
+    "choices": [
+      "The Beatles",
+      "The Rolling Stones",
+      "The Who",
+      "The Kinks"
+    ]
   },
   {
     "difficulty": 1,
     "prompt": "Which American pop icon, known as the 'King of Pop', released the best-selling album 'Thriller'?",
-    "answers": ["Michael Jackson"],
+    "answers": [
+      "Michael Jackson"
+    ],
     "kind": "name",
     "surname": false,
     "note": "He first unveiled the moonwalk during the 1983 'Motown 25' television special while performing 'Billie Jean'.",
     "family": "mus:michael-jackson",
-    "choices": ["Michael Jackson", "Stevie Wonder", "Lionel Richie", "Prince"]
+    "choices": [
+      "Michael Jackson",
+      "Stevie Wonder",
+      "Lionel Richie",
+      "Prince"
+    ]
   },
   {
     "difficulty": 1,
     "prompt": "Which rock band fronted by Freddie Mercury recorded the six-minute operatic anthem 'Bohemian Rhapsody'?",
-    "answers": ["Queen"],
+    "answers": [
+      "Queen"
+    ],
     "kind": "text",
     "note": "Record executives initially worried it was far too long for radio play—until DJ Kenny Everett played it 14 times in one weekend.",
     "family": "mus:queen",
-    "choices": ["Queen", "Led Zeppelin", "The Who", "Deep Purple"]
+    "choices": [
+      "Queen",
+      "Led Zeppelin",
+      "The Who",
+      "Deep Purple"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "How many strings does a standard modern acoustic or electric guitar have?",
-    "answers": ["6"],
+    "answers": [
+      "6"
+    ],
     "kind": "number",
     "note": "Standard tuning from lowest to highest is E–A–D–G–B–E, remembered by beginners as 'Eddy Ate Dynamite, Good Bye Eddy'.",
     "family": "mus:guitar-strings",
-    "choices": ["6", "4", "7", "12"]
+    "choices": [
+      "6",
+      "4",
+      "7",
+      "12"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which Swedish pop quartet swept the 1974 Eurovision Song Contest in Brighton with 'Waterloo'?",
-    "answers": ["ABBA"],
+    "answers": [
+      "ABBA"
+    ],
     "kind": "text",
     "note": "Their name comes from the initials of Agnetha, Björn, Benny, and Anni-Frid—and they had to ask a Swedish fish-canning company also called Abba for permission.",
     "family": "mus:abba",
-    "choices": ["ABBA", "Ace of Base", "Roxette", "The Cardigans"]
+    "choices": [
+      "ABBA",
+      "Ace of Base",
+      "Roxette",
+      "The Cardigans"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which German composer wrote his Ninth Symphony—including 'Ode to Joy'—after becoming profoundly deaf?",
-    "answers": ["Ludwig van Beethoven", "Beethoven"],
+    "answers": [
+      "Ludwig van Beethoven",
+      "Beethoven"
+    ],
     "kind": "name",
     "note": "At the 1824 premiere in Vienna, a singer gently turned Beethoven around so he could see the audience cheering behind him.",
     "family": "mus:beethoven",
-    "choices": ["Ludwig van Beethoven", "Johann Sebastian Bach", "Georg Philipp Telemann", "Johann Christian Bach"]
+    "choices": [
+      "Ludwig van Beethoven",
+      "Johann Sebastian Bach",
+      "Georg Philipp Telemann",
+      "Johann Christian Bach"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which American singer from Memphis was nicknamed 'The King of Rock and Roll' and lived at Graceland?",
-    "answers": ["Elvis Presley", "Elvis"],
+    "answers": [
+      "Elvis Presley",
+      "Elvis"
+    ],
     "kind": "name",
     "note": "Despite his global fame, Elvis only ever performed five concerts outside the United States—all of them in Canada.",
     "family": "mus:elvis",
-    "choices": ["Elvis Presley", "Chuck Berry", "Buddy Holly", "Little Richard"]
+    "choices": [
+      "Elvis Presley",
+      "Chuck Berry",
+      "Buddy Holly",
+      "Little Richard"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "How many keys are on a standard full-size piano?",
-    "answers": ["88"],
+    "answers": [
+      "88"
+    ],
     "kind": "number",
     "note": "That breaks down into 52 white keys and 36 black keys—a layout standardised by Steinway in the 1880s.",
     "family": "mus:piano-keys",
-    "choices": ["88", "76", "61", "97"]
+    "choices": [
+      "88",
+      "76",
+      "61",
+      "97"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which British rock band's 1973 album 'The Dark Side of the Moon' features a prism splitting white light into a rainbow on its cover?",
-    "answers": ["Pink Floyd"],
+    "answers": [
+      "Pink Floyd"
+    ],
     "kind": "text",
     "note": "The album spent more than 900 weeks on the Billboard 200 chart—over 17 years in total.",
     "family": "mus:pink-floyd",
-    "choices": ["Pink Floyd", "Led Zeppelin", "Genesis", "King Crimson"]
+    "choices": [
+      "Pink Floyd",
+      "Led Zeppelin",
+      "Genesis",
+      "King Crimson"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which Jamaican reggae legend recorded 'No Woman, No Cry', 'One Love', and 'Three Little Birds'?",
-    "answers": ["Bob Marley", "Robert Nesta Marley"],
+    "answers": [
+      "Bob Marley",
+      "Robert Nesta Marley"
+    ],
     "kind": "name",
     "note": "His 1984 posthumous greatest-hits compilation 'Legend' remains the best-selling reggae album in history.",
     "family": "mus:bob-marley",
-    "choices": ["Bob Marley", "Peter Tosh", "Bunny Wailer", "Jimmy Cliff"]
+    "choices": [
+      "Bob Marley",
+      "Peter Tosh",
+      "Bunny Wailer",
+      "Jimmy Cliff"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which famous 1969 music festival took place on Max Yasgur's dairy farm in upstate New York?",
-    "answers": ["Woodstock", "Woodstock Festival"],
+    "answers": [
+      "Woodstock",
+      "Woodstock Festival"
+    ],
     "kind": "text",
     "note": "Organisers expected roughly 50,000 attendees; more than 400,000 turned up and the fences were torn down.",
     "family": "mus:woodstock",
-    "choices": ["Woodstock", "Monterey Pop", "Altamont", "Newport Folk"]
+    "choices": [
+      "Woodstock",
+      "Monterey Pop",
+      "Altamont",
+      "Newport Folk"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which French electronic duo—Thomas Bangalter and Guy-Manuel de Homem-Christo—famously wore robot helmets for almost their entire career?",
-    "answers": ["Daft Punk"],
+    "answers": [
+      "Daft Punk"
+    ],
     "kind": "text",
     "note": "Their name came from a snooty Melody Maker review that dismissed their early rock band Darlin' as 'a daft punky thrash'.",
     "family": "mus:daft-punk",
-    "choices": ["Daft Punk", "Justice", "Air", "Cassius"]
+    "choices": [
+      "Daft Punk",
+      "Justice",
+      "Air",
+      "Cassius"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which Italian Baroque composer—nicknamed 'The Red Priest' for his flaming hair—wrote 'The Four Seasons'?",
-    "answers": ["Antonio Vivaldi", "Vivaldi"],
+    "answers": [
+      "Antonio Vivaldi",
+      "Vivaldi"
+    ],
     "kind": "name",
     "note": "Each of the four violin concertos was published alongside a sonnet describing barking dogs, summer storms, and chattering teeth.",
     "family": "mus:vivaldi",
-    "choices": ["Antonio Vivaldi", "Arcangelo Corelli", "Tomaso Albinoni", "Domenico Scarlatti"]
+    "choices": [
+      "Antonio Vivaldi",
+      "Arcangelo Corelli",
+      "Tomaso Albinoni",
+      "Domenico Scarlatti"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "What was the name of David Bowie's flamboyant, red-haired alien rockstar alter ego introduced in 1972?",
-    "answers": ["Ziggy Stardust"],
+    "answers": [
+      "Ziggy Stardust"
+    ],
     "kind": "name",
     "surname": false,
     "note": "Bowie dramatically 'killed off' Ziggy live on stage at London's Hammersmith Odeon in July 1973—taking even most of his band by surprise.",
     "family": "mus:ziggy-stardust",
-    "choices": ["Ziggy Stardust", "Aladdin Sane", "The Thin White Duke", "Halloween Jack"]
+    "choices": [
+      "Ziggy Stardust",
+      "Aladdin Sane",
+      "The Thin White Duke",
+      "Halloween Jack"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which 1991 grunge album by Nirvana features a naked baby swimming after a dollar bill on a fishhook?",
-    "answers": ["Nevermind"],
+    "answers": [
+      "Nevermind"
+    ],
     "kind": "text",
     "note": "Its lead single 'Smells Like Teen Spirit' took its title from a friend spray-painting 'Kurt smells like Teen Spirit'—a deodorant brand—on his wall.",
     "family": "mus:nevermind",
-    "choices": ["Nevermind", "Ten", "Badmotorfinger", "Temple of the Dog"]
+    "choices": [
+      "Nevermind",
+      "Ten",
+      "Badmotorfinger",
+      "Temple of the Dog"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "Which jazz trumpeter led the 1959 masterpiece 'Kind of Blue', the best-selling jazz album of all time?",
-    "answers": ["Miles Davis"],
+    "answers": [
+      "Miles Davis"
+    ],
     "kind": "name",
     "surname": false,
     "note": "Almost the entire album was recorded in first takes after Davis handed his band bare musical sketches in the studio.",
     "family": "mus:miles-davis",
-    "choices": ["Miles Davis", "Dizzy Gillespie", "Chet Baker", "Clifford Brown"]
+    "choices": [
+      "Miles Davis",
+      "Dizzy Gillespie",
+      "Chet Baker",
+      "Clifford Brown"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "Which Fleetwood Mac album from 1977 was famously recorded while both couples inside the band were bitterly breaking up?",
-    "answers": ["Rumours", "Rumors"],
+    "answers": [
+      "Rumours",
+      "Rumors"
+    ],
     "kind": "text",
     "note": "Lindsey Buckingham and Stevie Nicks ended up singing biting breakup lyrics directly at each other on stage for decades.",
     "family": "mus:rumours",
-    "choices": ["Rumours", "Tusk", "Mirage", "Fleetwood Mac"]
+    "choices": [
+      "Rumours",
+      "Tusk",
+      "Mirage",
+      "Fleetwood Mac"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "Which unusual electronic instrument, invented in Russia in 1920, is played entirely without touching it by waving your hands near two metal antennas?",
-    "answers": ["Theremin"],
+    "answers": [
+      "Theremin"
+    ],
     "kind": "text",
     "note": "Its eerie warble became a staple of 1950s sci-fi films, though The Beach Boys' 'Good Vibrations' actually used a cousin called an Electro-Theremin.",
     "family": "mus:theremin",
-    "choices": ["Theremin", "Emiriton", "Variophone", "ANS synthesizer"]
+    "choices": [
+      "Theremin",
+      "Emiriton",
+      "Variophone",
+      "ANS synthesizer"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "Which country singer wrote and originally recorded 'I Will Always Love You' in 1973, nearly two decades before Whitney Houston's cover?",
-    "answers": ["Dolly Parton"],
+    "answers": [
+      "Dolly Parton"
+    ],
     "kind": "name",
     "note": "She wrote it as a tender farewell to her TV mentor Porter Wagoner—and turned down Elvis Presley after his manager demanded half the publishing rights.",
     "family": "mus:dolly-parton",
-    "choices": ["Dolly Parton", "Loretta Lynn", "Tammy Wynette", "Patsy Cline"]
+    "choices": [
+      "Dolly Parton",
+      "Loretta Lynn",
+      "Tammy Wynette",
+      "Patsy Cline"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "What was the first music video ever broadcast when MTV launched on 1 August 1981?",
-    "answers": ["Video Killed the Radio Star"],
+    "answers": [
+      "Video Killed the Radio Star"
+    ],
     "kind": "text",
     "note": "Performed by The Buggles, its video also featured a young Hans Zimmer playing keyboards in the background.",
     "family": "mus:mtv-first",
-    "choices": ["Video Killed the Radio Star", "She Won't Dance With Me", "You Better You Bet", "Little Suzi's on the Up"]
+    "choices": [
+      "Video Killed the Radio Star",
+      "She Won't Dance With Me",
+      "You Better You Bet",
+      "Little Suzi's on the Up"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "Which American singer-songwriter won the 2016 Nobel Prize in Literature 'for having created new poetic expressions within the great American song tradition'?",
-    "answers": ["Bob Dylan"],
+    "answers": [
+      "Bob Dylan"
+    ],
     "kind": "name",
     "note": "He didn't attend the Stockholm ceremony, sending Patti Smith to sing 'A Hard Rain's a-Gonna Fall' in his place.",
     "family": "mus:bob-dylan",
-    "choices": ["Bob Dylan", "Paul Simon", "Bruce Springsteen", "Woody Guthrie"]
+    "choices": [
+      "Bob Dylan",
+      "Paul Simon",
+      "Bruce Springsteen",
+      "Woody Guthrie"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "In orchestral music, which woodwind instrument traditionally plays the concert 'A' note that the rest of the orchestra tunes to?",
-    "answers": ["Oboe", "The oboe"],
+    "answers": [
+      "Oboe",
+      "The oboe"
+    ],
     "kind": "text",
     "note": "Its piercing, double-reed pitch is hard to adjust and cuts cleanly across a noisy concert hall.",
     "family": "mus:oboe-tuning",
-    "choices": ["Oboe", "Clarinet", "Flute", "Bassoon"]
+    "choices": [
+      "Oboe",
+      "Clarinet",
+      "Flute",
+      "Bassoon"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "Which renowned Italian luthier from Cremona crafted the world's most prized violins in the late 17th and early 18th centuries?",
-    "answers": ["Antonio Stradivari", "Stradivari", "Stradivarius"],
+    "answers": [
+      "Antonio Stradivari",
+      "Stradivari",
+      "Stradivarius"
+    ],
     "kind": "name",
     "note": "Around 650 of his instruments survive today, with top specimens selling at auction for over $15 million.",
     "family": "mus:stradivari",
-    "choices": ["Antonio Stradivari", "Giuseppe Guarneri", "Nicolò Amati", "Andrea Guarneri"]
+    "choices": [
+      "Antonio Stradivari",
+      "Giuseppe Guarneri",
+      "Nicolò Amati",
+      "Andrea Guarneri"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "Which 1913 Igor Stravinsky ballet caused uproar and shouting in the audience at its Paris premiere over its pounding, irregular rhythms?",
-    "answers": ["The Rite of Spring", "Rite of Spring", "Le Sacre du Printemps"],
+    "answers": [
+      "The Rite of Spring",
+      "Rite of Spring",
+      "Le Sacre du Printemps"
+    ],
     "kind": "text",
     "note": "Police were reportedly called to the Théâtre des Champs-Élysées as modernists and traditionalists traded insults during the performance.",
     "family": "mus:rite-of-spring",
-    "choices": ["The Rite of Spring", "The Firebird", "The Nightingale", "The Fairy's Kiss"]
+    "choices": [
+      "The Rite of Spring",
+      "The Firebird",
+      "The Nightingale",
+      "The Fairy's Kiss"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "Which minimalist 1952 composition by John Cage instructs the performer not to play a single note for four minutes and thirty-three seconds?",
-    "answers": ["4'33\"", "4'33", "Four minutes thirty-three seconds", "Four minutes and thirty-three seconds"],
+    "answers": [
+      "4'33\"",
+      "4'33",
+      "Four minutes thirty-three seconds",
+      "Four minutes and thirty-three seconds"
+    ],
     "kind": "text",
     "note": "The point isn't silence at all—it is the ambient coughs, wind, and rustling seats of the concert hall becoming the music.",
     "family": "mus:433",
-    "choices": ["4'33\"", "4'32\"", "3'33\"", "5'33\""]
+    "choices": [
+      "4'33\"",
+      "4'32\"",
+      "3'33\"",
+      "5'33\""
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "Which six-second drum solo from The Winstons' 1969 B-side 'Amen, Brother' became the most sampled drum break in hip-hop and jungle history?",
-    "answers": ["Amen break", "The Amen break"],
+    "answers": [
+      "Amen break",
+      "The Amen break"
+    ],
     "kind": "text",
     "note": "Played by drummer Gregory Coleman, it powers everything from N.W.A's 'Straight Outta Compton' to the 'Futurama' theme tune.",
     "family": "mus:amen-break",
-    "choices": ["Amen break", "Funky Drummer", "Think Break", "Apache break"]
+    "choices": [
+      "Amen break",
+      "Funky Drummer",
+      "Think Break",
+      "Apache break"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "Which 1967 debut album—with Andy Warhol's peelable banana on the cover—famously inspired the quip that few bought it, yet everyone who did started a band?",
-    "answers": ["The Velvet Underground & Nico", "The Velvet Underground and Nico"],
+    "answers": [
+      "The Velvet Underground & Nico",
+      "The Velvet Underground and Nico"
+    ],
     "kind": "text",
     "note": "That quote is most often attributed to Brian Eno; the album sold roughly 30,000 copies in its first five years.",
     "family": "mus:velvet-nico",
-    "choices": ["The Velvet Underground & Nico", "White Light/White Heat", "The Velvet Underground", "Loaded"]
+    "choices": [
+      "The Velvet Underground & Nico",
+      "White Light/White Heat",
+      "The Velvet Underground",
+      "Loaded"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "Which legendary Motown house band—featuring bassist James Jamerson—played on more number-one hits than The Beatles, Elvis, and The Rolling Stones combined?",
-    "answers": ["The Funk Brothers", "Funk Brothers"],
+    "answers": [
+      "The Funk Brothers",
+      "Funk Brothers"
+    ],
     "kind": "text",
     "note": "They went largely uncredited on album sleeves until Marvin Gaye insisted on listing them on 'What's Going On' in 1971.",
     "family": "mus:funk-brothers",
-    "choices": ["The Funk Brothers", "The Wrecking Crew", "Booker T. & the M.G.'s", "The Swampers"]
+    "choices": [
+      "The Funk Brothers",
+      "The Wrecking Crew",
+      "Booker T. & the M.G.'s",
+      "The Swampers"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "Which pioneering 1978 ambient album by Brian Eno was designed—as he put it—to be 'as ignorable as it is interesting' in airline terminals?",
-    "answers": ["Ambient 1: Music for Airports", "Music for Airports"],
+    "answers": [
+      "Ambient 1: Music for Airports",
+      "Music for Airports"
+    ],
     "kind": "text",
     "note": "He actually had it played over the PA system at Cologne Bonn Airport after dreaming up ambient music while bedridden from a car accident.",
     "family": "mus:music-for-airports",
-    "choices": ["Ambient 1: Music for Airports", "Ambient 2: The Plateaux of Mirror", "Ambient 3: Day of Radiance", "Ambient 4: On Land"]
+    "choices": [
+      "Ambient 1: Music for Airports",
+      "Ambient 2: The Plateaux of Mirror",
+      "Ambient 3: Day of Radiance",
+      "Ambient 4: On Land"
+    ]
   },
   {
-    "difficulty": 9,
+    "difficulty": 5,
     "prompt": "What is the name of the haunting musical illusion—used heavily in Hans Zimmer's 'Dunkirk' score—where a tone sounds as if it rises in pitch forever without ever getting higher?",
-    "answers": ["Shepard tone", "Shepard scale", "The Shepard tone"],
+    "answers": [
+      "Shepard tone",
+      "Shepard scale",
+      "The Shepard tone"
+    ],
     "kind": "text",
     "note": "Created by cognitive scientist Roger Shepard in 1964, it works like an audio barber's pole using overlapping octaves.",
     "family": "mus:shepard-tone",
-    "choices": ["Shepard tone", "Tritone paradox", "Risset rhythm", "Deutsch's scale illusion"]
+    "choices": [
+      "Shepard tone",
+      "Tritone paradox",
+      "Risset rhythm",
+      "Deutsch's scale illusion"
+    ]
   },
   {
-    "difficulty": 9,
+    "difficulty": 5,
     "prompt": "In music theory, what ominous Latin nickname—translating to 'the devil in music'—was given to the dissonant tritone interval?",
-    "answers": ["Diabolus in musica"],
+    "answers": [
+      "Diabolus in musica"
+    ],
     "kind": "text",
     "note": "Black Sabbath later built the chilling opening riff of their debut song directly around that exact interval.",
     "family": "mus:tritone",
-    "choices": ["Diabolus in musica", "Musica ficta", "Musica reservata", "Musica mundana"]
+    "choices": [
+      "Diabolus in musica",
+      "Musica ficta",
+      "Musica reservata",
+      "Musica mundana"
+    ]
   },
   {
-    "difficulty": 10,
+    "difficulty": 5,
     "prompt": "In Halberstadt, Germany, an automated church organ is currently performing John Cage's piece 'ASLSP' over a planned span of how many years?",
-    "answers": ["639"],
+    "answers": [
+      "639"
+    ],
     "kind": "number",
     "note": "Standing for 'As Slow as Possible', the performance began in 2001 and will finish in 2640—individual chords can last years.",
     "family": "mus:aslsp-639",
-    "choices": ["639", "640", "629", "650"]
+    "choices": [
+      "639",
+      "640",
+      "629",
+      "650"
+    ]
   },
   {
-    "difficulty": 10,
+    "difficulty": 5,
     "prompt": "Which wavy, leather-wrapped wooden bass wind instrument—named after a slithering reptile—accompanied European church choirs and military bands from the 16th to 19th centuries?",
-    "answers": ["Serpent", "The serpent"],
+    "answers": [
+      "Serpent",
+      "The serpent"
+    ],
     "kind": "text",
     "note": "Played with a brass-style cupped mouthpiece, it was eventually replaced by the ophicleide and then the modern tuba.",
     "family": "mus:serpent",
-    "choices": ["Serpent", "Ophicleide", "Bass horn", "Cimbasso"]
+    "choices": [
+      "Serpent",
+      "Ophicleide",
+      "Bass horn",
+      "Cimbasso"
+    ]
   }
 ]

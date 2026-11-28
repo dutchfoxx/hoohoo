@@ -2,313 +2,578 @@
   {
     "difficulty": 1,
     "prompt": "Which famous British passenger liner sank in the North Atlantic on its maiden voyage in April 1912?",
-    "answers": ["RMS Titanic", "Titanic", "The Titanic"],
+    "answers": [
+      "RMS Titanic",
+      "Titanic",
+      "The Titanic"
+    ],
     "kind": "text",
     "note": "Its wreck was finally located on the seabed in 1985 by Robert Ballard's expedition.",
     "family": "hist:titanic",
-    "choices": ["RMS Titanic", "RMS Lusitania", "RMS Olympic", "RMS Britannic"]
+    "choices": [
+      "RMS Titanic",
+      "RMS Lusitania",
+      "RMS Olympic",
+      "RMS Britannic"
+    ]
   },
   {
     "difficulty": 1,
     "prompt": "In which year did Apollo 11 first land humans on the Moon?",
-    "answers": ["1969"],
+    "answers": [
+      "1969"
+    ],
     "kind": "year",
     "note": "Neil Armstrong stepped onto the Sea of Tranquillity on 20 July 1969.",
     "family": "hist:apollo11",
-    "choices": ["1969", "1968", "1971", "1972"]
+    "choices": [
+      "1969",
+      "1968",
+      "1971",
+      "1972"
+    ]
   },
   {
     "difficulty": 1,
     "prompt": "Which ancient Roman general and dictator was assassinated on the Ides of March in 44 BC?",
-    "answers": ["Julius Caesar", "Gaius Julius Caesar"],
+    "answers": [
+      "Julius Caesar",
+      "Gaius Julius Caesar"
+    ],
     "kind": "name",
     "note": "He was stabbed in the Theatre of Pompey, not the Senate House, which was under repair.",
     "family": "hist:julius-caesar",
-    "choices": ["Julius Caesar", "Pompey Magnus", "Marcus Crassus", "Mark Antony"]
+    "choices": [
+      "Julius Caesar",
+      "Pompey Magnus",
+      "Marcus Crassus",
+      "Mark Antony"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which concrete barrier divided a European capital city from 1961 until its joyful fall in November 1989?",
-    "answers": ["Berlin Wall", "The Berlin Wall"],
+    "answers": [
+      "Berlin Wall",
+      "The Berlin Wall"
+    ],
     "kind": "place",
     "note": "An East German official accidentally announced border crossings were open 'immediately' during a live press conference.",
     "family": "hist:berlin-wall",
-    "choices": ["Berlin Wall", "Peace Walls", "Green Line", "Inner German Border"]
+    "choices": [
+      "Berlin Wall",
+      "Peace Walls",
+      "Green Line",
+      "Inner German Border"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which English king is infamous for having six wives and breaking with the Catholic Church?",
-    "answers": ["Henry VIII", "King Henry VIII", "Henry the Eighth"],
+    "answers": [
+      "Henry VIII",
+      "King Henry VIII",
+      "Henry the Eighth"
+    ],
     "kind": "name",
     "surname": false,
     "note": "The rhyme 'divorced, beheaded, died, divorced, beheaded, survived' summarises all six marriages.",
     "family": "hist:henry-viii",
-    "choices": ["Henry VIII", "Henry VII", "Edward VI", "Charles I"]
+    "choices": [
+      "Henry VIII",
+      "Henry VII",
+      "Edward VI",
+      "Charles I"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which ancient Roman city was buried under volcanic ash when Mount Vesuvius erupted in AD 79?",
-    "answers": ["Pompeii"],
+    "answers": [
+      "Pompeii"
+    ],
     "kind": "place",
     "note": "Nearby Herculaneum was buried in the same eruption, preserving even wooden furniture and loaves of bread.",
     "family": "hist:pompeii",
-    "choices": ["Pompeii", "Ostia", "Capua", "Paestum"]
+    "choices": [
+      "Pompeii",
+      "Ostia",
+      "Capua",
+      "Paestum"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Who was the first woman to fly solo nonstop across the Atlantic Ocean?",
-    "answers": ["Amelia Earhart"],
+    "answers": [
+      "Amelia Earhart"
+    ],
     "kind": "name",
     "note": "She landed in a pasture in Northern Ireland in May 1932, nearly 15 hours after leaving Newfoundland.",
     "family": "hist:earhart",
-    "choices": ["Amelia Earhart", "Amy Johnson", "Beryl Markham", "Harriet Quimby"]
+    "choices": [
+      "Amelia Earhart",
+      "Amy Johnson",
+      "Beryl Markham",
+      "Harriet Quimby"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "In which year did William the Conqueror win the Battle of Hastings?",
-    "answers": ["1066"],
+    "answers": [
+      "1066"
+    ],
     "kind": "year",
     "note": "King Harold II had marched south after defeating a Viking invasion at Stamford Bridge less than three weeks earlier.",
     "family": "hist:hastings",
-    "choices": ["1066", "1016", "1087", "1100"]
+    "choices": [
+      "1066",
+      "1016",
+      "1087",
+      "1100"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which French teenage heroine helped lift the siege of Orléans during the Hundred Years' War?",
-    "answers": ["Joan of Arc", "Jeanne d'Arc"],
+    "answers": [
+      "Joan of Arc",
+      "Jeanne d'Arc"
+    ],
     "kind": "name",
     "surname": false,
     "note": "She was burned at the stake in Rouen at age 19 and canonised as a saint nearly 500 years later.",
     "family": "hist:joan-of-arc",
-    "choices": ["Joan of Arc", "Yolande of Aragon", "Margaret of Anjou", "Isabella of France"]
+    "choices": [
+      "Joan of Arc",
+      "Yolande of Aragon",
+      "Margaret of Anjou",
+      "Isabella of France"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "What was the name of the ancient stone slab discovered in 1799 that unlocked Egyptian hieroglyphs?",
-    "answers": ["Rosetta Stone", "The Rosetta Stone"],
+    "answers": [
+      "Rosetta Stone",
+      "The Rosetta Stone"
+    ],
     "kind": "text",
     "note": "It carries the same royal decree in three scripts: hieroglyphs, Demotic, and Ancient Greek.",
     "family": "hist:rosetta-stone",
-    "choices": ["Rosetta Stone", "Palermo Stone", "Narmer Palette", "Merneptah Stele"]
+    "choices": [
+      "Rosetta Stone",
+      "Palermo Stone",
+      "Narmer Palette",
+      "Merneptah Stele"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which empire was founded by Genghis Khan at the start of the 13th century?",
-    "answers": ["Mongol Empire", "The Mongol Empire", "Mongols"],
+    "answers": [
+      "Mongol Empire",
+      "The Mongol Empire",
+      "Mongols"
+    ],
     "kind": "text",
     "note": "Under his descendants, it became the largest contiguous land empire in human history.",
     "family": "hist:mongol-empire",
-    "choices": ["Mongol Empire", "Timurid Empire", "Ottoman Empire", "Mughal Empire"]
+    "choices": [
+      "Mongol Empire",
+      "Timurid Empire",
+      "Ottoman Empire",
+      "Mughal Empire"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which English charter, sealed by King John at Runnymede in 1215, became a cornerstone of constitutional law?",
-    "answers": ["Magna Carta", "The Magna Carta"],
+    "answers": [
+      "Magna Carta",
+      "The Magna Carta"
+    ],
     "kind": "text",
     "note": "Pope Innocent III annulled it within months, yet it was reissued and endured for eight centuries.",
     "family": "hist:magna-carta",
-    "choices": ["Magna Carta", "Charter of Liberties", "Provisions of Oxford", "Petition of Right"]
+    "choices": [
+      "Magna Carta",
+      "Charter of Liberties",
+      "Provisions of Oxford",
+      "Petition of Right"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "On which remote South Atlantic island did Napoleon Bonaparte spend his final years in exile?",
-    "answers": ["Saint Helena", "St Helena"],
+    "answers": [
+      "Saint Helena",
+      "St Helena"
+    ],
     "kind": "place",
     "note": "After escaping his first exile on Elba, the British sent him 1,900 kilometres off the coast of Africa to be sure.",
     "family": "hist:saint-helena",
-    "choices": ["Saint Helena", "Ascension Island", "Tristan da Cunha", "Falkland Islands"]
+    "choices": [
+      "Saint Helena",
+      "Ascension Island",
+      "Tristan da Cunha",
+      "Falkland Islands"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which British nurse earned the nickname 'The Lady with the Lamp' during the Crimean War?",
-    "answers": ["Florence Nightingale"],
+    "answers": [
+      "Florence Nightingale"
+    ],
     "kind": "name",
     "note": "She was also a pioneering statistician who invented the polar area diagram to argue for hospital hygiene.",
     "family": "hist:nightingale",
-    "choices": ["Florence Nightingale", "Mary Seacole", "Betsy Cadwaladr", "Mary Stanley"]
+    "choices": [
+      "Florence Nightingale",
+      "Mary Seacole",
+      "Betsy Cadwaladr",
+      "Mary Stanley"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which American civil rights activist sparked the 1955 Montgomery bus boycott by refusing to give up her seat?",
-    "answers": ["Rosa Parks"],
+    "answers": [
+      "Rosa Parks"
+    ],
     "kind": "name",
     "note": "Nine months earlier, 15-year-old Claudette Colvin had been arrested for the exact same act of defiance.",
     "family": "hist:rosa-parks",
-    "choices": ["Rosa Parks", "Claudette Colvin", "Daisy Bates", "Ella Baker"]
+    "choices": [
+      "Rosa Parks",
+      "Claudette Colvin",
+      "Daisy Bates",
+      "Ella Baker"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "Which German goldsmith invented the movable-type printing press in Europe around 1440?",
-    "answers": ["Johannes Gutenberg"],
+    "answers": [
+      "Johannes Gutenberg"
+    ],
     "kind": "name",
     "note": "Movable type had already been invented in China centuries earlier, but Gutenberg's alloy and screw press sparked a publishing explosion.",
     "family": "hist:gutenberg",
-    "choices": ["Johannes Gutenberg", "Peter Schöffer", "Johannes Fust", "Johann Mentelin"]
+    "choices": [
+      "Johannes Gutenberg",
+      "Peter Schöffer",
+      "Johannes Fust",
+      "Johann Mentelin"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "Who was the Carthaginian general who famously marched war elephants across the Alps to invade Roman Italy?",
-    "answers": ["Hannibal", "Hannibal Barca"],
+    "answers": [
+      "Hannibal",
+      "Hannibal Barca"
+    ],
     "kind": "name",
     "surname": false,
     "note": "Most of the 37 elephants died in the snows, but his daring crossing stunned Rome at the Battle of Cannae.",
     "family": "hist:hannibal",
-    "choices": ["Hannibal", "Mago", "Hamilcar", "Hasdrubal"]
+    "choices": [
+      "Hannibal",
+      "Mago",
+      "Hamilcar",
+      "Hasdrubal"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "What was the name of the secret English country estate where Alan Turing and his colleagues cracked the Enigma code?",
-    "answers": ["Bletchley Park"],
+    "answers": [
+      "Bletchley Park"
+    ],
     "kind": "place",
     "note": "Around three-quarters of Bletchley Park's wartime workforce were women, operating machines and decoding traffic.",
     "family": "hist:bletchley-park",
-    "choices": ["Bletchley Park", "Beaumanor Hall", "Whaddon Hall", "Chicksands Priory"]
+    "choices": [
+      "Bletchley Park",
+      "Beaumanor Hall",
+      "Whaddon Hall",
+      "Chicksands Priory"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "In 1932, the Australian army famously deployed soldiers with machine guns in a losing 'war' against which flightless bird?",
-    "answers": ["Emu", "Emus"],
+    "answers": [
+      "Emu",
+      "Emus"
+    ],
     "kind": "text",
     "note": "In the Great Emu War, the birds proved too fast and dispersed; bounties eventually replaced the army.",
     "family": "hist:emu-war",
-    "choices": ["Emu", "Cassowary", "Penguin", "Malleefowl"]
+    "choices": [
+      "Emu",
+      "Cassowary",
+      "Penguin",
+      "Malleefowl"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "Which South American empire built the mountaintop citadel of Machu Picchu in the 15th century?",
-    "answers": ["Inca Empire", "The Incas", "Inca", "Incas"],
+    "answers": [
+      "Inca Empire",
+      "The Incas",
+      "Inca",
+      "Incas"
+    ],
     "kind": "text",
     "note": "Its dry-stone walls fit together so tightly that a knife blade cannot slip between the blocks.",
     "family": "hist:inca",
-    "choices": ["Inca Empire", "Chimú Empire", "Wari Empire", "Tiwanaku Empire"]
+    "choices": [
+      "Inca Empire",
+      "Chimú Empire",
+      "Wari Empire",
+      "Tiwanaku Empire"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "The shortest recorded war in history lasted around 38 minutes in 1896 between Britain and which East African sultanate?",
-    "answers": ["Zanzibar"],
+    "answers": [
+      "Zanzibar"
+    ],
     "kind": "place",
     "note": "British warships shelled the palace into submission before breakfast; Zanzibar is now part of Tanzania.",
     "family": "hist:zanzibar-war",
-    "choices": ["Zanzibar", "Mombasa", "Pemba", "Kilwa"]
+    "choices": [
+      "Zanzibar",
+      "Mombasa",
+      "Pemba",
+      "Kilwa"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "Which Dutch speculative bubble of 1637 saw single flower bulbs briefly trade for more than the price of a canal-side house?",
-    "answers": ["Tulip Mania", "Tulipomania"],
+    "answers": [
+      "Tulip Mania",
+      "Tulipomania"
+    ],
     "kind": "text",
     "note": "The rarest striped 'Semper Augustus' bulbs owed their striking petals to a plant virus.",
     "family": "hist:tulip-mania",
-    "choices": ["Tulip Mania", "Hyacinth Mania", "Orchid Mania", "Fern Craze"]
+    "choices": [
+      "Tulip Mania",
+      "Hyacinth Mania",
+      "Orchid Mania",
+      "Fern Craze"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "Which country became the first self-governing nation in the world to grant women the right to vote in national elections, in 1893?",
-    "answers": ["New Zealand"],
+    "answers": [
+      "New Zealand"
+    ],
     "kind": "place",
     "note": "Suffragist Kate Sheppard led a petition signed by nearly a quarter of the country's adult women.",
     "family": "hist:nz-suffrage",
-    "choices": ["New Zealand", "Australia", "Denmark", "Norway"]
+    "choices": [
+      "New Zealand",
+      "Australia",
+      "Denmark",
+      "Norway"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "What was the codename of the Allied amphibious invasion of Normandy on D-Day, 6 June 1944?",
-    "answers": ["Operation Overlord", "Overlord"],
+    "answers": [
+      "Operation Overlord",
+      "Overlord"
+    ],
     "kind": "text",
     "note": "The naval crossing phase itself was codenamed Operation Neptune.",
     "family": "hist:overlord",
-    "choices": ["Operation Overlord", "Operation Torch", "Operation Dragoon", "Operation Husky"]
+    "choices": [
+      "Operation Overlord",
+      "Operation Torch",
+      "Operation Dragoon",
+      "Operation Husky"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "Which 1917 letter from the British Foreign Secretary pledged support for a 'national home for the Jewish people' in Palestine?",
-    "answers": ["Balfour Declaration", "The Balfour Declaration"],
+    "answers": [
+      "Balfour Declaration",
+      "The Balfour Declaration"
+    ],
     "kind": "text",
     "note": "Written by Arthur Balfour to Lord Rothschild, the entire declaration was only 67 words long.",
     "family": "hist:balfour",
-    "choices": ["Balfour Declaration", "Sykes-Picot Agreement", "McMahon Correspondence", "San Remo Resolution"]
+    "choices": [
+      "Balfour Declaration",
+      "Sykes-Picot Agreement",
+      "McMahon Correspondence",
+      "San Remo Resolution"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "Which 14th-century ruler of the Mali Empire is often cited as the wealthiest person in history after his lavish pilgrimage to Mecca?",
-    "answers": ["Mansa Musa", "Musa I"],
+    "answers": [
+      "Mansa Musa",
+      "Musa I"
+    ],
     "kind": "name",
     "surname": false,
     "note": "His entourage reportedly gave away so much gold in Cairo that it depressed the metal's value for years.",
     "family": "hist:mansa-musa",
-    "choices": ["Mansa Musa", "Sundiata Keita", "Mansa Suleyman", "Abu Bakr II"]
+    "choices": [
+      "Mansa Musa",
+      "Sundiata Keita",
+      "Mansa Suleyman",
+      "Abu Bakr II"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "Which 1917 coded telegram from Germany to Mexico helped push the United States into World War I?",
-    "answers": ["Zimmermann Telegram", "The Zimmermann Telegram", "Zimmermann Note"],
+    "answers": [
+      "Zimmermann Telegram",
+      "The Zimmermann Telegram",
+      "Zimmermann Note"
+    ],
     "kind": "text",
     "note": "British intelligence intercepted and decoded it, revealing Germany's offer to help Mexico reclaim Texas, New Mexico, and Arizona.",
     "family": "hist:zimmermann",
-    "choices": ["Zimmermann Telegram", "Willy-Nicky Telegrams", "Sussex Pledge", "Blank Cheque"]
+    "choices": [
+      "Zimmermann Telegram",
+      "Willy-Nicky Telegrams",
+      "Sussex Pledge",
+      "Blank Cheque"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "Who was the only US president to serve two non-consecutive terms before Donald Trump?",
-    "answers": ["Grover Cleveland"],
+    "answers": [
+      "Grover Cleveland"
+    ],
     "kind": "name",
     "note": "He was both the 22nd and 24th president, bookending Benjamin Harrison's single term.",
     "family": "hist:cleveland",
-    "choices": ["Grover Cleveland", "Benjamin Harrison", "Chester Arthur", "William McKinley"]
+    "choices": [
+      "Grover Cleveland",
+      "Benjamin Harrison",
+      "Chester Arthur",
+      "William McKinley"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "Which 1814 treaty signed in a Belgian city formally ended the War of 1812 between Britain and the United States?",
-    "answers": ["Treaty of Ghent", "Ghent"],
+    "answers": [
+      "Treaty of Ghent",
+      "Ghent"
+    ],
     "kind": "text",
     "note": "News travelled so slowly across the Atlantic that the Battle of New Orleans was fought two weeks after peace was signed.",
     "family": "hist:ghent",
-    "choices": ["Treaty of Ghent", "Treaty of Brussels", "Treaty of Antwerp", "Treaty of Bruges"]
+    "choices": [
+      "Treaty of Ghent",
+      "Treaty of Brussels",
+      "Treaty of Antwerp",
+      "Treaty of Bruges"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "In 1618, Protestant nobles threw Catholic officials out of a third-storey window in which European city, helping spark the Thirty Years' War?",
-    "answers": ["Prague"],
+    "answers": [
+      "Prague"
+    ],
     "kind": "place",
     "note": "Known as the Defenestration of Prague, all three officials survived—Protestants credited a dung heap, Catholics credited angels.",
     "family": "hist:defenestration-prague",
-    "choices": ["Prague", "Vienna", "Magdeburg", "Heidelberg"]
+    "choices": [
+      "Prague",
+      "Vienna",
+      "Magdeburg",
+      "Heidelberg"
+    ]
   },
   {
-    "difficulty": 9,
+    "difficulty": 5,
     "prompt": "Which 7th-century Chinese empress is the only woman in Chinese history to rule as emperor in her own right?",
-    "answers": ["Wu Zetian", "Empress Wu"],
+    "answers": [
+      "Wu Zetian",
+      "Empress Wu"
+    ],
     "kind": "name",
     "surname": false,
     "note": "She rose from a junior concubine to found her own Zhou dynasty, ruling from 690 to 705.",
     "family": "hist:wu-zetian",
-    "choices": ["Wu Zetian", "Empress Wei", "Princess Taiping", "Yang Guifei"]
+    "choices": [
+      "Wu Zetian",
+      "Empress Wei",
+      "Princess Taiping",
+      "Yang Guifei"
+    ]
   },
   {
-    "difficulty": 9,
+    "difficulty": 5,
     "prompt": "Which Moroccan scholar and explorer dictated the 'Rihla' after travelling roughly 117,000 kilometres across Africa, Asia, and Europe in the 14th century?",
-    "answers": ["Ibn Battuta"],
+    "answers": [
+      "Ibn Battuta"
+    ],
     "kind": "name",
     "surname": false,
     "note": "His journeys lasted 29 years and covered roughly three times the distance Marco Polo travelled.",
     "family": "hist:ibn-battuta",
-    "choices": ["Ibn Battuta", "Ibn Khaldun", "Muhammad al-Idrisi", "Leo Africanus"]
+    "choices": [
+      "Ibn Battuta",
+      "Ibn Khaldun",
+      "Muhammad al-Idrisi",
+      "Leo Africanus"
+    ]
   },
   {
-    "difficulty": 10,
+    "difficulty": 5,
     "prompt": "What delightfully odd name was given to the 1739–1748 war between Britain and Spain, sparked after a Spanish coastguard allegedly sliced off an English sea captain's ear?",
-    "answers": ["War of Jenkins' Ear", "The War of Jenkins' Ear", "War of Jenkins Ear"],
+    "answers": [
+      "War of Jenkins' Ear",
+      "The War of Jenkins' Ear",
+      "War of Jenkins Ear"
+    ],
     "kind": "text",
     "note": "Captain Robert Jenkins reportedly presented his pickled ear in a jar before a shocked House of Commons committee.",
     "family": "hist:jenkins-ear",
-    "choices": ["War of Jenkins' Ear", "War of the Hats", "Potato War", "War of the Polish Succession"]
+    "choices": [
+      "War of Jenkins' Ear",
+      "War of the Hats",
+      "Potato War",
+      "War of the Polish Succession"
+    ]
   },
   {
-    "difficulty": 10,
+    "difficulty": 5,
     "prompt": "Which Italian city-state defeated Bologna in the real 1325 'War of the Bucket'—and still keeps the stolen oak well-bucket on display today?",
-    "answers": ["Modena"],
+    "answers": [
+      "Modena"
+    ],
     "kind": "place",
     "note": "Modenese soldiers raided Bologna's central well for the bucket as a cheeky trophy during a wider Guelph-versus-Ghibelline feud.",
     "family": "hist:war-of-the-bucket",
-    "choices": ["Modena", "Ferrara", "Parma", "Mantua"]
+    "choices": [
+      "Modena",
+      "Ferrara",
+      "Parma",
+      "Mantua"
+    ]
   }
 ]

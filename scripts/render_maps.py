@@ -176,13 +176,20 @@ def find_lake(lakes: list[dict], name: str) -> dict:
 
 
 def find_place(places: list[dict], name: str) -> dict:
-    key = name.casefold()
+    key = " ".join(name.casefold().split())
     for feature in places:
-        if (feature["properties"].get("NAME") or "").casefold() == key:
-            return feature
-        if (feature["properties"].get("NAME_EN") or "").casefold() == key:
-            return feature
+        for field in ("NAME", "NAME_EN"):
+            value = " ".join(str(feature["properties"].get(field) or "").casefold().split())
+            if value == key:
+                return feature
     raise SystemExit(f"Unknown place {name}")
+
+
+def find_capital(places: list[dict], code: str) -> dict:
+    for feature in places:
+        if feature["properties"].get("ADM0_A3") == code and feature["properties"].get("FEATURECLA") == "Admin-0 capital":
+            return feature
+    raise SystemExit(f"No Admin-0 capital for {code}")
 
 
 class Projector:
@@ -447,11 +454,11 @@ def render_lake(countries: list[dict], lakes: list[dict], name: str) -> str:
     return svg(body)
 
 
-def render_city(countries: list[dict], places: list[dict], name: str) -> str:
-    place = find_place(places, name)
+def render_city(countries: list[dict], places: list[dict], name: str | None = None, code: str | None = None) -> str:
+    place = find_capital(places, code) if code else find_place(places, name or "")
     lon = float(place["properties"]["LONGITUDE"])
     lat = float(place["properties"]["LATITUDE"])
-    code = place["properties"].get("ADM0_A3") or ""
+    code = place["properties"].get("ADM0_A3") or code or ""
     feature = find_country(countries, code)
     polys = keep_nearby(feature, 6)
     box = expand(union_bbox([poly_bbox(poly) for poly in polys]), 1.5)
@@ -481,7 +488,12 @@ def render_spec(spec: dict, layers: dict[str, list[dict]]) -> str:
     if kind == "lake":
         return render_lake(layers["countries"], layers["lakes"], spec["name"])
     if kind == "city":
-        return render_city(layers["countries"], layers["places"], spec["name"])
+        return render_city(
+            layers["countries"],
+            layers["places"],
+            name=spec.get("name"),
+            code=spec.get("country"),
+        )
     raise SystemExit(f"Unknown map type {kind}")
 
 
@@ -490,6 +502,7 @@ def main() -> None:
     layers = {key: load_layer(key) for key in FILES}
     OUT.mkdir(parents=True, exist_ok=True)
     written = 0
+    wanted: set[str] = set()
     for entry in bank:
         spec = entry.get("map")
         image = entry.get("image")
@@ -499,6 +512,10 @@ def main() -> None:
         svg_text = render_spec(spec, layers)
         (OUT / filename).write_text(svg_text, encoding="utf-8")
         written += 1
+        wanted.add(filename)
+    for leftover in OUT.glob("*.svg"):
+        if leftover.name not in wanted:
+            leftover.unlink()
     print(f"Wrote {written} maps to {OUT}")
 
 

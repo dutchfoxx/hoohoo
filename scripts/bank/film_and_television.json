@@ -2,309 +2,577 @@
   {
     "difficulty": 1,
     "prompt": "What is the name of the pull-string toy cowboy voiced by Tom Hanks in 'Toy Story'?",
-    "answers": ["Woody", "Sheriff Woody"],
+    "answers": [
+      "Woody",
+      "Sheriff Woody"
+    ],
     "kind": "name",
     "note": "His full canonical name is Woody Pride, named after western actor Woody Strode.",
     "family": "film:woody",
-    "choices": ["Woody", "Jessie", "Stinky Pete", "Bullseye"]
+    "choices": [
+      "Woody",
+      "Jessie",
+      "Stinky Pete",
+      "Bullseye"
+    ]
   },
   {
     "difficulty": 1,
     "prompt": "In 'The Lion King', what is the name of Simba's villainous uncle?",
-    "answers": ["Scar"],
+    "answers": [
+      "Scar"
+    ],
     "kind": "name",
     "note": "Jeremy Irons voiced him—and blew out his voice mid-way through recording 'Be Prepared', so Jim Cummings sang the final lines.",
     "family": "film:scar",
-    "choices": ["Scar", "Mufasa", "Zira", "Banzai"]
+    "choices": [
+      "Scar",
+      "Mufasa",
+      "Zira",
+      "Banzai"
+    ]
   },
   {
     "difficulty": 1,
     "prompt": "Which iconic British secret agent is known by the code number 007?",
-    "answers": ["James Bond", "Bond"],
+    "answers": [
+      "James Bond",
+      "Bond"
+    ],
     "kind": "name",
     "note": "Ian Fleming pinched the name from the author of a real field guide titled 'Birds of the West Indies'.",
     "family": "film:bond",
-    "choices": ["James Bond", "George Smiley", "Harry Palmer", "John Steed"]
+    "choices": [
+      "James Bond",
+      "George Smiley",
+      "Harry Palmer",
+      "John Steed"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "In 'Back to the Future', what make of stainless-steel sports car does Doc Brown turn into a time machine?",
-    "answers": ["DeLorean", "DeLorean DMC-12", "DMC-12"],
+    "answers": [
+      "DeLorean",
+      "DeLorean DMC-12",
+      "DMC-12"
+    ],
     "kind": "text",
     "note": "In an early draft of the script, the time machine was a refrigerator hauled to a nuclear test site.",
     "family": "film:delorean",
-    "choices": ["DeLorean", "Toyota SR5", "Chevrolet Bel Air", "Ford Super De Luxe"]
+    "choices": [
+      "DeLorean",
+      "Toyota SR5",
+      "Chevrolet Bel Air",
+      "Ford Super De Luxe"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which long-running animated sitcom is set in the fictional town of Springfield and centres on Homer, Marge, Bart, Lisa, and Maggie?",
-    "answers": ["The Simpsons", "Simpsons"],
+    "answers": [
+      "The Simpsons",
+      "Simpsons"
+    ],
     "kind": "text",
     "note": "Matt Groening named the characters after his own family—swapping his own name for Bart, an anagram of 'brat'.",
     "family": "tv:simpsons",
-    "choices": ["The Simpsons", "Family Guy", "King of the Hill", "The Flintstones"]
+    "choices": [
+      "The Simpsons",
+      "Family Guy",
+      "King of the Hill",
+      "The Flintstones"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which 1993 Steven Spielberg blockbuster brought cloned dinosaurs back to life on Isla Nublar?",
-    "answers": ["Jurassic Park"],
+    "answers": [
+      "Jurassic Park"
+    ],
     "kind": "text",
     "note": "Despite the film's title, most of its star dinosaurs—including T. rex and Velociraptor—actually lived in the Cretaceous period.",
     "family": "film:jurassic-park",
-    "choices": ["Jurassic Park", "Jurassic World", "The Lost World", "King Kong"]
+    "choices": [
+      "Jurassic Park",
+      "Jurassic World",
+      "The Lost World",
+      "King Kong"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "In 'Star Wars', what is the name of Han Solo's battered smuggling ship?",
-    "answers": ["Millennium Falcon", "The Millennium Falcon"],
+    "answers": [
+      "Millennium Falcon",
+      "The Millennium Falcon"
+    ],
     "kind": "text",
     "note": "Its saucer shape was supposedly inspired by George Lucas's lunch: a half-eaten hamburger with an olive on the side.",
     "family": "film:millennium-falcon",
-    "choices": ["Millennium Falcon", "Slave I", "Razor Crest", "Tantive IV"]
+    "choices": [
+      "Millennium Falcon",
+      "Slave I",
+      "Razor Crest",
+      "Tantive IV"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "What is the name of the time-travelling police box flown by the title character in 'Doctor Who'?",
-    "answers": ["TARDIS", "The TARDIS"],
+    "answers": [
+      "TARDIS",
+      "The TARDIS"
+    ],
     "kind": "text",
     "note": "It stands for Time and Relative Dimension in Space—and it is stuck as a 1960s police box because its chameleon circuit broke.",
     "family": "tv:tardis",
-    "choices": ["TARDIS", "Vortex manipulator", "Time ring", "SIDRAT"]
+    "choices": [
+      "TARDIS",
+      "Vortex manipulator",
+      "Time ring",
+      "SIDRAT"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "In 'The Matrix', which colour pill does Morpheus offer Neo if he wants to wake up and see how deep the rabbit hole goes?",
-    "answers": ["Red", "Red pill", "The red pill"],
+    "answers": [
+      "Red",
+      "Red pill",
+      "The red pill"
+    ],
     "kind": "text",
     "note": "The falling green code in the Matrix was designed by scanning symbols from a Japanese sushi cookbook.",
     "family": "film:matrix-pill",
-    "choices": ["Red", "Blue", "Green", "White"]
+    "choices": [
+      "Red",
+      "Blue",
+      "Green",
+      "White"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which 1975 thriller—whose mechanical shark kept breaking down—invented the modern summer blockbuster?",
-    "answers": ["Jaws"],
+    "answers": [
+      "Jaws"
+    ],
     "kind": "text",
     "note": "Because 'Bruce' the mechanical shark rarely worked, Spielberg hid him for most of the film—accidentally making it far scarier.",
     "family": "film:jaws",
-    "choices": ["Jaws", "Orca", "Piranha", "The Deep"]
+    "choices": [
+      "Jaws",
+      "Orca",
+      "Piranha",
+      "The Deep"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which silent-era comedy legend directed and starred in 'City Lights' and 'Modern Times' as The Tramp?",
-    "answers": ["Charlie Chaplin", "Charles Chaplin"],
+    "answers": [
+      "Charlie Chaplin",
+      "Charles Chaplin"
+    ],
     "kind": "name",
     "note": "Chaplin once supposedly entered a Charlie Chaplin look-alike contest—and didn't even make the finals.",
     "family": "film:chaplin",
-    "choices": ["Charlie Chaplin", "Buster Keaton", "Harold Lloyd", "Stan Laurel"]
+    "choices": [
+      "Charlie Chaplin",
+      "Buster Keaton",
+      "Harold Lloyd",
+      "Stan Laurel"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "In 'Breaking Bad', what street alias does mild-mannered chemistry teacher Walter White adopt?",
-    "answers": ["Heisenberg"],
+    "answers": [
+      "Heisenberg"
+    ],
     "kind": "name",
     "note": "He borrows the surname of German quantum physicist Werner Heisenberg, famed for the uncertainty principle.",
     "family": "tv:breaking-bad",
-    "choices": ["Heisenberg", "Saul Goodman", "Cap'n Cook", "Chicken Man"]
+    "choices": [
+      "Heisenberg",
+      "Saul Goodman",
+      "Cap'n Cook",
+      "Chicken Man"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "What is the name of the fictional New York coffeehouse where the gang hangs out in 'Friends'?",
-    "answers": ["Central Perk"],
+    "answers": [
+      "Central Perk"
+    ],
     "kind": "place",
     "note": "Their giant orange couch was found in the basement of the Warner Bros. prop studio.",
     "family": "tv:central-perk",
-    "choices": ["Central Perk", "Moondance Diner", "Allesandro's", "Iridium"]
+    "choices": [
+      "Central Perk",
+      "Moondance Diner",
+      "Allesandro's",
+      "Iridium"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which acclaimed Japanese animation studio created 'Spirited Away', 'My Neighbor Totoro', and 'Princess Mononoke'?",
-    "answers": ["Studio Ghibli", "Ghibli"],
+    "answers": [
+      "Studio Ghibli",
+      "Ghibli"
+    ],
     "kind": "text",
     "note": "Hayao Miyazaki named it after an Italian reconnaissance plane, itself named for a hot Saharan wind.",
     "family": "film:ghibli",
-    "choices": ["Studio Ghibli", "Studio Pierrot", "Studio Trigger", "Studio Bones"]
+    "choices": [
+      "Studio Ghibli",
+      "Studio Pierrot",
+      "Studio Trigger",
+      "Studio Bones"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which 2019 South Korean black-comedy thriller became the first non-English-language film to win the Oscar for Best Picture?",
-    "answers": ["Parasite"],
+    "answers": [
+      "Parasite"
+    ],
     "kind": "text",
     "note": "Director Bong Joon-ho famously joked in his Golden Globes speech about overcoming 'the one-inch-tall barrier of subtitles'.",
     "family": "film:parasite",
-    "choices": ["Parasite", "Oldboy", "The Handmaiden", "Memories of Murder"]
+    "choices": [
+      "Parasite",
+      "Oldboy",
+      "The Handmaiden",
+      "Memories of Murder"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "In 'The Shining', what is the name of the snowed-in Colorado mountain hotel where Jack Torrance loses his mind?",
-    "answers": ["Overlook Hotel", "The Overlook", "The Overlook Hotel"],
+    "answers": [
+      "Overlook Hotel",
+      "The Overlook",
+      "The Overlook Hotel"
+    ],
     "kind": "place",
     "note": "Stephen King was inspired after staying as the sole guest at the real Stanley Hotel right before it closed for winter.",
     "family": "film:overlook",
-    "choices": ["Overlook Hotel", "Stanley Hotel", "Timberline Lodge", "Ahwahnee Hotel"]
+    "choices": [
+      "Overlook Hotel",
+      "Stanley Hotel",
+      "Timberline Lodge",
+      "Ahwahnee Hotel"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "In 'The Godfather', what grisly object does studio boss Jack Woltz find tucked under his silk sheets?",
-    "answers": ["A horse's head", "Horse's head", "Horse head", "Severed horse head"],
+    "answers": [
+      "A horse's head",
+      "Horse's head",
+      "Horse head",
+      "Severed horse head"
+    ],
     "kind": "text",
     "note": "Director Francis Ford Coppola used a real horse's head from a dog-food factory without telling actor John Marley—so his scream was genuine.",
     "family": "film:godfather-horse",
-    "choices": ["A horse's head", "A dead fish", "A bullet in the eye", "A garrote"]
+    "choices": [
+      "A horse's head",
+      "A dead fish",
+      "A bullet in the eye",
+      "A garrote"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "What is the title of the classic 1941 Orson Welles film that opens with a dying newspaper tycoon whispering 'Rosebud'?",
-    "answers": ["Citizen Kane"],
+    "answers": [
+      "Citizen Kane"
+    ],
     "kind": "text",
     "note": "Welles directed, co-wrote, produced, and starred in it at just 25 years old.",
     "family": "film:citizen-kane",
-    "choices": ["Citizen Kane", "The Magnificent Ambersons", "The Maltese Falcon", "How Green Was My Valley"]
+    "choices": [
+      "Citizen Kane",
+      "The Magnificent Ambersons",
+      "The Maltese Falcon",
+      "How Green Was My Valley"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "In the 1998 Coen brothers cult comedy 'The Big Lebowski', what household item does The Dude insist 'really tied the room together'?",
-    "answers": ["A rug", "Rug", "His rug", "The rug"],
+    "answers": [
+      "A rug",
+      "Rug",
+      "His rug",
+      "The rug"
+    ],
     "kind": "text",
     "note": "The Dude himself was loosely based on real-life Los Angeles film promoter Jeff Dowd.",
     "family": "film:lebowski-rug",
-    "choices": ["A rug", "A lamp", "A sofa", "A painting"]
+    "choices": [
+      "A rug",
+      "A lamp",
+      "A sofa",
+      "A painting"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "What is the name of the famously overused stock sound effect of a man screaming, heard in 'Star Wars', 'Indiana Jones', and over 400 other films?",
-    "answers": ["Wilhelm scream", "The Wilhelm scream"],
+    "answers": [
+      "Wilhelm scream",
+      "The Wilhelm scream"
+    ],
     "kind": "text",
     "note": "First recorded for the 1951 western 'Distant Drums', sound designer Ben Burtt turned it into Hollywood's favourite inside joke.",
     "family": "film:wilhelm-scream",
-    "choices": ["Wilhelm scream", "Howie scream", "Goofy holler", "Tarzan yell"]
+    "choices": [
+      "Wilhelm scream",
+      "Howie scream",
+      "Goofy holler",
+      "Tarzan yell"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "Which actor holds the record for the most Academy Award acting nominations in history, with 21?",
-    "answers": ["Meryl Streep"],
+    "answers": [
+      "Meryl Streep"
+    ],
     "kind": "name",
     "note": "She has won three Oscars—for 'Kramer vs. Kramer', 'Sophie's Choice', and 'The Iron Lady'.",
     "family": "film:streep",
-    "choices": ["Meryl Streep", "Katharine Hepburn", "Jack Nicholson", "Bette Davis"]
+    "choices": [
+      "Meryl Streep",
+      "Katharine Hepburn",
+      "Jack Nicholson",
+      "Bette Davis"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "In 'Twin Peaks', alongside 'damn fine' black coffee, what fruit pie does FBI Special Agent Dale Cooper rave about at the Double R Diner?",
-    "answers": ["Cherry pie", "Cherry"],
+    "answers": [
+      "Cherry pie",
+      "Cherry"
+    ],
     "kind": "text",
     "note": "His exact verdict on the coffee: 'black as midnight on a moonless night'.",
     "family": "tv:twin-peaks",
-    "choices": ["Cherry pie", "Apple pie", "Blueberry pie", "Peach pie"]
+    "choices": [
+      "Cherry pie",
+      "Apple pie",
+      "Blueberry pie",
+      "Peach pie"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "Which 1960 Alfred Hitchcock thriller was the first major American film to show a toilet flushing on screen?",
-    "answers": ["Psycho"],
+    "answers": [
+      "Psycho"
+    ],
     "kind": "text",
     "note": "Hitchcock bought up copies of Robert Bloch's original novel before release so audiences wouldn't spoil the shower-scene twist.",
     "family": "film:psycho",
-    "choices": ["Psycho", "Vertigo", "Rear Window", "The Birds"]
+    "choices": [
+      "Psycho",
+      "Vertigo",
+      "Rear Window",
+      "The Birds"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "In 'The Wire', which US city serves as the gritty backdrop for all five seasons?",
-    "answers": ["Baltimore"],
+    "answers": [
+      "Baltimore"
+    ],
     "kind": "place",
     "note": "Creator David Simon spent twelve years covering the city's crime beat for The Baltimore Sun.",
     "family": "tv:the-wire",
-    "choices": ["Baltimore", "Philadelphia", "Newark", "Detroit"]
+    "choices": [
+      "Baltimore",
+      "Philadelphia",
+      "Newark",
+      "Detroit"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "Which 1954 Akira Kurosawa samurai epic inspired both the Hollywood western 'The Magnificent Seven' and Pixar's 'A Bug's Life'?",
-    "answers": ["Seven Samurai", "The Seven Samurai"],
+    "answers": [
+      "Seven Samurai",
+      "The Seven Samurai"
+    ],
     "kind": "text",
     "note": "It practically invented the 'assembling the team' montage used in action movies ever since.",
     "family": "film:seven-samurai",
-    "choices": ["Seven Samurai", "Yojimbo", "Rashomon", "The Hidden Fortress"]
+    "choices": [
+      "Seven Samurai",
+      "Yojimbo",
+      "Rashomon",
+      "The Hidden Fortress"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "Which silent 1927 science-fiction masterpiece by Fritz Lang depicted a futuristic dystopian city divided between towering skyscrapers and subterranean workers?",
-    "answers": ["Metropolis"],
+    "answers": [
+      "Metropolis"
+    ],
     "kind": "text",
     "note": "Its gleaming female robot Maria directly inspired the look of C-3PO fifty years later.",
     "family": "film:metropolis",
-    "choices": ["Metropolis", "Nosferatu", "The Cabinet of Dr. Caligari", "Woman in the Moon"]
+    "choices": [
+      "Metropolis",
+      "Nosferatu",
+      "The Cabinet of Dr. Caligari",
+      "Woman in the Moon"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "Which 1902 French silent sci-fi short by Georges Méliès ends with a rocket famously crashing straight into the eye of the Man in the Moon?",
-    "answers": ["A Trip to the Moon", "Le Voyage dans la Lune"],
+    "answers": [
+      "A Trip to the Moon",
+      "Le Voyage dans la Lune"
+    ],
     "kind": "text",
     "note": "It ran only about 14 minutes and was hand-tinted frame by frame for luxury screenings.",
     "family": "film:trip-to-moon",
-    "choices": ["A Trip to the Moon", "The Impossible Voyage", "The Astronomer's Dream", "The Kingdom of the Fairies"]
+    "choices": [
+      "A Trip to the Moon",
+      "The Impossible Voyage",
+      "The Astronomer's Dream",
+      "The Kingdom of the Fairies"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "Which strict Hollywood censorship code—named after the former postmaster general who led the Motion Picture Association—governed American films from 1934 to 1968?",
-    "answers": ["Hays Code", "The Hays Code", "Production Code"],
+    "answers": [
+      "Hays Code",
+      "The Hays Code",
+      "Production Code"
+    ],
     "kind": "text",
     "note": "Its rules banned open-mouthed kissing, double beds for married couples, and any crime going unpunished.",
     "family": "film:hays-code",
-    "choices": ["Hays Code", "Comics Code", "MPAA Ratings", "Paramount Decree"]
+    "choices": [
+      "Hays Code",
+      "Comics Code",
+      "MPAA Ratings",
+      "Paramount Decree"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "Which film won the very first Academy Award for Best Picture at the inaugural 1929 ceremony, remaining the only silent film to win until 'The Artist'?",
-    "answers": ["Wings"],
+    "answers": [
+      "Wings"
+    ],
     "kind": "text",
     "note": "Directed by William Wellman, its World War I aerial dogfights were filmed with cameras bolted directly onto real biplanes.",
     "family": "film:wings",
-    "choices": ["Wings", "Sunrise", "The Jazz Singer", "The Broadway Melody"]
+    "choices": [
+      "Wings",
+      "Sunrise",
+      "The Jazz Singer",
+      "The Broadway Melody"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "What was the fictional dummy credit used by Hollywood directors from 1968 to 2000 whenever they wanted their real name stripped off a movie they disowned?",
-    "answers": ["Alan Smithee", "Allen Smithee"],
+    "answers": [
+      "Alan Smithee",
+      "Allen Smithee"
+    ],
     "kind": "name",
     "surname": false,
     "note": "The Directors Guild retired the pseudonym after the 1997 spoof 'An Alan Smithee Film: Burn Hollywood Burn' blew the secret wide open.",
     "family": "film:alan-smithee",
-    "choices": ["Alan Smithee", "George Spelvin", "Robert Rich", "Roderick Jaynes"]
+    "choices": [
+      "Alan Smithee",
+      "George Spelvin",
+      "Robert Rich",
+      "Roderick Jaynes"
+    ]
   },
   {
-    "difficulty": 9,
+    "difficulty": 5,
     "prompt": "What is the name of the Soviet film-editing phenomenon showing that viewers read completely different emotions into the exact same blank face depending on what shot follows it?",
-    "answers": ["Kuleshov effect", "The Kuleshov effect"],
+    "answers": [
+      "Kuleshov effect",
+      "The Kuleshov effect"
+    ],
     "kind": "text",
     "note": "Lev Kuleshov cut the same deadpan close-up against a bowl of soup, a child in a coffin, and a woman on a couch—audiences praised the actor's subtle hunger, grief, and desire.",
     "family": "film:kuleshov",
-    "choices": ["Kuleshov effect", "Intellectual montage", "Creative geography", "Metric montage"]
+    "choices": [
+      "Kuleshov effect",
+      "Intellectual montage",
+      "Creative geography",
+      "Metric montage"
+    ]
   },
   {
-    "difficulty": 9,
+    "difficulty": 5,
     "prompt": "What four-character room number—named after a California Institute of the Arts animation classroom—appears hidden as an Easter egg in almost every Pixar film?",
-    "answers": ["A113"],
+    "answers": [
+      "A113"
+    ],
     "kind": "short",
     "note": "You can spot it on Andy's mum's licence plate in 'Toy Story', the courtroom in 'Up', and the diver's camera in 'Finding Nemo'.",
     "family": "film:a113",
-    "choices": ["A113", "A112", "B113", "A123"]
+    "choices": [
+      "A113",
+      "A112",
+      "B113",
+      "A123"
+    ]
   },
   {
-    "difficulty": 10,
+    "difficulty": 5,
     "prompt": "What two-word name is given to the sturdy wooden crates—coming in full, half, quarter, and pancake sizes—used on film sets to prop up lights, tracks, and shorter actors?",
-    "answers": ["Apple box", "Apple boxes"],
+    "answers": [
+      "Apple box",
+      "Apple boxes"
+    ],
     "kind": "text",
     "note": "Early Hollywood grips literally grabbed empty wooden crates from California apple orchards to stand on, and the name stuck forever.",
     "family": "film:apple-box",
-    "choices": ["Apple box", "Milk crate", "Orange crate", "Packing crate"]
+    "choices": [
+      "Apple box",
+      "Milk crate",
+      "Orange crate",
+      "Packing crate"
+    ]
   },
   {
-    "difficulty": 10,
+    "difficulty": 5,
     "prompt": "Who was the pioneering French filmmaker—widely recognised as cinema's first female director—who directed 'The Cabbage Fairy' in 1896 and went on to make over 1,000 films?",
-    "answers": ["Alice Guy-Blaché", "Alice Guy-Blache", "Alice Guy"],
+    "answers": [
+      "Alice Guy-Blaché",
+      "Alice Guy-Blache",
+      "Alice Guy"
+    ],
     "kind": "name",
     "surname": false,
     "note": "She experimented with colour tinting, synced sound, and special effects years before Hollywood even existed.",
     "family": "film:alice-guy",
-    "choices": ["Alice Guy-Blaché", "Germaine Dulac", "Agnès Varda", "Jacqueline Audry"]
+    "choices": [
+      "Alice Guy-Blaché",
+      "Germaine Dulac",
+      "Agnès Varda",
+      "Jacqueline Audry"
+    ]
   }
 ]

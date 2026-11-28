@@ -1,22 +1,33 @@
-import type { Category, Question } from "./types";
+import {
+  MAX_DIFFICULTY,
+  type Category,
+  type MapTopic,
+  type Question,
+} from "./types.ts";
 
 export type RoundSettings = {
   categories: Category[];
+  mapTopics: MapTopic[];
   count: number;
   minDifficulty: number;
   maxDifficulty: number;
 };
 
+export function bucketKey(question: Question): string {
+  if (question.category === "Maps") return `Maps:${question.topic ?? question.subtype ?? "maps"}`;
+  return question.category;
+}
+
 export function poolFor(questions: Question[], settings: RoundSettings): Question[] {
   const selected = new Set(settings.categories);
+  const topics = new Set(settings.mapTopics);
   const low = Math.min(settings.minDifficulty, settings.maxDifficulty);
   const high = Math.max(settings.minDifficulty, settings.maxDifficulty);
-  return questions.filter(
-    (question) =>
-      selected.has(question.category) &&
-      question.difficulty >= low &&
-      question.difficulty <= high,
-  );
+  return questions.filter((question) => {
+    if (question.difficulty < low || question.difficulty > high) return false;
+    if (question.category === "Maps") return Boolean(question.topic && topics.has(question.topic));
+    return selected.has(question.category);
+  });
 }
 
 function shuffle<T>(items: T[], random: () => number): T[] {
@@ -32,7 +43,7 @@ function shuffle<T>(items: T[], random: () => number): T[] {
 
 /**
  * Draw a round. Prefer a question shape not yet used, then a fact not yet used,
- * then a category not yet used so mixed rounds feel balanced across subjects.
+ * then a subject (or Maps topic) not yet used so mixed rounds feel balanced.
  */
 export function dealRound(
   questions: Question[],
@@ -43,7 +54,7 @@ export function dealRound(
   const picked: Question[] = [];
   const families = new Map<string, number>();
   const subtypes = new Map<string, number>();
-  const categories = new Map<Category, number>();
+  const buckets = new Map<string, number>();
 
   while (picked.length < settings.count && remaining.length > 0) {
     let best = 0;
@@ -53,7 +64,7 @@ export function dealRound(
       const rank: [number, number, number] = [
         question.subtype ? (subtypes.get(question.subtype) ?? 0) : 0,
         question.family ? (families.get(question.family) ?? 0) : 0,
-        categories.get(question.category) ?? 0,
+        buckets.get(bucketKey(question)) ?? 0,
       ];
       if (
         bestRank === null ||
@@ -69,14 +80,15 @@ export function dealRound(
     const question = remaining.splice(best, 1)[0];
     if (question.subtype) subtypes.set(question.subtype, (subtypes.get(question.subtype) ?? 0) + 1);
     if (question.family) families.set(question.family, (families.get(question.family) ?? 0) + 1);
-    categories.set(question.category, (categories.get(question.category) ?? 0) + 1);
+    const bucket = bucketKey(question);
+    buckets.set(bucket, (buckets.get(bucket) ?? 0) + 1);
     picked.push(question);
   }
   return picked;
 }
 
 export function scoreLine(correct: number, total: number): string {
-  if (total <= 0) return "No questions in that round.";
+  if (total <= 0) return "No questions in that mix.";
   const ratio = correct / total;
   if (ratio === 1) return "Full marks. The bar is buying.";
   if (ratio >= 0.8) return "A formidable round.";
@@ -85,19 +97,15 @@ export function scoreLine(correct: number, total: number): string {
   return "The quizmaster wins this one. Have a crisp.";
 }
 
-export const DIFFICULTY_LABELS = [
-  "Opening",
-  "Easy",
-  "Steady",
-  "Pub regular",
-  "Proper quiz",
-  "Tricky",
-  "Keen",
-  "Specialist",
-  "Fiendish",
-  "Wipeout",
-] as const;
+export const DIFFICULTY_LABELS = ["Opening", "Easy", "Steady", "Tricky", "Wipeout"] as const;
 
 export function difficultyLabel(level: number): string {
-  return DIFFICULTY_LABELS[Math.min(10, Math.max(1, level)) - 1] ?? "Quiz";
+  return DIFFICULTY_LABELS[Math.min(MAX_DIFFICULTY, Math.max(1, level)) - 1] ?? "Quiz";
+}
+
+export function subjectLine(question: Question): string {
+  if (question.category === "Maps" && question.topic) {
+    return `Maps · ${question.topic}`;
+  }
+  return question.category;
 }

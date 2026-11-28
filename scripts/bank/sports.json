@@ -2,299 +2,563 @@
   {
     "difficulty": 1,
     "prompt": "How many interlocking coloured rings appear on the Olympic flag?",
-    "answers": ["5"],
+    "answers": [
+      "5"
+    ],
     "kind": "number",
     "note": "Pierre de Coubertin chose blue, yellow, black, green, and red on white because at least one of those colours appeared on every nation's flag in 1913.",
     "family": "spo:olympic-rings",
-    "choices": ["5", "4", "6", "7"]
+    "choices": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ]
   },
   {
     "difficulty": 1,
     "prompt": "Which prestigious grass-court tennis tournament is played every summer in southwest London?",
-    "answers": ["Wimbledon", "The Championships, Wimbledon"],
+    "answers": [
+      "Wimbledon",
+      "The Championships, Wimbledon"
+    ],
     "kind": "text",
     "note": "Spectators consume well over 100,000 portions of strawberries and cream across the fortnight.",
     "family": "spo:wimbledon",
-    "choices": ["Wimbledon", "Queen's Club", "Halle", "Eastbourne"]
+    "choices": [
+      "Wimbledon",
+      "Queen's Club",
+      "Halle",
+      "Eastbourne"
+    ]
   },
   {
     "difficulty": 1,
     "prompt": "How many players from one team are allowed on the pitch at the same time in association football (soccer)?",
-    "answers": ["11"],
+    "answers": [
+      "11"
+    ],
     "kind": "number",
     "note": "The Laws of the Game set the minimum at seven players before a match must be abandoned.",
     "family": "spo:football-11",
-    "choices": ["11", "10", "13", "15"]
+    "choices": [
+      "11",
+      "10",
+      "13",
+      "15"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which Jamaican sprinter holds both the 100-metre and 200-metre world records?",
-    "answers": ["Usain Bolt", "Bolt"],
+    "answers": [
+      "Usain Bolt",
+      "Bolt"
+    ],
     "kind": "name",
     "note": "He clocked 9.58 seconds for the 100 metres in Berlin in 2009—peaking at nearly 45 km/h.",
     "family": "spo:usain-bolt",
-    "choices": ["Usain Bolt", "Asafa Powell", "Yohan Blake", "Nesta Carter"]
+    "choices": [
+      "Usain Bolt",
+      "Asafa Powell",
+      "Yohan Blake",
+      "Nesta Carter"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which feathered projectile is hit back and forth over the net in badminton?",
-    "answers": ["Shuttlecock", "A shuttlecock", "Birdie"],
+    "answers": [
+      "Shuttlecock",
+      "A shuttlecock",
+      "Birdie"
+    ],
     "kind": "text",
     "note": "Top tournament shuttlecocks are made from 16 left-wing goose feathers—and a pro smash can leave the racket at over 500 km/h.",
     "family": "spo:shuttlecock",
-    "choices": ["Shuttlecock", "Jianzi", "Peteca", "Indiaca"]
+    "choices": [
+      "Shuttlecock",
+      "Jianzi",
+      "Peteca",
+      "Indiaca"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "In golf, what is the standard number of holes on a full-size championship course?",
-    "answers": ["18"],
+    "answers": [
+      "18"
+    ],
     "kind": "number",
     "note": "St Andrews originally had 22 holes before trimming to 18 in 1764, accidentally setting the global standard.",
     "family": "spo:golf-18",
-    "choices": ["18", "9", "12", "16"]
+    "choices": [
+      "18",
+      "9",
+      "12",
+      "16"
+    ]
   },
   {
-    "difficulty": 2,
+    "difficulty": 1,
     "prompt": "Which nation has won the FIFA Men's World Cup more times than any other, with five titles?",
-    "answers": ["Brazil"],
+    "answers": [
+      "Brazil"
+    ],
     "kind": "place",
     "note": "Brazil is also the only country to have qualified for every single World Cup since the tournament began in 1930.",
     "family": "spo:brazil-worldcup",
-    "choices": ["Brazil", "Germany", "Italy", "Argentina"]
+    "choices": [
+      "Brazil",
+      "Germany",
+      "Italy",
+      "Argentina"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "In tennis, what word is used for a score of zero?",
-    "answers": ["Love"],
+    "answers": [
+      "Love"
+    ],
     "kind": "text",
     "note": "A popular theory traces it to the French 'l'oeuf' (the egg) because a zero looks like an egg—though 'playing for love' (for nothing) is another rival origin.",
     "family": "spo:tennis-love",
-    "choices": ["Love", "Deuce", "Advantage", "Let"]
+    "choices": [
+      "Love",
+      "Deuce",
+      "Advantage",
+      "Let"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which American swimmer won an astonishing 28 Olympic medals—23 of them gold—making him the most decorated Olympian ever?",
-    "answers": ["Michael Phelps", "Phelps"],
+    "answers": [
+      "Michael Phelps",
+      "Phelps"
+    ],
     "kind": "name",
     "note": "He swept all eight events he entered at the 2008 Beijing Games, breaking Mark Spitz's 36-year-old record.",
     "family": "spo:phelps",
-    "choices": ["Michael Phelps", "Mark Spitz", "Ryan Lochte", "Matt Biondi"]
+    "choices": [
+      "Michael Phelps",
+      "Mark Spitz",
+      "Ryan Lochte",
+      "Matt Biondi"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "In chess, which piece is the only one allowed to jump over other pieces on the board?",
-    "answers": ["Knight", "The knight"],
+    "answers": [
+      "Knight",
+      "The knight"
+    ],
     "kind": "text",
     "note": "It always lands on a square of the opposite colour to the one it started on.",
     "family": "spo:chess-knight",
-    "choices": ["Knight", "Bishop", "Rook", "Queen"]
+    "choices": [
+      "Knight",
+      "Bishop",
+      "Rook",
+      "Queen"
+    ]
   },
   {
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "What colour jersey is worn by the overall race leader during the Tour de France?",
-    "answers": ["Yellow", "Yellow jersey", "Maillot jaune"],
+    "answers": [
+      "Yellow",
+      "Yellow jersey",
+      "Maillot jaune"
+    ],
     "kind": "text",
     "note": "Introduced in 1919, it matched the distinctive yellow newsprint of 'L'Auto', the newspaper that founded the race.",
     "family": "spo:yellow-jersey",
-    "choices": ["Yellow", "Green", "White", "Polka dot"]
+    "choices": [
+      "Yellow",
+      "Green",
+      "White",
+      "Polka dot"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "What is the highest possible score you can get from throwing a single dart on a standard dartboard?",
-    "answers": ["60"],
+    "answers": [
+      "60"
+    ],
     "kind": "number",
     "note": "Treble twenty—meaning a perfect three-dart turn scores 180, and a perfect 501 leg takes just nine darts.",
     "family": "spo:darts-60",
-    "choices": ["60", "50", "57", "40"]
+    "choices": [
+      "60",
+      "50",
+      "57",
+      "40"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which winter Olympic sport features teams sliding polished granite stones across ice while teammates frantically sweep ahead with brooms?",
-    "answers": ["Curling"],
+    "answers": [
+      "Curling"
+    ],
     "kind": "text",
     "note": "Almost all Olympic curling stones are carved from rare granite quarried on one tiny Scottish island: Ailsa Craig.",
     "family": "spo:curling",
-    "choices": ["Curling", "Bobsleigh", "Luge", "Skeleton"]
+    "choices": [
+      "Curling",
+      "Bobsleigh",
+      "Luge",
+      "Skeleton"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which New Zealand national rugby team is famous for performing the haka before every international match?",
-    "answers": ["All Blacks", "The All Blacks"],
+    "answers": [
+      "All Blacks",
+      "The All Blacks"
+    ],
     "kind": "text",
     "note": "A printer's typo during their 1905 British tour—printing 'All Blacks' instead of 'all backs'—supposedly cemented the name.",
     "family": "spo:all-blacks",
-    "choices": ["All Blacks", "Black Ferns", "Māori All Blacks", "Junior All Blacks"]
+    "choices": [
+      "All Blacks",
+      "Black Ferns",
+      "Māori All Blacks",
+      "Junior All Blacks"
+    ]
   },
   {
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which legendary boxer floated like a butterfly, stung like a bee, and won the 'Rumble in the Jungle' against George Foreman in 1974?",
-    "answers": ["Muhammad Ali", "Ali", "Cassius Clay"],
+    "answers": [
+      "Muhammad Ali",
+      "Ali",
+      "Cassius Clay"
+    ],
     "kind": "name",
     "note": "He used his famous 'rope-a-dope' tactic in Kinshasa, letting Foreman punch himself to exhaustion before knocking him out in round eight.",
     "family": "spo:muhammad-ali",
-    "choices": ["Muhammad Ali", "Joe Frazier", "Sonny Liston", "Floyd Patterson"]
+    "choices": [
+      "Muhammad Ali",
+      "Joe Frazier",
+      "Sonny Liston",
+      "Floyd Patterson"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "In bowling, what bird-themed word is used for scoring three consecutive strikes?",
-    "answers": ["Turkey", "A turkey"],
+    "answers": [
+      "Turkey",
+      "A turkey"
+    ],
     "kind": "text",
     "note": "Back in the late 19th century, bowling alleys near Thanksgiving literally awarded a live turkey to anyone who rolled three strikes in a row.",
     "family": "spo:bowling-turkey",
-    "choices": ["Turkey", "Goose", "Duck", "Buzzard"]
+    "choices": [
+      "Turkey",
+      "Goose",
+      "Duck",
+      "Buzzard"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "What is the highest possible single break in a standard game of snooker without a free ball?",
-    "answers": ["147"],
+    "answers": [
+      "147"
+    ],
     "kind": "number",
     "note": "That requires potting all 15 reds with 15 blacks, followed by all six colours in order—Ronnie O'Sullivan once did it in just 5 minutes and 8 seconds.",
     "family": "spo:snooker-147",
-    "choices": ["147", "155", "141", "167"]
+    "choices": [
+      "147",
+      "155",
+      "141",
+      "167"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "In rugby union, how many players from one side take the field at kick-off?",
-    "answers": ["15"],
+    "answers": [
+      "15"
+    ],
     "kind": "number",
     "note": "Rugby league plays with 13 a side after dropping two forwards in 1906 to open up more space on the pitch.",
     "family": "spo:rugby-15",
-    "choices": ["15", "13", "11", "7"]
+    "choices": [
+      "15",
+      "13",
+      "11",
+      "7"
+    ]
   },
   {
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "Which country hosted the first modern Olympic Games in 1896?",
-    "answers": ["Greece"],
+    "answers": [
+      "Greece"
+    ],
     "kind": "place",
     "note": "First-place winners in Athens actually received silver medals and an olive branch—gold medals weren't awarded until 1904.",
     "family": "spo:1896-olympics",
-    "choices": ["Greece", "France", "Italy", "Britain"]
+    "choices": [
+      "Greece",
+      "France",
+      "Italy",
+      "Britain"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "Which city hosted the 1908 Summer Olympics where the marathon was extended to its now-official 26 miles and 385 yards so it could start at Windsor Castle and finish in front of the Royal Box?",
-    "answers": ["London"],
+    "answers": [
+      "London"
+    ],
     "kind": "place",
     "note": "Before 1908, marathons varied wildly around 25 miles; the 1908 distance was formally standardised in 1921.",
     "family": "spo:marathon-distance",
-    "choices": ["London", "Rome", "Paris", "Stockholm"]
+    "choices": [
+      "London",
+      "Rome",
+      "Paris",
+      "Stockholm"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "In Test cricket, what tiny terracotta urn is famously contested between England and Australia?",
-    "answers": ["The Ashes", "Ashes"],
+    "answers": [
+      "The Ashes",
+      "Ashes"
+    ],
     "kind": "text",
     "note": "After Australia's shock victory at The Oval in 1882, a mock obituary in 'The Sporting Times' declared English cricket dead and its body cremated.",
     "family": "spo:ashes",
-    "choices": ["The Ashes", "Wisden Trophy", "Pataudi Trophy", "Border-Gavaskar Trophy"]
+    "choices": [
+      "The Ashes",
+      "Wisden Trophy",
+      "Pataudi Trophy",
+      "Border-Gavaskar Trophy"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "In golf, what avian term describes scoring three strokes under par on a single hole?",
-    "answers": ["Albatross", "Double eagle"],
+    "answers": [
+      "Albatross",
+      "Double eagle"
+    ],
     "kind": "text",
     "note": "Far rarer than a hole-in-one, Gene Sarazen sank the most famous albatross in history at the 1935 Masters—'the shot heard 'round the world'.",
     "family": "spo:albatross",
-    "choices": ["Albatross", "Eagle", "Condor", "Birdie"]
+    "choices": [
+      "Albatross",
+      "Eagle",
+      "Condor",
+      "Birdie"
+    ]
   },
   {
-    "difficulty": 6,
+    "difficulty": 3,
     "prompt": "Which legendary Brazilian Formula 1 driver won three world championships for McLaren and was revered for his unmatched mastery in wet weather before his fatal crash at Imola in 1994?",
-    "answers": ["Ayrton Senna", "Senna"],
+    "answers": [
+      "Ayrton Senna",
+      "Senna"
+    ],
     "kind": "name",
     "note": "At the rain-soaked 1993 European Grand Prix at Donington, he overtook four cars on the opening lap alone.",
     "family": "spo:senna",
-    "choices": ["Ayrton Senna", "Nelson Piquet", "Emerson Fittipaldi", "Rubens Barrichello"]
+    "choices": [
+      "Ayrton Senna",
+      "Nelson Piquet",
+      "Emerson Fittipaldi",
+      "Rubens Barrichello"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "Which American high jumper revolutionised the event at the 1968 Mexico City Olympics by sailing over the bar head-first and backwards?",
-    "answers": ["Dick Fosbury", "Fosbury", "Richard Fosbury"],
+    "answers": [
+      "Dick Fosbury",
+      "Fosbury",
+      "Richard Fosbury"
+    ],
     "kind": "name",
     "note": "The 'Fosbury Flop' only became practical once deep foam landing mats replaced sand and sawdust pits.",
     "family": "spo:fosbury",
-    "choices": ["Dick Fosbury", "Dwight Stones", "John Thomas", "Ed Caruthers"]
+    "choices": [
+      "Dick Fosbury",
+      "Dwight Stones",
+      "John Thomas",
+      "Ed Caruthers"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "Which sport awards the America's Cup, the oldest active trophy in international sport, first raced around the Isle of Wight in 1851?",
-    "answers": ["Sailing", "Yachting", "Yacht racing"],
+    "answers": [
+      "Sailing",
+      "Yachting",
+      "Yacht racing"
+    ],
     "kind": "text",
     "note": "Nicknamed the 'Auld Mug', it is named after the American schooner 'America' that beat 14 British yachts.",
     "family": "spo:americas-cup",
-    "choices": ["Sailing", "Rowing", "Powerboating", "Windsurfing"]
+    "choices": [
+      "Sailing",
+      "Rowing",
+      "Powerboating",
+      "Windsurfing"
+    ]
   },
   {
-    "difficulty": 7,
+    "difficulty": 4,
     "prompt": "Which iconic football stadium in Rio de Janeiro hosted the 1950 World Cup final before an official crowd of nearly 200,000 spectators?",
-    "answers": ["Maracanã", "Maracana", "Estádio do Maracanã"],
+    "answers": [
+      "Maracanã",
+      "Maracana",
+      "Estádio do Maracanã"
+    ],
     "kind": "place",
     "note": "Uruguay stunned the hosts 2–1 in the 'Maracanazo', plunging Brazil into national mourning.",
     "family": "spo:maracana",
-    "choices": ["Maracanã", "São Januário", "Nilton Santos", "Estádio da Gávea"]
+    "choices": [
+      "Maracanã",
+      "São Januário",
+      "Nilton Santos",
+      "Estádio da Gávea"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "Which Romanian gymnast became the first person in Olympic history to be awarded a perfect score of 10.0, at the 1976 Montreal Games?",
-    "answers": ["Nadia Comăneci", "Nadia Comaneci", "Comaneci", "Comăneci"],
+    "answers": [
+      "Nadia Comăneci",
+      "Nadia Comaneci",
+      "Comaneci",
+      "Comăneci"
+    ],
     "kind": "name",
     "note": "Omega's electronic scoreboard wasn't even programmed to show four digits, so it flashed '1.00' instead while the crowd roared.",
     "family": "spo:comaneci",
-    "choices": ["Nadia Comăneci", "Daniela Silivaș", "Ecaterina Szabo", "Simona Amânar"]
+    "choices": [
+      "Nadia Comăneci",
+      "Daniela Silivaș",
+      "Ecaterina Szabo",
+      "Simona Amânar"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "In baseball, what rare defensive feat occurs when a single play results in all three outs of an inning at once?",
-    "answers": ["Triple play", "A triple play"],
+    "answers": [
+      "Triple play",
+      "A triple play"
+    ],
     "kind": "text",
     "note": "An unassisted triple play—made by one fielder alone—is even rarer than a perfect game.",
     "family": "spo:triple-play",
-    "choices": ["Triple play", "Double play", "Force play", "Caught stealing"]
+    "choices": [
+      "Triple play",
+      "Double play",
+      "Force play",
+      "Caught stealing"
+    ]
   },
   {
-    "difficulty": 8,
+    "difficulty": 4,
     "prompt": "What was the nickname of the bespectacled British ski jumper who finished dead last at the 1988 Calgary Winter Olympics, inspiring a stricter IOC qualifying rule named after him?",
-    "answers": ["Eddie the Eagle", "Eddie Edwards", "Michael Edwards"],
+    "answers": [
+      "Eddie the Eagle",
+      "Eddie Edwards",
+      "Michael Edwards"
+    ],
     "kind": "name",
     "surname": false,
     "note": "Wearing thick fogged-up glasses and borrowed boots, he became a beloved global folk hero despite landing far behind the field.",
     "family": "spo:eddie-eagle",
-    "choices": ["Eddie the Eagle", "The Herminator", "The Flying Tomato", "The Kaiser"]
+    "choices": [
+      "Eddie the Eagle",
+      "The Herminator",
+      "The Flying Tomato",
+      "The Kaiser"
+    ]
   },
   {
-    "difficulty": 9,
+    "difficulty": 5,
     "prompt": "In which bizarre 1904 St Louis Olympic event did the eventual gold medallist survive on rat poison and brandy while another runner stopped to nap after eating rotten apples?",
-    "answers": ["Marathon", "The marathon", "Men's marathon"],
+    "answers": [
+      "Marathon",
+      "The marathon",
+      "Men's marathon"
+    ],
     "kind": "text",
     "note": "Thomas Hicks was given strychnine and egg whites by his trainers as a crude stimulant—and had to be carried across the finish line.",
     "family": "spo:1904-marathon",
-    "choices": ["Marathon", "Race walk", "Steeplechase", "Cross country"]
+    "choices": [
+      "Marathon",
+      "Race walk",
+      "Steeplechase",
+      "Cross country"
+    ]
   },
   {
-    "difficulty": 9,
+    "difficulty": 5,
     "prompt": "Which traditional Basque ball game, played with curved wicker baskets strapped to the wrist, is often called the fastest ball sport on Earth?",
-    "answers": ["Jai alai", "Pelota", "Cesta punta"],
+    "answers": [
+      "Jai alai",
+      "Pelota",
+      "Cesta punta"
+    ],
     "kind": "text",
     "note": "The goatskin-wrapped pelota can ricochet off the granite wall at speeds exceeding 300 km/h.",
     "family": "spo:jai-alai",
-    "choices": ["Jai alai", "Frontenis", "Remonte", "Xare"]
+    "choices": [
+      "Jai alai",
+      "Frontenis",
+      "Remonte",
+      "Xare"
+    ]
   },
   {
-    "difficulty": 10,
+    "difficulty": 5,
     "prompt": "In a chaotic 1994 Caribbean Cup qualifier against Grenada, which island nation deliberately scored an own goal to force extra time—where a golden goal counted double—and then had to defend BOTH goals?",
-    "answers": ["Barbados"],
+    "answers": [
+      "Barbados"
+    ],
     "kind": "place",
     "note": "Needing a two-goal win, Barbados equalised against themselves late on to reach extra time, defended both nets for three frantic minutes, and won!",
     "family": "spo:barbados-1994",
-    "choices": ["Barbados", "Jamaica", "Trinidad", "Antigua"]
+    "choices": [
+      "Barbados",
+      "Jamaica",
+      "Trinidad",
+      "Antigua"
+    ]
   },
   {
-    "difficulty": 10,
+    "difficulty": 5,
     "prompt": "In archery, what two-word physics term describes the split-second wobble of an arrow flexing around the bow handle right after release so it still flies straight at the target?",
-    "answers": ["Archer's paradox", "Archers paradox", "The archer's paradox"],
+    "answers": [
+      "Archer's paradox",
+      "Archers paradox",
+      "The archer's paradox"
+    ],
     "kind": "text",
     "note": "Coined in the 1930s and revealed by high-speed photography, an arrow actually snakes horizontally left and right as it leaves the bow.",
     "family": "spo:archers-paradox",
-    "choices": ["Archer's paradox", "Arrow paradox", "Twin paradox", "Olbers' paradox"]
+    "choices": [
+      "Archer's paradox",
+      "Arrow paradox",
+      "Twin paradox",
+      "Olbers' paradox"
+    ]
   }
 ]

@@ -4,8 +4,8 @@ import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { matchAnswer } from "./match.ts";
-import { dealRound, poolFor } from "./quiz.ts";
-import { CATEGORIES, type Question } from "./types.ts";
+import { bucketKey, dealRound, poolFor } from "./quiz.ts";
+import { CATEGORIES, GENERAL_CATEGORIES, MAP_TOPICS, MAX_DIFFICULTY, type Question } from "./types.ts";
 
 const questions = JSON.parse(
   readFileSync(new URL("../data/questions.json", import.meta.url), "utf8"),
@@ -13,22 +13,26 @@ const questions = JSON.parse(
 const publicRoot = join(dirname(fileURLToPath(import.meta.url)), "../../public");
 
 describe("question bank", () => {
-  it("has exactly 534 well-balanced, ranked questions across all categories", () => {
-    assert.equal(questions.length, 534);
+  it("has 500 general questions and a large Maps bank, ranked 1 to 5", () => {
+    const general = questions.filter((question) => question.category !== "Maps");
+    const maps = questions.filter((question) => question.category === "Maps");
+    assert.equal(general.length, 500);
+    assert.ok(maps.length >= 120, `Maps has only ${maps.length} questions`);
     const ids = new Set(questions.map((question) => question.id));
     assert.equal(ids.size, questions.length);
-    const prompts = new Set(questions.map((question) => question.prompt.toLowerCase()));
-    assert.equal(prompts.size, questions.length);
+    const prompts = new Set(general.map((question) => question.prompt.toLowerCase()));
+    assert.equal(prompts.size, general.length);
 
     for (const question of questions) {
       assert.ok(CATEGORIES.includes(question.category), question.category);
-      assert.ok(question.difficulty >= 1 && question.difficulty <= 10);
+      assert.ok(question.difficulty >= 1 && question.difficulty <= MAX_DIFFICULTY);
       assert.ok(question.answers.length > 0);
       assert.equal(question.choices.length, 4, `missing choices: ${question.prompt}`);
       assert.equal(question.choices[0], question.answers[0], question.prompt);
       assert.ok(question.prompt.endsWith("?"), question.prompt);
       assert.ok(question.note && question.note.trim().length > 0, `missing note: ${question.prompt}`);
       if (question.category === "Maps") {
+        assert.ok(question.topic && MAP_TOPICS.includes(question.topic), question.prompt);
         assert.ok(question.image, `Maps card missing image: ${question.prompt}`);
         assert.ok(
           existsSync(join(publicRoot, question.image.replace(/^\//, ""))),
@@ -37,19 +41,28 @@ describe("question bank", () => {
       }
     }
 
-    for (const category of CATEGORIES) {
+    for (const category of GENERAL_CATEGORIES) {
       const inCategory = questions.filter((question) => question.category === category);
       assert.ok(
         inCategory.length >= 33 && inCategory.length <= 34,
         `${category} has ${inCategory.length} questions`,
       );
-      for (const level of [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) {
+      for (const level of [1, 2, 3, 4, 5]) {
         const atLevel = inCategory.filter((question) => question.difficulty === level);
         assert.ok(
           atLevel.length >= 2,
           `${category} has only ${atLevel.length} questions at difficulty ${level}`,
         );
       }
+    }
+
+    for (const topic of MAP_TOPICS) {
+      const inTopic = maps.filter((question) => question.topic === topic);
+      assert.ok(inTopic.length >= 8, `Maps ${topic} has only ${inTopic.length} questions`);
+    }
+    for (const level of [1, 2, 3, 4, 5]) {
+      const atLevel = maps.filter((question) => question.difficulty === level);
+      assert.ok(atLevel.length >= 2, `Maps has only ${atLevel.length} questions at difficulty ${level}`);
     }
   });
 
@@ -62,29 +75,29 @@ describe("question bank", () => {
       assert.ok((byFamily.get(family) ?? 0) >= level, `${family} is ${byFamily.get(family)}`);
     };
 
-    atMost("geo:italy", 2);
-    atMost("sci:mars", 2);
-    atMost("lit:sherlock", 2);
-    atMost("mus:queen", 2);
-    atMost("food:guacamole", 2);
-    atMost("maps:italy-outline", 2);
+    atMost("geo:italy", 1);
+    atMost("sci:mars", 1);
+    atMost("lit:sherlock", 1);
+    atMost("mus:queen", 1);
+    atMost("food:guacamole", 1);
+    atMost("maps:country:ita", 1);
 
-    atLeast("geo:bir-tawil", 9);
-    atLeast("lang:hapax", 9);
-    atLeast("math:banach-tarski", 9);
-    atLeast("myth:ratatoskr", 9);
-    atLeast("gk:zarf", 9);
-    atLeast("maps:bhutan-outline", 9);
-    atLeast("maps:lesotho-highlight", 9);
+    atLeast("geo:bir-tawil", 5);
+    atLeast("lang:hapax", 5);
+    atLeast("math:banach-tarski", 5);
+    atLeast("myth:ratatoskr", 5);
+    atLeast("gk:zarf", 5);
+    atLeast("maps:country:btn", 5);
+    atLeast("maps:country:lso", 5);
 
-    const gentle = questions.filter((q) => q.difficulty >= 1 && q.difficulty <= 3);
-    const pub = questions.filter((q) => q.difficulty >= 2 && q.difficulty <= 6);
-    const keen = questions.filter((q) => q.difficulty >= 5 && q.difficulty <= 8);
-    const fiendish = questions.filter((q) => q.difficulty >= 8 && q.difficulty <= 10);
+    const gentle = questions.filter((q) => q.difficulty >= 1 && q.difficulty <= 2);
+    const pub = questions.filter((q) => q.difficulty >= 2 && q.difficulty <= 3);
+    const keen = questions.filter((q) => q.difficulty >= 3 && q.difficulty <= 4);
+    const fiendish = questions.filter((q) => q.difficulty >= 4 && q.difficulty <= 5);
     assert.ok(gentle.length >= 150, `gentle pool too small: ${gentle.length}`);
-    assert.ok(pub.length >= 290, `pub pool too small: ${pub.length}`);
+    assert.ok(pub.length >= 200, `pub pool too small: ${pub.length}`);
     assert.ok(keen.length >= 200, `keen pool too small: ${keen.length}`);
-    assert.ok(fiendish.length >= 100, `fiendish pool too small: ${fiendish.length}`);
+    assert.ok(fiendish.length >= 150, `fiendish pool too small: ${fiendish.length}`);
   });
 
   it("accepts every canonical answer and stored alternative", () => {
@@ -100,28 +113,41 @@ describe("question bank", () => {
     assert.deepEqual(failures, []);
   });
 
-  it("deals a round inside the chosen band and spreads across categories", () => {
+  it("deals a round inside the chosen band and spreads across subjects and map topics", () => {
     const settings = {
-      categories: [...CATEGORIES],
+      categories: [...GENERAL_CATEGORIES],
+      mapTopics: [...MAP_TOPICS],
       count: 10,
       minDifficulty: 2,
-      maxDifficulty: 6,
+      maxDifficulty: 3,
     };
     for (let seed = 1; seed <= 30; seed++) {
       const round = dealRound(questions, settings, rng(seed));
       assert.equal(round.length, 10);
-      const uniqueCategories = new Set(round.map((q) => q.category));
-      assert.equal(uniqueCategories.size, 10, `expected 10 distinct categories, got ${uniqueCategories.size}`);
+      const uniqueBuckets = new Set(round.map((question) => bucketKey(question)));
+      assert.equal(uniqueBuckets.size, 10, `expected 10 distinct buckets, got ${uniqueBuckets.size}`);
       for (const question of round) {
-        assert.ok(question.difficulty >= 2 && question.difficulty <= 6);
+        assert.ok(question.difficulty >= 2 && question.difficulty <= 3);
       }
     }
-    assert.ok(poolFor(questions, { ...settings, categories: ["Geography"] }).length >= 20);
+    assert.ok(
+      poolFor(questions, {
+        ...settings,
+        categories: ["Geography"],
+        mapTopics: [],
+        minDifficulty: 1,
+        maxDifficulty: MAX_DIFFICULTY,
+      }).length >= 20,
+    );
+    assert.ok(
+      poolFor(questions, { ...settings, categories: [], mapTopics: ["Rivers"] }).length >= 8,
+    );
   });
 
   it("spends each question shape and fact once before repeating it", () => {
     const rounds = (settings: {
       categories: (typeof CATEGORIES)[number][];
+      mapTopics?: (typeof MAP_TOPICS)[number][];
       count: number;
       minDifficulty: number;
       maxDifficulty: number;
@@ -143,19 +169,32 @@ describe("question bank", () => {
     };
 
     assert.deepEqual(
-      rounds({ categories: [...CATEGORIES], count: 10, minDifficulty: 2, maxDifficulty: 6 }),
+      rounds({
+        categories: [...GENERAL_CATEGORIES],
+        mapTopics: [...MAP_TOPICS],
+        count: 10,
+        minDifficulty: 2,
+        maxDifficulty: 3,
+      }),
       [],
     );
     assert.deepEqual(
-      rounds({ categories: [...CATEGORIES], count: 10, minDifficulty: 1, maxDifficulty: 10 }),
+      rounds({
+        categories: [...GENERAL_CATEGORIES],
+        mapTopics: [...MAP_TOPICS],
+        count: 10,
+        minDifficulty: 1,
+        maxDifficulty: MAX_DIFFICULTY,
+      }),
       [],
     );
 
     const mixed = {
       categories: ["General Knowledge" as const],
+      mapTopics: [] as (typeof MAP_TOPICS)[number][],
       count: 10,
       minDifficulty: 1,
-      maxDifficulty: 10,
+      maxDifficulty: MAX_DIFFICULTY,
     };
     const goldSymbol = card("gold-symbol", "element-symbol");
     goldSymbol.family = "element:Au";
