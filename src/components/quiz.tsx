@@ -711,7 +711,7 @@ function PlayModeToggle({
 
   return (
     <div
-      className="inline-flex w-full min-w-[13rem] rounded-full border border-paper-edge bg-white/40 p-1 sm:w-auto"
+      className="inline-flex w-full rounded-full border border-paper-edge bg-white/40 p-1"
       role="group"
       aria-label="Play mode"
     >
@@ -831,21 +831,25 @@ function Start({
   const low = Math.min(settings.minDifficulty, settings.maxDifficulty);
   const high = Math.max(settings.minDifficulty, settings.maxDifficulty);
   const deal = Math.min(settings.count, pool);
+  const controlColumn =
+    "w-full min-w-[18rem] flex-1 basis-96 max-w-2xl sm:ml-auto sm:max-w-[min(32rem,calc(100vw-3rem))]";
 
   return (
     <div className="flex flex-col gap-4">
       <section className="paper rounded-2xl p-5 sm:p-7">
         <div className="flex flex-wrap items-center justify-between gap-4">
-          <Label className="font-display text-2xl text-ink">Mode</Label>
-          <PlayModeToggle
-            playMode={settings.playMode ?? "single"}
-            onChange={(playMode) => onSettings((current) => ({ ...current, playMode }))}
-          />
+          <Label className="font-display shrink-0 text-2xl text-ink">Mode</Label>
+          <div className={controlColumn}>
+            <PlayModeToggle
+              playMode={settings.playMode ?? "single"}
+              onChange={(playMode) => onSettings((current) => ({ ...current, playMode }))}
+            />
+          </div>
         </div>
 
         <div className="mt-6 flex flex-wrap items-start justify-between gap-4">
-          <Label className="font-display text-2xl text-ink">Difficulty</Label>
-          <div className="w-full min-w-[13rem] sm:w-56">
+          <Label className="font-display shrink-0 text-2xl text-ink">Difficulty</Label>
+          <div className={controlColumn}>
             <Slider
               min={1}
               max={MAX_DIFFICULTY}
