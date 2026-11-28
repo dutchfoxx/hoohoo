@@ -231,47 +231,49 @@
 }
 
 .picture-frame {
-  margin-inline: auto;
   width: 100%;
-  max-width: 28rem;
-}
-
-.picture-frame-compact {
-  max-width: 22rem;
 }
 
 .picture-frame-inner {
-  min-height: 5.5rem;
-  padding: 0.625rem 0.75rem;
+  min-height: 7.5rem;
+  padding: 0.75rem;
 }
 
 .picture-frame-img {
   display: block;
   margin-inline: auto;
+  width: 100%;
   height: auto;
-  width: auto;
-  max-height: 14rem;
-  max-width: 100%;
+  max-height: min(42vh, 21rem);
   object-fit: contain;
+  object-position: center;
+}
+
+.picture-frame-compact .picture-frame-inner {
+  min-height: 6rem;
 }
 
 .picture-frame-compact .picture-frame-img {
-  max-height: 9rem;
+  max-height: min(34vh, 15rem);
 }
 
 @media (min-width: 640px) {
+  .picture-frame-inner {
+    min-height: 8.5rem;
+    padding: 0.875rem 1rem;
+  }
+
   .picture-frame-img {
-    max-height: 16rem;
+    max-height: min(46vh, 24rem);
   }
 
   .picture-frame-compact .picture-frame-img {
-    max-height: 10rem;
+    max-height: min(38vh, 16rem);
   }
 }
 
 .picture-credit {
-  max-width: 28rem;
-  margin-inline: auto;
+  width: 100%;
   padding-inline: 0.25rem;
 }
 
