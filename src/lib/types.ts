@@ -1,25 +1,55 @@
 export const GENERAL_CATEGORIES = [
   "Geography",
-  "History",
-  "Treaties",
-  "Science",
+  "History & Treaties",
+  "Politics",
+  "Science & Astronomy",
   "Nature",
-  "Literature",
-  "Film & Television",
-  "Music",
-  "Art",
-  "Sports",
-  "Food & Drink",
-  "Language",
-  "Mythology",
-  "Technology",
   "Mathematics",
+  "Technology",
+  "Literature",
+  "Linguistics",
+  "Art",
+  "Music",
+  "Film & Television",
+  "Sports",
+  "Gaming",
+  "Food & Drink",
+  "Mythology",
   "Miscellaneous",
 ] as const;
 
-export const IMAGE_TOPICS = ["People", "Landmarks", "Flags", "Art"] as const;
+/** Start-page chip rows: world, STEM, culture, play. */
+export const SUBJECT_ROWS: readonly (readonly (typeof GENERAL_CATEGORIES)[number][])[] = [
+  ["Geography", "History & Treaties", "Politics"],
+  ["Science & Astronomy", "Nature", "Mathematics", "Technology"],
+  ["Literature", "Linguistics", "Art", "Music", "Film & Television"],
+  ["Sports", "Gaming", "Food & Drink", "Mythology", "Miscellaneous"],
+];
 
-export const MAP_TOPICS = ["Countries", "Outlines", "Capitals", "Rivers", "Lakes"] as const;
+export const IMAGE_TOPICS = [
+  "People",
+  "Landmarks",
+  "Animals",
+  "Flags",
+  "Art pieces",
+  "Brands",
+  "Languages",
+] as const;
+
+export const MAP_TOPICS = [
+  "Countries",
+  "Outlines",
+  "Capitals",
+  "Rivers & Lakes",
+  "Pin the country",
+  "Pin the capital",
+  "Geographic features",
+] as const;
+
+export const MAP_TOPIC_ROWS: readonly (readonly (typeof MAP_TOPICS)[number][])[] = [
+  ["Countries", "Outlines", "Capitals", "Rivers & Lakes"],
+  ["Pin the country", "Pin the capital", "Geographic features"],
+];
 
 export const CATEGORIES = [...GENERAL_CATEGORIES, "Images", "Maps"] as const;
 
@@ -61,6 +91,10 @@ export type Question = {
   image?: string;
   imageAlt?: string;
   imageCredit?: string;
+  /** ISO A3 code of the country to tap, for Maps › Pin the country. */
+  pinTarget?: string;
+  /** Cap for distance scoring (Pin the capital is 100). */
+  pinMax?: number;
 };
 
 export type MatchVia =

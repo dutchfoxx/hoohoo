@@ -1,0 +1,84 @@
+export type RoomPhase = "lobby" | "question" | "reveal" | "leaderboard" | "results";
+
+export type ClientQuestion = {
+  index: number;
+  total: number;
+  category: string;
+  topic?: string;
+  difficulty: number;
+  stake: number;
+  penalty: number;
+  prompt: string;
+  image?: string;
+  imageAlt?: string;
+  choicesShuffled: string[];
+  timerEndsAt: number | null;
+};
+
+export type PublicPlayer = {
+  id: string;
+  name: string;
+  locked: boolean;
+  score: number;
+  rank: number;
+};
+
+export type PlayerResult = {
+  id: string;
+  name: string;
+  input: string;
+  status: "correct" | "close" | "wrong" | "passed" | "timed";
+  mode: "type" | "choice" | "pin";
+  delta: number;
+  score: number;
+  rank: number;
+};
+
+export type Standing = {
+  id: string;
+  name: string;
+  score: number;
+  rank: number;
+  previousRank?: number;
+  streak: number;
+  typedPoints: number;
+};
+
+export type WireMessage =
+  | { type: "JOIN"; playerId?: string; playerName: string }
+  | { type: "STATE_SYNC"; phase: RoomPhase; players: PublicPlayer[]; question?: ClientQuestion; reveal?: RevealPayload; standings?: Standing[]; hostPlays: boolean; roundIndex: number; roundTotal: number }
+  | { type: "QUESTION_START"; question: ClientQuestion }
+  | { type: "SUBMIT_ANSWER"; playerId: string; input: string; mode: "type" | "choice" | "pin" }
+  | { type: "PLAYER_LOCKED"; playerId: string }
+  | { type: "QUESTION_REVEAL"; answer: string; note?: string; results: PlayerResult[]; standings: Standing[] }
+  | { type: "SHOW_LEADERBOARD" }
+  | { type: "ROUND_OVER"; standings: Standing[] }
+  | { type: "KICK"; playerId: string }
+  | { type: "CLOSE_ROUND" }
+  | { type: "RESET_LOBBY" }
+  | { type: "HOST_PLAYS"; on: boolean };
+
+export type RevealPayload = {
+  answer: string;
+  note?: string;
+  results: PlayerResult[];
+};
+
+export const ROOM_CODE_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ";
+
+export function randomRoomCode(): string {
+  let code = "";
+  for (let index = 0; index < 4; index++) {
+    code += ROOM_CODE_ALPHABET[Math.floor(Math.random() * ROOM_CODE_ALPHABET.length)]!;
+  }
+  return code;
+}
+
+export function normalizeRoomCode(raw: string): string | null {
+  const code = raw.replace(/[^a-zA-Z]/g, "").toUpperCase().slice(0, 4);
+  return code.length === 4 ? code : null;
+}
+
+export function randomId(): string {
+  return crypto.randomUUID();
+}

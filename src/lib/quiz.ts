@@ -1,3 +1,4 @@
+import { shuffle } from "./shuffle.ts";
 import {
   MAX_DIFFICULTY,
   type Category,
@@ -6,7 +7,7 @@ import {
   type Question,
 } from "./types.ts";
 
-export type TimerSeconds = 0 | 5 | 10;
+export type TimerSeconds = 0 | 10 | 15 | 20;
 
 export type PlayMode = "single" | "multi";
 
@@ -19,7 +20,6 @@ export type RoundSettings = {
   maxDifficulty: number;
   /** Per-question countdown; 0 means no timer. */
   timerSeconds?: TimerSeconds;
-  /** Multiplayer is stored, but play is still single-player until it is wired. */
   playMode?: PlayMode;
 };
 
@@ -29,7 +29,29 @@ export function bucketKey(question: Question): string {
   return question.category;
 }
 
-export function poolFor(questions: Question[], settings: RoundSettings): Question[] {
+/** Play section: typed General vs picture Images vs picture Maps. */
+export function sectionKey(question: Pick<Question, "category">): "Maps" | "Images" | "General" {
+  if (question.category === "Maps") return "Maps";
+  if (question.category === "Images") return "Images";
+  return "General";
+}
+
+function rankBetter(left: readonly number[], right: readonly number[]): boolean {
+  for (let index = 0; index < left.length; index++) {
+    const a = left[index] ?? 0;
+    const b = right[index] ?? 0;
+    if (a !== b) return a < b;
+  }
+  return false;
+}
+
+function rankFresh(rank: readonly number[]): boolean {
+  return rank.every((value) => value === 0);
+}
+
+export type PoolCard = Pick<Question, "category" | "difficulty"> & { topic?: string };
+
+export function poolFor<T extends PoolCard>(questions: readonly T[], settings: RoundSettings): T[] {
   const selected = new Set(settings.categories);
   const imageTopics = new Set(settings.imageTopics ?? []);
   const topics = new Set(settings.mapTopics);
@@ -47,58 +69,68 @@ export function poolFor(questions: Question[], settings: RoundSettings): Questio
   });
 }
 
-function shuffle<T>(items: T[], random: () => number): T[] {
-  const copy = [...items];
-  for (let index = copy.length - 1; index > 0; index--) {
-    const swap = Math.floor(random() * (index + 1));
-    const current = copy[index];
-    copy[index] = copy[swap];
-    copy[swap] = current;
-  }
-  return copy;
-}
-
 /**
- * Draw a round. Prefer a question shape not yet used, then a fact not yet used,
- * then a subject (or Maps topic) not yet used so mixed rounds feel balanced.
+ * Draw a round. Spend each question at most once until the pool is exhausted,
+ * then prefer a fresh shape and fact, then rotate General / Images / Maps,
+ * then difficulty inside the chosen band, then subject (or picture topic).
+ * Ties avoid repeating the last section, subject, or level back-to-back.
  */
 export function dealRound(
   questions: Question[],
   settings: RoundSettings,
   random: () => number = Math.random,
 ): Question[] {
-  const remaining = shuffle(poolFor(questions, settings), random);
+  const pool = poolFor(questions, settings);
+  if (pool.length === 0) return [];
+  let remaining = shuffle(pool, random);
   const picked: Question[] = [];
+  const seenIds = new Set<string>();
   const families = new Map<string, number>();
   const subtypes = new Map<string, number>();
+  const sections = new Map<string, number>();
+  const difficulties = new Map<number, number>();
   const buckets = new Map<string, number>();
 
-  while (picked.length < settings.count && remaining.length > 0) {
+  while (picked.length < settings.count) {
+    if (remaining.length === 0) {
+      const unused = pool.filter((question) => !seenIds.has(question.id));
+      remaining = shuffle(unused.length > 0 ? unused : pool, random);
+    }
+    const last = picked[picked.length - 1];
+    const lastSection = last ? sectionKey(last) : null;
+    const lastBucket = last ? bucketKey(last) : null;
+    const lastDifficulty = last?.difficulty;
     let best = 0;
-    let bestRank: [number, number, number] | null = null;
+    let bestRank: number[] | null = null;
     for (let index = 0; index < remaining.length; index++) {
       const question = remaining[index];
-      const rank: [number, number, number] = [
+      const section = sectionKey(question);
+      const bucket = bucketKey(question);
+      const rank = [
         question.subtype ? (subtypes.get(question.subtype) ?? 0) : 0,
         question.family ? (families.get(question.family) ?? 0) : 0,
-        buckets.get(bucketKey(question)) ?? 0,
+        sections.get(section) ?? 0,
+        difficulties.get(question.difficulty) ?? 0,
+        buckets.get(bucket) ?? 0,
+        lastSection && section === lastSection ? 1 : 0,
+        lastBucket && bucket === lastBucket ? 1 : 0,
+        lastDifficulty === question.difficulty ? 1 : 0,
       ];
-      if (
-        bestRank === null ||
-        rank[0] < bestRank[0] ||
-        (rank[0] === bestRank[0] && rank[1] < bestRank[1]) ||
-        (rank[0] === bestRank[0] && rank[1] === bestRank[1] && rank[2] < bestRank[2])
-      ) {
+      if (bestRank === null || rankBetter(rank, bestRank)) {
         best = index;
         bestRank = rank;
-        if (rank[0] === 0 && rank[1] === 0 && rank[2] === 0) break;
+        if (rankFresh(rank)) break;
       }
     }
     const question = remaining.splice(best, 1)[0];
     if (question.subtype) subtypes.set(question.subtype, (subtypes.get(question.subtype) ?? 0) + 1);
     if (question.family) families.set(question.family, (families.get(question.family) ?? 0) + 1);
+    const section = sectionKey(question);
+    sections.set(section, (sections.get(section) ?? 0) + 1);
+    difficulties.set(question.difficulty, (difficulties.get(question.difficulty) ?? 0) + 1);
     const bucket = bucketKey(question);
     buckets.set(bucket, (buckets.get(bucket) ?? 0) + 1);
+    seenIds.add(question.id);
     picked.push(question);
   }
   return picked;
@@ -107,11 +139,11 @@ export function dealRound(
 export function scoreLine(earned: number, available: number): string {
   if (available <= 0) return "No questions in that mix.";
   const ratio = earned / available;
-  if (earned >= available) return "Full marks. The bar is buying.";
-  if (ratio >= 0.8) return "A formidable round.";
-  if (ratio >= 0.6) return "Respectable. Stay for the next one.";
-  if (ratio >= 0.4) return "Halfway to glory.";
-  return "The quizmaster wins this one. Have a crisp.";
+  if (earned >= available) return "Full marks. Not a hoohoo in sight.";
+  if (ratio >= 0.8) return "Your brain held. Barely a hoohoo among you.";
+  if (ratio >= 0.6) return "You escaped hoohoo-hood. Just.";
+  if (ratio >= 0.4) return "Hoohoo adjacent.";
+  return "You're the hoohoo.";
 }
 
 export function difficultyLabel(level: number): string {
@@ -121,7 +153,7 @@ export function difficultyLabel(level: number): string {
 
 export function subjectLine(question: Question): string {
   if ((question.category === "Maps" || question.category === "Images") && question.topic) {
-    return `${question.category} · ${question.topic}`;
+    return question.topic;
   }
   return question.category;
 }

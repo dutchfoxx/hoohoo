@@ -1,4 +1,4 @@
-export type AnswerMode = "type" | "choice";
+export type AnswerMode = "type" | "choice" | "pin";
 
 export type MarkStatus = "correct" | "close" | "wrong" | "passed" | "timed";
 
@@ -10,18 +10,16 @@ export type RoundMark = {
 
 type TierScore = {
   typedCorrect: number;
-  typedWrong: number;
   mcqCorrect: number;
   mcqWrong: number;
 };
 
-/** Scaled option B: typed answers pay more; multichoice pays less and can go negative. */
 export const TIER_SCORES: Record<1 | 2 | 3 | 4 | 5, TierScore> = {
-  1: { typedCorrect: 20, typedWrong: 0, mcqCorrect: 10, mcqWrong: -5 },
-  2: { typedCorrect: 30, typedWrong: 0, mcqCorrect: 10, mcqWrong: -5 },
-  3: { typedCorrect: 50, typedWrong: 0, mcqCorrect: 20, mcqWrong: -10 },
-  4: { typedCorrect: 70, typedWrong: 0, mcqCorrect: 30, mcqWrong: -15 },
-  5: { typedCorrect: 100, typedWrong: 0, mcqCorrect: 40, mcqWrong: -20 },
+  1: { typedCorrect: 20, mcqCorrect: 10, mcqWrong: -5 },
+  2: { typedCorrect: 30, mcqCorrect: 10, mcqWrong: -5 },
+  3: { typedCorrect: 50, mcqCorrect: 20, mcqWrong: -10 },
+  4: { typedCorrect: 70, mcqCorrect: 30, mcqWrong: -15 },
+  5: { typedCorrect: 100, mcqCorrect: 40, mcqWrong: -20 },
 };
 
 function clampTier(difficulty: number): 1 | 2 | 3 | 4 | 5 {
@@ -37,6 +35,38 @@ export function maxPointsFor(difficulty: number): number {
   return tierScore(difficulty).typedCorrect;
 }
 
+/** Distance score for Pin the capital: 100 on the spot, 0 at the far edge, never negative.
+ *  The 100-point zone is a fraction of the country, so a fitted Singapore is not easier than Russia. */
+export function pinCapitalPoints(distance: number, maxDistance: number): number {
+  if (!(maxDistance > 0) || !(distance >= 0)) return 0;
+  const snap = maxDistance * 0.03;
+  if (distance <= snap) return 100;
+  const t = Math.min(1, (distance - snap) / (maxDistance - snap));
+  return Math.max(0, Math.round(100 * (1 - t)));
+}
+
+/** Hoohoo-adjacent only below half the points on offer. */
+export function pinCapitalStatus(points: number, maxPoints = 100): "correct" | "close" | "wrong" {
+  const max = maxPoints > 0 ? maxPoints : 100;
+  if (!(points > 0)) return "wrong";
+  if (points < max * 0.5) return "close";
+  return "correct";
+}
+
+export function cardMaxPoints(question: { difficulty: number; pinMax?: number }): number {
+  return question.pinMax ?? maxPointsFor(question.difficulty);
+}
+
+/** Visual tier for stake pills — driven by points on offer, not question difficulty. */
+export function stakeColorTier(points: number): 1 | 2 | 3 | 4 | 5 {
+  const stake = Math.max(0, points);
+  if (stake <= 10) return 1;
+  if (stake <= 20) return 2;
+  if (stake <= 30) return 3;
+  if (stake <= 50) return 4;
+  return 5;
+}
+
 /** Points on offer for a correct answer in the current mode. */
 export function stakePoints(difficulty: number, mode: AnswerMode): number {
   const tier = tierScore(difficulty);
@@ -50,14 +80,13 @@ export function markPoints(mark: RoundMark): number {
     return mark.mode === "choice" ? tier.mcqCorrect : tier.typedCorrect;
   }
   if (mark.status === "wrong") {
-    return mark.mode === "choice" ? tier.mcqWrong : tier.typedWrong;
+    return mark.mode === "choice" ? tier.mcqWrong : 0;
   }
   return 0;
 }
 
 export function formatPoints(total: number): string {
-  if (Number.isInteger(total)) return String(total);
-  return total.toFixed(1).replace(/\.0$/, "");
+  return String(Math.trunc(total));
 }
 
 export function formatSignedPoints(total: number): string {

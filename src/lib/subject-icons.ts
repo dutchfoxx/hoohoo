@@ -1,21 +1,25 @@
 import {
+  Atom,
   AudioLines,
   BookOpen,
   Calculator,
   Clapperboard,
   Cpu,
-  Droplets,
+  createLucideIcon,
   Earth,
   Flag,
-  FlaskConical,
+  Gamepad2,
   Globe,
-  Handshake,
   Landmark,
   Languages,
+  Mountain,
+  MapPinned,
   Leaf,
   Lightbulb,
   Palette,
+  PawPrint,
   SquareDashed,
+  Tag,
   ScrollText,
   Sparkles,
   Trophy,
@@ -26,34 +30,61 @@ import {
 } from "lucide-react";
 import type { GeneralCategory, ImageTopic, MapTopic } from "./types.ts";
 
+/** Bust with a necktie — Politics. Lucide has no stock user-tie. */
+const UserTie = createLucideIcon("user-tie", [
+  ["circle", { cx: "12", cy: "7", r: "4", key: "head" }],
+  ["path", { d: "M4 21v-1a6 6 0 0 1 5.2-5.96", key: "lshoulder" }],
+  ["path", { d: "M20 21v-1a6 6 0 0 0-5.2-5.96", key: "rshoulder" }],
+  ["path", { d: "M10.4 13.4 12 12.2 13.6 13.4 12 15Z", key: "knot" }],
+  ["path", { d: "m12 15 2.4 6.4-2.4-1.5-2.4 1.5Z", key: "blade" }],
+]);
+
+/** Map pin with a capital star — Pin the capital. */
+const CapitalPin = createLucideIcon("capital-pin", [
+  ["path", { d: "M12 22s7-6.8 7-12a7 7 0 1 0-14 0c0 5.2 7 12 7 12z", key: "drop" }],
+  [
+    "path",
+    {
+      d: "m12 6.15 1.02 2.08 2.3.33-1.66 1.62.39 2.28L12 11.4l-2.05 1.06.39-2.28-1.66-1.62 2.3-.33z",
+      key: "star",
+    },
+  ],
+]);
+
 export const IMAGE_TOPIC_ICONS: Record<ImageTopic, LucideIcon> = {
   People: UserRound,
   Landmarks: Landmark,
+  Animals: PawPrint,
   Flags: Flag,
-  Art: Palette,
+  "Art pieces": Palette,
+  Brands: Tag,
+  Languages: Languages,
 };
 
 export const MAP_TOPIC_ICONS: Record<MapTopic, LucideIcon> = {
   Countries: Globe,
   Outlines: SquareDashed,
   Capitals: Landmark,
-  Rivers: WavesHorizontal,
-  Lakes: Droplets,
+  "Rivers & Lakes": WavesHorizontal,
+  "Pin the country": MapPinned,
+  "Pin the capital": CapitalPin,
+  "Geographic features": Mountain,
 };
 
 export const CATEGORY_ICONS: Record<GeneralCategory, LucideIcon> = {
   Geography: Earth,
-  History: ScrollText,
-  Treaties: Handshake,
-  Science: FlaskConical,
+  "History & Treaties": ScrollText,
+  Politics: UserTie,
+  "Science & Astronomy": Atom,
   Nature: Leaf,
   Literature: BookOpen,
   "Film & Television": Clapperboard,
   Music: AudioLines,
   Art: Palette,
   Sports: Trophy,
+  Gaming: Gamepad2,
   "Food & Drink": UtensilsCrossed,
-  Language: Languages,
+  Linguistics: Languages,
   Mythology: Sparkles,
   Technology: Cpu,
   Mathematics: Calculator,

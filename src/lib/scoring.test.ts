@@ -1,16 +1,20 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import {
+  cardMaxPoints,
   formatPoints,
   formatSignedPoints,
   markPoints,
   maxPointsFor,
+  pinCapitalPoints,
+  pinCapitalStatus,
+  stakeColorTier,
   stakePoints,
   tierScore,
 } from "./scoring.ts";
 
 describe("scoring matrix", () => {
-  it("pays typed answers on the scaled option B table", () => {
+  it("pays typed answers more than multichoice", () => {
     assert.equal(markPoints({ status: "correct", mode: "type", difficulty: 1 }), 20);
     assert.equal(markPoints({ status: "correct", mode: "type", difficulty: 2 }), 30);
     assert.equal(markPoints({ status: "correct", mode: "type", difficulty: 3 }), 50);
@@ -48,11 +52,38 @@ describe("scoring matrix", () => {
     assert.equal(tierScore(3).mcqCorrect, 20);
   });
 
+  it("maps stake pill colour from points, not difficulty", () => {
+    assert.equal(stakeColorTier(stakePoints(5, "choice")), 4);
+    assert.equal(stakeColorTier(stakePoints(5, "type")), 5);
+    assert.equal(stakeColorTier(stakePoints(1, "choice")), 1);
+    assert.equal(stakeColorTier(stakePoints(3, "choice")), 2);
+    assert.equal(stakeColorTier(0), 1);
+  });
+
   it("shows the stake for typed or multichoice", () => {
     assert.equal(stakePoints(1, "type"), 20);
     assert.equal(stakePoints(5, "type"), 100);
     assert.equal(stakePoints(1, "choice"), 10);
     assert.equal(stakePoints(5, "choice"), 40);
+  });
+
+  it("scores pin-the-capital by distance with a 100-to-0 scale and no negatives", () => {
+    assert.equal(pinCapitalPoints(0, 200), 100);
+    assert.equal(pinCapitalPoints(4, 200), 100);
+    assert.equal(pinCapitalPoints(6, 200), 100);
+    assert.ok(pinCapitalPoints(6, 40) < 100, "small countries use a smaller 100-point zone");
+    assert.equal(pinCapitalPoints(200, 200), 0);
+    assert.equal(pinCapitalPoints(400, 200), 0);
+    assert.equal(pinCapitalPoints(-1, 200), 0);
+    const mid = pinCapitalPoints(100, 200);
+    assert.ok(mid > 0 && mid < 100, `mid-distance should be partial, got ${mid}`);
+    assert.equal(cardMaxPoints({ difficulty: 2, pinMax: 100 }), 100);
+    assert.equal(cardMaxPoints({ difficulty: 2 }), 30);
+    assert.equal(pinCapitalStatus(100, 100), "correct");
+    assert.equal(pinCapitalStatus(50, 100), "correct");
+    assert.equal(pinCapitalStatus(49, 100), "close");
+    assert.equal(pinCapitalStatus(1, 100), "close");
+    assert.equal(pinCapitalStatus(0, 100), "wrong");
   });
 
   it("formats signed point deltas for the verdict line", () => {

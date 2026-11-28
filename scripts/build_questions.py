@@ -17,17 +17,20 @@ OUT = ROOT / "src" / "data" / "questions.json"
 
 CATEGORY_FILES: list[tuple[str, str]] = [
     ("Geography", "geography.json"),
-    ("History", "history.json"),
-    ("Treaties", "treaties.json"),
-    ("Science", "science.json"),
+    ("History & Treaties", "history.json"),
+    ("History & Treaties", "treaties.json"),
+    ("Politics", "politics.json"),
+    ("Science & Astronomy", "science.json"),
+    ("Science & Astronomy", "astronomy.json"),
     ("Nature", "nature.json"),
     ("Literature", "literature.json"),
     ("Film & Television", "film_and_television.json"),
     ("Music", "music.json"),
     ("Art", "art.json"),
     ("Sports", "sports.json"),
+    ("Gaming", "gaming.json"),
     ("Food & Drink", "food_and_drink.json"),
-    ("Language", "language.json"),
+    ("Linguistics", "language.json"),
     ("Mythology", "mythology.json"),
     ("Technology", "technology.json"),
     ("Mathematics", "mathematics.json"),
@@ -37,12 +40,21 @@ CATEGORY_FILES: list[tuple[str, str]] = [
 ]
 
 KINDS = {"text", "name", "place", "year", "number", "formula", "short"}
-IMAGE_TOPICS = {"People", "Landmarks", "Flags", "Art"}
-MAP_TOPICS = {"Countries", "Outlines", "Capitals", "Rivers", "Lakes"}
+IMAGE_TOPICS = {"People", "Landmarks", "Animals", "Flags", "Art pieces", "Brands", "Languages"}
+MAP_TOPICS = {
+    "Countries",
+    "Outlines",
+    "Capitals",
+    "Rivers & Lakes",
+    "Pin the country",
+    "Pin the capital",
+    "Geographic features",
+}
 MAX_DIFFICULTY = 5
 GENERAL_MINIMUM = 500
 CATEGORY_MINIMUM = 33
 IMAGES_MINIMUM = 32
+FLAGS_MINIMUM = 193
 MAPS_MINIMUM = 400
 
 
@@ -155,13 +167,22 @@ def validate_entry(category: str, index: int, entry: dict) -> dict:
         item["topic"] = topic
     elif topic:
         raise SystemExit(f"{category}[{index}]: unexpected topic {topic!r}")
+    pin_target = str(entry.get("pinTarget", "")).strip()
+    if pin_target:
+        item["pinTarget"] = pin_target
+    pin_max = entry.get("pinMax")
+    if isinstance(pin_max, int) and pin_max > 0:
+        item["pinMax"] = pin_max
     if kind == "name" and entry.get("surname") is False:
         item["surname"] = False
     image = str(entry.get("image", "")).strip()
     if image.startswith("http://") or image.startswith("https://"):
+        if category == "Images":
+            raise SystemExit(
+                f"{category}[{index}]: Images must use local /images paths (run scripts/fetch_images.py): {entry.get('family')!r}"
+            )
         item["image"] = image
-        alt = " ".join(str(entry.get("imageAlt", "")).split())
-        item["imageAlt"] = alt or "Picture for this question"
+        # Alt is omitted in the app so a spoiler label never flashes while images load.
         credit = " ".join(str(entry.get("imageCredit", "")).split())
         if credit:
             item["imageCredit"] = credit
@@ -170,8 +191,7 @@ def validate_entry(category: str, index: int, entry: dict) -> dict:
         if not public.is_file():
             raise SystemExit(f"{category}[{index}]: missing image file {public} for {prompt!r}")
         item["image"] = image
-        alt = " ".join(str(entry.get("imageAlt", "")).split())
-        item["imageAlt"] = alt or "Unlabelled map for this question"
+        # Alt is omitted in the app so a spoiler label never flashes while images load.
         credit = " ".join(str(entry.get("imageCredit", "")).split())
         item["imageCredit"] = credit or "Natural Earth, public domain"
     elif category in {"Maps", "Images"}:
@@ -225,6 +245,8 @@ def main() -> None:
             for topic in IMAGE_TOPICS:
                 if topics[topic] < 8:
                     raise SystemExit(f"Images topic {topic} has only {topics[topic]} questions")
+            if topics["Flags"] < FLAGS_MINIMUM:
+                raise SystemExit(f"Flags has only {topics['Flags']} questions; expected at least {FLAGS_MINIMUM}")
         elif len(raw_items) < CATEGORY_MINIMUM:
             raise SystemExit(f"{category} has {len(raw_items)} questions; expected at least {CATEGORY_MINIMUM}")
         for level in range(1, MAX_DIFFICULTY + 1):

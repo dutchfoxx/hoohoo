@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import json
 import math
+import sys
 import urllib.request
 from pathlib import Path
 
@@ -30,6 +31,14 @@ FILES = {
         "ne_50m_populated_places.geojson",
         "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_populated_places.geojson",
     ),
+    "regions": (
+        "ne_10m_geography_regions_polys.geojson",
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_geography_regions_polys.geojson",
+    ),
+    "marine": (
+        "ne_10m_geography_marine_polys.geojson",
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson",
+    ),
 }
 
 # Lon/lat boxes that read as a continent, not a tight country crop.
@@ -42,6 +51,33 @@ CONTINENT_BOUNDS = {
     "Oceania": (110.0, -48.0, 180.0, 2.0),
 }
 
+CONTINENT_SLUG = {
+    "Africa": "africa",
+    "Europe": "europe",
+    "Asia": "asia",
+    "North America": "north-america",
+    "South America": "south-america",
+    "Oceania": "oceania",
+}
+
+PIN_SKIP = {
+    "ALD",
+    "ABW",
+    "CUW",
+    "GRL",
+    "GGY",
+    "HKG",
+    "IMN",
+    "JEY",
+    "MAC",
+    "CYN",
+    "SXM",
+    "SOL",
+    "ATA",
+}
+PIN_WIDTH = 900
+PIN_HEIGHT = 640
+
 PAPER = "#f3ead8"
 LAND = "#e0d2b4"
 LAND_EDGE = "#cbb892"
@@ -51,6 +87,8 @@ RIVER = "#8d3542"
 LAKE = "#8a6a32"
 MARKER = "#8d3542"
 INK = "#1d1a15"
+SEA = "#3d6b8a"
+SEA_EDGE = "#1d3d52"
 
 
 def load_layer(key: str) -> list[dict]:
@@ -144,6 +182,47 @@ def keep_nearby(feature: dict, pad_deg: float) -> list[list[list[list[float]]]]:
     parts.sort(key=lambda poly: abs((poly_bbox(poly)[2] - poly_bbox(poly)[0]) * (poly_bbox(poly)[3] - poly_bbox(poly)[1])), reverse=True)
     main = expand(poly_bbox(parts[0]), pad_deg)
     return [poly for poly in parts if overlaps(poly_bbox(poly), main)]
+
+
+def _point_in_ring(lon: float, lat: float, ring: list[list[float]]) -> bool:
+    inside = False
+    if len(ring) < 3:
+        return False
+    j = len(ring) - 1
+    for i, point in enumerate(ring):
+        xi, yi = point[0], point[1]
+        xj, yj = ring[j][0], ring[j][1]
+        if (yi > lat) != (yj > lat) and lon < (xj - xi) * (lat - yi) / (yj - yi + 1e-18) + xi:
+            inside = not inside
+        j = i
+    return inside
+
+
+def keep_around_point(
+    feature: dict, lon: float, lat: float, pad_deg: float
+) -> list[list[list[list[float]]]]:
+    """Crop to the landmass that holds (or is nearest) a capital, not the largest scrap."""
+    parts = [poly for poly in polygons(feature["geometry"]) if poly and poly[0]]
+    if not parts:
+        return []
+
+    def part_area(poly: list[list[list[float]]]) -> float:
+        box = poly_bbox(poly)
+        return abs((box[2] - box[0]) * (box[3] - box[1]))
+
+    containing = [poly for poly in parts if _point_in_ring(lon, lat, poly[0])]
+    if containing:
+        containing.sort(key=part_area, reverse=True)
+        main = containing[0]
+    else:
+        parts.sort(
+            key=lambda poly: (lon - (poly_bbox(poly)[0] + poly_bbox(poly)[2]) / 2) ** 2
+            + (lat - (poly_bbox(poly)[1] + poly_bbox(poly)[3]) / 2) ** 2
+        )
+        main = parts[0]
+    frame = expand(poly_bbox(main), pad_deg)
+    nearby = [poly for poly in parts if overlaps(poly_bbox(poly), frame)]
+    return nearby or [main]
 
 
 def find_country(countries: list[dict], code: str) -> dict:
@@ -394,10 +473,11 @@ def path_lines(
     return "".join(chunks)
 
 
-def svg(body: str, width: float = 720, height: float = 520) -> str:
+def svg(body: str, width: float = 720, height: float = 520, attrs: str = "") -> str:
+    extra = f" {attrs.strip()}" if attrs.strip() else ""
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {width:.0f} {height:.0f}" '
-        f'role="img" aria-hidden="true" overflow="hidden">'
+        f'role="img" aria-hidden="true" overflow="hidden"{extra}>'
         f'<rect width="100%" height="100%" fill="{PAPER}"/>'
         f"{body}</svg>\n"
     )
@@ -532,9 +612,169 @@ def render_city(
         f'fill-rule="evenodd" d="{d}"/>'
     )
     x, y = proj.xy(lon, lat)
+    body += capital_arrow(x, y, proj.width, proj.height)
     body += (
         f'<circle cx="{x:.1f}" cy="{y:.1f}" r="9" fill="{MARKER}" stroke="{PAPER}" stroke-width="3"/>'
         f'<circle cx="{x:.1f}" cy="{y:.1f}" r="3.2" fill="{PAPER}"/>'
+    )
+    return svg(body)
+
+
+def capital_arrow(x: float, y: float, width: float, height: float) -> str:
+    """Callout arrow that makes the capital marker read as a point, not the country fill."""
+    length = 86.0
+    directions = (
+        (0.0, -1.0),
+        (0.72, -0.7),
+        (-0.72, -0.7),
+        (1.0, 0.12),
+        (-1.0, 0.12),
+        (0.55, 0.84),
+        (-0.55, 0.84),
+        (0.0, 1.0),
+    )
+    ux, uy = directions[0]
+    for dx, dy in directions:
+        mag = math.hypot(dx, dy) or 1.0
+        cand_x, cand_y = dx / mag, dy / mag
+        sx = x + cand_x * length
+        sy = y + cand_y * length
+        if 22 <= sx <= width - 22 and 22 <= sy <= height - 22:
+            ux, uy = cand_x, cand_y
+            break
+    sx = min(width - 18, max(18, x + ux * length))
+    sy = min(height - 18, max(18, y + uy * length))
+    tip_gap = 17.0
+    tx = x + ux * tip_gap
+    ty = y + uy * tip_gap
+    vx, vy = tx - sx, ty - sy
+    mag = math.hypot(vx, vy) or 1.0
+    fx, fy = vx / mag, vy / mag
+    px, py = -fy, fx
+    head = 18.0
+    half = 9.6
+    base_x = tx - fx * head
+    base_y = ty - fy * head
+    shaft_x = tx - fx * (head - 1.2)
+    shaft_y = ty - fy * (head - 1.2)
+    left_x, left_y = base_x + px * half, base_y + py * half
+    right_x, right_y = base_x - px * half, base_y - py * half
+    return (
+        f'<g class="capital-arrow" pointer-events="none">'
+        f'<line x1="{sx:.1f}" y1="{sy:.1f}" x2="{shaft_x:.1f}" y2="{shaft_y:.1f}" '
+        f'stroke="{PAPER}" stroke-width="9" stroke-linecap="round"/>'
+        f'<line x1="{sx:.1f}" y1="{sy:.1f}" x2="{shaft_x:.1f}" y2="{shaft_y:.1f}" '
+        f'stroke="{MARKER}" stroke-width="4.4" stroke-linecap="round"/>'
+        f'<polygon points="{tx:.1f},{ty:.1f} {left_x:.1f},{left_y:.1f} {right_x:.1f},{right_y:.1f}" '
+        f'fill="{MARKER}" stroke="{PAPER}" stroke-width="2.2" stroke-linejoin="round"/>'
+        f"</g>"
+    )
+
+
+def _pin_clickable(feature: dict, continent: str) -> bool:
+    props = feature["properties"]
+    code = country_code(feature)
+    if not code or code in PIN_SKIP:
+        return False
+    if str(props.get("CONTINENT") or "") != continent:
+        return False
+    if props.get("CONTINENT") == "Antarctica":
+        return False
+    kind = props.get("TYPE")
+    return kind in {"Sovereign country", "Country", "Sovereignty", "Disputed"} or code == "PSX"
+
+
+def render_pin_capital(
+    countries: list[dict],
+    places: list[dict],
+    code: str,
+    also: list[str] | None = None,
+) -> str:
+    place = find_capital(places, code, also)
+    lon = float(place["properties"]["LONGITUDE"])
+    lat = float(place["properties"]["LATITUDE"])
+    feature = find_country(countries, code)
+    polys = keep_around_point(feature, lon, lat, 6)
+    box = union_bbox([poly_bbox(poly) for poly in polys])
+    # Fit the country to the card. Degree padding made Singapore a speck and Russia a poster.
+    proj = Projector(box)
+    d = path_polygons(polys, proj)
+    body = (
+        f'<path fill="{LAND}" stroke="{LAND_EDGE}" stroke-width="2.2" stroke-linejoin="round" '
+        f'fill-rule="evenodd" d="{d}"/>'
+    )
+    cx, cy = proj.xy(lon, lat)
+    farthest = 24.0
+    for poly in polys:
+        for ring in poly:
+            for point in ring:
+                x, y = proj.xy(point[0], point[1])
+                farthest = max(farthest, math.hypot(x - cx, y - cy))
+    attrs = f'data-capital-x="{cx:.2f}" data-capital-y="{cy:.2f}" data-max-r="{farthest:.2f}"'
+    return svg(body, attrs=attrs)
+
+
+def render_pin(countries: list[dict], continent: str) -> str:
+    box = CONTINENT_BOUNDS.get(continent)
+    if box is None:
+        raise SystemExit(f"No continent frame for pin map {continent}")
+    proj = Projector(box, PIN_WIDTH, PIN_HEIGHT)
+    view = expand(box, 1.2)
+    body: list[str] = []
+    hits: list[str] = []
+    for feature in countries:
+        d = path_polygons(polygons(feature["geometry"]), proj, clip=view)
+        if not d:
+            continue
+        if _pin_clickable(feature, continent):
+            code = country_code(feature)
+            name = str(feature["properties"].get("NAME") or code).replace('"', "")
+            body.append(
+                f'<path class="pin-country" data-code="{code}" data-name="{name}" '
+                f'fill="{LAND}" stroke="{LAND_EDGE}" stroke-width="1" fill-rule="evenodd" d="{d}"/>'
+            )
+            fbox = feature_bbox(feature)
+            if fbox is not None:
+                x0, y0 = proj.xy(fbox[0], fbox[3])
+                x1, y1 = proj.xy(fbox[2], fbox[1])
+                if min(abs(x1 - x0), abs(y1 - y0)) < 10:
+                    cx = (x0 + x1) / 2
+                    cy = (y0 + y1) / 2
+                    hits.append(
+                        f'<circle class="pin-country pin-hit" data-code="{code}" data-name="{name}" '
+                        f'cx="{cx:.1f}" cy="{cy:.1f}" r="8" fill="{LAND}" fill-opacity="0.01" '
+                        f'stroke="{INK}" stroke-width="1.2"/>'
+                    )
+        else:
+            body.append(
+                f'<path fill="{LAND}" stroke="{LAND_EDGE}" stroke-width="1" fill-rule="evenodd" d="{d}"/>'
+            )
+    return svg("".join(body) + "".join(hits), PIN_WIDTH, PIN_HEIGHT)
+
+
+def render_feature(countries: list[dict], hits: list[dict], marine: bool) -> str:
+    boxes = [box for box in (feature_bbox(feature) for feature in hits) if box]
+    if not boxes:
+        raise SystemExit("Geographical feature has no extent")
+    raw = union_bbox(boxes)
+    if raw[2] - raw[0] > 200:
+        raise SystemExit("Geographical feature crosses the antimeridian")
+    box = context_box(expand(raw, 1.5), 12)
+    proj = Projector(box)
+    body = land_path(countries, box, proj)
+    polys: list[list[list[list[float]]]] = []
+    for feature in hits:
+        polys.extend(polygons(feature["geometry"]))
+    drawing = path_polygons(polys, proj, clip=expand(box, 1))
+    if not drawing:
+        raise SystemExit("Geographical feature drew nothing")
+    if marine:
+        fill, stroke, width = SEA, SEA_EDGE, "1.6"
+    else:
+        fill, stroke, width = FOCUS, FOCUS_EDGE, "2.2"
+    body += (
+        f'<path fill="{fill}" stroke="{stroke}" stroke-width="{width}" stroke-linejoin="round" '
+        f'fill-rule="evenodd" d="{drawing}"/>'
     )
     return svg(body)
 
@@ -557,31 +797,77 @@ def render_spec(spec: dict, layers: dict[str, list[dict]]) -> str:
             code=spec.get("country"),
             also=spec.get("also") or [],
         )
+    if kind == "pin":
+        return render_pin(layers["countries"], spec["continent"])
+    if kind == "pin-capital":
+        return render_pin_capital(
+            layers["countries"],
+            layers["places"],
+            spec["country"],
+            spec.get("also") or [],
+        )
+    if kind == "feature":
+        from geo_features import index_features
+
+        layer = spec["layer"]
+        source = layers["marine"] if layer == "marine" else layers["regions"]
+        hits = index_features(source, layer).get(str(spec["name"]).casefold())
+        if not hits:
+            raise SystemExit(f"No geometry for feature {spec['name']!r}")
+        return render_feature(layers["countries"], hits, layer == "marine")
     raise SystemExit(f"Unknown map type {kind}")
 
 
+def render_pin_maps(countries: list[dict]) -> list[str]:
+    OUT.mkdir(parents=True, exist_ok=True)
+    written: list[str] = []
+    for continent, slug in CONTINENT_SLUG.items():
+        filename = f"pin-{slug}.svg"
+        (OUT / filename).write_text(render_pin(countries, continent), encoding="utf-8")
+        written.append(filename)
+    return written
+
+
 def main() -> None:
+    pin_only = "--pin-only" in sys.argv
+    if pin_only:
+        countries = load_layer("countries")
+        written = render_pin_maps(countries)
+        print(f"Wrote {len(written)} pin maps to {OUT}: {', '.join(written)}")
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from unpack_maps import pack
+
+        pack()
+        return
+
     bank = json.loads(BANK.read_text(encoding="utf-8"))
     layers = {key: load_layer(key) for key in FILES}
     OUT.mkdir(parents=True, exist_ok=True)
     written = 0
     wanted: set[str] = set()
+    rendered: set[str] = set()
     for entry in bank:
         spec = entry.get("map")
         image = entry.get("image")
         if not spec or not image:
             raise SystemExit(f"Maps entry missing map/image: {entry.get('prompt')}")
         filename = Path(image).name
-        svg_text = render_spec(spec, layers)
-        (OUT / filename).write_text(svg_text, encoding="utf-8")
-        written += 1
         wanted.add(filename)
+        if filename in rendered:
+            continue
+        dest = OUT / filename
+        if dest.is_file() and spec.get("type") != "pin-capital":
+            if spec.get("type") != "city" or "capital-arrow" in dest.read_text(encoding="utf-8"):
+                rendered.add(filename)
+                continue
+        svg_text = render_spec(spec, layers)
+        dest.write_text(svg_text, encoding="utf-8")
+        written += 1
+        rendered.add(filename)
     for leftover in OUT.glob("*.svg"):
         if leftover.name not in wanted:
             leftover.unlink()
     print(f"Wrote {written} maps to {OUT}")
-    import sys
-
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     from unpack_maps import pack
 

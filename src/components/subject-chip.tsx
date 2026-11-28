@@ -16,7 +16,7 @@ export function SubjectChip({
       type="button"
       aria-pressed={pressed}
       onClick={onClick}
-      className={`inline-flex min-h-11 items-center gap-2 rounded-full border px-3.5 text-sm transition-colors ${
+      className={`inline-flex min-h-9 items-center gap-1.5 rounded-full border px-2.5 text-xs transition-colors sm:gap-2 sm:px-3 sm:text-sm ${
         pressed
           ? "border-ink bg-ink text-paper"
           : "border-paper-edge bg-white/40 text-ink-soft hover:border-brass-deep"

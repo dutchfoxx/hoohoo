@@ -1,34 +1,10 @@
-import type { Question } from "./types";
-
-function fold(input: string): string {
-  return input
-    .normalize("NFKD")
-    .replace(/\p{M}/gu, "")
-    .toLowerCase()
-    .replace(/[^\p{L}\p{N}\s]/gu, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
-function shuffle<T>(items: T[], random: () => number): T[] {
-  const copy = [...items];
-  for (let index = copy.length - 1; index > 0; index--) {
-    const swap = Math.floor(random() * (index + 1));
-    const current = copy[index];
-    copy[index] = copy[swap];
-    copy[swap] = current;
-  }
-  return copy;
-}
-
-function answerKey(answer: string): string {
-  return fold(answer);
-}
+import { normalize } from "./match.ts";
+import { shuffle } from "./shuffle.ts";
+import type { Question } from "./types.ts";
 
 /** Shuffle the question's four authored options. */
 export function buildFourChoices(
   question: Question,
-  _bank?: Question[],
   random: () => number = Math.random,
 ): string[] {
   const options = question.choices ?? [];
@@ -38,7 +14,12 @@ export function buildFourChoices(
   return shuffle(options, random);
 }
 
+/**
+ * A pick is correct when it folds to an accepted answer.
+ * Same `normalize` as typed matching, without typo tolerance, so a near foil stays wrong.
+ */
 export function isChoiceCorrect(choice: string, question: Question): boolean {
-  const picked = answerKey(choice);
-  return question.answers.some((answer) => answerKey(answer) === picked);
+  const picked = normalize(choice);
+  if (!picked) return false;
+  return question.answers.some((answer) => normalize(answer) === picked);
 }

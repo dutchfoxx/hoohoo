@@ -4,7 +4,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { matchAnswer } from "./match.ts";
-import { bucketKey, dealRound, poolFor } from "./quiz.ts";
+import { bucketKey, dealRound, poolFor, sectionKey } from "./quiz.ts";
 import {
   CATEGORIES,
   GENERAL_CATEGORIES,
@@ -60,7 +60,14 @@ describe("question bank", () => {
           question.prompt,
         );
         assert.ok(question.image, `Images card missing image: ${question.prompt}`);
-        assert.ok(/^https?:\/\//.test(question.image), `Images card needs a URL: ${question.prompt}`);
+        assert.ok(
+          question.image.startsWith("/images/"),
+          `Images card needs a local path: ${question.prompt}`,
+        );
+        assert.ok(
+          existsSync(join(publicRoot, question.image.replace(/^\//, ""))),
+          `missing file for ${question.image}`,
+        );
       }
     }
 
@@ -82,6 +89,130 @@ describe("question bank", () => {
     for (const topic of IMAGE_TOPICS) {
       const inTopic = images.filter((question) => question.topic === topic);
       assert.ok(inTopic.length >= 8, `Images ${topic} has only ${inTopic.length} questions`);
+    }
+    const flags = images.filter((question) => question.topic === "Flags");
+    assert.ok(flags.length >= 193, `Flags has only ${flags.length} countries`);
+    const capitals = maps.filter((question) => question.topic === "Capitals");
+    assert.ok(capitals.length >= 80, `Capitals has only ${capitals.length}`);
+    for (const question of capitals) {
+      const svgPath = join(publicRoot, (question.image ?? "").replace(/^\//, ""));
+      assert.ok(
+        readFileSync(svgPath, "utf8").includes("capital-arrow"),
+        `capital map missing arrow: ${question.family}`,
+      );
+    }
+    const pins = maps.filter((question) => question.topic === "Pin the country");
+    assert.ok(pins.length >= 80, `Pin the country has only ${pins.length} questions`);
+    const pinCaps = maps.filter((question) => question.topic === "Pin the capital");
+    assert.ok(pinCaps.length >= 80 && pinCaps.length <= 100, `Pin the capital has ${pinCaps.length}`);
+    const obscureCaps = ["NRU", "TUV", "AND", "VAT", "SMR", "PLW", "KIR", "IOT", "FLK"];
+    for (const code of obscureCaps) {
+      assert.ok(
+        !pinCaps.some((question) => question.pinTarget === code),
+        `obscure pin-capital still in bank: ${code}`,
+      );
+    }
+    for (const question of pinCaps) {
+      assert.equal(question.pinMax, 100, `pin capital max: ${question.family}`);
+      assert.ok(question.pinTarget, `pin capital missing target: ${question.family}`);
+      assert.ok(question.image?.startsWith("/maps/pincap-"), question.family);
+    }
+    const features = maps.filter((question) => question.topic === "Geographic features");
+    assert.ok(features.length >= 90, `Geographic features has only ${features.length}`);
+    for (const level of [1, 2, 3, 4, 5]) {
+      const atLevel = features.filter((question) => question.difficulty === level).length;
+      assert.ok(atLevel >= 12, `Geographic features level ${level} has only ${atLevel}`);
+    }
+    const water = maps.filter((question) => question.topic === "Rivers & Lakes");
+    assert.ok(water.length >= 80, `Rivers & Lakes has only ${water.length} questions`);
+    const obscureLakes = ["Nettilling", "Kuyto", "Wholdaia", "Yathkyed", "Akkajaure"];
+    for (const name of obscureLakes) {
+      assert.ok(
+        !water.some((question) => question.answers.some((answer) => answer.includes(name))),
+        `obscure lake still in bank: ${name}`,
+      );
+    }
+    assert.equal(
+      water.filter((question) => question.family?.startsWith("maps:lake:") && question.difficulty >= 5)
+        .length,
+      0,
+      "Lakes in Rivers & Lakes should not sit at difficulty 5",
+    );
+    for (const question of pins) {
+      assert.ok(question.pinTarget, `pin card missing target: ${question.prompt}`);
+    }
+    assert.equal(
+      new Set(flags.map((question) => question.family)).size,
+      flags.length,
+      "Flags families must be unique",
+    );
+    for (const topic of ["People", "Landmarks", "Art pieces"] as const) {
+      const cards = images.filter((question) => question.topic === topic);
+      assert.ok(cards.length >= 90, `${topic} has only ${cards.length} questions`);
+      for (const level of [1, 2, 3, 4, 5]) {
+        const atLevel = cards.filter((question) => question.difficulty === level).length;
+        assert.ok(atLevel >= 12, `${topic} level ${level} has only ${atLevel}`);
+      }
+    }
+    const animals = images.filter((question) => question.topic === "Animals");
+    assert.ok(animals.length >= 48, `Animals has only ${animals.length} questions`);
+    for (const level of [1, 2, 3, 4, 5]) {
+      const atLevel = animals.filter((question) => question.difficulty === level).length;
+      assert.ok(atLevel >= 8, `Animals level ${level} has only ${atLevel}`);
+    }
+    for (const question of animals) {
+      assert.equal(question.prompt, "Which animal is this?");
+      assert.ok(
+        question.image?.startsWith("/images/animals/"),
+        `animal image path: ${question.family}`,
+      );
+    }
+    const brands = images.filter((question) => question.topic === "Brands");
+    assert.ok(brands.length >= 90, `Brands has only ${brands.length} questions`);
+    for (const level of [1, 2, 3, 4, 5]) {
+      const atLevel = brands.filter((question) => question.difficulty === level).length;
+      assert.ok(atLevel >= 10, `Brands level ${level} has only ${atLevel}`);
+    }
+    const thimphu = maps.find((question) => question.family === "maps:capital:btn");
+    assert.ok(thimphu, "Thimphu capital map missing");
+    assert.deepEqual(
+      [...thimphu.choices.slice(1)].sort(),
+      ["Lilongwe", "Maseru", "Mbabane"],
+    );
+    for (const easy of ["Nicosia", "Islamabad", "Beirut"]) {
+      assert.ok(!thimphu.choices.includes(easy), `Thimphu foil still too easy: ${easy}`);
+    }
+    const chile = images.find((question) => question.family === "img:flag:cl");
+    assert.ok(chile, "Chile flag missing");
+    assert.ok(!chile.choices.includes("Texas"), "Chile foil is still a US state");
+    const noether = images.find((question) => question.answers[0] === "Emmy Noether");
+    assert.ok(noether, "Emmy Noether missing");
+    assert.ok(!noether.choices.includes("Amalie Emmy"), "Noether foil is her own given names");
+    assert.ok(
+      !images.some((question) => JSON.stringify(question).includes("Arnolfini? skip")),
+      "debug art title still in the bank",
+    );
+    const wordmarkFamilies = [
+      "img:brand:coca-cola",
+      "img:brand:fedex",
+      "img:brand:uber",
+      "img:brand:ikea",
+      "img:brand:lego",
+      "img:brand:harrods",
+      "img:brand:prada",
+      "img:brand:nintendo",
+    ];
+    for (const family of wordmarkFamilies) {
+      assert.ok(
+        !brands.some((question) => question.family === family),
+        `wordmark brand still in bank: ${family}`,
+      );
+    }
+    for (const question of brands) {
+      assert.ok(
+        question.image?.startsWith("/images/brands/"),
+        `brand image path: ${question.family}`,
+      );
     }
     for (const level of [1, 2, 3, 4, 5]) {
       const atLevel = images.filter((question) => question.difficulty === level);
@@ -116,6 +247,14 @@ describe("question bank", () => {
     atMost("maps:outline:ita", 1);
     atMost("maps:lake:lake-baikal", 1);
     atMost("maps:river:nile", 1);
+    atMost("img:brand:nike", 1);
+    atMost("img:brand:apple", 1);
+    atMost("img:brand:whatsapp", 2);
+    atMost("img:brand:olympics", 2);
+    atMost("img:brand:toyota", 2);
+    atMost("img:brand:ferrari", 2);
+    atMost("maps:feature:sahara", 1);
+    atMost("maps:feature:alps", 1);
 
     atLeast("geo:bir-tawil", 5);
     atLeast("lang:hapax", 5);
@@ -123,11 +262,16 @@ describe("question bank", () => {
     atLeast("myth:ratatoskr", 5);
     atLeast("gk:zarf", 5);
     atLeast("treaty:picquigny", 5);
+    atLeast("lit:waste-land", 5);
+    atLeast("nat:monarch-butterfly", 4);
     atLeast("maps:country:btn", 4);
     atLeast("maps:country:lso", 4);
     atLeast("maps:outline:btn", 4);
-    atLeast("maps:lake:lake-nettilling", 5);
+    atLeast("maps:lake:lake-balkhash", 4);
     atLeast("maps:river:kolyma", 5);
+    atLeast("img:brand:bugatti", 5);
+    atLeast("maps:feature:bab-el-mandeb", 5);
+    atLeast("maps:feature:tian-shan", 5);
 
     const levels12 = questions.filter((q) => q.difficulty >= 1 && q.difficulty <= 2);
     const levels23 = questions.filter((q) => q.difficulty >= 2 && q.difficulty <= 3);
@@ -196,7 +340,7 @@ describe("question bank", () => {
       }).length >= 20,
     );
     assert.ok(
-      poolFor(questions, { ...settings, categories: [], mapTopics: ["Rivers"] }).length >= 8,
+      poolFor(questions, { ...settings, categories: [], mapTopics: ["Rivers & Lakes"] }).length >= 8,
     );
   });
 
@@ -211,7 +355,11 @@ describe("question bank", () => {
     }) => {
       const repeats: string[] = [];
       for (let seed = 1; seed <= 40; seed++) {
-        const round = dealRound(questions, settings, rng(seed));
+        const round = dealRound(
+          questions,
+          { imageTopics: [], mapTopics: [], ...settings },
+          rng(seed),
+        );
         assert.equal(round.length, settings.count);
         const seen = new Map<string, number>();
         for (const question of round) {
@@ -286,7 +434,113 @@ describe("question bank", () => {
     );
     assert.equal(thin.length, 6);
   });
+
+  it("mixes sections, subjects, and difficulty instead of clustering the fat banks", () => {
+    const fullMix = {
+      categories: [...GENERAL_CATEGORIES],
+      imageTopics: [...IMAGE_TOPICS],
+      mapTopics: [...MAP_TOPICS],
+      count: 10,
+      minDifficulty: 1,
+      maxDifficulty: MAX_DIFFICULTY,
+    };
+    const defaultBand = {
+      ...fullMix,
+      minDifficulty: 2,
+      maxDifficulty: 3,
+    };
+
+    for (let seed = 1; seed <= 40; seed++) {
+      const round = dealRound(questions, fullMix, rng(seed));
+      assert.equal(round.length, 10);
+
+      const sectionCounts = countBy(round, (question) => sectionKey(question));
+      assert.equal(sectionCounts.size, 3, `seed ${seed} missed a section`);
+      assert.ok(
+        Math.max(...sectionCounts.values()) - Math.min(...sectionCounts.values()) <= 1,
+        `seed ${seed} section split ${[...sectionCounts]}`,
+      );
+
+      const difficultyCounts = countBy(round, (question) => String(question.difficulty));
+      assert.equal(difficultyCounts.size, 5, `seed ${seed} used ${difficultyCounts.size} levels`);
+      assert.ok(
+        Math.max(...difficultyCounts.values()) - Math.min(...difficultyCounts.values()) <= 1,
+        `seed ${seed} difficulty split ${[...difficultyCounts]}`,
+      );
+
+      const uniqueBuckets = new Set(round.map((question) => bucketKey(question)));
+      assert.ok(uniqueBuckets.size >= 8, `seed ${seed} only ${uniqueBuckets.size} subjects`);
+
+      for (let index = 1; index < round.length; index++) {
+        assert.notEqual(
+          sectionKey(round[index]!),
+          sectionKey(round[index - 1]!),
+          `seed ${seed} repeated section at ${index}`,
+        );
+        assert.notEqual(
+          round[index]!.difficulty,
+          round[index - 1]!.difficulty,
+          `seed ${seed} repeated level at ${index}`,
+        );
+      }
+    }
+
+    for (let seed = 1; seed <= 40; seed++) {
+      const round = dealRound(questions, defaultBand, rng(seed));
+      const sectionCounts = countBy(round, (question) => sectionKey(question));
+      const difficultyCounts = countBy(round, (question) => String(question.difficulty));
+      assert.equal(sectionCounts.size, 3, `band seed ${seed} missed a section`);
+      assert.equal(difficultyCounts.size, 2, `band seed ${seed} missed a level`);
+      assert.ok(
+        Math.max(...sectionCounts.values()) - Math.min(...sectionCounts.values()) <= 1,
+      );
+      assert.ok(
+        Math.max(...difficultyCounts.values()) - Math.min(...difficultyCounts.values()) <= 1,
+      );
+    }
+
+    const generalOnly = {
+      categories: [...GENERAL_CATEGORIES],
+      imageTopics: [] as (typeof IMAGE_TOPICS)[number][],
+      mapTopics: [] as (typeof MAP_TOPICS)[number][],
+      count: 10,
+      minDifficulty: 1,
+      maxDifficulty: MAX_DIFFICULTY,
+    };
+    for (let seed = 1; seed <= 20; seed++) {
+      const round = dealRound(questions, generalOnly, rng(seed));
+      const uniqueBuckets = new Set(round.map((question) => bucketKey(question)));
+      const difficultyCounts = countBy(round, (question) => String(question.difficulty));
+      assert.ok(uniqueBuckets.size >= 8, `general seed ${seed} only ${uniqueBuckets.size} subjects`);
+      assert.equal(difficultyCounts.size, 5);
+    }
+
+    const tiny = [card("a"), card("b"), card("c")];
+    const wrapped = dealRound(
+      tiny,
+      {
+        categories: ["Miscellaneous"],
+        imageTopics: [],
+        mapTopics: [],
+        count: 5,
+        minDifficulty: 1,
+        maxDifficulty: MAX_DIFFICULTY,
+      },
+      rng(3),
+    );
+    assert.equal(new Set(wrapped.slice(0, 3).map((question) => question.id)).size, 3);
+    assert.equal(wrapped.length, 5);
+  });
 });
+
+function countBy<T>(items: readonly T[], key: (item: T) => string): Map<string, number> {
+  const counts = new Map<string, number>();
+  for (const item of items) {
+    const name = key(item);
+    counts.set(name, (counts.get(name) ?? 0) + 1);
+  }
+  return counts;
+}
 
 function card(id: string, subtype?: string): Question {
   return {
