@@ -732,6 +732,7 @@ export function Quiz() {
                 disabled={Boolean(revealed)}
                 mode={isCapitalPin(question) ? "capital" : "country"}
                 guess={revealed?.pinGuess}
+                points={revealed?.pinPoints}
                 onPick={gradePin}
                 onDrop={gradePinCapital}
               />
@@ -1304,6 +1305,7 @@ function Results({
                       compact
                       mode={isCapitalPin(mark.question) ? "capital" : "country"}
                       guess={mark.pinGuess}
+                      points={mark.pinPoints}
                     />
                     <MediaCredit text={mark.question.imageCredit} />
                   </>

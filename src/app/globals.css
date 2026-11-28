@@ -327,15 +327,78 @@
 }
 
 .pin-mark-target {
-  fill: #2f6b4f;
-  stroke: #f3ead8;
+  fill: #e2c48a;
+  stroke: #1d1a15;
+  stroke-width: 1.6;
+}
+
+.pin-mark-target-ring {
+  fill: none;
+  stroke: #2f6b4f;
   stroke-width: 2.4;
 }
 
 .pin-mark-guess {
+  fill: none;
+  stroke: #8d3542;
+  stroke-width: 3.2;
+  stroke-linecap: round;
+}
+
+.pin-mark-guess-dot {
   fill: #8d3542;
   stroke: #f3ead8;
-  stroke-width: 2.2;
+  stroke-width: 1.8;
+}
+
+.pin-link {
+  fill: none;
+  stroke: #1d1a15;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-dasharray: 7 6;
+}
+
+.pin-link.is-live {
+  animation: pin-link-run 0.85s linear infinite;
+}
+
+.pin-mark-label {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  font-weight: 700;
+  fill: #1d1a15;
+  stroke: #f3ead8;
+  stroke-width: 4px;
+  paint-order: stroke;
+  text-anchor: middle;
+}
+
+.pin-mark-score {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 22px;
+  font-weight: 700;
+  fill: #2f6b4f;
+  stroke: #f3ead8;
+  stroke-width: 5px;
+  paint-order: stroke;
+  text-anchor: middle;
+}
+
+.pin-mark-score.is-zero {
+  fill: #8d3542;
+}
+
+@keyframes pin-link-run {
+  to {
+    stroke-dashoffset: -26;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pin-link.is-live {
+    animation: none;
+  }
 }
 
 .pin-zoom {

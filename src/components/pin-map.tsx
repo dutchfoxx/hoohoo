@@ -68,6 +68,110 @@ function svgPoint(svg: SVGSVGElement, clientX: number, clientY: number): { x: nu
   return { x: mapped.x, y: mapped.y };
 }
 
+function starPoints(cx: number, cy: number, outer: number, inner: number): string {
+  const pts: string[] = [];
+  for (let i = 0; i < 5; i++) {
+    const a = -Math.PI / 2 + (i * 2 * Math.PI) / 5;
+    const b = a + Math.PI / 5;
+    pts.push(`${cx + outer * Math.cos(a)},${cy + outer * Math.sin(a)}`);
+    pts.push(`${cx + inner * Math.cos(b)},${cy + inner * Math.sin(b)}`);
+  }
+  return pts.join(" ");
+}
+
+function offsetMid(
+  ax: number,
+  ay: number,
+  bx: number,
+  by: number,
+  away = 22,
+): { x: number; y: number } {
+  const mx = (ax + bx) / 2;
+  const my = (ay + by) / 2;
+  const dx = bx - ax;
+  const dy = by - ay;
+  const len = Math.hypot(dx, dy) || 1;
+  return { x: mx - (dy / len) * away, y: my + (dx / len) * away };
+}
+
+function CapitalReveal({
+  capital,
+  guess,
+  points,
+  animate,
+}: {
+  capital: { x: number; y: number };
+  guess: { x: number; y: number };
+  points: number;
+  animate: boolean;
+}) {
+  const [shown, setShown] = useState(animate ? 0 : points);
+  const gap = Math.hypot(guess.x - capital.x, guess.y - capital.y);
+  const scoreAt = offsetMid(guess.x, guess.y, capital.x, capital.y, gap < 36 ? 28 : 20);
+  const guessLabelY = guess.y + (guess.y >= capital.y ? 22 : -16);
+  const targetLabelY = capital.y + (capital.y > guess.y ? 22 : -16);
+
+  useEffect(() => {
+    if (!animate) {
+      setShown(points);
+      return;
+    }
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduced || points === 0) {
+      setShown(points);
+      return;
+    }
+    let frame = 0;
+    const started = performance.now();
+    const tick = (now: number) => {
+      const t = Math.min(1, (now - started) / 720);
+      const eased = 1 - (1 - t) ** 3;
+      setShown(Math.round(points * eased));
+      if (t < 1) frame = requestAnimationFrame(tick);
+      else setShown(points);
+    };
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+  }, [animate, points, guess.x, guess.y]);
+
+  return (
+    <g className="pin-reveal" aria-hidden="true">
+      {gap > 10 ? (
+        <line
+          className={`pin-link${animate ? " is-live" : ""}`}
+          x1={guess.x}
+          y1={guess.y}
+          x2={capital.x}
+          y2={capital.y}
+        />
+      ) : null}
+      <circle className="pin-mark-target-ring" cx={capital.x} cy={capital.y} r={16} />
+      <polygon
+        className="pin-mark pin-mark-target"
+        points={starPoints(capital.x, capital.y, 11, 4.6)}
+      />
+      <text className="pin-mark-label" x={capital.x} y={targetLabelY}>
+        Capital
+      </text>
+      <circle className="pin-mark-guess-dot" cx={guess.x} cy={guess.y} r={5.5} />
+      <path
+        className="pin-mark pin-mark-guess"
+        d={`M${guess.x - 9} ${guess.y - 9} L${guess.x + 9} ${guess.y + 9} M${guess.x + 9} ${guess.y - 9} L${guess.x - 9} ${guess.y + 9}`}
+      />
+      <text className="pin-mark-label" x={guess.x} y={guessLabelY}>
+        You
+      </text>
+      <text
+        className={`pin-mark-score${points <= 0 ? " is-zero" : ""}`}
+        x={scoreAt.x}
+        y={scoreAt.y}
+      >
+        {points > 0 ? `+${shown}` : "0"}
+      </text>
+    </g>
+  );
+}
+
 export function PinMap({
   src,
   target,
@@ -76,6 +180,7 @@ export function PinMap({
   compact = false,
   mode = "country",
   guess,
+  points,
   onPick,
   onDrop,
 }: {
@@ -86,6 +191,7 @@ export function PinMap({
   compact?: boolean;
   mode?: "country" | "capital";
   guess?: { x: number; y: number };
+  points?: number;
   onPick?: (code: string, name: string) => void;
   onDrop?: (point: { x: number; y: number; points: number }) => void;
 }) {
@@ -233,16 +339,13 @@ export function PinMap({
             {ready.land.map((d) => (
               <path key={d.slice(0, 24)} d={d} className="pin-land" />
             ))}
-            {mode === "capital" && ready.capital && disabled ? (
-              <circle
-                className="pin-mark pin-mark-target"
-                cx={ready.capital.x}
-                cy={ready.capital.y}
-                r={7}
+            {mode === "capital" && ready.capital && guess ? (
+              <CapitalReveal
+                capital={ready.capital}
+                guess={guess}
+                points={points ?? 0}
+                animate={!compact}
               />
-            ) : null}
-            {mode === "capital" && guess ? (
-              <circle className="pin-mark pin-mark-guess" cx={guess.x} cy={guess.y} r={6} />
             ) : null}
             {ready.pins.map((pin) => {
               const code = pin.code.toUpperCase();
