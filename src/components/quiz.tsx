@@ -854,11 +854,11 @@ function PlayModeToggle({
 }
 
 const SETTINGS_GRID =
-  "grid w-full grid-cols-1 gap-x-4 gap-y-4 sm:ml-auto sm:max-w-[24.5rem] sm:grid-cols-[5.25rem_minmax(0,17.5rem)] sm:items-center";
+  "grid w-full grid-cols-1 gap-x-4 gap-y-4 sm:grid-cols-[5.25rem_minmax(0,1fr)] sm:items-center";
 const SETTING_LABEL =
-  "text-xs font-semibold tracking-[0.1em] text-ink-soft uppercase sm:justify-self-start";
+  "text-xs font-semibold tracking-[0.1em] text-ink-soft uppercase";
 const SETTING_LABEL_SLIDER = `${SETTING_LABEL} pt-0 sm:self-start sm:pt-[0.5625rem]`;
-const SETTING_FIELD = "flex w-full min-w-0 items-center";
+const SETTING_FIELD = "flex w-full min-w-0 items-center [&_.w-full]:w-full";
 const SECTION_TITLE = "font-display text-lg text-ink sm:text-xl";
 
 function Start({
