@@ -160,8 +160,7 @@ def validate_entry(category: str, index: int, entry: dict) -> dict:
     image = str(entry.get("image", "")).strip()
     if image.startswith("http://") or image.startswith("https://"):
         item["image"] = image
-        alt = " ".join(str(entry.get("imageAlt", "")).split())
-        item["imageAlt"] = alt or "Picture for this question"
+        # Alt is omitted in the app so a spoiler label never flashes while images load.
         credit = " ".join(str(entry.get("imageCredit", "")).split())
         if credit:
             item["imageCredit"] = credit
@@ -170,8 +169,7 @@ def validate_entry(category: str, index: int, entry: dict) -> dict:
         if not public.is_file():
             raise SystemExit(f"{category}[{index}]: missing image file {public} for {prompt!r}")
         item["image"] = image
-        alt = " ".join(str(entry.get("imageAlt", "")).split())
-        item["imageAlt"] = alt or "Unlabelled map for this question"
+        # Alt is omitted in the app so a spoiler label never flashes while images load.
         credit = " ".join(str(entry.get("imageCredit", "")).split())
         item["imageCredit"] = credit or "Natural Earth, public domain"
     elif category in {"Maps", "Images"}:

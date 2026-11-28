@@ -17,7 +17,7 @@ import bank from "@/data/questions.json";
 import { FunFact } from "@/components/fun-fact";
 import { HomeButton } from "@/components/home-button";
 import { LanguageMenu } from "@/components/language-menu";
-import { MapFigure, MediaCredit } from "@/components/map-figure";
+import { MapFigure, MediaCredit, preloadPicture } from "@/components/map-figure";
 import { SubjectChip } from "@/components/subject-chip";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -319,6 +319,14 @@ export function Quiz() {
   }, [answerMode]);
 
   useEffect(() => {
+    if (screen !== "play" || round.length === 0) return;
+    const sources = [round[index]?.image, round[index + 1]?.image].filter(
+      (src): src is string => Boolean(src),
+    );
+    for (const src of sources) preloadPicture(src);
+  }, [screen, round, index]);
+
+  useEffect(() => {
     if (screen !== "play") return;
     if (!revealed && answerMode === "type") {
       inputRef.current?.focus();
@@ -530,17 +538,27 @@ export function Quiz() {
       {screen === "play" && question ? (
         <div>
         <section className="paper rise overflow-hidden rounded-2xl">
-          <div className="h-1.5 bg-paper-edge" aria-hidden>
+          <div
+            className="relative h-8 w-full bg-paper-edge"
+            role="progressbar"
+            aria-valuemin={1}
+            aria-valuemax={round.length}
+            aria-valuenow={index + 1}
+            aria-valuetext={`Question ${index + 1} of ${round.length}`}
+          >
             <div
-              className="h-full bg-brass-deep transition-[width] duration-300 ease-out"
+              className="absolute inset-y-0 left-0 bg-brass-deep/90 transition-[width] duration-300 ease-out"
               style={{ width: `${((index + (revealed ? 1 : 0)) / round.length) * 100}%` }}
             />
+            <p className="relative z-10 flex h-full items-center justify-center px-3 text-center">
+              <span className="rounded bg-paper/92 px-2.5 py-0.5 text-[0.6875rem] font-sans tracking-normal text-ink shadow-sm">
+                Question {index + 1} of {round.length}
+              </span>
+            </p>
           </div>
           <div className="p-5 sm:p-8">
             <div className="flex items-start justify-between gap-3">
               <div className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-2 text-xs tracking-[0.16em] text-brass-deep uppercase">
-                <span>Q{index + 1}</span>
-                <span aria-hidden>-</span>
                 <span className="inline-flex items-center gap-1.5">
                   <SubjectIcon aria-hidden className="size-4 shrink-0" strokeWidth={1.85} />
                   {subjectLine(question)}
@@ -569,7 +587,7 @@ export function Quiz() {
               {question.prompt}
             </h2>
             {question.image ? (
-              <MapFigure src={question.image} alt={question.imageAlt} />
+              <MapFigure src={question.image} />
             ) : null}
             {answerMode === "type" ? (
               <form onSubmit={onSubmit} className="mt-6">
@@ -1046,11 +1064,7 @@ function Results({
                 <p className="mt-1 text-ink">{mark.question.prompt}</p>
                 {mark.question.image ? (
                   <>
-                    <MapFigure
-                      src={mark.question.image}
-                      alt={mark.question.imageAlt}
-                      compact
-                    />
+                    <MapFigure src={mark.question.image} compact />
                     <MediaCredit text={mark.question.imageCredit} />
                   </>
                 ) : null}
