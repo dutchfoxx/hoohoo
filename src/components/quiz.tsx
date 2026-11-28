@@ -780,6 +780,12 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
   async function begin() {
     const dealt = await dealQuestions(settings);
     if (dealt.length === 0) return;
+    if ((settings.playMode ?? "single") === "single") {
+      setTable(null);
+      setHostPlayerId(null);
+      setTableError(null);
+      tableRef.current = null;
+    }
     const open = tableRef.current;
     if (open) {
       try {
@@ -899,6 +905,11 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
 
   function goHome() {
     setScreen("start");
+    setRevealed(null);
+    setRevealView("answer");
+    revealViewRef.current = "answer";
+    setPlayerResults(null);
+    setTableStandings(null);
     window.scrollTo({ top: 0 });
   }
 
@@ -1197,7 +1208,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
         </div>
       ) : null}
 
-      {screen === "play" && question && revealed && revealView === "answer" ? (
+      {screen === "play" && revealed && revealView === "answer" ? (
         <AnswerPopup
           answer={revealed.question.answers[0] ?? ""}
           verdict={verdictPhrase(revealed)}
@@ -1206,7 +1217,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
           written={revealed.input && revealed.status !== "correct" && !isCapitalPin(revealed.question) ? revealed.input : undefined}
           writtenVerb={revealed.mode === "pin" ? "tapped" : "wrote"}
           note={revealed.question.note}
-          question={question}
+          question={revealed.question}
           nextLabel={table || !lastQuestion ? "Next" : "See the scores"}
           nextDisabled={Boolean(table && playerResults === null && !tableError)}
           countdown={shownCountdown}

@@ -3,6 +3,7 @@
 import { useEffect, useState, type Ref } from "react";
 import { ArrowRight, Trophy } from "lucide-react";
 import { FunFact } from "@/components/fun-fact";
+import { OverlayPortal } from "@/components/overlay-portal";
 import { DifficultyNote } from "@/components/question-feedback";
 import { Button } from "@/components/ui/button";
 import { formatSignedPoints } from "@/lib/scoring";
@@ -44,7 +45,8 @@ export function AnswerPopup({
   hostOnly?: boolean;
 }) {
   return (
-    <div className="answer-veil fixed inset-0 z-50 flex items-end justify-center sm:items-center" role="presentation">
+    <OverlayPortal>
+    <div className="answer-veil fixed inset-0 z-[200] flex items-end justify-center sm:items-center" role="presentation">
       <div className="absolute inset-0 bg-baize-deep/72" />
       <div
         role="dialog"
@@ -101,6 +103,7 @@ export function AnswerPopup({
         </div>
       </div>
     </div>
+    </OverlayPortal>
   );
 }
 

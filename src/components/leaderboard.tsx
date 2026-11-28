@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState, type Ref } from "react";
 import { ArrowRight, Trophy } from "lucide-react";
+import { OverlayPortal } from "@/components/overlay-portal";
 import { boardCallouts } from "@/lib/multiplayer/grade";
 import type { PlayerResult, Standing } from "@/lib/multiplayer/protocol";
 import { formatSignedPoints } from "@/lib/scoring";
@@ -29,7 +30,8 @@ export function LeaderboardPopup({
   nextRef?: Ref<HTMLButtonElement>;
 }) {
   return (
-    <div className="answer-veil fixed inset-0 z-50 flex items-end justify-center sm:items-center" role="presentation">
+    <OverlayPortal>
+    <div className="answer-veil fixed inset-0 z-[200] flex items-end justify-center sm:items-center" role="presentation">
       <div className="absolute inset-0 bg-baize-deep/72" />
       <div
         role="dialog"
@@ -69,6 +71,7 @@ export function LeaderboardPopup({
         </div>
       </div>
     </div>
+    </OverlayPortal>
   );
 }
 
