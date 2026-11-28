@@ -33,6 +33,8 @@ export type Question = {
   difficulty: number;
   prompt: string;
   answers: string[];
+  /** Four options for multiple-choice: the canonical answer plus three same-kind foils. */
+  choices: string[];
   kind: AnswerKind;
   note?: string;
   family?: string;

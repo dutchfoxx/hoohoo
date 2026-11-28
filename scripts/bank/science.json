@@ -5,7 +5,8 @@
     "answers": ["Mars"],
     "kind": "text",
     "note": "Its rusty tint comes from iron oxide dust blanketing the surface.",
-    "family": "sci:mars"
+    "family": "sci:mars",
+    "choices": ["Mars", "Venus", "Mercury", "Jupiter"]
   },
   {
     "difficulty": 1,
@@ -13,7 +14,8 @@
     "answers": ["H2O"],
     "kind": "formula",
     "note": "Two hydrogen atoms bonded to one oxygen atom—still the only common substance found naturally as solid, liquid, and gas on Earth.",
-    "family": "sci:water"
+    "family": "sci:water",
+    "choices": ["H2O", "H2O2", "CO2", "NH3"]
   },
   {
     "difficulty": 1,
@@ -21,7 +23,8 @@
     "answers": ["Gravity", "Gravitation"],
     "kind": "text",
     "note": "Despite holding galaxies together, gravity is by far the weakest of the four fundamental forces of nature.",
-    "family": "sci:gravity"
+    "family": "sci:gravity",
+    "choices": ["Gravity", "Electromagnetism", "Magnetism", "Centrifugal force"]
   },
   {
     "difficulty": 2,
@@ -29,7 +32,8 @@
     "answers": ["Saturn"],
     "kind": "text",
     "note": "Jupiter, Uranus, and Neptune also have rings, though theirs are far fainter and darker.",
-    "family": "sci:saturn"
+    "family": "sci:saturn",
+    "choices": ["Saturn", "Jupiter", "Uranus", "Neptune"]
   },
   {
     "difficulty": 2,
@@ -37,7 +41,8 @@
     "answers": ["Nitrogen"],
     "kind": "text",
     "note": "Oxygen is a distant second at about 21%, with argon in third place at nearly 1%.",
-    "family": "sci:nitrogen-air"
+    "family": "sci:nitrogen-air",
+    "choices": ["Nitrogen", "Oxygen", "Argon", "Carbon dioxide"]
   },
   {
     "difficulty": 2,
@@ -45,7 +50,8 @@
     "answers": ["Diamond"],
     "kind": "text",
     "note": "It sits at 10 on the Mohs scale—and shares its exact chemical element, carbon, with soft pencil graphite.",
-    "family": "sci:diamond"
+    "family": "sci:diamond",
+    "choices": ["Diamond", "Corundum", "Topaz", "Quartz"]
   },
   {
     "difficulty": 2,
@@ -53,7 +59,8 @@
     "answers": ["100"],
     "kind": "number",
     "note": "Up on the summit of Mount Everest, lower air pressure drops water's boiling point to around 68°C.",
-    "family": "sci:boiling-point"
+    "family": "sci:boiling-point",
+    "choices": ["100", "90", "110", "80"]
   },
   {
     "difficulty": 2,
@@ -61,7 +68,8 @@
     "answers": ["Photosynthesis"],
     "kind": "text",
     "note": "Chlorophyll absorbs red and blue light while reflecting green—which is why leaves look green to us.",
-    "family": "sci:photosynthesis"
+    "family": "sci:photosynthesis",
+    "choices": ["Photosynthesis", "Chemosynthesis", "Respiration", "Transpiration"]
   },
   {
     "difficulty": 3,
@@ -69,7 +77,8 @@
     "answers": ["Mercury", "Quicksilver"],
     "kind": "text",
     "note": "Its chemical symbol Hg comes from the Greek 'hydrargyrum', meaning liquid silver.",
-    "family": "sci:mercury"
+    "family": "sci:mercury",
+    "choices": ["Mercury", "Gallium", "Caesium", "Rubidium"]
   },
   {
     "difficulty": 3,
@@ -77,7 +86,8 @@
     "answers": ["Vitamin D", "D"],
     "kind": "text",
     "note": "Technically it acts more like a hormone than a classic vitamin once converted by the liver and kidneys.",
-    "family": "sci:vitamin-d"
+    "family": "sci:vitamin-d",
+    "choices": ["Vitamin D", "Vitamin A", "Vitamin C", "Vitamin K"]
   },
   {
     "difficulty": 3,
@@ -85,7 +95,8 @@
     "answers": ["Alexander Fleming"],
     "kind": "name",
     "note": "He returned to find a stray speck of mould dissolving all the bacteria around it.",
-    "family": "sci:penicillin"
+    "family": "sci:penicillin",
+    "choices": ["Alexander Fleming", "Howard Florey", "Joseph Lister", "Edward Jenner"]
   },
   {
     "difficulty": 3,
@@ -93,7 +104,8 @@
     "answers": ["Mitochondria", "Mitochondrion"],
     "kind": "text",
     "note": "Mitochondria carry their own tiny ring of DNA, inherited almost exclusively from your mother.",
-    "family": "sci:mitochondria"
+    "family": "sci:mitochondria",
+    "choices": ["Mitochondria", "Chloroplast", "Nucleus", "Ribosome"]
   },
   {
     "difficulty": 4,
@@ -101,7 +113,8 @@
     "answers": ["206"],
     "kind": "number",
     "note": "Babies are born with roughly 270 bones, many of which fuse together as we grow.",
-    "family": "sci:human-bones"
+    "family": "sci:human-bones",
+    "choices": ["206", "270", "213", "260"]
   },
   {
     "difficulty": 4,
@@ -109,7 +122,8 @@
     "answers": ["Venus"],
     "kind": "text",
     "note": "Its crushing carbon dioxide atmosphere creates a runaway greenhouse effect averaging around 465°C.",
-    "family": "sci:venus-heat"
+    "family": "sci:venus-heat",
+    "choices": ["Venus", "Mercury", "Mars", "Jupiter"]
   },
   {
     "difficulty": 4,
@@ -118,7 +132,8 @@
     "kind": "text",
     "note": "Almost all of Earth's accessible gold arrived via ancient meteorite bombardments long after the core formed.",
     "family": "sci:gold",
-    "subtype": "element-symbol"
+    "subtype": "element-symbol",
+    "choices": ["Gold", "Silver", "Copper", "Lead"]
   },
   {
     "difficulty": 4,
@@ -127,7 +142,8 @@
     "kind": "name",
     "surname": false,
     "note": "She won Physics in 1903 (shared with Pierre Curie and Henri Becquerel) and Chemistry solo in 1911.",
-    "family": "sci:marie-curie"
+    "family": "sci:marie-curie",
+    "choices": ["Marie Curie", "Linus Pauling", "John Bardeen", "Frederick Sanger"]
   },
   {
     "difficulty": 5,
@@ -135,7 +151,8 @@
     "answers": ["-40", "minus 40", "negative 40"],
     "kind": "number",
     "note": "That is cold enough to freeze liquid mercury solid (-38.8°C).",
-    "family": "sci:minus-40"
+    "family": "sci:minus-40",
+    "choices": ["-40", "-30", "-50", "-20"]
   },
   {
     "difficulty": 5,
@@ -143,7 +160,8 @@
     "answers": ["Helium"],
     "kind": "text",
     "note": "Its name comes from Helios, the Greek god of the Sun.",
-    "family": "sci:helium"
+    "family": "sci:helium",
+    "choices": ["Helium", "Neon", "Argon", "Krypton"]
   },
   {
     "difficulty": 5,
@@ -151,7 +169,8 @@
     "answers": ["Schrödinger's cat", "Schrodinger's cat"],
     "kind": "text",
     "note": "Erwin Schrödinger actually devised it in 1935 to mock how absurd the Copenhagen interpretation sounded at everyday scales.",
-    "family": "sci:schrodinger"
+    "family": "sci:schrodinger",
+    "choices": ["Schrödinger's cat", "Quantum Cheshire cat", "Wigner's friend", "Maxwell's demon"]
   },
   {
     "difficulty": 5,
@@ -159,7 +178,8 @@
     "answers": ["Doppler effect", "The Doppler effect", "Doppler shift"],
     "kind": "text",
     "note": "Astronomers use the exact same effect on light—redshift—to measure how fast distant galaxies are receding.",
-    "family": "sci:doppler"
+    "family": "sci:doppler",
+    "choices": ["Doppler effect", "Photoelectric effect", "Compton effect", "Zeeman effect"]
   },
   {
     "difficulty": 6,
@@ -167,7 +187,8 @@
     "answers": ["Titan"],
     "kind": "text",
     "note": "It has lakes and rivers of liquid methane and ethane, and the Huygens probe landed on it in 2005.",
-    "family": "sci:titan"
+    "family": "sci:titan",
+    "choices": ["Titan", "Rhea", "Iapetus", "Enceladus"]
   },
   {
     "difficulty": 6,
@@ -175,7 +196,8 @@
     "answers": ["Event horizon", "The event horizon"],
     "kind": "text",
     "note": "In 2019, the Event Horizon Telescope released the first direct image of the glowing ring around M87's black hole.",
-    "family": "sci:event-horizon"
+    "family": "sci:event-horizon",
+    "choices": ["Event horizon", "Photon sphere", "Accretion disk", "Ergosphere"]
   },
   {
     "difficulty": 6,
@@ -183,7 +205,8 @@
     "answers": ["Scoville scale", "Scoville", "Scoville heat units"],
     "kind": "text",
     "note": "Pharmacist Wilbur Scoville invented it in 1912 by having human tasters sip increasingly diluted pepper-sugar water.",
-    "family": "sci:scoville"
+    "family": "sci:scoville",
+    "choices": ["Scoville scale", "ASTA scale", "Brix scale", "Bloom scale"]
   },
   {
     "difficulty": 6,
@@ -191,7 +214,8 @@
     "answers": ["Higgs boson", "The Higgs boson"],
     "kind": "text",
     "note": "Physicist Leon Lederman reportedly wanted to call it the 'goddamn particle' because it was so elusive, before his publisher shortened it.",
-    "family": "sci:higgs-boson"
+    "family": "sci:higgs-boson",
+    "choices": ["Higgs boson", "W boson", "Z boson", "Gluon"]
   },
   {
     "difficulty": 7,
@@ -199,7 +223,8 @@
     "answers": ["Rosalind Franklin"],
     "kind": "name",
     "note": "She died of cancer in 1958, four years before Watson, Crick, and Wilkins received the Nobel Prize.",
-    "family": "sci:rosalind-franklin"
+    "family": "sci:rosalind-franklin",
+    "choices": ["Rosalind Franklin", "Maurice Wilkins", "James Watson", "Francis Crick"]
   },
   {
     "difficulty": 7,
@@ -207,7 +232,8 @@
     "answers": ["Stapes", "Stirrup", "Stirrup bone"],
     "kind": "text",
     "note": "Named after its stirrup shape, it measures only about three millimetres long.",
-    "family": "sci:stapes"
+    "family": "sci:stapes",
+    "choices": ["Stapes", "Malleus", "Incus", "Lenticular"]
   },
   {
     "difficulty": 7,
@@ -215,7 +241,8 @@
     "answers": ["Gallium"],
     "kind": "text",
     "note": "Practical-joking chemists have long cast spoons out of gallium to baffle unsuspecting tea drinkers.",
-    "family": "sci:gallium"
+    "family": "sci:gallium",
+    "choices": ["Gallium", "Caesium", "Rubidium", "Mercury"]
   },
   {
     "difficulty": 8,
@@ -223,7 +250,8 @@
     "answers": ["Cherenkov radiation", "Cerenkov radiation"],
     "kind": "text",
     "note": "It is essentially the optical equivalent of a sonic boom, named after Soviet physicist Pavel Cherenkov.",
-    "family": "sci:cherenkov"
+    "family": "sci:cherenkov",
+    "choices": ["Cherenkov radiation", "Hawking radiation", "Synchrotron radiation", "Cyclotron radiation"]
   },
   {
     "difficulty": 8,
@@ -231,7 +259,8 @@
     "answers": ["Leidenfrost effect", "The Leidenfrost effect"],
     "kind": "text",
     "note": "Described by German doctor Johann Gottlob Leidenfrost in 1756, the insulating vapour layer actually makes the droplet evaporate much more slowly.",
-    "family": "sci:leidenfrost"
+    "family": "sci:leidenfrost",
+    "choices": ["Leidenfrost effect", "Marangoni effect", "Mpemba effect", "Coanda effect"]
   },
   {
     "difficulty": 8,
@@ -239,7 +268,8 @@
     "answers": ["Heliopause", "The heliopause"],
     "kind": "text",
     "note": "Voyager 1 is now over 24 billion kilometres away and still sends back faint radio signals.",
-    "family": "sci:heliopause"
+    "family": "sci:heliopause",
+    "choices": ["Heliopause", "Heliosheath", "Termination shock", "Bow shock"]
   },
   {
     "difficulty": 9,
@@ -247,7 +277,8 @@
     "answers": ["Roche limit", "The Roche limit", "Roche radius"],
     "kind": "text",
     "note": "Saturn's iconic rings all orbit inside the planet's Roche limit—likely the shredded remains of an ancient icy moon or comet.",
-    "family": "sci:roche-limit"
+    "family": "sci:roche-limit",
+    "choices": ["Roche limit", "Lagrange point", "Laplace resonance", "Cassini division"]
   },
   {
     "difficulty": 9,
@@ -255,7 +286,8 @@
     "answers": ["Mohorovičić discontinuity", "Mohorovicic discontinuity", "Moho"],
     "kind": "text",
     "note": "Geologists mercifully abbreviate Andrija Mohorovičić's 1909 discovery to simply 'the Moho'.",
-    "family": "sci:moho"
+    "family": "sci:moho",
+    "choices": ["Mohorovičić discontinuity", "Gutenberg discontinuity", "Lehmann discontinuity", "Conrad discontinuity"]
   },
   {
     "difficulty": 10,
@@ -263,7 +295,8 @@
     "answers": ["Mpemba effect", "The Mpemba effect"],
     "kind": "text",
     "note": "Erasto Mpemba noticed it while making ice cream at school; Aristotle had remarked on the same quirk over 2,000 years earlier.",
-    "family": "sci:mpemba"
+    "family": "sci:mpemba",
+    "choices": ["Mpemba effect", "Soret effect", "Dufour effect", "Kaye effect"]
   },
   {
     "difficulty": 10,
@@ -271,6 +304,7 @@
     "answers": ["'Oumuamua", "Oumuamua"],
     "kind": "text",
     "note": "Spotted by Hawaii's Pan-STARRS telescope, the elongated reddish rock sped past the Sun and will never return.",
-    "family": "sci:oumuamua"
+    "family": "sci:oumuamua",
+    "choices": ["'Oumuamua", "Haumea", "Hi'iaka", "Namaka"]
   }
 ]

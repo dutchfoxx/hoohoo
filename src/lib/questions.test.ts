@@ -21,6 +21,8 @@ describe("question bank", () => {
       assert.ok(CATEGORIES.includes(question.category), question.category);
       assert.ok(question.difficulty >= 1 && question.difficulty <= 10);
       assert.ok(question.answers.length > 0);
+      assert.equal(question.choices.length, 4, `missing choices: ${question.prompt}`);
+      assert.equal(question.choices[0], question.answers[0], question.prompt);
       assert.ok(question.prompt.endsWith("?"), question.prompt);
       assert.ok(question.note && question.note.trim().length > 0, `missing note: ${question.prompt}`);
     }
@@ -183,6 +185,7 @@ function card(id: string, subtype?: string): Question {
     difficulty: 4,
     prompt: `${id}?`,
     answers: ["x"],
+    choices: ["x", "y", "z", "w"],
     kind: "text",
     subtype,
   };

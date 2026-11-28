@@ -5,7 +5,8 @@
     "answers": ["RMS Titanic", "Titanic", "The Titanic"],
     "kind": "text",
     "note": "Its wreck was finally located on the seabed in 1985 by Robert Ballard's expedition.",
-    "family": "hist:titanic"
+    "family": "hist:titanic",
+    "choices": ["RMS Titanic", "RMS Lusitania", "RMS Olympic", "RMS Britannic"]
   },
   {
     "difficulty": 1,
@@ -13,7 +14,8 @@
     "answers": ["1969"],
     "kind": "year",
     "note": "Neil Armstrong stepped onto the Sea of Tranquillity on 20 July 1969.",
-    "family": "hist:apollo11"
+    "family": "hist:apollo11",
+    "choices": ["1969", "1968", "1971", "1972"]
   },
   {
     "difficulty": 1,
@@ -21,7 +23,8 @@
     "answers": ["Julius Caesar", "Gaius Julius Caesar"],
     "kind": "name",
     "note": "He was stabbed in the Theatre of Pompey, not the Senate House, which was under repair.",
-    "family": "hist:julius-caesar"
+    "family": "hist:julius-caesar",
+    "choices": ["Julius Caesar", "Pompey Magnus", "Marcus Crassus", "Mark Antony"]
   },
   {
     "difficulty": 2,
@@ -29,7 +32,8 @@
     "answers": ["Berlin Wall", "The Berlin Wall"],
     "kind": "place",
     "note": "An East German official accidentally announced border crossings were open 'immediately' during a live press conference.",
-    "family": "hist:berlin-wall"
+    "family": "hist:berlin-wall",
+    "choices": ["Berlin Wall", "Peace Walls", "Green Line", "Inner German Border"]
   },
   {
     "difficulty": 2,
@@ -38,7 +42,8 @@
     "kind": "name",
     "surname": false,
     "note": "The rhyme 'divorced, beheaded, died, divorced, beheaded, survived' summarises all six marriages.",
-    "family": "hist:henry-viii"
+    "family": "hist:henry-viii",
+    "choices": ["Henry VIII", "Henry VII", "Edward VI", "Charles I"]
   },
   {
     "difficulty": 2,
@@ -46,7 +51,8 @@
     "answers": ["Pompeii"],
     "kind": "place",
     "note": "Nearby Herculaneum was buried in the same eruption, preserving even wooden furniture and loaves of bread.",
-    "family": "hist:pompeii"
+    "family": "hist:pompeii",
+    "choices": ["Pompeii", "Ostia", "Capua", "Paestum"]
   },
   {
     "difficulty": 2,
@@ -54,7 +60,8 @@
     "answers": ["Amelia Earhart"],
     "kind": "name",
     "note": "She landed in a pasture in Northern Ireland in May 1932, nearly 15 hours after leaving Newfoundland.",
-    "family": "hist:earhart"
+    "family": "hist:earhart",
+    "choices": ["Amelia Earhart", "Amy Johnson", "Beryl Markham", "Harriet Quimby"]
   },
   {
     "difficulty": 3,
@@ -62,7 +69,8 @@
     "answers": ["1066"],
     "kind": "year",
     "note": "King Harold II had marched south after defeating a Viking invasion at Stamford Bridge less than three weeks earlier.",
-    "family": "hist:hastings"
+    "family": "hist:hastings",
+    "choices": ["1066", "1016", "1087", "1100"]
   },
   {
     "difficulty": 3,
@@ -71,7 +79,8 @@
     "kind": "name",
     "surname": false,
     "note": "She was burned at the stake in Rouen at age 19 and canonised as a saint nearly 500 years later.",
-    "family": "hist:joan-of-arc"
+    "family": "hist:joan-of-arc",
+    "choices": ["Joan of Arc", "Yolande of Aragon", "Margaret of Anjou", "Isabella of France"]
   },
   {
     "difficulty": 3,
@@ -79,7 +88,8 @@
     "answers": ["Rosetta Stone", "The Rosetta Stone"],
     "kind": "text",
     "note": "It carries the same royal decree in three scripts: hieroglyphs, Demotic, and Ancient Greek.",
-    "family": "hist:rosetta-stone"
+    "family": "hist:rosetta-stone",
+    "choices": ["Rosetta Stone", "Palermo Stone", "Narmer Palette", "Merneptah Stele"]
   },
   {
     "difficulty": 3,
@@ -87,7 +97,8 @@
     "answers": ["Mongol Empire", "The Mongol Empire", "Mongols"],
     "kind": "text",
     "note": "Under his descendants, it became the largest contiguous land empire in human history.",
-    "family": "hist:mongol-empire"
+    "family": "hist:mongol-empire",
+    "choices": ["Mongol Empire", "Timurid Empire", "Ottoman Empire", "Mughal Empire"]
   },
   {
     "difficulty": 4,
@@ -95,7 +106,8 @@
     "answers": ["Magna Carta", "The Magna Carta"],
     "kind": "text",
     "note": "Pope Innocent III annulled it within months, yet it was reissued and endured for eight centuries.",
-    "family": "hist:magna-carta"
+    "family": "hist:magna-carta",
+    "choices": ["Magna Carta", "Charter of Liberties", "Provisions of Oxford", "Petition of Right"]
   },
   {
     "difficulty": 4,
@@ -103,7 +115,8 @@
     "answers": ["Saint Helena", "St Helena"],
     "kind": "place",
     "note": "After escaping his first exile on Elba, the British sent him 1,900 kilometres off the coast of Africa to be sure.",
-    "family": "hist:saint-helena"
+    "family": "hist:saint-helena",
+    "choices": ["Saint Helena", "Ascension Island", "Tristan da Cunha", "Falkland Islands"]
   },
   {
     "difficulty": 4,
@@ -111,7 +124,8 @@
     "answers": ["Florence Nightingale"],
     "kind": "name",
     "note": "She was also a pioneering statistician who invented the polar area diagram to argue for hospital hygiene.",
-    "family": "hist:nightingale"
+    "family": "hist:nightingale",
+    "choices": ["Florence Nightingale", "Mary Seacole", "Betsy Cadwaladr", "Mary Stanley"]
   },
   {
     "difficulty": 4,
@@ -119,7 +133,8 @@
     "answers": ["Rosa Parks"],
     "kind": "name",
     "note": "Nine months earlier, 15-year-old Claudette Colvin had been arrested for the exact same act of defiance.",
-    "family": "hist:rosa-parks"
+    "family": "hist:rosa-parks",
+    "choices": ["Rosa Parks", "Claudette Colvin", "Daisy Bates", "Ella Baker"]
   },
   {
     "difficulty": 5,
@@ -127,7 +142,8 @@
     "answers": ["Johannes Gutenberg"],
     "kind": "name",
     "note": "Movable type had already been invented in China centuries earlier, but Gutenberg's alloy and screw press sparked a publishing explosion.",
-    "family": "hist:gutenberg"
+    "family": "hist:gutenberg",
+    "choices": ["Johannes Gutenberg", "Peter Schöffer", "Johannes Fust", "Johann Mentelin"]
   },
   {
     "difficulty": 5,
@@ -136,7 +152,8 @@
     "kind": "name",
     "surname": false,
     "note": "Most of the 37 elephants died in the snows, but his daring crossing stunned Rome at the Battle of Cannae.",
-    "family": "hist:hannibal"
+    "family": "hist:hannibal",
+    "choices": ["Hannibal", "Mago", "Hamilcar", "Hasdrubal"]
   },
   {
     "difficulty": 5,
@@ -144,7 +161,8 @@
     "answers": ["Bletchley Park"],
     "kind": "place",
     "note": "Around three-quarters of Bletchley Park's wartime workforce were women, operating machines and decoding traffic.",
-    "family": "hist:bletchley-park"
+    "family": "hist:bletchley-park",
+    "choices": ["Bletchley Park", "Beaumanor Hall", "Whaddon Hall", "Chicksands Priory"]
   },
   {
     "difficulty": 5,
@@ -152,7 +170,8 @@
     "answers": ["Emu", "Emus"],
     "kind": "text",
     "note": "In the Great Emu War, the birds proved too fast and dispersed; bounties eventually replaced the army.",
-    "family": "hist:emu-war"
+    "family": "hist:emu-war",
+    "choices": ["Emu", "Cassowary", "Penguin", "Malleefowl"]
   },
   {
     "difficulty": 5,
@@ -160,7 +179,8 @@
     "answers": ["Inca Empire", "The Incas", "Inca", "Incas"],
     "kind": "text",
     "note": "Its dry-stone walls fit together so tightly that a knife blade cannot slip between the blocks.",
-    "family": "hist:inca"
+    "family": "hist:inca",
+    "choices": ["Inca Empire", "Chimú Empire", "Wari Empire", "Tiwanaku Empire"]
   },
   {
     "difficulty": 6,
@@ -168,7 +188,8 @@
     "answers": ["Zanzibar"],
     "kind": "place",
     "note": "British warships shelled the palace into submission before breakfast; Zanzibar is now part of Tanzania.",
-    "family": "hist:zanzibar-war"
+    "family": "hist:zanzibar-war",
+    "choices": ["Zanzibar", "Mombasa", "Pemba", "Kilwa"]
   },
   {
     "difficulty": 6,
@@ -176,7 +197,8 @@
     "answers": ["Tulip Mania", "Tulipomania"],
     "kind": "text",
     "note": "The rarest striped 'Semper Augustus' bulbs owed their striking petals to a plant virus.",
-    "family": "hist:tulip-mania"
+    "family": "hist:tulip-mania",
+    "choices": ["Tulip Mania", "Hyacinth Mania", "Orchid Mania", "Fern Craze"]
   },
   {
     "difficulty": 6,
@@ -184,7 +206,8 @@
     "answers": ["New Zealand"],
     "kind": "place",
     "note": "Suffragist Kate Sheppard led a petition signed by nearly a quarter of the country's adult women.",
-    "family": "hist:nz-suffrage"
+    "family": "hist:nz-suffrage",
+    "choices": ["New Zealand", "Australia", "Denmark", "Norway"]
   },
   {
     "difficulty": 6,
@@ -192,7 +215,8 @@
     "answers": ["Operation Overlord", "Overlord"],
     "kind": "text",
     "note": "The naval crossing phase itself was codenamed Operation Neptune.",
-    "family": "hist:overlord"
+    "family": "hist:overlord",
+    "choices": ["Operation Overlord", "Operation Torch", "Operation Dragoon", "Operation Husky"]
   },
   {
     "difficulty": 7,
@@ -200,7 +224,8 @@
     "answers": ["Balfour Declaration", "The Balfour Declaration"],
     "kind": "text",
     "note": "Written by Arthur Balfour to Lord Rothschild, the entire declaration was only 67 words long.",
-    "family": "hist:balfour"
+    "family": "hist:balfour",
+    "choices": ["Balfour Declaration", "Sykes-Picot Agreement", "McMahon Correspondence", "San Remo Resolution"]
   },
   {
     "difficulty": 7,
@@ -209,7 +234,8 @@
     "kind": "name",
     "surname": false,
     "note": "His entourage reportedly gave away so much gold in Cairo that it depressed the metal's value for years.",
-    "family": "hist:mansa-musa"
+    "family": "hist:mansa-musa",
+    "choices": ["Mansa Musa", "Sundiata Keita", "Mansa Suleyman", "Abu Bakr II"]
   },
   {
     "difficulty": 7,
@@ -217,7 +243,8 @@
     "answers": ["Zimmermann Telegram", "The Zimmermann Telegram", "Zimmermann Note"],
     "kind": "text",
     "note": "British intelligence intercepted and decoded it, revealing Germany's offer to help Mexico reclaim Texas, New Mexico, and Arizona.",
-    "family": "hist:zimmermann"
+    "family": "hist:zimmermann",
+    "choices": ["Zimmermann Telegram", "Willy-Nicky Telegrams", "Sussex Pledge", "Blank Cheque"]
   },
   {
     "difficulty": 8,
@@ -225,7 +252,8 @@
     "answers": ["Grover Cleveland"],
     "kind": "name",
     "note": "He was both the 22nd and 24th president, bookending Benjamin Harrison's single term.",
-    "family": "hist:cleveland"
+    "family": "hist:cleveland",
+    "choices": ["Grover Cleveland", "Benjamin Harrison", "Chester Arthur", "William McKinley"]
   },
   {
     "difficulty": 8,
@@ -233,7 +261,8 @@
     "answers": ["Treaty of Ghent", "Ghent"],
     "kind": "text",
     "note": "News travelled so slowly across the Atlantic that the Battle of New Orleans was fought two weeks after peace was signed.",
-    "family": "hist:ghent"
+    "family": "hist:ghent",
+    "choices": ["Treaty of Ghent", "Treaty of Brussels", "Treaty of Antwerp", "Treaty of Bruges"]
   },
   {
     "difficulty": 8,
@@ -241,7 +270,8 @@
     "answers": ["Prague"],
     "kind": "place",
     "note": "Known as the Defenestration of Prague, all three officials survived—Protestants credited a dung heap, Catholics credited angels.",
-    "family": "hist:defenestration-prague"
+    "family": "hist:defenestration-prague",
+    "choices": ["Prague", "Vienna", "Magdeburg", "Heidelberg"]
   },
   {
     "difficulty": 9,
@@ -250,7 +280,8 @@
     "kind": "name",
     "surname": false,
     "note": "She rose from a junior concubine to found her own Zhou dynasty, ruling from 690 to 705.",
-    "family": "hist:wu-zetian"
+    "family": "hist:wu-zetian",
+    "choices": ["Wu Zetian", "Empress Wei", "Princess Taiping", "Yang Guifei"]
   },
   {
     "difficulty": 9,
@@ -259,7 +290,8 @@
     "kind": "name",
     "surname": false,
     "note": "His journeys lasted 29 years and covered roughly three times the distance Marco Polo travelled.",
-    "family": "hist:ibn-battuta"
+    "family": "hist:ibn-battuta",
+    "choices": ["Ibn Battuta", "Ibn Khaldun", "Muhammad al-Idrisi", "Leo Africanus"]
   },
   {
     "difficulty": 10,
@@ -267,7 +299,8 @@
     "answers": ["War of Jenkins' Ear", "The War of Jenkins' Ear", "War of Jenkins Ear"],
     "kind": "text",
     "note": "Captain Robert Jenkins reportedly presented his pickled ear in a jar before a shocked House of Commons committee.",
-    "family": "hist:jenkins-ear"
+    "family": "hist:jenkins-ear",
+    "choices": ["War of Jenkins' Ear", "War of the Hats", "Potato War", "War of the Polish Succession"]
   },
   {
     "difficulty": 10,
@@ -275,6 +308,7 @@
     "answers": ["Modena"],
     "kind": "place",
     "note": "Modenese soldiers raided Bologna's central well for the bucket as a cheeky trophy during a wider Guelph-versus-Ghibelline feud.",
-    "family": "hist:war-of-the-bucket"
+    "family": "hist:war-of-the-bucket",
+    "choices": ["Modena", "Ferrara", "Parma", "Mantua"]
   }
 ]

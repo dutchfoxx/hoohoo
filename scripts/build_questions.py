@@ -69,6 +69,45 @@ def validate_entry(category: str, index: int, entry: dict) -> dict:
     if not answers:
         raise SystemExit(f"{category}[{index}]: missing answers for {prompt!r}")
 
+    choices = clean_answers(entry.get("choices", []))
+    if len(choices) != 4:
+        raise SystemExit(f"{category}[{index}]: need exactly 4 choices for {prompt!r}")
+    if choices[0].casefold() != answers[0].casefold():
+        raise SystemExit(
+            f"{category}[{index}]: choices[0] must be the canonical answer {answers[0]!r}, got {choices[0]!r}"
+        )
+    accepted = {answer.casefold() for answer in answers}
+    for foil in choices[1:]:
+        if foil.casefold() in accepted:
+            raise SystemExit(f"{category}[{index}]: distractor {foil!r} is also an accepted answer")
+
+    letter = re.search(r"letter ['‘’\"]([A-Za-z])['‘’\"]", prompt)
+    if letter and re.search(r"phonetic alphabet|stands for", prompt, re.I):
+        wanted = letter.group(1).upper()
+        for option in choices:
+            first = re.search(r"[A-Za-z]", option)
+            if not first or first.group(0).upper() != wanted:
+                raise SystemExit(
+                    f"{category}[{index}]: all choices must start with {wanted} for {prompt!r}: {option!r}"
+                )
+
+    count_name = re.search(r"(three|four|five|six|seven|eight)-letter", prompt, re.I)
+    if count_name:
+        needed = {"three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8}[count_name.group(1).lower()]
+        for option in choices:
+            letters = re.sub(r"[^A-Za-z]", "", option)
+            if len(letters) != needed:
+                raise SystemExit(
+                    f"{category}[{index}]: all choices must have {needed} letters for {prompt!r}: {option!r}"
+                )
+
+    if re.search(r"\btwo-word\b", prompt, re.I):
+        for option in choices:
+            if len(option.split()) != 2:
+                raise SystemExit(
+                    f"{category}[{index}]: all choices must be two words for {prompt!r}: {option!r}"
+                )
+
     canonical = answers[0]
     if kind == "year" and not re.fullmatch(r"\d{3,4}", canonical):
         raise SystemExit(f"{category}[{index}]: year answer must be 3-4 digits: {canonical!r}")
@@ -86,6 +125,7 @@ def validate_entry(category: str, index: int, entry: dict) -> dict:
         "difficulty": difficulty,
         "prompt": prompt,
         "answers": answers,
+        "choices": choices,
         "kind": kind,
         "note": note,
     }

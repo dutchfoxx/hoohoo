@@ -5,7 +5,8 @@
     "answers": ["Giant panda", "Panda", "Panda bear"],
     "kind": "text",
     "note": "Despite eating bamboo all day, pandas still have the short digestive tract of a carnivore—so they have to eat up to 12 hours a day.",
-    "family": "nat:panda"
+    "family": "nat:panda",
+    "choices": ["Giant panda", "Asiatic black bear", "Sloth bear", "Sun bear"]
   },
   {
     "difficulty": 1,
@@ -13,7 +14,8 @@
     "answers": ["Cheetah"],
     "kind": "text",
     "note": "Unlike lions and tigers, cheetahs cannot roar—they chirp, purr, and meow like oversized house cats.",
-    "family": "nat:cheetah"
+    "family": "nat:cheetah",
+    "choices": ["Cheetah", "Leopard", "Cougar", "Jaguar"]
   },
   {
     "difficulty": 1,
@@ -21,7 +23,8 @@
     "answers": ["Giraffe"],
     "kind": "text",
     "note": "Despite their towering necks, giraffes have the exact same number of neck vertebrae as humans: seven.",
-    "family": "nat:giraffe"
+    "family": "nat:giraffe",
+    "choices": ["Giraffe", "Okapi", "Gerenuk", "Greater kudu"]
   },
   {
     "difficulty": 2,
@@ -29,7 +32,8 @@
     "answers": ["Blue whale", "The blue whale"],
     "kind": "text",
     "note": "Its tongue alone can weigh as much as an elephant, and its heart is roughly the size of a small car.",
-    "family": "nat:blue-whale"
+    "family": "nat:blue-whale",
+    "choices": ["Blue whale", "Fin whale", "Sperm whale", "Humpback whale"]
   },
   {
     "difficulty": 2,
@@ -37,7 +41,8 @@
     "answers": ["Octopus"],
     "kind": "text",
     "note": "Two hearts pump blood to the gills while the third pumps it to the rest of the body—and stops beating when the octopus swims.",
-    "family": "nat:octopus"
+    "family": "nat:octopus",
+    "choices": ["Octopus", "Squid", "Cuttlefish", "Nautilus"]
   },
   {
     "difficulty": 2,
@@ -45,7 +50,8 @@
     "answers": ["Ostrich"],
     "kind": "text",
     "note": "An ostrich's eye is roughly the size of a billiard ball—larger than its own brain.",
-    "family": "nat:ostrich"
+    "family": "nat:ostrich",
+    "choices": ["Ostrich", "Emu", "Cassowary", "Rhea"]
   },
   {
     "difficulty": 2,
@@ -53,7 +59,8 @@
     "answers": ["Flamingo"],
     "kind": "text",
     "note": "The pink comes from carotenoid pigments—the same family of pigments that makes carrots orange.",
-    "family": "nat:flamingo"
+    "family": "nat:flamingo",
+    "choices": ["Flamingo", "Roseate spoonbill", "Scarlet ibis", "Glossy ibis"]
   },
   {
     "difficulty": 3,
@@ -61,7 +68,8 @@
     "answers": ["Chameleon"],
     "kind": "text",
     "note": "They mostly shift colour for social signalling and temperature control rather than pure camouflage.",
-    "family": "nat:chameleon"
+    "family": "nat:chameleon",
+    "choices": ["Chameleon", "Anole", "Gecko", "Iguana"]
   },
   {
     "difficulty": 3,
@@ -69,7 +77,8 @@
     "answers": ["Bats", "Bat"],
     "kind": "text",
     "note": "Flying squirrels and sugar gliders only glide; bats make up around a fifth of all mammal species on Earth.",
-    "family": "nat:bats"
+    "family": "nat:bats",
+    "choices": ["Bats", "Flying squirrels", "Sugar gliders", "Colugos"]
   },
   {
     "difficulty": 3,
@@ -77,7 +86,8 @@
     "answers": ["Hummingbird", "Hummingbirds"],
     "kind": "text",
     "note": "Some species flap their wings up to 80 times a second, burning so much energy they enter mini-hibernation every night.",
-    "family": "nat:hummingbird"
+    "family": "nat:hummingbird",
+    "choices": ["Hummingbird", "Swift", "Sunbird", "Kingfisher"]
   },
   {
     "difficulty": 3,
@@ -85,7 +95,8 @@
     "answers": ["Platypus", "Duck-billed platypus"],
     "kind": "text",
     "note": "When the first specimen arrived in London in 1799, British naturalists tried to pry the bill off, convinced it was a prank.",
-    "family": "nat:platypus"
+    "family": "nat:platypus",
+    "choices": ["Platypus", "Echidna", "Numbat", "Quoll"]
   },
   {
     "difficulty": 4,
@@ -93,7 +104,8 @@
     "answers": ["Koala", "Koala bear"],
     "kind": "text",
     "note": "Their eucalyptus diet is toxic and low in calories, which explains all that napping.",
-    "family": "nat:koala"
+    "family": "nat:koala",
+    "choices": ["Koala", "Wombat", "Tree kangaroo", "Greater glider"]
   },
   {
     "difficulty": 4,
@@ -101,7 +113,8 @@
     "answers": ["Murder", "A murder"],
     "kind": "text",
     "note": "The poetic term dates back to 15th-century English hunting books—and crows are clever enough to hold grudges against human faces.",
-    "family": "nat:murder-crows"
+    "family": "nat:murder-crows",
+    "choices": ["Murder", "Unkindness", "Parliament", "Murmuration"]
   },
   {
     "difficulty": 4,
@@ -109,7 +122,8 @@
     "answers": ["Wombat"],
     "kind": "text",
     "note": "The flat sides stop their poo from rolling off rocks and logs, where wombats stack them to mark territory.",
-    "family": "nat:wombat"
+    "family": "nat:wombat",
+    "choices": ["Wombat", "Bandicoot", "Bilby", "Quokka"]
   },
   {
     "difficulty": 4,
@@ -117,7 +131,8 @@
     "answers": ["Seahorse", "Sea horse"],
     "kind": "text",
     "note": "Seahorses are also among the slowest swimming fish in the sea—and have no stomach, so they graze almost constantly.",
-    "family": "nat:seahorse"
+    "family": "nat:seahorse",
+    "choices": ["Seahorse", "Cardinalfish", "Leafy seadragon", "Weedy seadragon"]
   },
   {
     "difficulty": 5,
@@ -125,7 +140,8 @@
     "answers": ["Komodo dragon"],
     "kind": "text",
     "note": "Growing up to three metres long, they pack both serrated teeth and venom glands in their lower jaw.",
-    "family": "nat:komodo"
+    "family": "nat:komodo",
+    "choices": ["Komodo dragon", "Water monitor", "Timor monitor", "Earless monitor"]
   },
   {
     "difficulty": 5,
@@ -133,7 +149,8 @@
     "answers": ["Narwhal"],
     "kind": "text",
     "note": "Medieval traders used to sell narwhal tusks across Europe as genuine unicorn horns for astronomical sums.",
-    "family": "nat:narwhal"
+    "family": "nat:narwhal",
+    "choices": ["Narwhal", "Beluga", "Bowhead whale", "Right whale"]
   },
   {
     "difficulty": 5,
@@ -141,7 +158,8 @@
     "answers": ["Capybara"],
     "kind": "text",
     "note": "Related to guinea pigs, capybaras are semi-aquatic and can stay submerged underwater for up to five minutes.",
-    "family": "nat:capybara"
+    "family": "nat:capybara",
+    "choices": ["Capybara", "Mara", "Paca", "Coypu"]
   },
   {
     "difficulty": 5,
@@ -149,7 +167,8 @@
     "answers": ["Venus flytrap"],
     "kind": "text",
     "note": "Waiting for two touches within about 20 seconds stops the plant wasting energy on raindrops or blowing leaves.",
-    "family": "nat:venus-flytrap"
+    "family": "nat:venus-flytrap",
+    "choices": ["Venus flytrap", "Pitcher plant", "Sundew", "Bladderwort"]
   },
   {
     "difficulty": 6,
@@ -157,7 +176,8 @@
     "answers": ["Tardigrade", "Tardigrades"],
     "kind": "text",
     "note": "When dried out, they curl into an almost indestructible glass-like state called a tun.",
-    "family": "nat:tardigrade"
+    "family": "nat:tardigrade",
+    "choices": ["Tardigrade", "Rotifer", "Nematode", "Copepod"]
   },
   {
     "difficulty": 6,
@@ -165,7 +185,8 @@
     "answers": ["Axolotl"],
     "kind": "text",
     "note": "Wild axolotls survive only in the remnants of Lake Xochimilco near Mexico City, though millions live in labs and aquariums.",
-    "family": "nat:axolotl"
+    "family": "nat:axolotl",
+    "choices": ["Axolotl", "Olm", "Mudpuppy", "Greater siren"]
   },
   {
     "difficulty": 6,
@@ -173,7 +194,8 @@
     "answers": ["Arctic tern"],
     "kind": "text",
     "note": "Over a 30-year lifetime, a single Arctic tern flies roughly the equivalent of three round trips to the Moon.",
-    "family": "nat:arctic-tern"
+    "family": "nat:arctic-tern",
+    "choices": ["Arctic tern", "Antarctic tern", "Arctic skua", "South Polar skua"]
   },
   {
     "difficulty": 6,
@@ -181,7 +203,8 @@
     "answers": ["Pangolin"],
     "kind": "text",
     "note": "Its overlapping scales are made of keratin—the exact same protein as human fingernails.",
-    "family": "nat:pangolin"
+    "family": "nat:pangolin",
+    "choices": ["Pangolin", "Armadillo", "Anteater", "Aardvark"]
   },
   {
     "difficulty": 7,
@@ -189,7 +212,8 @@
     "answers": ["Corpse flower", "Titan arum", "Amorphophallus titanum", "Rafflesia"],
     "kind": "text",
     "note": "Both Titan arum (tallest unbranched bloom) and Rafflesia arnoldii (largest single flower) earn the corpse-flower nickname in Sumatra.",
-    "family": "nat:corpse-flower"
+    "family": "nat:corpse-flower",
+    "choices": ["Corpse flower", "Starfish flower", "Stink lily", "Dead-horse arum"]
   },
   {
     "difficulty": 7,
@@ -197,7 +221,8 @@
     "answers": ["Kakapo", "Kākāpō"],
     "kind": "text",
     "note": "Males boom like a foghorn from shallow bowls dug into hillsides to attract mates across kilometres of forest.",
-    "family": "nat:kakapo"
+    "family": "nat:kakapo",
+    "choices": ["Kakapo", "Kea", "Kaka", "Kakariki"]
   },
   {
     "difficulty": 7,
@@ -205,7 +230,8 @@
     "answers": ["Coelacanth"],
     "kind": "text",
     "note": "Museum curator Marjorie Courtenay-Latimer spotted its bizarre blue fins on a local fishing trawler's deck.",
-    "family": "nat:coelacanth"
+    "family": "nat:coelacanth",
+    "choices": ["Coelacanth", "Lungfish", "Bichir", "Sturgeon"]
   },
   {
     "difficulty": 8,
@@ -213,7 +239,8 @@
     "answers": ["Mantis shrimp", "Peacock mantis shrimp"],
     "kind": "text",
     "note": "Its strike accelerates like a .22-calibre bullet and can crack right through aquarium glass.",
-    "family": "nat:mantis-shrimp"
+    "family": "nat:mantis-shrimp",
+    "choices": ["Mantis shrimp", "Pistol shrimp", "Boxer crab", "Harlequin shrimp"]
   },
   {
     "difficulty": 8,
@@ -221,7 +248,8 @@
     "answers": ["Greenland shark"],
     "kind": "text",
     "note": "Radiocarbon dating of eye-lens proteins revealed they may not even reach sexual maturity until age 150.",
-    "family": "nat:greenland-shark"
+    "family": "nat:greenland-shark",
+    "choices": ["Greenland shark", "Pacific sleeper shark", "Goblin shark", "Frilled shark"]
   },
   {
     "difficulty": 8,
@@ -229,7 +257,8 @@
     "answers": ["Aye-aye", "Aye aye"],
     "kind": "text",
     "note": "It is the world's largest nocturnal primate and fills the ecological niche of a woodpecker on Madagascar.",
-    "family": "nat:aye-aye"
+    "family": "nat:aye-aye",
+    "choices": ["Aye-aye", "Sifaka", "Indri", "Mouse lemur"]
   },
   {
     "difficulty": 9,
@@ -237,7 +266,8 @@
     "answers": ["Pando"],
     "kind": "text",
     "note": "Its 47,000 trunks look like a forest but all sprout from one interconnected underground root system.",
-    "family": "nat:pando"
+    "family": "nat:pando",
+    "choices": ["Pando", "Old Tjikko", "Methuselah", "General Sherman"]
   },
   {
     "difficulty": 9,
@@ -245,7 +275,8 @@
     "answers": ["Wallace Line", "The Wallace Line"],
     "kind": "text",
     "note": "Alfred Russel Wallace noticed that islands only 35 kilometres apart, like Bali and Lombok, hosted completely different wildlife.",
-    "family": "nat:wallace-line"
+    "family": "nat:wallace-line",
+    "choices": ["Wallace Line", "Weber Line", "Lydekker Line", "Huxley Line"]
   },
   {
     "difficulty": 10,
@@ -253,7 +284,8 @@
     "answers": ["Turritopsis dohrnii", "Turritopsis"],
     "kind": "text",
     "note": "When injured or starved, it hits reset on its entire life cycle—though predators can still eat it.",
-    "family": "nat:immortal-jellyfish"
+    "family": "nat:immortal-jellyfish",
+    "choices": ["Turritopsis dohrnii", "Pelagia noctiluca", "Aurelia aurita", "Cotylorhiza tuberculata"]
   },
   {
     "difficulty": 10,
@@ -261,6 +293,7 @@
     "answers": ["Crown shyness"],
     "kind": "text",
     "note": "Botanists think the channels reduce wind-whipped branch breakage and stop leaf-eating insects jumping tree to tree.",
-    "family": "nat:crown-shyness"
+    "family": "nat:crown-shyness",
+    "choices": ["Crown shyness", "Shade avoidance", "Apical dominance", "Leaf mosaic"]
   }
 ]

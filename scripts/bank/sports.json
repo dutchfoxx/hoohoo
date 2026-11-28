@@ -5,7 +5,8 @@
     "answers": ["5"],
     "kind": "number",
     "note": "Pierre de Coubertin chose blue, yellow, black, green, and red on white because at least one of those colours appeared on every nation's flag in 1913.",
-    "family": "spo:olympic-rings"
+    "family": "spo:olympic-rings",
+    "choices": ["5", "4", "6", "7"]
   },
   {
     "difficulty": 1,
@@ -13,7 +14,8 @@
     "answers": ["Wimbledon", "The Championships, Wimbledon"],
     "kind": "text",
     "note": "Spectators consume well over 100,000 portions of strawberries and cream across the fortnight.",
-    "family": "spo:wimbledon"
+    "family": "spo:wimbledon",
+    "choices": ["Wimbledon", "Queen's Club", "Halle", "Eastbourne"]
   },
   {
     "difficulty": 1,
@@ -21,7 +23,8 @@
     "answers": ["11"],
     "kind": "number",
     "note": "The Laws of the Game set the minimum at seven players before a match must be abandoned.",
-    "family": "spo:football-11"
+    "family": "spo:football-11",
+    "choices": ["11", "10", "13", "15"]
   },
   {
     "difficulty": 2,
@@ -29,7 +32,8 @@
     "answers": ["Usain Bolt", "Bolt"],
     "kind": "name",
     "note": "He clocked 9.58 seconds for the 100 metres in Berlin in 2009—peaking at nearly 45 km/h.",
-    "family": "spo:usain-bolt"
+    "family": "spo:usain-bolt",
+    "choices": ["Usain Bolt", "Asafa Powell", "Yohan Blake", "Nesta Carter"]
   },
   {
     "difficulty": 2,
@@ -37,7 +41,8 @@
     "answers": ["Shuttlecock", "A shuttlecock", "Birdie"],
     "kind": "text",
     "note": "Top tournament shuttlecocks are made from 16 left-wing goose feathers—and a pro smash can leave the racket at over 500 km/h.",
-    "family": "spo:shuttlecock"
+    "family": "spo:shuttlecock",
+    "choices": ["Shuttlecock", "Jianzi", "Peteca", "Indiaca"]
   },
   {
     "difficulty": 2,
@@ -45,7 +50,8 @@
     "answers": ["18"],
     "kind": "number",
     "note": "St Andrews originally had 22 holes before trimming to 18 in 1764, accidentally setting the global standard.",
-    "family": "spo:golf-18"
+    "family": "spo:golf-18",
+    "choices": ["18", "9", "12", "16"]
   },
   {
     "difficulty": 2,
@@ -53,7 +59,8 @@
     "answers": ["Brazil"],
     "kind": "place",
     "note": "Brazil is also the only country to have qualified for every single World Cup since the tournament began in 1930.",
-    "family": "spo:brazil-worldcup"
+    "family": "spo:brazil-worldcup",
+    "choices": ["Brazil", "Germany", "Italy", "Argentina"]
   },
   {
     "difficulty": 3,
@@ -61,7 +68,8 @@
     "answers": ["Love"],
     "kind": "text",
     "note": "A popular theory traces it to the French 'l'oeuf' (the egg) because a zero looks like an egg—though 'playing for love' (for nothing) is another rival origin.",
-    "family": "spo:tennis-love"
+    "family": "spo:tennis-love",
+    "choices": ["Love", "Deuce", "Advantage", "Let"]
   },
   {
     "difficulty": 3,
@@ -69,7 +77,8 @@
     "answers": ["Michael Phelps", "Phelps"],
     "kind": "name",
     "note": "He swept all eight events he entered at the 2008 Beijing Games, breaking Mark Spitz's 36-year-old record.",
-    "family": "spo:phelps"
+    "family": "spo:phelps",
+    "choices": ["Michael Phelps", "Mark Spitz", "Ryan Lochte", "Matt Biondi"]
   },
   {
     "difficulty": 3,
@@ -77,7 +86,8 @@
     "answers": ["Knight", "The knight"],
     "kind": "text",
     "note": "It always lands on a square of the opposite colour to the one it started on.",
-    "family": "spo:chess-knight"
+    "family": "spo:chess-knight",
+    "choices": ["Knight", "Bishop", "Rook", "Queen"]
   },
   {
     "difficulty": 3,
@@ -85,7 +95,8 @@
     "answers": ["Yellow", "Yellow jersey", "Maillot jaune"],
     "kind": "text",
     "note": "Introduced in 1919, it matched the distinctive yellow newsprint of 'L'Auto', the newspaper that founded the race.",
-    "family": "spo:yellow-jersey"
+    "family": "spo:yellow-jersey",
+    "choices": ["Yellow", "Green", "White", "Polka dot"]
   },
   {
     "difficulty": 4,
@@ -93,7 +104,8 @@
     "answers": ["60"],
     "kind": "number",
     "note": "Treble twenty—meaning a perfect three-dart turn scores 180, and a perfect 501 leg takes just nine darts.",
-    "family": "spo:darts-60"
+    "family": "spo:darts-60",
+    "choices": ["60", "50", "57", "40"]
   },
   {
     "difficulty": 4,
@@ -101,7 +113,8 @@
     "answers": ["Curling"],
     "kind": "text",
     "note": "Almost all Olympic curling stones are carved from rare granite quarried on one tiny Scottish island: Ailsa Craig.",
-    "family": "spo:curling"
+    "family": "spo:curling",
+    "choices": ["Curling", "Bobsleigh", "Luge", "Skeleton"]
   },
   {
     "difficulty": 4,
@@ -109,7 +122,8 @@
     "answers": ["All Blacks", "The All Blacks"],
     "kind": "text",
     "note": "A printer's typo during their 1905 British tour—printing 'All Blacks' instead of 'all backs'—supposedly cemented the name.",
-    "family": "spo:all-blacks"
+    "family": "spo:all-blacks",
+    "choices": ["All Blacks", "Black Ferns", "Māori All Blacks", "Junior All Blacks"]
   },
   {
     "difficulty": 4,
@@ -117,7 +131,8 @@
     "answers": ["Muhammad Ali", "Ali", "Cassius Clay"],
     "kind": "name",
     "note": "He used his famous 'rope-a-dope' tactic in Kinshasa, letting Foreman punch himself to exhaustion before knocking him out in round eight.",
-    "family": "spo:muhammad-ali"
+    "family": "spo:muhammad-ali",
+    "choices": ["Muhammad Ali", "Joe Frazier", "Sonny Liston", "Floyd Patterson"]
   },
   {
     "difficulty": 5,
@@ -125,7 +140,8 @@
     "answers": ["Turkey", "A turkey"],
     "kind": "text",
     "note": "Back in the late 19th century, bowling alleys near Thanksgiving literally awarded a live turkey to anyone who rolled three strikes in a row.",
-    "family": "spo:bowling-turkey"
+    "family": "spo:bowling-turkey",
+    "choices": ["Turkey", "Goose", "Duck", "Buzzard"]
   },
   {
     "difficulty": 5,
@@ -133,7 +149,8 @@
     "answers": ["147"],
     "kind": "number",
     "note": "That requires potting all 15 reds with 15 blacks, followed by all six colours in order—Ronnie O'Sullivan once did it in just 5 minutes and 8 seconds.",
-    "family": "spo:snooker-147"
+    "family": "spo:snooker-147",
+    "choices": ["147", "155", "141", "167"]
   },
   {
     "difficulty": 5,
@@ -141,7 +158,8 @@
     "answers": ["15"],
     "kind": "number",
     "note": "Rugby league plays with 13 a side after dropping two forwards in 1906 to open up more space on the pitch.",
-    "family": "spo:rugby-15"
+    "family": "spo:rugby-15",
+    "choices": ["15", "13", "11", "7"]
   },
   {
     "difficulty": 5,
@@ -149,7 +167,8 @@
     "answers": ["Greece"],
     "kind": "place",
     "note": "First-place winners in Athens actually received silver medals and an olive branch—gold medals weren't awarded until 1904.",
-    "family": "spo:1896-olympics"
+    "family": "spo:1896-olympics",
+    "choices": ["Greece", "France", "Italy", "Britain"]
   },
   {
     "difficulty": 6,
@@ -157,7 +176,8 @@
     "answers": ["London"],
     "kind": "place",
     "note": "Before 1908, marathons varied wildly around 25 miles; the 1908 distance was formally standardised in 1921.",
-    "family": "spo:marathon-distance"
+    "family": "spo:marathon-distance",
+    "choices": ["London", "Rome", "Paris", "Stockholm"]
   },
   {
     "difficulty": 6,
@@ -165,7 +185,8 @@
     "answers": ["The Ashes", "Ashes"],
     "kind": "text",
     "note": "After Australia's shock victory at The Oval in 1882, a mock obituary in 'The Sporting Times' declared English cricket dead and its body cremated.",
-    "family": "spo:ashes"
+    "family": "spo:ashes",
+    "choices": ["The Ashes", "Wisden Trophy", "Pataudi Trophy", "Border-Gavaskar Trophy"]
   },
   {
     "difficulty": 6,
@@ -173,7 +194,8 @@
     "answers": ["Albatross", "Double eagle"],
     "kind": "text",
     "note": "Far rarer than a hole-in-one, Gene Sarazen sank the most famous albatross in history at the 1935 Masters—'the shot heard 'round the world'.",
-    "family": "spo:albatross"
+    "family": "spo:albatross",
+    "choices": ["Albatross", "Eagle", "Condor", "Birdie"]
   },
   {
     "difficulty": 6,
@@ -181,7 +203,8 @@
     "answers": ["Ayrton Senna", "Senna"],
     "kind": "name",
     "note": "At the rain-soaked 1993 European Grand Prix at Donington, he overtook four cars on the opening lap alone.",
-    "family": "spo:senna"
+    "family": "spo:senna",
+    "choices": ["Ayrton Senna", "Nelson Piquet", "Emerson Fittipaldi", "Rubens Barrichello"]
   },
   {
     "difficulty": 7,
@@ -189,7 +212,8 @@
     "answers": ["Dick Fosbury", "Fosbury", "Richard Fosbury"],
     "kind": "name",
     "note": "The 'Fosbury Flop' only became practical once deep foam landing mats replaced sand and sawdust pits.",
-    "family": "spo:fosbury"
+    "family": "spo:fosbury",
+    "choices": ["Dick Fosbury", "Dwight Stones", "John Thomas", "Ed Caruthers"]
   },
   {
     "difficulty": 7,
@@ -197,7 +221,8 @@
     "answers": ["Sailing", "Yachting", "Yacht racing"],
     "kind": "text",
     "note": "Nicknamed the 'Auld Mug', it is named after the American schooner 'America' that beat 14 British yachts.",
-    "family": "spo:americas-cup"
+    "family": "spo:americas-cup",
+    "choices": ["Sailing", "Rowing", "Powerboating", "Windsurfing"]
   },
   {
     "difficulty": 7,
@@ -205,7 +230,8 @@
     "answers": ["Maracanã", "Maracana", "Estádio do Maracanã"],
     "kind": "place",
     "note": "Uruguay stunned the hosts 2–1 in the 'Maracanazo', plunging Brazil into national mourning.",
-    "family": "spo:maracana"
+    "family": "spo:maracana",
+    "choices": ["Maracanã", "São Januário", "Nilton Santos", "Estádio da Gávea"]
   },
   {
     "difficulty": 8,
@@ -213,7 +239,8 @@
     "answers": ["Nadia Comăneci", "Nadia Comaneci", "Comaneci", "Comăneci"],
     "kind": "name",
     "note": "Omega's electronic scoreboard wasn't even programmed to show four digits, so it flashed '1.00' instead while the crowd roared.",
-    "family": "spo:comaneci"
+    "family": "spo:comaneci",
+    "choices": ["Nadia Comăneci", "Daniela Silivaș", "Ecaterina Szabo", "Simona Amânar"]
   },
   {
     "difficulty": 8,
@@ -221,7 +248,8 @@
     "answers": ["Triple play", "A triple play"],
     "kind": "text",
     "note": "An unassisted triple play—made by one fielder alone—is even rarer than a perfect game.",
-    "family": "spo:triple-play"
+    "family": "spo:triple-play",
+    "choices": ["Triple play", "Double play", "Force play", "Caught stealing"]
   },
   {
     "difficulty": 8,
@@ -230,7 +258,8 @@
     "kind": "name",
     "surname": false,
     "note": "Wearing thick fogged-up glasses and borrowed boots, he became a beloved global folk hero despite landing far behind the field.",
-    "family": "spo:eddie-eagle"
+    "family": "spo:eddie-eagle",
+    "choices": ["Eddie the Eagle", "The Herminator", "The Flying Tomato", "The Kaiser"]
   },
   {
     "difficulty": 9,
@@ -238,7 +267,8 @@
     "answers": ["Marathon", "The marathon", "Men's marathon"],
     "kind": "text",
     "note": "Thomas Hicks was given strychnine and egg whites by his trainers as a crude stimulant—and had to be carried across the finish line.",
-    "family": "spo:1904-marathon"
+    "family": "spo:1904-marathon",
+    "choices": ["Marathon", "Race walk", "Steeplechase", "Cross country"]
   },
   {
     "difficulty": 9,
@@ -246,7 +276,8 @@
     "answers": ["Jai alai", "Pelota", "Cesta punta"],
     "kind": "text",
     "note": "The goatskin-wrapped pelota can ricochet off the granite wall at speeds exceeding 300 km/h.",
-    "family": "spo:jai-alai"
+    "family": "spo:jai-alai",
+    "choices": ["Jai alai", "Frontenis", "Remonte", "Xare"]
   },
   {
     "difficulty": 10,
@@ -254,7 +285,8 @@
     "answers": ["Barbados"],
     "kind": "place",
     "note": "Needing a two-goal win, Barbados equalised against themselves late on to reach extra time, defended both nets for three frantic minutes, and won!",
-    "family": "spo:barbados-1994"
+    "family": "spo:barbados-1994",
+    "choices": ["Barbados", "Jamaica", "Trinidad", "Antigua"]
   },
   {
     "difficulty": 10,
@@ -262,6 +294,7 @@
     "answers": ["Archer's paradox", "Archers paradox", "The archer's paradox"],
     "kind": "text",
     "note": "Coined in the 1930s and revealed by high-speed photography, an arrow actually snakes horizontally left and right as it leaves the bow.",
-    "family": "spo:archers-paradox"
+    "family": "spo:archers-paradox",
+    "choices": ["Archer's paradox", "Arrow paradox", "Twin paradox", "Olbers' paradox"]
   }
 ]

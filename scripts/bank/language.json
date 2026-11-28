@@ -5,7 +5,8 @@
     "answers": ["Palindrome", "A palindrome"],
     "kind": "text",
     "note": "One of the finest full-sentence palindromes in English is 'A man, a plan, a canal: Panama!'",
-    "family": "lang:palindrome"
+    "family": "lang:palindrome",
+    "choices": ["Palindrome", "Anagram", "Homophone", "Acronym"]
   },
   {
     "difficulty": 1,
@@ -13,7 +14,8 @@
     "answers": ["26"],
     "kind": "number",
     "note": "Until the early 19th century, British schoolchildren often recited the ampersand (&) at the end as an unofficial 27th character.",
-    "family": "lang:alphabet-26"
+    "family": "lang:alphabet-26",
+    "choices": ["26", "24", "27", "29"]
   },
   {
     "difficulty": 1,
@@ -21,7 +23,8 @@
     "answers": ["Exclamation mark", "Exclamation point"],
     "kind": "text",
     "note": "Printers used to call it a 'bang'—which is why '#!' in computing is still nicknamed a 'shebang'.",
-    "family": "lang:exclamation"
+    "family": "lang:exclamation",
+    "choices": ["Exclamation mark", "Question mark", "Quotation mark", "Full stop"]
   },
   {
     "difficulty": 2,
@@ -29,7 +32,8 @@
     "answers": ["Portuguese"],
     "kind": "text",
     "note": "Because of the 1494 Treaty of Tordesillas, Brazil alone accounts for over three-quarters of all Portuguese speakers on Earth.",
-    "family": "lang:brazil-portuguese"
+    "family": "lang:brazil-portuguese",
+    "choices": ["Portuguese", "Spanish", "French", "Italian"]
   },
   {
     "difficulty": 2,
@@ -37,7 +41,8 @@
     "answers": ["Onomatopoeia"],
     "kind": "text",
     "note": "Even animal noises vary wildly by language: dogs say 'woof' in English, 'wan-wan' in Japanese, and 'gav-gav' in Russian.",
-    "family": "lang:onomatopoeia"
+    "family": "lang:onomatopoeia",
+    "choices": ["Onomatopoeia", "Alliteration", "Assonance", "Consonance"]
   },
   {
     "difficulty": 2,
@@ -45,7 +50,8 @@
     "answers": ["Anagram", "An anagram"],
     "kind": "text",
     "note": "Galileo once hid his discovery of Saturn's rings in a Latin anagram so he could claim priority before publishing.",
-    "family": "lang:anagram"
+    "family": "lang:anagram",
+    "choices": ["Anagram", "Palindrome", "Homophone", "Spoonerism"]
   },
   {
     "difficulty": 2,
@@ -53,7 +59,8 @@
     "answers": ["The"],
     "kind": "short",
     "note": "It accounts for roughly 6% of every word printed in standard English prose—followed by 'be', 'to', 'of', and 'and'.",
-    "family": "lang:most-common-word"
+    "family": "lang:most-common-word",
+    "choices": ["The", "And", "For", "Are"]
   },
   {
     "difficulty": 3,
@@ -61,7 +68,8 @@
     "answers": ["Mandarin", "Mandarin Chinese", "Chinese"],
     "kind": "text",
     "note": "More than 900 million people speak Mandarin as their mother tongue, ahead of Spanish and English.",
-    "family": "lang:mandarin"
+    "family": "lang:mandarin",
+    "choices": ["Mandarin", "Spanish", "Hindi", "English"]
   },
   {
     "difficulty": 3,
@@ -69,7 +77,8 @@
     "answers": ["Whiskey", "Whisky"],
     "kind": "text",
     "note": "The alphabet was carefully tested across accents so no two code words sound alike over a crackly radio.",
-    "family": "lang:nato-whiskey"
+    "family": "lang:nato-whiskey",
+    "choices": ["Whiskey", "Wendy", "Washington", "William"]
   },
   {
     "difficulty": 3,
@@ -77,7 +86,8 @@
     "answers": ["Haiku", "A haiku"],
     "kind": "text",
     "note": "Traditional Japanese haiku also include a 'kigo'—a subtle seasonal word like cherry blossoms or autumn frogs.",
-    "family": "lang:haiku"
+    "family": "lang:haiku",
+    "choices": ["Haiku", "Senryu", "Hokku", "Kyoka"]
   },
   {
     "difficulty": 3,
@@ -85,7 +95,8 @@
     "answers": ["Idiom", "An idiom"],
     "kind": "text",
     "note": "In German, saying someone 'has tomatoes on their eyes' means they are completely oblivious to what's right in front of them.",
-    "family": "lang:idiom"
+    "family": "lang:idiom",
+    "choices": ["Idiom", "Metaphor", "Proverb", "Cliché"]
   },
   {
     "difficulty": 4,
@@ -93,7 +104,8 @@
     "answers": ["Ampersand", "The ampersand"],
     "kind": "text",
     "note": "The word comes from slurring 'and, per se, and' at the end of alphabet recitations.",
-    "family": "lang:ampersand"
+    "family": "lang:ampersand",
+    "choices": ["Ampersand", "Asterisk", "Pilcrow", "Obelus"]
   },
   {
     "difficulty": 4,
@@ -101,7 +113,8 @@
     "answers": ["Pangram", "A pangram"],
     "kind": "text",
     "note": "Typographers love shorter ones like 'Sphinx of black quartz, judge my vow'—just 29 letters long.",
-    "family": "lang:pangram"
+    "family": "lang:pangram",
+    "choices": ["Pangram", "Lipogram", "Palindrome", "Acrostic"]
   },
   {
     "difficulty": 4,
@@ -109,7 +122,8 @@
     "answers": ["Portmanteau", "A portmanteau", "Portmanteau word"],
     "kind": "text",
     "note": "A portmanteau was originally a travelling suitcase that opened into two equal halves—packing two meanings into one word.",
-    "family": "lang:portmanteau"
+    "family": "lang:portmanteau",
+    "choices": ["Portmanteau", "Compound", "Clipping", "Calque"]
   },
   {
     "difficulty": 4,
@@ -117,7 +131,8 @@
     "answers": ["Oxymoron", "An oxymoron"],
     "kind": "text",
     "note": "The word itself is an oxymoron in Ancient Greek: 'oxys' (sharp) plus 'moros' (dull or foolish).",
-    "family": "lang:oxymoron"
+    "family": "lang:oxymoron",
+    "choices": ["Oxymoron", "Paradox", "Antithesis", "Irony"]
   },
   {
     "difficulty": 5,
@@ -125,7 +140,8 @@
     "answers": ["Schadenfreude"],
     "kind": "text",
     "note": "English actually had its own 19th-century word for it—'epicaricacy'—but German's version won the popularity contest hands down.",
-    "family": "lang:schadenfreude"
+    "family": "lang:schadenfreude",
+    "choices": ["Schadenfreude", "Fremdschämen", "Weltschmerz", "Sehnsucht"]
   },
   {
     "difficulty": 5,
@@ -133,7 +149,8 @@
     "answers": ["Karaoke"],
     "kind": "text",
     "note": "Inventor Daisuke Inoue never patented his 1971 karaoke machine, famously missing out on hundreds of millions—though he did win an Ig Nobel Peace Prize.",
-    "family": "lang:karaoke"
+    "family": "lang:karaoke",
+    "choices": ["Karaoke", "Enka", "Kabuki", "Gagaku"]
   },
   {
     "difficulty": 5,
@@ -141,7 +158,8 @@
     "answers": ["Spoonerism", "A spoonerism"],
     "kind": "text",
     "note": "Reverend William Archibald Spooner supposedly once toasted Queen Victoria as 'our queer old dean'.",
-    "family": "lang:spoonerism"
+    "family": "lang:spoonerism",
+    "choices": ["Spoonerism", "Malapropism", "Mondegreen", "Eggcorn"]
   },
   {
     "difficulty": 5,
@@ -149,7 +167,8 @@
     "answers": ["Tilde", "A tilde"],
     "kind": "text",
     "note": "Medieval scribes originally drew it as a tiny shortcut 'n' sitting on top of another 'n' to save expensive parchment.",
-    "family": "lang:tilde"
+    "family": "lang:tilde",
+    "choices": ["Tilde", "Cedilla", "Circumflex", "Umlaut"]
   },
   {
     "difficulty": 6,
@@ -157,7 +176,8 @@
     "answers": ["Esperanto"],
     "kind": "text",
     "note": "It has no irregular verbs at all, and an estimated one to two thousand people have been raised as native Esperanto speakers.",
-    "family": "lang:esperanto"
+    "family": "lang:esperanto",
+    "choices": ["Esperanto", "Volapük", "Ido", "Interlingua"]
   },
   {
     "difficulty": 6,
@@ -165,7 +185,8 @@
     "answers": ["Salary"],
     "kind": "text",
     "note": "That same ancient root is behind the expression 'not worth one's salt'.",
-    "family": "lang:salary"
+    "family": "lang:salary",
+    "choices": ["Salary", "Stipend", "Honorarium", "Emolument"]
   },
   {
     "difficulty": 6,
@@ -173,7 +194,8 @@
     "answers": ["Basque", "Euskara"],
     "kind": "text",
     "note": "It predates the arrival of Indo-European languages in Western Europe by thousands of years.",
-    "family": "lang:basque"
+    "family": "lang:basque",
+    "choices": ["Basque", "Catalan", "Galician", "Occitan"]
   },
   {
     "difficulty": 6,
@@ -181,7 +203,8 @@
     "answers": ["Hangul", "Hangeul"],
     "kind": "text",
     "note": "Its consonant shapes were ingeniously designed to mirror the actual shape of the mouth and tongue when pronouncing each sound.",
-    "family": "lang:hangul"
+    "family": "lang:hangul",
+    "choices": ["Hangul", "Hanja", "Idu", "Hyangchal"]
   },
   {
     "difficulty": 7,
@@ -189,7 +212,8 @@
     "answers": ["Interrobang", "An interrobang"],
     "kind": "text",
     "note": "Advertising executive Martin Speckter invented it in 1962 for incredulous headlines like 'You call that a hat‽'",
-    "family": "lang:interrobang"
+    "family": "lang:interrobang",
+    "choices": ["Interrobang", "Pilcrow", "Obelus", "Guillemet"]
   },
   {
     "difficulty": 7,
@@ -197,7 +221,8 @@
     "answers": ["Tittle", "A tittle"],
     "kind": "text",
     "note": "That is why the biblical phrase 'every jot and tittle' means down to the very smallest detail.",
-    "family": "lang:tittle"
+    "family": "lang:tittle",
+    "choices": ["Tittle", "Macron", "Umlaut", "Obelus"]
   },
   {
     "difficulty": 7,
@@ -205,7 +230,8 @@
     "answers": ["Contronym", "Auto-antonym", "Janus word", "Antagonym"],
     "kind": "text",
     "note": "You can 'dust' a cake by adding sugar, or 'dust' a shelf by removing dust—and 'sanction' can mean either approve or penalise.",
-    "family": "lang:contronym"
+    "family": "lang:contronym",
+    "choices": ["Contronym", "Antonym", "Homonym", "Polyseme"]
   },
   {
     "difficulty": 8,
@@ -213,7 +239,8 @@
     "answers": ["Linear A"],
     "kind": "text",
     "note": "Architect Michael Ventris cracked Linear B in 1952 as an early form of Greek, but Linear A remains an unbroken puzzle.",
-    "family": "lang:linear-a"
+    "family": "lang:linear-a",
+    "choices": ["Linear A", "Linear B", "Cypro-Minoan", "Linear Elamite"]
   },
   {
     "difficulty": 8,
@@ -221,7 +248,8 @@
     "answers": ["Thorn"],
     "kind": "text",
     "note": "Early printing presses imported from continental Europe lacked a thorn key, so printers substituted the closest-looking letter they had: 'y'.",
-    "family": "lang:thorn"
+    "family": "lang:thorn",
+    "choices": ["Thorn", "Eth", "Wynn", "Yogh"]
   },
   {
     "difficulty": 8,
@@ -229,7 +257,8 @@
     "answers": ["Silbo Gomero", "Silbo", "El Silbo"],
     "kind": "text",
     "note": "It translates spoken Spanish into whistles audible over three kilometres away and is listed as UNESCO Intangible Cultural Heritage.",
-    "family": "lang:silbo"
+    "family": "lang:silbo",
+    "choices": ["Silbo Gomero", "Silbo Herreño", "Kuş Dili", "Guanche"]
   },
   {
     "difficulty": 9,
@@ -237,7 +266,8 @@
     "answers": ["Mountweazel", "A mountweazel", "Fictitious entry", "Nihilartikel"],
     "kind": "text",
     "note": "The name honours Lillian Virginia Mountweazel, a totally fictional fountain designer slipped into the 1975 New Columbia Encyclopedia.",
-    "family": "lang:mountweazel"
+    "family": "lang:mountweazel",
+    "choices": ["Mountweazel", "Ghost word", "Nonce word", "Protologism"]
   },
   {
     "difficulty": 9,
@@ -245,7 +275,8 @@
     "answers": ["Rebracketing", "Metanalysis", "Juncture loss"],
     "kind": "text",
     "note": "The exact same slip gave English 'an adder' (from 'a nadder') and 'a newt' (from 'an ewt').",
-    "family": "lang:rebracketing"
+    "family": "lang:rebracketing",
+    "choices": ["Rebracketing", "Metathesis", "Haplology", "Epenthesis"]
   },
   {
     "difficulty": 10,
@@ -253,7 +284,8 @@
     "answers": ["Hapax legomenon", "Hapax"],
     "kind": "text",
     "note": "Literally meaning 'said once', scholars count hundreds of hapax legomena across Homer and the Hebrew Bible.",
-    "family": "lang:hapax"
+    "family": "lang:hapax",
+    "choices": ["Hapax legomenon", "Dis legomenon", "Nonce word", "Ghost word"]
   },
   {
     "difficulty": 10,
@@ -261,6 +293,7 @@
     "answers": ["Boustrophedon"],
     "kind": "text",
     "note": "Early Greek inscriptions and the Easter Island rongorongo script used this zigzag layout so readers' eyes never had to jump back across the tablet.",
-    "family": "lang:boustrophedon"
+    "family": "lang:boustrophedon",
+    "choices": ["Boustrophedon", "Stoichedon", "Sinistrograde", "Dextrograde"]
   }
 ]

@@ -5,7 +5,8 @@
     "answers": ["Leonardo da Vinci", "Leonardo", "Da Vinci"],
     "kind": "name",
     "note": "Its worldwide superstardom really exploded after an Italian handyman stole it from the Louvre in 1911 and hid it under his bed for two years.",
-    "family": "art:mona-lisa"
+    "family": "art:mona-lisa",
+    "choices": ["Leonardo da Vinci", "Michelangelo", "Raphael", "Titian"]
   },
   {
     "difficulty": 1,
@@ -13,7 +14,8 @@
     "answers": ["The Louvre", "Louvre", "Louvre Museum"],
     "kind": "place",
     "note": "Originally built as a medieval fortress and royal palace, it is the most visited art museum on Earth.",
-    "family": "art:louvre"
+    "family": "art:louvre",
+    "choices": ["The Louvre", "Musée d'Orsay", "Centre Pompidou", "Musée de l'Orangerie"]
   },
   {
     "difficulty": 1,
@@ -21,7 +23,8 @@
     "answers": ["Vincent van Gogh", "Van Gogh"],
     "kind": "name",
     "note": "Despite painting over 2,000 artworks in a single decade, he sold almost nothing during his lifetime.",
-    "family": "art:van-gogh"
+    "family": "art:van-gogh",
+    "choices": ["Vincent van Gogh", "Piet Mondrian", "Rembrandt", "Johannes Vermeer"]
   },
   {
     "difficulty": 2,
@@ -29,7 +32,8 @@
     "answers": ["Michelangelo", "Michelangelo Buonarroti"],
     "kind": "name",
     "note": "Contrary to the Hollywood myth, he painted standing upright on specially built scaffolding—not lying flat on his back.",
-    "family": "art:michelangelo"
+    "family": "art:michelangelo",
+    "choices": ["Michelangelo", "Leonardo da Vinci", "Raphael", "Donatello"]
   },
   {
     "difficulty": 2,
@@ -37,7 +41,8 @@
     "answers": ["Pablo Picasso", "Picasso"],
     "kind": "name",
     "note": "His full baptismal name ran to 23 words, including Pablo Diego José Francisco de Paula Juan Nepomuceno.",
-    "family": "art:picasso"
+    "family": "art:picasso",
+    "choices": ["Pablo Picasso", "Juan Gris", "Joan Miró", "Francisco Goya"]
   },
   {
     "difficulty": 2,
@@ -45,7 +50,8 @@
     "answers": ["Banksy"],
     "kind": "name",
     "note": "After shredding itself at Sotheby's in 2018, the renamed piece 'Love is in the Bin' later resold for over £18 million.",
-    "family": "art:banksy"
+    "family": "art:banksy",
+    "choices": ["Banksy", "Inkie", "Nick Walker", "Robert Del Naja"]
   },
   {
     "difficulty": 2,
@@ -53,7 +59,8 @@
     "answers": ["Great Sphinx", "The Great Sphinx", "Sphinx", "Great Sphinx of Giza"],
     "kind": "place",
     "note": "Despite the popular legend, Napoleon's troops did not shoot off its nose—sketches show it was already missing decades earlier.",
-    "family": "art:sphinx"
+    "family": "art:sphinx",
+    "choices": ["Great Sphinx", "Sphinx of Hatshepsut", "Alabaster Sphinx", "Sphinx of Taharqo"]
   },
   {
     "difficulty": 3,
@@ -61,7 +68,8 @@
     "answers": ["Edvard Munch", "Munch"],
     "kind": "name",
     "note": "He actually made four versions of it—and the figure isn't screaming so much as clapping its hands over its ears to block out a scream from nature.",
-    "family": "art:the-scream"
+    "family": "art:the-scream",
+    "choices": ["Edvard Munch", "Theodor Kittelsen", "Christian Krohg", "Harriet Backer"]
   },
   {
     "difficulty": 3,
@@ -69,7 +77,8 @@
     "answers": ["Salvador Dalí", "Salvador Dali", "Dali", "Dalí"],
     "kind": "name",
     "note": "Dalí said the soft watches came to him while staring at a warm wheel of Camembert cheese melting in the sun.",
-    "family": "art:dali"
+    "family": "art:dali",
+    "choices": ["Salvador Dalí", "René Magritte", "Max Ernst", "Joan Miró"]
   },
   {
     "difficulty": 3,
@@ -77,7 +86,8 @@
     "answers": ["Claude Monet", "Monet"],
     "kind": "name",
     "note": "He painted around 250 water-lily canvases, continuing even as cataracts altered how he perceived blues and yellows.",
-    "family": "art:monet"
+    "family": "art:monet",
+    "choices": ["Claude Monet", "Pierre-Auguste Renoir", "Edgar Degas", "Berthe Morisot"]
   },
   {
     "difficulty": 3,
@@ -85,7 +95,8 @@
     "answers": ["Andy Warhol", "Warhol"],
     "kind": "name",
     "note": "He said he painted Campbell's soup because he had eaten the exact same soup for lunch almost every day for twenty years.",
-    "family": "art:warhol"
+    "family": "art:warhol",
+    "choices": ["Andy Warhol", "Roy Lichtenstein", "Keith Haring", "Jasper Johns"]
   },
   {
     "difficulty": 4,
@@ -93,7 +104,8 @@
     "answers": ["Frida Kahlo", "Kahlo"],
     "kind": "name",
     "note": "She began painting in earnest while immobilised in a full-body cast after a horrific bus accident at age 18.",
-    "family": "art:kahlo"
+    "family": "art:kahlo",
+    "choices": ["Frida Kahlo", "Diego Rivera", "David Alfaro Siqueiros", "José Clemente Orozco"]
   },
   {
     "difficulty": 4,
@@ -101,7 +113,8 @@
     "answers": ["Johannes Vermeer", "Vermeer", "Jan Vermeer"],
     "kind": "name",
     "note": "Only about 35 paintings by Vermeer are known to survive—and experts doubt the oversized pearl could even have been real.",
-    "family": "art:vermeer"
+    "family": "art:vermeer",
+    "choices": ["Johannes Vermeer", "Rembrandt", "Frans Hals", "Pieter de Hooch"]
   },
   {
     "difficulty": 4,
@@ -109,7 +122,8 @@
     "answers": ["The Great Wave off Kanagawa", "Great Wave off Kanagawa", "The Great Wave"],
     "kind": "text",
     "note": "Its vivid Prussian blue pigment had only recently reached Japan from Europe, kicking off a printmaking craze.",
-    "family": "art:great-wave"
+    "family": "art:great-wave",
+    "choices": ["The Great Wave off Kanagawa", "Thunderstorm Beneath the Summit", "Sudden Shower over Shin-Ōhashi", "Red Fuji"]
   },
   {
     "difficulty": 4,
@@ -117,7 +131,8 @@
     "answers": ["Auguste Rodin", "Rodin"],
     "kind": "name",
     "note": "The figure was initially intended to depict the poet Dante pondering the circles of Hell below him.",
-    "family": "art:rodin"
+    "family": "art:rodin",
+    "choices": ["Auguste Rodin", "Antoine Bourdelle", "Camille Claudel", "Aristide Maillol"]
   },
   {
     "difficulty": 5,
@@ -125,7 +140,8 @@
     "answers": ["Gustav Klimt", "Klimt"],
     "kind": "name",
     "note": "Klimt's father was a gold engraver, which directly inspired his opulent 'Golden Phase' paintings.",
-    "family": "art:klimt"
+    "family": "art:klimt",
+    "choices": ["Gustav Klimt", "Egon Schiele", "Koloman Moser", "Oskar Kokoschka"]
   },
   {
     "difficulty": 5,
@@ -133,7 +149,8 @@
     "answers": ["Antoni Gaudí", "Antoni Gaudi", "Gaudi", "Gaudí"],
     "kind": "name",
     "note": "Construction began in 1882; Gaudí quipped when asked about the slow pace, 'My client is not in a hurry.'",
-    "family": "art:gaudi"
+    "family": "art:gaudi",
+    "choices": ["Antoni Gaudí", "Lluís Domènech i Montaner", "Josep Puig i Cadafalch", "Josep Maria Jujol"]
   },
   {
     "difficulty": 5,
@@ -141,7 +158,8 @@
     "answers": ["René Magritte", "Rene Magritte", "Magritte"],
     "kind": "name",
     "note": "He also painted a realistic pipe captioned 'Ceci n'est pas une pipe'—'This is not a pipe', because it is only a painting of one.",
-    "family": "art:magritte"
+    "family": "art:magritte",
+    "choices": ["René Magritte", "Paul Delvaux", "James Ensor", "Fernand Khnopff"]
   },
   {
     "difficulty": 5,
@@ -149,7 +167,8 @@
     "answers": ["Sandro Botticelli", "Botticelli"],
     "kind": "name",
     "note": "Unlike most Renaissance works painted on wooden panels, Botticelli painted it on cheap canvas, probably for a Medici country villa.",
-    "family": "art:botticelli"
+    "family": "art:botticelli",
+    "choices": ["Sandro Botticelli", "Raphael", "Titian", "Filippino Lippi"]
   },
   {
     "difficulty": 6,
@@ -157,7 +176,8 @@
     "answers": ["Jackson Pollock", "Pollock"],
     "kind": "name",
     "note": "He worked in a converted barn on Long Island, using sticks, trowels, and hardened brushes instead of touching canvas directly.",
-    "family": "art:pollock"
+    "family": "art:pollock",
+    "choices": ["Jackson Pollock", "Franz Kline", "Barnett Newman", "Clyfford Still"]
   },
   {
     "difficulty": 6,
@@ -165,7 +185,8 @@
     "answers": ["Edward Hopper", "Hopper"],
     "kind": "name",
     "note": "Look closely at the diner in the painting and you will notice something unsettling: there is no door to get in or out.",
-    "family": "art:nighthawks"
+    "family": "art:nighthawks",
+    "choices": ["Edward Hopper", "Grant Wood", "Andrew Wyeth", "Norman Rockwell"]
   },
   {
     "difficulty": 6,
@@ -173,7 +194,8 @@
     "answers": ["M.C. Escher", "Escher", "Maurits Cornelis Escher"],
     "kind": "name",
     "note": "Though mathematicians adore his work, Escher had no formal maths training—he was inspired by the geometric tilework of Spain's Alhambra.",
-    "family": "art:escher"
+    "family": "art:escher",
+    "choices": ["M.C. Escher", "Piet Mondrian", "Karel Appel", "Theo van Doesburg"]
   },
   {
     "difficulty": 6,
@@ -181,7 +203,8 @@
     "answers": ["Yayoi Kusama", "Kusama"],
     "kind": "name",
     "note": "She has voluntarily lived in a psychiatric hospital in Tokyo since 1977, walking daily to her studio across the street.",
-    "family": "art:kusama"
+    "family": "art:kusama",
+    "choices": ["Yayoi Kusama", "Takashi Murakami", "Yoko Ono", "Yoshitomo Nara"]
   },
   {
     "difficulty": 7,
@@ -189,7 +212,8 @@
     "answers": ["Fountain"],
     "kind": "text",
     "note": "The original urinal vanished soon after being rejected from a New York exhibition, surviving only through a photograph by Alfred Stieglitz.",
-    "family": "art:fountain"
+    "family": "art:fountain",
+    "choices": ["Fountain", "Bicycle Wheel", "Bottle Rack", "L.H.O.O.Q."]
   },
   {
     "difficulty": 7,
@@ -197,7 +221,8 @@
     "answers": ["Bauhaus", "The Bauhaus"],
     "kind": "text",
     "note": "Its instructors included Wassily Kandinsky, Paul Klee, and Mies van der Rohe, shaping modern furniture, architecture, and typography.",
-    "family": "art:bauhaus"
+    "family": "art:bauhaus",
+    "choices": ["Bauhaus", "Deutscher Werkbund", "Die Brücke", "Der Blaue Reiter"]
   },
   {
     "difficulty": 7,
@@ -205,7 +230,8 @@
     "answers": ["Hieronymus Bosch", "Bosch"],
     "kind": "name",
     "note": "Look closely at the Hell panel and you'll even find musical notation painted across a sinner's backside—which modern musicians have recorded.",
-    "family": "art:bosch"
+    "family": "art:bosch",
+    "choices": ["Hieronymus Bosch", "Geertgen tot Sint Jans", "Dieric Bouts", "Albert van Ouwater"]
   },
   {
     "difficulty": 8,
@@ -213,7 +239,8 @@
     "answers": ["Trompe-l'oeil", "Trompe l'oeil", "Trompe-l'œil", "Trompe l'œil"],
     "kind": "text",
     "note": "Ancient Greek painter Zeuxis supposedly painted grapes so realistic that real birds flew down to peck at the canvas.",
-    "family": "art:trompe-loeil"
+    "family": "art:trompe-loeil",
+    "choices": ["Trompe-l'oeil", "Grisaille", "Frottage", "Papier collé"]
   },
   {
     "difficulty": 8,
@@ -221,7 +248,8 @@
     "answers": ["Caravaggio", "Michelangelo Merisi da Caravaggio"],
     "kind": "name",
     "note": "He spent his final years painting masterpieces on the run in Naples, Malta, and Sicily before dying at 38.",
-    "family": "art:caravaggio"
+    "family": "art:caravaggio",
+    "choices": ["Caravaggio", "Artemisia Gentileschi", "Annibale Carracci", "Guido Reni"]
   },
   {
     "difficulty": 8,
@@ -229,7 +257,8 @@
     "answers": ["A skull", "Skull", "Human skull"],
     "kind": "text",
     "note": "It only snaps into proper proportion when you stand right up against the painting's right edge and look sideways across it.",
-    "family": "art:ambassadors-skull"
+    "family": "art:ambassadors-skull",
+    "choices": ["A skull", "A globe", "A lute", "An hourglass"]
   },
   {
     "difficulty": 9,
@@ -237,7 +266,8 @@
     "answers": ["Yves Klein", "Klein"],
     "kind": "name",
     "note": "He called the pigment International Klein Blue (IKB), suspending raw ultramarine powder in a matte resin binder so it kept its electric glow.",
-    "family": "art:klein-blue"
+    "family": "art:klein-blue",
+    "choices": ["Yves Klein", "Pierre Soulages", "Jean Dubuffet", "Arman"]
   },
   {
     "difficulty": 9,
@@ -245,7 +275,8 @@
     "answers": ["Ultramarine", "True ultramarine"],
     "kind": "text",
     "note": "Its name literally means 'beyond the sea', because almost all of Europe's lapis lazuli had to be mined in Afghanistan and shipped west.",
-    "family": "art:ultramarine"
+    "family": "art:ultramarine",
+    "choices": ["Ultramarine", "Azurite", "Prussian blue", "Cobalt blue"]
   },
   {
     "difficulty": 10,
@@ -253,7 +284,8 @@
     "answers": ["Ukiyo-e", "Ukiyoe"],
     "kind": "text",
     "note": "Mass-produced cheaply in Edo-period Japan, these prints later blew the minds of French Impressionists when they arrived as wrapping paper for exported porcelain.",
-    "family": "art:ukiyo-e"
+    "family": "art:ukiyo-e",
+    "choices": ["Ukiyo-e", "Sumi-e", "Nihonga", "Yamato-e"]
   },
   {
     "difficulty": 10,
@@ -261,6 +293,7 @@
     "answers": ["Pentimento", "Pentimenti"],
     "kind": "text",
     "note": "Taken from the Italian word for 'repentance', pentimenti let conservators catch old masters changing their minds mid-canvas.",
-    "family": "art:pentimento"
+    "family": "art:pentimento",
+    "choices": ["Pentimento", "Underdrawing", "Craquelure", "Impasto"]
   }
 ]

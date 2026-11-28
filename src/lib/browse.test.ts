@@ -18,6 +18,7 @@ const sample: Question[] = [
     difficulty: 4,
     prompt: "Who?",
     answers: ["Ada", "Lovelace"],
+    choices: ["Ada", "Grace", "Hedy", "Katherine"],
     kind: "name",
     note: "A note, with a comma",
   },
@@ -27,6 +28,7 @@ const sample: Question[] = [
     difficulty: 2,
     prompt: "Capital?",
     answers: ["Paris"],
+    choices: ["Paris", "Lyon", "Marseille", "Toulouse"],
     kind: "place",
     family: "geo",
   },
@@ -36,6 +38,7 @@ const sample: Question[] = [
     difficulty: 8,
     prompt: "River?",
     answers: ["Nile"],
+    choices: ["Nile", "Amazon", "Yangtze", "Congo"],
     kind: "place",
   },
 ];

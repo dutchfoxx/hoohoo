@@ -461,18 +461,7 @@ export function Quiz() {
                 >
                   {index + 1 >= round.length ? "See the scores" : "Next"}
                 </Button>
-              ) : (
-                <button
-                  type="button"
-                  className="mt-4 text-sm text-ink-soft underline-offset-4 hover:text-ink hover:underline"
-                  onClick={() => {
-                    setAnswerMode("type");
-                    setChoiceOptions([]);
-                  }}
-                >
-                  Type the answer instead
-                </button>
-              )}
+              ) : null}
             </div>
           )}
           {revealed ? <Reveal mark={revealed} /> : null}

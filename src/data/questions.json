@@ -7,6 +7,12 @@
     "answers": [
       "Italy"
     ],
+    "choices": [
+      "Italy",
+      "Greece",
+      "Portugal",
+      "Croatia"
+    ],
     "kind": "place",
     "note": "Sicily sits just off the toe, looking like a football about to be kicked.",
     "family": "geo:italy",
@@ -19,6 +25,12 @@
     "prompt": "In which country would you visit the ancient Great Pyramids of Giza?",
     "answers": [
       "Egypt"
+    ],
+    "choices": [
+      "Egypt",
+      "Sudan",
+      "Mexico",
+      "Peru"
     ],
     "kind": "place",
     "note": "They stand on the Giza Plateau on the outskirts of Greater Cairo.",
@@ -34,6 +46,12 @@
       "Himalayas",
       "Himalaya"
     ],
+    "choices": [
+      "The Himalayas",
+      "The Karakoram",
+      "The Hindu Kush",
+      "The Kunlun"
+    ],
     "kind": "place",
     "note": "The name comes from Sanskrit meaning 'abode of snow'.",
     "family": "geo:himalayas"
@@ -45,6 +63,12 @@
     "prompt": "Which South American country contains the majority of the Amazon rainforest?",
     "answers": [
       "Brazil"
+    ],
+    "choices": [
+      "Brazil",
+      "Peru",
+      "Colombia",
+      "Venezuela"
     ],
     "kind": "place",
     "note": "Roughly 60% of the Amazon lies within Brazil's borders.",
@@ -58,6 +82,12 @@
     "answers": [
       "San Francisco"
     ],
+    "choices": [
+      "San Francisco",
+      "Oakland",
+      "Sausalito",
+      "San Jose"
+    ],
     "kind": "place",
     "note": "Despite the name, its official paint colour is 'International Orange'.",
     "family": "geo:san-francisco"
@@ -69,6 +99,12 @@
     "prompt": "Which island nation is home to the snow-capped volcano Mount Fuji?",
     "answers": [
       "Japan"
+    ],
+    "choices": [
+      "Japan",
+      "Indonesia",
+      "Taiwan",
+      "Philippines"
     ],
     "kind": "place",
     "note": "Fuji last erupted in 1707 and sits about 100 kilometres southwest of Tokyo.",
@@ -84,6 +120,12 @@
       "Pacific",
       "The Pacific"
     ],
+    "choices": [
+      "Pacific Ocean",
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+    ],
     "kind": "place",
     "note": "It covers more surface area than all of Earth's landmasses combined.",
     "family": "geo:pacific"
@@ -95,6 +137,12 @@
     "prompt": "What is the capital city of Australia, chosen as a compromise between Sydney and Melbourne?",
     "answers": [
       "Canberra"
+    ],
+    "choices": [
+      "Canberra",
+      "Sydney",
+      "Melbourne",
+      "Brisbane"
     ],
     "kind": "place",
     "note": "Construction began in 1913 after an international design competition won by Walter and Marion Griffin.",
@@ -110,6 +158,12 @@
       "Strait of Gibraltar",
       "Gibraltar"
     ],
+    "choices": [
+      "Strait of Gibraltar",
+      "Strait of Messina",
+      "Strait of Sicily",
+      "Strait of Bonifacio"
+    ],
     "kind": "place",
     "note": "At its narrowest point, Europe and Africa are only about 14 kilometres apart.",
     "family": "geo:gibraltar"
@@ -121,6 +175,12 @@
     "prompt": "Which country has the longest coastline in the world?",
     "answers": [
       "Canada"
+    ],
+    "choices": [
+      "Canada",
+      "Russia",
+      "Norway",
+      "Indonesia"
     ],
     "kind": "place",
     "note": "Counting its tens of thousands of Arctic islands, it stretches over 200,000 kilometres.",
@@ -135,6 +195,12 @@
     "answers": [
       "Tanzania"
     ],
+    "choices": [
+      "Tanzania",
+      "Kenya",
+      "Uganda",
+      "Ethiopia"
+    ],
     "kind": "place",
     "note": "It is a dormant volcano and the tallest free-standing mountain in the world.",
     "family": "geo:kilimanjaro"
@@ -146,6 +212,12 @@
     "prompt": "Which major city straddles both Europe and Asia across the Bosphorus strait?",
     "answers": [
       "Istanbul"
+    ],
+    "choices": [
+      "Istanbul",
+      "Ankara",
+      "Izmir",
+      "Bursa"
     ],
     "kind": "place",
     "note": "Previously known as Byzantium and Constantinople, it is Turkey's largest city—though Ankara is the capital.",
@@ -159,6 +231,12 @@
     "answers": [
       "Nepal"
     ],
+    "choices": [
+      "Nepal",
+      "Bhutan",
+      "India",
+      "Pakistan"
+    ],
     "kind": "place",
     "note": "Its double-pennant crimson flag represents the Himalayas as well as Hinduism and Buddhism.",
     "family": "geo:nepal-flag"
@@ -170,6 +248,12 @@
     "prompt": "Including its overseas territories, which country spans the most time zones in the world, with twelve?",
     "answers": [
       "France"
+    ],
+    "choices": [
+      "France",
+      "Russia",
+      "United States",
+      "United Kingdom"
     ],
     "kind": "place",
     "note": "Territories from French Polynesia to Réunion stretch French clocks all the way around the globe.",
@@ -185,6 +269,12 @@
       "Danube",
       "Danube River"
     ],
+    "choices": [
+      "The Danube",
+      "The Rhine",
+      "The Elbe",
+      "The Vistula"
+    ],
     "kind": "place",
     "note": "It also passes through four national capitals: Vienna, Bratislava, Budapest, and Belgrade.",
     "family": "geo:danube"
@@ -199,6 +289,12 @@
       "The Vatican",
       "Holy See"
     ],
+    "choices": [
+      "Vatican City",
+      "Monaco",
+      "San Marino",
+      "Nauru"
+    ],
     "kind": "place",
     "note": "At just 0.49 square kilometres, you can walk around its entire border in under an hour.",
     "family": "geo:vatican"
@@ -210,6 +306,12 @@
     "prompt": "In which Middle Eastern country would you find the ancient rose-red rock-carved city of Petra?",
     "answers": [
       "Jordan"
+    ],
+    "choices": [
+      "Jordan",
+      "Israel",
+      "Saudi Arabia",
+      "Syria"
     ],
     "kind": "place",
     "note": "Built by the Nabataeans, Petra's Treasury facade famously stood in for the Canyon of the Crescent Moon in Indiana Jones.",
@@ -225,6 +327,12 @@
       "The Sargasso Sea",
       "Sargasso"
     ],
+    "choices": [
+      "Sargasso Sea",
+      "Labrador Sea",
+      "Irminger Sea",
+      "Celtic Sea"
+    ],
     "kind": "place",
     "note": "It is named after the floating golden-brown Sargassum seaweed that blankets its calm waters.",
     "family": "geo:sargasso",
@@ -237,6 +345,12 @@
     "prompt": "Which mountainous African kingdom is completely surrounded by South Africa?",
     "answers": [
       "Lesotho"
+    ],
+    "choices": [
+      "Lesotho",
+      "Eswatini",
+      "Botswana",
+      "Namibia"
     ],
     "kind": "place",
     "note": "Every point in Lesotho sits at least 1,400 metres above sea level, earning it the nickname 'Kingdom in the Sky'.",
@@ -251,6 +365,12 @@
       "Brasília",
       "Brasilia"
     ],
+    "choices": [
+      "Brasília",
+      "Rio de Janeiro",
+      "São Paulo",
+      "Salvador"
+    ],
     "kind": "place",
     "note": "Urban planner Lúcio Costa and architect Oscar Niemeyer completed its core in just 41 months.",
     "family": "geo:brasilia",
@@ -264,6 +384,12 @@
     "answers": [
       "Siberia"
     ],
+    "choices": [
+      "Siberia",
+      "Kamchatka",
+      "Yakutia",
+      "Caucasus"
+    ],
     "kind": "place",
     "note": "It holds roughly a fifth of all unfrozen freshwater on the planet's surface.",
     "family": "geo:baikal"
@@ -275,6 +401,12 @@
     "prompt": "Which European country is known to its own citizens as 'Suomi'?",
     "answers": [
       "Finland"
+    ],
+    "choices": [
+      "Finland",
+      "Estonia",
+      "Sweden",
+      "Hungary"
     ],
     "kind": "place",
     "note": "Finnish belongs to the Uralic language family, making it a distant cousin of Hungarian and Estonian rather than Swedish.",
@@ -289,6 +421,12 @@
     "answers": [
       "Alaska"
     ],
+    "choices": [
+      "Alaska",
+      "Hawaii",
+      "Maine",
+      "California"
+    ],
     "kind": "place",
     "note": "Semisopochnoi Island lies in the Eastern Hemisphere, technically beating Maine for easternmost longitude.",
     "family": "geo:alaska-meridian"
@@ -301,6 +439,12 @@
     "answers": [
       "Lake Titicaca",
       "Titicaca"
+    ],
+    "choices": [
+      "Lake Titicaca",
+      "Lake Poopó",
+      "Lake Junín",
+      "Lake Chungará"
     ],
     "kind": "place",
     "note": "It sits at 3,812 metres above sea level, where the Uros people famously build floating islands from totora reeds.",
@@ -316,6 +460,12 @@
       "Atacama",
       "The Atacama"
     ],
+    "choices": [
+      "Atacama Desert",
+      "Sechura Desert",
+      "Patagonian Desert",
+      "Monte Desert"
+    ],
     "kind": "place",
     "note": "Some weather stations there have gone decades without recording a single drop of rain.",
     "family": "geo:atacama"
@@ -327,6 +477,12 @@
     "prompt": "Only two countries on Earth are doubly landlocked—meaning you must cross two borders to reach an ocean. One is Liechtenstein; what is the other?",
     "answers": [
       "Uzbekistan"
+    ],
+    "choices": [
+      "Uzbekistan",
+      "Kazakhstan",
+      "Kyrgyzstan",
+      "Tajikistan"
     ],
     "kind": "place",
     "note": "All five of its neighbours are themselves landlocked, though the Caspian Sea is technically an inland basin.",
@@ -340,6 +496,12 @@
     "answers": [
       "Ecuador"
     ],
+    "choices": [
+      "Ecuador",
+      "Peru",
+      "Colombia",
+      "Bolivia"
+    ],
     "kind": "place",
     "note": "Even though Everest is taller above sea level, Chimborazo's peak sticks out over two kilometres farther into space.",
     "family": "geo:chimborazo"
@@ -351,6 +513,12 @@
     "prompt": "What two-word name is given to the oceanic pole of inaccessibility in the South Pacific, farther from land than anywhere else on Earth?",
     "answers": [
       "Point Nemo"
+    ],
+    "choices": [
+      "Point Nemo",
+      "Easter Island",
+      "Pitcairn Island",
+      "Cape Horn"
     ],
     "kind": "place",
     "note": "Named after Jules Verne's Captain Nemo, the nearest humans to it are often astronauts aboard the International Space Station.",
@@ -367,6 +535,12 @@
       "The Congo",
       "Congo"
     ],
+    "choices": [
+      "Congo River",
+      "Nile River",
+      "Niger River",
+      "Zambezi River"
+    ],
     "kind": "place",
     "note": "It is also the deepest measured river on Earth, plunging over 220 metres in places.",
     "family": "geo:congo-river"
@@ -381,6 +555,12 @@
       "Malacca Strait",
       "Malacca"
     ],
+    "choices": [
+      "Strait of Malacca",
+      "Strait of Sunda",
+      "Strait of Singapore",
+      "Strait of Makassar"
+    ],
     "kind": "place",
     "note": "Roughly a quarter of the world's traded goods pass through this narrow channel each year.",
     "family": "geo:malacca"
@@ -392,6 +572,12 @@
     "prompt": "The Darvaza gas crater—nicknamed the 'Door to Hell', burning in the Karakum Desert since the 1970s—is in which Central Asian country?",
     "answers": [
       "Turkmenistan"
+    ],
+    "choices": [
+      "Turkmenistan",
+      "Kyrgyzstan",
+      "Kazakhstan",
+      "Tajikistan"
     ],
     "kind": "place",
     "note": "Soviet geologists reportedly lit the collapsing gas pocket expecting it to burn out in weeks.",
@@ -405,6 +591,12 @@
     "answers": [
       "Svalbard",
       "Spitsbergen"
+    ],
+    "choices": [
+      "Svalbard",
+      "Jan Mayen",
+      "Lofoten",
+      "Vesterålen"
     ],
     "kind": "place",
     "note": "Located on the island of Spitsbergen, the vault safeguards over a million backup crop seed samples.",
@@ -420,6 +612,12 @@
       "Bidasoa River",
       "The Bidasoa"
     ],
+    "choices": [
+      "Bidasoa",
+      "Nivelle",
+      "Adour",
+      "Garonne"
+    ],
     "kind": "place",
     "note": "It is the world's smallest condominium, changing hands quietly every February and August since 1659.",
     "family": "geo:pheasant-island"
@@ -431,6 +629,12 @@
     "prompt": "What is the name of the 2,060-square-kilometre wedge of desert between Egypt and Sudan that neither country claims?",
     "answers": [
       "Bir Tawil"
+    ],
+    "choices": [
+      "Bir Tawil",
+      "Hala'ib Triangle",
+      "Ilemi Triangle",
+      "Abyei Area"
     ],
     "kind": "place",
     "note": "Claiming it would mean giving up the far larger, coastal Hala'ib Triangle—so both nations leave Bir Tawil unclaimed.",
@@ -446,6 +650,12 @@
       "Titanic",
       "The Titanic"
     ],
+    "choices": [
+      "RMS Titanic",
+      "RMS Lusitania",
+      "RMS Olympic",
+      "RMS Britannic"
+    ],
     "kind": "text",
     "note": "Its wreck was finally located on the seabed in 1985 by Robert Ballard's expedition.",
     "family": "hist:titanic",
@@ -459,6 +669,12 @@
     "answers": [
       "1969"
     ],
+    "choices": [
+      "1969",
+      "1968",
+      "1971",
+      "1972"
+    ],
     "kind": "year",
     "note": "Neil Armstrong stepped onto the Sea of Tranquillity on 20 July 1969.",
     "family": "hist:apollo11"
@@ -471,6 +687,12 @@
     "answers": [
       "Julius Caesar",
       "Gaius Julius Caesar"
+    ],
+    "choices": [
+      "Julius Caesar",
+      "Pompey Magnus",
+      "Marcus Crassus",
+      "Mark Antony"
     ],
     "kind": "name",
     "note": "He was stabbed in the Theatre of Pompey, not the Senate House, which was under repair.",
@@ -486,6 +708,12 @@
       "Berlin Wall",
       "The Berlin Wall"
     ],
+    "choices": [
+      "Berlin Wall",
+      "Peace Walls",
+      "Green Line",
+      "Inner German Border"
+    ],
     "kind": "place",
     "note": "An East German official accidentally announced border crossings were open 'immediately' during a live press conference.",
     "family": "hist:berlin-wall"
@@ -499,6 +727,12 @@
       "Henry VIII",
       "King Henry VIII",
       "Henry the Eighth"
+    ],
+    "choices": [
+      "Henry VIII",
+      "Henry VII",
+      "Edward VI",
+      "Charles I"
     ],
     "kind": "name",
     "note": "The rhyme 'divorced, beheaded, died, divorced, beheaded, survived' summarises all six marriages.",
@@ -514,6 +748,12 @@
     "answers": [
       "Pompeii"
     ],
+    "choices": [
+      "Pompeii",
+      "Ostia",
+      "Capua",
+      "Paestum"
+    ],
     "kind": "place",
     "note": "Nearby Herculaneum was buried in the same eruption, preserving even wooden furniture and loaves of bread.",
     "family": "hist:pompeii",
@@ -527,6 +767,12 @@
     "answers": [
       "Amelia Earhart"
     ],
+    "choices": [
+      "Amelia Earhart",
+      "Amy Johnson",
+      "Beryl Markham",
+      "Harriet Quimby"
+    ],
     "kind": "name",
     "note": "She landed in a pasture in Northern Ireland in May 1932, nearly 15 hours after leaving Newfoundland.",
     "family": "hist:earhart"
@@ -538,6 +784,12 @@
     "prompt": "In which year did William the Conqueror win the Battle of Hastings?",
     "answers": [
       "1066"
+    ],
+    "choices": [
+      "1066",
+      "1016",
+      "1087",
+      "1100"
     ],
     "kind": "year",
     "note": "King Harold II had marched south after defeating a Viking invasion at Stamford Bridge less than three weeks earlier.",
@@ -551,6 +803,12 @@
     "answers": [
       "Joan of Arc",
       "Jeanne d'Arc"
+    ],
+    "choices": [
+      "Joan of Arc",
+      "Yolande of Aragon",
+      "Margaret of Anjou",
+      "Isabella of France"
     ],
     "kind": "name",
     "note": "She was burned at the stake in Rouen at age 19 and canonised as a saint nearly 500 years later.",
@@ -567,6 +825,12 @@
       "Rosetta Stone",
       "The Rosetta Stone"
     ],
+    "choices": [
+      "Rosetta Stone",
+      "Palermo Stone",
+      "Narmer Palette",
+      "Merneptah Stele"
+    ],
     "kind": "text",
     "note": "It carries the same royal decree in three scripts: hieroglyphs, Demotic, and Ancient Greek.",
     "family": "hist:rosetta-stone"
@@ -581,6 +845,12 @@
       "The Mongol Empire",
       "Mongols"
     ],
+    "choices": [
+      "Mongol Empire",
+      "Timurid Empire",
+      "Ottoman Empire",
+      "Mughal Empire"
+    ],
     "kind": "text",
     "note": "Under his descendants, it became the largest contiguous land empire in human history.",
     "family": "hist:mongol-empire"
@@ -593,6 +863,12 @@
     "answers": [
       "Magna Carta",
       "The Magna Carta"
+    ],
+    "choices": [
+      "Magna Carta",
+      "Charter of Liberties",
+      "Provisions of Oxford",
+      "Petition of Right"
     ],
     "kind": "text",
     "note": "Pope Innocent III annulled it within months, yet it was reissued and endured for eight centuries.",
@@ -608,6 +884,12 @@
       "Saint Helena",
       "St Helena"
     ],
+    "choices": [
+      "Saint Helena",
+      "Ascension Island",
+      "Tristan da Cunha",
+      "Falkland Islands"
+    ],
     "kind": "place",
     "note": "After escaping his first exile on Elba, the British sent him 1,900 kilometres off the coast of Africa to be sure.",
     "family": "hist:saint-helena"
@@ -619,6 +901,12 @@
     "prompt": "Which British nurse earned the nickname 'The Lady with the Lamp' during the Crimean War?",
     "answers": [
       "Florence Nightingale"
+    ],
+    "choices": [
+      "Florence Nightingale",
+      "Mary Seacole",
+      "Betsy Cadwaladr",
+      "Mary Stanley"
     ],
     "kind": "name",
     "note": "She was also a pioneering statistician who invented the polar area diagram to argue for hospital hygiene.",
@@ -633,6 +921,12 @@
     "answers": [
       "Rosa Parks"
     ],
+    "choices": [
+      "Rosa Parks",
+      "Claudette Colvin",
+      "Daisy Bates",
+      "Ella Baker"
+    ],
     "kind": "name",
     "note": "Nine months earlier, 15-year-old Claudette Colvin had been arrested for the exact same act of defiance.",
     "family": "hist:rosa-parks",
@@ -645,6 +939,12 @@
     "prompt": "Which German goldsmith invented the movable-type printing press in Europe around 1440?",
     "answers": [
       "Johannes Gutenberg"
+    ],
+    "choices": [
+      "Johannes Gutenberg",
+      "Peter Schöffer",
+      "Johannes Fust",
+      "Johann Mentelin"
     ],
     "kind": "name",
     "note": "Movable type had already been invented in China centuries earlier, but Gutenberg's alloy and screw press sparked a publishing explosion.",
@@ -660,6 +960,12 @@
       "Hannibal",
       "Hannibal Barca"
     ],
+    "choices": [
+      "Hannibal",
+      "Mago",
+      "Hamilcar",
+      "Hasdrubal"
+    ],
     "kind": "name",
     "note": "Most of the 37 elephants died in the snows, but his daring crossing stunned Rome at the Battle of Cannae.",
     "family": "hist:hannibal",
@@ -673,6 +979,12 @@
     "answers": [
       "Bletchley Park"
     ],
+    "choices": [
+      "Bletchley Park",
+      "Beaumanor Hall",
+      "Whaddon Hall",
+      "Chicksands Priory"
+    ],
     "kind": "place",
     "note": "Around three-quarters of Bletchley Park's wartime workforce were women, operating machines and decoding traffic.",
     "family": "hist:bletchley-park"
@@ -685,6 +997,12 @@
     "answers": [
       "Emu",
       "Emus"
+    ],
+    "choices": [
+      "Emu",
+      "Cassowary",
+      "Penguin",
+      "Malleefowl"
     ],
     "kind": "text",
     "note": "In the Great Emu War, the birds proved too fast and dispersed; bounties eventually replaced the army.",
@@ -701,6 +1019,12 @@
       "Inca",
       "Incas"
     ],
+    "choices": [
+      "Inca Empire",
+      "Chimú Empire",
+      "Wari Empire",
+      "Tiwanaku Empire"
+    ],
     "kind": "text",
     "note": "Its dry-stone walls fit together so tightly that a knife blade cannot slip between the blocks.",
     "family": "hist:inca"
@@ -712,6 +1036,12 @@
     "prompt": "The shortest recorded war in history lasted around 38 minutes in 1896 between Britain and which East African sultanate?",
     "answers": [
       "Zanzibar"
+    ],
+    "choices": [
+      "Zanzibar",
+      "Mombasa",
+      "Pemba",
+      "Kilwa"
     ],
     "kind": "place",
     "note": "British warships shelled the palace into submission before breakfast; Zanzibar is now part of Tanzania.",
@@ -726,6 +1056,12 @@
       "Tulip Mania",
       "Tulipomania"
     ],
+    "choices": [
+      "Tulip Mania",
+      "Hyacinth Mania",
+      "Orchid Mania",
+      "Fern Craze"
+    ],
     "kind": "text",
     "note": "The rarest striped 'Semper Augustus' bulbs owed their striking petals to a plant virus.",
     "family": "hist:tulip-mania",
@@ -738,6 +1074,12 @@
     "prompt": "Which country became the first self-governing nation in the world to grant women the right to vote in national elections, in 1893?",
     "answers": [
       "New Zealand"
+    ],
+    "choices": [
+      "New Zealand",
+      "Australia",
+      "Denmark",
+      "Norway"
     ],
     "kind": "place",
     "note": "Suffragist Kate Sheppard led a petition signed by nearly a quarter of the country's adult women.",
@@ -753,6 +1095,12 @@
       "Operation Overlord",
       "Overlord"
     ],
+    "choices": [
+      "Operation Overlord",
+      "Operation Torch",
+      "Operation Dragoon",
+      "Operation Husky"
+    ],
     "kind": "text",
     "note": "The naval crossing phase itself was codenamed Operation Neptune.",
     "family": "hist:overlord"
@@ -765,6 +1113,12 @@
     "answers": [
       "Balfour Declaration",
       "The Balfour Declaration"
+    ],
+    "choices": [
+      "Balfour Declaration",
+      "Sykes-Picot Agreement",
+      "McMahon Correspondence",
+      "San Remo Resolution"
     ],
     "kind": "text",
     "note": "Written by Arthur Balfour to Lord Rothschild, the entire declaration was only 67 words long.",
@@ -779,6 +1133,12 @@
     "answers": [
       "Mansa Musa",
       "Musa I"
+    ],
+    "choices": [
+      "Mansa Musa",
+      "Sundiata Keita",
+      "Mansa Suleyman",
+      "Abu Bakr II"
     ],
     "kind": "name",
     "note": "His entourage reportedly gave away so much gold in Cairo that it depressed the metal's value for years.",
@@ -795,6 +1155,12 @@
       "The Zimmermann Telegram",
       "Zimmermann Note"
     ],
+    "choices": [
+      "Zimmermann Telegram",
+      "Willy-Nicky Telegrams",
+      "Sussex Pledge",
+      "Blank Cheque"
+    ],
     "kind": "text",
     "note": "British intelligence intercepted and decoded it, revealing Germany's offer to help Mexico reclaim Texas, New Mexico, and Arizona.",
     "family": "hist:zimmermann",
@@ -807,6 +1173,12 @@
     "prompt": "Who was the only US president to serve two non-consecutive terms before Donald Trump?",
     "answers": [
       "Grover Cleveland"
+    ],
+    "choices": [
+      "Grover Cleveland",
+      "Benjamin Harrison",
+      "Chester Arthur",
+      "William McKinley"
     ],
     "kind": "name",
     "note": "He was both the 22nd and 24th president, bookending Benjamin Harrison's single term.",
@@ -821,6 +1193,12 @@
       "Treaty of Ghent",
       "Ghent"
     ],
+    "choices": [
+      "Treaty of Ghent",
+      "Treaty of Brussels",
+      "Treaty of Antwerp",
+      "Treaty of Bruges"
+    ],
     "kind": "text",
     "note": "News travelled so slowly across the Atlantic that the Battle of New Orleans was fought two weeks after peace was signed.",
     "family": "hist:ghent"
@@ -832,6 +1210,12 @@
     "prompt": "In 1618, Protestant nobles threw Catholic officials out of a third-storey window in which European city, helping spark the Thirty Years' War?",
     "answers": [
       "Prague"
+    ],
+    "choices": [
+      "Prague",
+      "Vienna",
+      "Magdeburg",
+      "Heidelberg"
     ],
     "kind": "place",
     "note": "Known as the Defenestration of Prague, all three officials survived—Protestants credited a dung heap, Catholics credited angels.",
@@ -846,6 +1230,12 @@
       "Wu Zetian",
       "Empress Wu"
     ],
+    "choices": [
+      "Wu Zetian",
+      "Empress Wei",
+      "Princess Taiping",
+      "Yang Guifei"
+    ],
     "kind": "name",
     "note": "She rose from a junior concubine to found her own Zhou dynasty, ruling from 690 to 705.",
     "family": "hist:wu-zetian",
@@ -858,6 +1248,12 @@
     "prompt": "Which Moroccan scholar and explorer dictated the 'Rihla' after travelling roughly 117,000 kilometres across Africa, Asia, and Europe in the 14th century?",
     "answers": [
       "Ibn Battuta"
+    ],
+    "choices": [
+      "Ibn Battuta",
+      "Ibn Khaldun",
+      "Muhammad al-Idrisi",
+      "Leo Africanus"
     ],
     "kind": "name",
     "note": "His journeys lasted 29 years and covered roughly three times the distance Marco Polo travelled.",
@@ -874,6 +1270,12 @@
       "The War of Jenkins' Ear",
       "War of Jenkins Ear"
     ],
+    "choices": [
+      "War of Jenkins' Ear",
+      "War of the Hats",
+      "Potato War",
+      "War of the Polish Succession"
+    ],
     "kind": "text",
     "note": "Captain Robert Jenkins reportedly presented his pickled ear in a jar before a shocked House of Commons committee.",
     "family": "hist:jenkins-ear"
@@ -885,6 +1287,12 @@
     "prompt": "Which Italian city-state defeated Bologna in the real 1325 'War of the Bucket'—and still keeps the stolen oak well-bucket on display today?",
     "answers": [
       "Modena"
+    ],
+    "choices": [
+      "Modena",
+      "Ferrara",
+      "Parma",
+      "Mantua"
     ],
     "kind": "place",
     "note": "Modenese soldiers raided Bologna's central well for the bucket as a cheeky trophy during a wider Guelph-versus-Ghibelline feud.",
@@ -899,6 +1307,12 @@
     "answers": [
       "Mars"
     ],
+    "choices": [
+      "Mars",
+      "Venus",
+      "Mercury",
+      "Jupiter"
+    ],
     "kind": "text",
     "note": "Its rusty tint comes from iron oxide dust blanketing the surface.",
     "family": "sci:mars"
@@ -910,6 +1324,12 @@
     "prompt": "What is the chemical formula for water?",
     "answers": [
       "H2O"
+    ],
+    "choices": [
+      "H2O",
+      "H2O2",
+      "CO2",
+      "NH3"
     ],
     "kind": "formula",
     "note": "Two hydrogen atoms bonded to one oxygen atom—still the only common substance found naturally as solid, liquid, and gas on Earth.",
@@ -924,6 +1344,12 @@
       "Gravity",
       "Gravitation"
     ],
+    "choices": [
+      "Gravity",
+      "Electromagnetism",
+      "Magnetism",
+      "Centrifugal force"
+    ],
     "kind": "text",
     "note": "Despite holding galaxies together, gravity is by far the weakest of the four fundamental forces of nature.",
     "family": "sci:gravity"
@@ -935,6 +1361,12 @@
     "prompt": "Which planet is most famous for its dazzling icy ring system, visible even through a small backyard telescope?",
     "answers": [
       "Saturn"
+    ],
+    "choices": [
+      "Saturn",
+      "Jupiter",
+      "Uranus",
+      "Neptune"
     ],
     "kind": "text",
     "note": "Jupiter, Uranus, and Neptune also have rings, though theirs are far fainter and darker.",
@@ -948,6 +1380,12 @@
     "answers": [
       "Nitrogen"
     ],
+    "choices": [
+      "Nitrogen",
+      "Oxygen",
+      "Argon",
+      "Carbon dioxide"
+    ],
     "kind": "text",
     "note": "Oxygen is a distant second at about 21%, with argon in third place at nearly 1%.",
     "family": "sci:nitrogen-air"
@@ -959,6 +1397,12 @@
     "prompt": "What is the hardest naturally occurring mineral on the Mohs scale?",
     "answers": [
       "Diamond"
+    ],
+    "choices": [
+      "Diamond",
+      "Corundum",
+      "Topaz",
+      "Quartz"
     ],
     "kind": "text",
     "note": "It sits at 10 on the Mohs scale—and shares its exact chemical element, carbon, with soft pencil graphite.",
@@ -972,6 +1416,12 @@
     "answers": [
       "100"
     ],
+    "choices": [
+      "100",
+      "90",
+      "110",
+      "80"
+    ],
     "kind": "number",
     "note": "Up on the summit of Mount Everest, lower air pressure drops water's boiling point to around 68°C.",
     "family": "sci:boiling-point"
@@ -983,6 +1433,12 @@
     "prompt": "What is the name of the process by which green plants use sunlight to convert carbon dioxide and water into food?",
     "answers": [
       "Photosynthesis"
+    ],
+    "choices": [
+      "Photosynthesis",
+      "Chemosynthesis",
+      "Respiration",
+      "Transpiration"
     ],
     "kind": "text",
     "note": "Chlorophyll absorbs red and blue light while reflecting green—which is why leaves look green to us.",
@@ -997,6 +1453,12 @@
       "Mercury",
       "Quicksilver"
     ],
+    "choices": [
+      "Mercury",
+      "Gallium",
+      "Caesium",
+      "Rubidium"
+    ],
     "kind": "text",
     "note": "Its chemical symbol Hg comes from the Greek 'hydrargyrum', meaning liquid silver.",
     "family": "sci:mercury"
@@ -1010,6 +1472,12 @@
       "Vitamin D",
       "D"
     ],
+    "choices": [
+      "Vitamin D",
+      "Vitamin A",
+      "Vitamin C",
+      "Vitamin K"
+    ],
     "kind": "text",
     "note": "Technically it acts more like a hormone than a classic vitamin once converted by the liver and kidneys.",
     "family": "sci:vitamin-d"
@@ -1021,6 +1489,12 @@
     "prompt": "Which Scottish scientist accidentally discovered penicillin in 1928 after leaving a petri dish unattended on holiday?",
     "answers": [
       "Alexander Fleming"
+    ],
+    "choices": [
+      "Alexander Fleming",
+      "Howard Florey",
+      "Joseph Lister",
+      "Edward Jenner"
     ],
     "kind": "name",
     "note": "He returned to find a stray speck of mould dissolving all the bacteria around it.",
@@ -1035,6 +1509,12 @@
       "Mitochondria",
       "Mitochondrion"
     ],
+    "choices": [
+      "Mitochondria",
+      "Chloroplast",
+      "Nucleus",
+      "Ribosome"
+    ],
     "kind": "text",
     "note": "Mitochondria carry their own tiny ring of DNA, inherited almost exclusively from your mother.",
     "family": "sci:mitochondria"
@@ -1046,6 +1526,12 @@
     "prompt": "How many bones are in a typical adult human skeleton?",
     "answers": [
       "206"
+    ],
+    "choices": [
+      "206",
+      "270",
+      "213",
+      "260"
     ],
     "kind": "number",
     "note": "Babies are born with roughly 270 bones, many of which fuse together as we grow.",
@@ -1059,6 +1545,12 @@
     "answers": [
       "Venus"
     ],
+    "choices": [
+      "Venus",
+      "Mercury",
+      "Mars",
+      "Jupiter"
+    ],
     "kind": "text",
     "note": "Its crushing carbon dioxide atmosphere creates a runaway greenhouse effect averaging around 465°C.",
     "family": "sci:venus-heat"
@@ -1070,6 +1562,12 @@
     "prompt": "Which chemical element has the symbol Au, taken from the Latin word 'aurum'?",
     "answers": [
       "Gold"
+    ],
+    "choices": [
+      "Gold",
+      "Silver",
+      "Copper",
+      "Lead"
     ],
     "kind": "text",
     "note": "Almost all of Earth's accessible gold arrived via ancient meteorite bombardments long after the core formed.",
@@ -1086,6 +1584,12 @@
       "Marie Sklodowska Curie",
       "Maria Sklodowska-Curie"
     ],
+    "choices": [
+      "Marie Curie",
+      "Linus Pauling",
+      "John Bardeen",
+      "Frederick Sanger"
+    ],
     "kind": "name",
     "note": "She won Physics in 1903 (shared with Pierre Curie and Henri Becquerel) and Chemistry solo in 1911.",
     "family": "sci:marie-curie",
@@ -1101,6 +1605,12 @@
       "minus 40",
       "negative 40"
     ],
+    "choices": [
+      "-40",
+      "-30",
+      "-50",
+      "-20"
+    ],
     "kind": "number",
     "note": "That is cold enough to freeze liquid mercury solid (-38.8°C).",
     "family": "sci:minus-40"
@@ -1112,6 +1622,12 @@
     "prompt": "Which noble gas was discovered in the Sun's spectrum in 1868 nearly three decades before it was ever found on Earth?",
     "answers": [
       "Helium"
+    ],
+    "choices": [
+      "Helium",
+      "Neon",
+      "Argon",
+      "Krypton"
     ],
     "kind": "text",
     "note": "Its name comes from Helios, the Greek god of the Sun.",
@@ -1125,6 +1641,12 @@
     "answers": [
       "Schrödinger's cat",
       "Schrodinger's cat"
+    ],
+    "choices": [
+      "Schrödinger's cat",
+      "Quantum Cheshire cat",
+      "Wigner's friend",
+      "Maxwell's demon"
     ],
     "kind": "text",
     "note": "Erwin Schrödinger actually devised it in 1935 to mock how absurd the Copenhagen interpretation sounded at everyday scales.",
@@ -1141,6 +1663,12 @@
       "The Doppler effect",
       "Doppler shift"
     ],
+    "choices": [
+      "Doppler effect",
+      "Photoelectric effect",
+      "Compton effect",
+      "Zeeman effect"
+    ],
     "kind": "text",
     "note": "Astronomers use the exact same effect on light—redshift—to measure how fast distant galaxies are receding.",
     "family": "sci:doppler"
@@ -1152,6 +1680,12 @@
     "prompt": "What is the largest moon orbiting Saturn, and the only moon in the Solar System with a thick atmosphere?",
     "answers": [
       "Titan"
+    ],
+    "choices": [
+      "Titan",
+      "Rhea",
+      "Iapetus",
+      "Enceladus"
     ],
     "kind": "text",
     "note": "It has lakes and rivers of liquid methane and ethane, and the Huygens probe landed on it in 2005.",
@@ -1167,6 +1701,12 @@
       "Event horizon",
       "The event horizon"
     ],
+    "choices": [
+      "Event horizon",
+      "Photon sphere",
+      "Accretion disk",
+      "Ergosphere"
+    ],
     "kind": "text",
     "note": "In 2019, the Event Horizon Telescope released the first direct image of the glowing ring around M87's black hole.",
     "family": "sci:event-horizon"
@@ -1181,6 +1721,12 @@
       "Scoville",
       "Scoville heat units"
     ],
+    "choices": [
+      "Scoville scale",
+      "ASTA scale",
+      "Brix scale",
+      "Bloom scale"
+    ],
     "kind": "text",
     "note": "Pharmacist Wilbur Scoville invented it in 1912 by having human tasters sip increasingly diluted pepper-sugar water.",
     "family": "sci:scoville"
@@ -1194,6 +1740,12 @@
       "Higgs boson",
       "The Higgs boson"
     ],
+    "choices": [
+      "Higgs boson",
+      "W boson",
+      "Z boson",
+      "Gluon"
+    ],
     "kind": "text",
     "note": "Physicist Leon Lederman reportedly wanted to call it the 'goddamn particle' because it was so elusive, before his publisher shortened it.",
     "family": "sci:higgs-boson"
@@ -1205,6 +1757,12 @@
     "prompt": "Which British chemist's X-ray diffraction image 'Photo 51' was crucial to uncovering the double-helix structure of DNA?",
     "answers": [
       "Rosalind Franklin"
+    ],
+    "choices": [
+      "Rosalind Franklin",
+      "Maurice Wilkins",
+      "James Watson",
+      "Francis Crick"
     ],
     "kind": "name",
     "note": "She died of cancer in 1958, four years before Watson, Crick, and Wilkins received the Nobel Prize.",
@@ -1221,6 +1779,12 @@
       "Stirrup",
       "Stirrup bone"
     ],
+    "choices": [
+      "Stapes",
+      "Malleus",
+      "Incus",
+      "Lenticular"
+    ],
     "kind": "text",
     "note": "Named after its stirrup shape, it measures only about three millimetres long.",
     "family": "sci:stapes"
@@ -1232,6 +1796,12 @@
     "prompt": "Which element melts just above room temperature at 29.8°C—so a solid spoon made of it will melt in the palm of your hand or a cup of hot tea?",
     "answers": [
       "Gallium"
+    ],
+    "choices": [
+      "Gallium",
+      "Caesium",
+      "Rubidium",
+      "Mercury"
     ],
     "kind": "text",
     "note": "Practical-joking chemists have long cast spoons out of gallium to baffle unsuspecting tea drinkers.",
@@ -1246,6 +1816,12 @@
       "Cherenkov radiation",
       "Cerenkov radiation"
     ],
+    "choices": [
+      "Cherenkov radiation",
+      "Hawking radiation",
+      "Synchrotron radiation",
+      "Cyclotron radiation"
+    ],
     "kind": "text",
     "note": "It is essentially the optical equivalent of a sonic boom, named after Soviet physicist Pavel Cherenkov.",
     "family": "sci:cherenkov"
@@ -1259,6 +1835,12 @@
       "Leidenfrost effect",
       "The Leidenfrost effect"
     ],
+    "choices": [
+      "Leidenfrost effect",
+      "Marangoni effect",
+      "Mpemba effect",
+      "Coanda effect"
+    ],
     "kind": "text",
     "note": "Described by German doctor Johann Gottlob Leidenfrost in 1756, the insulating vapour layer actually makes the droplet evaporate much more slowly.",
     "family": "sci:leidenfrost"
@@ -1271,6 +1853,12 @@
     "answers": [
       "Heliopause",
       "The heliopause"
+    ],
+    "choices": [
+      "Heliopause",
+      "Heliosheath",
+      "Termination shock",
+      "Bow shock"
     ],
     "kind": "text",
     "note": "Voyager 1 is now over 24 billion kilometres away and still sends back faint radio signals.",
@@ -1286,6 +1874,12 @@
       "The Roche limit",
       "Roche radius"
     ],
+    "choices": [
+      "Roche limit",
+      "Lagrange point",
+      "Laplace resonance",
+      "Cassini division"
+    ],
     "kind": "text",
     "note": "Saturn's iconic rings all orbit inside the planet's Roche limit—likely the shredded remains of an ancient icy moon or comet.",
     "family": "sci:roche-limit"
@@ -1300,6 +1894,12 @@
       "Mohorovicic discontinuity",
       "Moho"
     ],
+    "choices": [
+      "Mohorovičić discontinuity",
+      "Gutenberg discontinuity",
+      "Lehmann discontinuity",
+      "Conrad discontinuity"
+    ],
     "kind": "text",
     "note": "Geologists mercifully abbreviate Andrija Mohorovičić's 1909 discovery to simply 'the Moho'.",
     "family": "sci:moho"
@@ -1313,6 +1913,12 @@
       "Mpemba effect",
       "The Mpemba effect"
     ],
+    "choices": [
+      "Mpemba effect",
+      "Soret effect",
+      "Dufour effect",
+      "Kaye effect"
+    ],
     "kind": "text",
     "note": "Erasto Mpemba noticed it while making ice cream at school; Aristotle had remarked on the same quirk over 2,000 years earlier.",
     "family": "sci:mpemba"
@@ -1325,6 +1931,12 @@
     "answers": [
       "'Oumuamua",
       "Oumuamua"
+    ],
+    "choices": [
+      "'Oumuamua",
+      "Haumea",
+      "Hi'iaka",
+      "Namaka"
     ],
     "kind": "text",
     "note": "Spotted by Hawaii's Pan-STARRS telescope, the elongated reddish rock sped past the Sun and will never return.",
@@ -1340,6 +1952,12 @@
       "Panda",
       "Panda bear"
     ],
+    "choices": [
+      "Giant panda",
+      "Asiatic black bear",
+      "Sloth bear",
+      "Sun bear"
+    ],
     "kind": "text",
     "note": "Despite eating bamboo all day, pandas still have the short digestive tract of a carnivore—so they have to eat up to 12 hours a day.",
     "family": "nat:panda"
@@ -1352,6 +1970,12 @@
     "answers": [
       "Cheetah"
     ],
+    "choices": [
+      "Cheetah",
+      "Leopard",
+      "Cougar",
+      "Jaguar"
+    ],
     "kind": "text",
     "note": "Unlike lions and tigers, cheetahs cannot roar—they chirp, purr, and meow like oversized house cats.",
     "family": "nat:cheetah"
@@ -1363,6 +1987,12 @@
     "prompt": "Which tall African mammal uses its long neck and prehensile purple tongue to browse leaves from acacia trees?",
     "answers": [
       "Giraffe"
+    ],
+    "choices": [
+      "Giraffe",
+      "Okapi",
+      "Gerenuk",
+      "Greater kudu"
     ],
     "kind": "text",
     "note": "Despite their towering necks, giraffes have the exact same number of neck vertebrae as humans: seven.",
@@ -1377,6 +2007,12 @@
       "Blue whale",
       "The blue whale"
     ],
+    "choices": [
+      "Blue whale",
+      "Fin whale",
+      "Sperm whale",
+      "Humpback whale"
+    ],
     "kind": "text",
     "note": "Its tongue alone can weigh as much as an elephant, and its heart is roughly the size of a small car.",
     "family": "nat:blue-whale",
@@ -1390,6 +2026,12 @@
     "answers": [
       "Octopus"
     ],
+    "choices": [
+      "Octopus",
+      "Squid",
+      "Cuttlefish",
+      "Nautilus"
+    ],
     "kind": "text",
     "note": "Two hearts pump blood to the gills while the third pumps it to the rest of the body—and stops beating when the octopus swims.",
     "family": "nat:octopus"
@@ -1401,6 +2043,12 @@
     "prompt": "Which bird is the largest living species of bird in the world, unable to fly but able to outrun a horse?",
     "answers": [
       "Ostrich"
+    ],
+    "choices": [
+      "Ostrich",
+      "Emu",
+      "Cassowary",
+      "Rhea"
     ],
     "kind": "text",
     "note": "An ostrich's eye is roughly the size of a billiard ball—larger than its own brain.",
@@ -1414,6 +2062,12 @@
     "answers": [
       "Flamingo"
     ],
+    "choices": [
+      "Flamingo",
+      "Roseate spoonbill",
+      "Scarlet ibis",
+      "Glossy ibis"
+    ],
     "kind": "text",
     "note": "The pink comes from carotenoid pigments—the same family of pigments that makes carrots orange.",
     "family": "nat:flamingo"
@@ -1425,6 +2079,12 @@
     "prompt": "Which famous colour-changing reptile can swivel its two eyes independently in different directions?",
     "answers": [
       "Chameleon"
+    ],
+    "choices": [
+      "Chameleon",
+      "Anole",
+      "Gecko",
+      "Iguana"
     ],
     "kind": "text",
     "note": "They mostly shift colour for social signalling and temperature control rather than pure camouflage.",
@@ -1440,6 +2100,12 @@
       "Bats",
       "Bat"
     ],
+    "choices": [
+      "Bats",
+      "Flying squirrels",
+      "Sugar gliders",
+      "Colugos"
+    ],
     "kind": "text",
     "note": "Flying squirrels and sugar gliders only glide; bats make up around a fifth of all mammal species on Earth.",
     "family": "nat:bats",
@@ -1453,6 +2119,12 @@
     "answers": [
       "Hummingbird",
       "Hummingbirds"
+    ],
+    "choices": [
+      "Hummingbird",
+      "Swift",
+      "Sunbird",
+      "Kingfisher"
     ],
     "kind": "text",
     "note": "Some species flap their wings up to 80 times a second, burning so much energy they enter mini-hibernation every night.",
@@ -1468,6 +2140,12 @@
       "Platypus",
       "Duck-billed platypus"
     ],
+    "choices": [
+      "Platypus",
+      "Echidna",
+      "Numbat",
+      "Quoll"
+    ],
     "kind": "text",
     "note": "When the first specimen arrived in London in 1799, British naturalists tried to pry the bill off, convinced it was a prank.",
     "family": "nat:platypus"
@@ -1480,6 +2158,12 @@
     "answers": [
       "Koala",
       "Koala bear"
+    ],
+    "choices": [
+      "Koala",
+      "Wombat",
+      "Tree kangaroo",
+      "Greater glider"
     ],
     "kind": "text",
     "note": "Their eucalyptus diet is toxic and low in calories, which explains all that napping.",
@@ -1494,6 +2178,12 @@
       "Murder",
       "A murder"
     ],
+    "choices": [
+      "Murder",
+      "Unkindness",
+      "Parliament",
+      "Murmuration"
+    ],
     "kind": "text",
     "note": "The poetic term dates back to 15th-century English hunting books—and crows are clever enough to hold grudges against human faces.",
     "family": "nat:murder-crows"
@@ -1505,6 +2195,12 @@
     "prompt": "Which burrowing Australian marsupial famously produces cube-shaped droppings?",
     "answers": [
       "Wombat"
+    ],
+    "choices": [
+      "Wombat",
+      "Bandicoot",
+      "Bilby",
+      "Quokka"
     ],
     "kind": "text",
     "note": "The flat sides stop their poo from rolling off rocks and logs, where wombats stack them to mark territory.",
@@ -1519,6 +2215,12 @@
       "Seahorse",
       "Sea horse"
     ],
+    "choices": [
+      "Seahorse",
+      "Cardinalfish",
+      "Leafy seadragon",
+      "Weedy seadragon"
+    ],
     "kind": "text",
     "note": "Seahorses are also among the slowest swimming fish in the sea—and have no stomach, so they graze almost constantly.",
     "family": "nat:seahorse"
@@ -1530,6 +2232,12 @@
     "prompt": "What is the world's largest living lizard, native to a handful of Indonesian islands?",
     "answers": [
       "Komodo dragon"
+    ],
+    "choices": [
+      "Komodo dragon",
+      "Water monitor",
+      "Timor monitor",
+      "Earless monitor"
     ],
     "kind": "text",
     "note": "Growing up to three metres long, they pack both serrated teeth and venom glands in their lower jaw.",
@@ -1543,6 +2251,12 @@
     "answers": [
       "Narwhal"
     ],
+    "choices": [
+      "Narwhal",
+      "Beluga",
+      "Bowhead whale",
+      "Right whale"
+    ],
     "kind": "text",
     "note": "Medieval traders used to sell narwhal tusks across Europe as genuine unicorn horns for astronomical sums.",
     "family": "nat:narwhal"
@@ -1554,6 +2268,12 @@
     "prompt": "What is the largest living species of rodent in the world, native to South America and famously chilled-out around other animals?",
     "answers": [
       "Capybara"
+    ],
+    "choices": [
+      "Capybara",
+      "Mara",
+      "Paca",
+      "Coypu"
     ],
     "kind": "text",
     "note": "Related to guinea pigs, capybaras are semi-aquatic and can stay submerged underwater for up to five minutes.",
@@ -1568,6 +2288,12 @@
     "answers": [
       "Venus flytrap"
     ],
+    "choices": [
+      "Venus flytrap",
+      "Pitcher plant",
+      "Sundew",
+      "Bladderwort"
+    ],
     "kind": "text",
     "note": "Waiting for two touches within about 20 seconds stops the plant wasting energy on raindrops or blowing leaves.",
     "family": "nat:venus-flytrap"
@@ -1581,6 +2307,12 @@
       "Tardigrade",
       "Tardigrades"
     ],
+    "choices": [
+      "Tardigrade",
+      "Rotifer",
+      "Nematode",
+      "Copepod"
+    ],
     "kind": "text",
     "note": "When dried out, they curl into an almost indestructible glass-like state called a tun.",
     "family": "nat:tardigrade"
@@ -1592,6 +2324,12 @@
     "prompt": "Which critically endangered Mexican salamander is famous for staying in its feathery-gilled juvenile form for life and regrowing entire limbs?",
     "answers": [
       "Axolotl"
+    ],
+    "choices": [
+      "Axolotl",
+      "Olm",
+      "Mudpuppy",
+      "Greater siren"
     ],
     "kind": "text",
     "note": "Wild axolotls survive only in the remnants of Lake Xochimilco near Mexico City, though millions live in labs and aquariums.",
@@ -1605,6 +2343,12 @@
     "answers": [
       "Arctic tern"
     ],
+    "choices": [
+      "Arctic tern",
+      "Antarctic tern",
+      "Arctic skua",
+      "South Polar skua"
+    ],
     "kind": "text",
     "note": "Over a 30-year lifetime, a single Arctic tern flies roughly the equivalent of three round trips to the Moon.",
     "family": "nat:arctic-tern"
@@ -1616,6 +2360,12 @@
     "prompt": "Which scaly, ant-eating mammal curls into an armoured ball when threatened and is the world's most trafficked mammal?",
     "answers": [
       "Pangolin"
+    ],
+    "choices": [
+      "Pangolin",
+      "Armadillo",
+      "Anteater",
+      "Aardvark"
     ],
     "kind": "text",
     "note": "Its overlapping scales are made of keratin—the exact same protein as human fingernails.",
@@ -1632,6 +2382,12 @@
       "Amorphophallus titanum",
       "Rafflesia"
     ],
+    "choices": [
+      "Corpse flower",
+      "Starfish flower",
+      "Stink lily",
+      "Dead-horse arum"
+    ],
     "kind": "text",
     "note": "Both Titan arum (tallest unbranched bloom) and Rafflesia arnoldii (largest single flower) earn the corpse-flower nickname in Sumatra.",
     "family": "nat:corpse-flower"
@@ -1645,6 +2401,12 @@
       "Kakapo",
       "Kākāpō"
     ],
+    "choices": [
+      "Kakapo",
+      "Kea",
+      "Kaka",
+      "Kakariki"
+    ],
     "kind": "text",
     "note": "Males boom like a foghorn from shallow bowls dug into hillsides to attract mates across kilometres of forest.",
     "family": "nat:kakapo"
@@ -1656,6 +2418,12 @@
     "prompt": "What is the name of the ancient lobe-finned fish thought extinct for 66 million years until one was caught off South Africa in 1938?",
     "answers": [
       "Coelacanth"
+    ],
+    "choices": [
+      "Coelacanth",
+      "Lungfish",
+      "Bichir",
+      "Sturgeon"
     ],
     "kind": "text",
     "note": "Museum curator Marjorie Courtenay-Latimer spotted its bizarre blue fins on a local fishing trawler's deck.",
@@ -1670,6 +2438,12 @@
       "Mantis shrimp",
       "Peacock mantis shrimp"
     ],
+    "choices": [
+      "Mantis shrimp",
+      "Pistol shrimp",
+      "Boxer crab",
+      "Harlequin shrimp"
+    ],
     "kind": "text",
     "note": "Its strike accelerates like a .22-calibre bullet and can crack right through aquarium glass.",
     "family": "nat:mantis-shrimp"
@@ -1681,6 +2455,12 @@
     "prompt": "Which deep-sea shark is the longest-lived vertebrate known to science, with individuals estimated to live past 400 years?",
     "answers": [
       "Greenland shark"
+    ],
+    "choices": [
+      "Greenland shark",
+      "Pacific sleeper shark",
+      "Goblin shark",
+      "Frilled shark"
     ],
     "kind": "text",
     "note": "Radiocarbon dating of eye-lens proteins revealed they may not even reach sexual maturity until age 150.",
@@ -1695,6 +2475,12 @@
       "Aye-aye",
       "Aye aye"
     ],
+    "choices": [
+      "Aye-aye",
+      "Sifaka",
+      "Indri",
+      "Mouse lemur"
+    ],
     "kind": "text",
     "note": "It is the world's largest nocturnal primate and fills the ecological niche of a woodpecker on Madagascar.",
     "family": "nat:aye-aye"
@@ -1706,6 +2492,12 @@
     "prompt": "What is the name of the massive clonal quaking aspen colony in Utah that is one of the oldest and heaviest living organisms on Earth?",
     "answers": [
       "Pando"
+    ],
+    "choices": [
+      "Pando",
+      "Old Tjikko",
+      "Methuselah",
+      "General Sherman"
     ],
     "kind": "text",
     "note": "Its 47,000 trunks look like a forest but all sprout from one interconnected underground root system.",
@@ -1720,6 +2512,12 @@
       "Wallace Line",
       "The Wallace Line"
     ],
+    "choices": [
+      "Wallace Line",
+      "Weber Line",
+      "Lydekker Line",
+      "Huxley Line"
+    ],
     "kind": "text",
     "note": "Alfred Russel Wallace noticed that islands only 35 kilometres apart, like Bali and Lombok, hosted completely different wildlife.",
     "family": "nat:wallace-line"
@@ -1733,6 +2531,12 @@
       "Turritopsis dohrnii",
       "Turritopsis"
     ],
+    "choices": [
+      "Turritopsis dohrnii",
+      "Pelagia noctiluca",
+      "Aurelia aurita",
+      "Cotylorhiza tuberculata"
+    ],
     "kind": "text",
     "note": "When injured or starved, it hits reset on its entire life cycle—though predators can still eat it.",
     "family": "nat:immortal-jellyfish",
@@ -1745,6 +2549,12 @@
     "prompt": "What two-word term describes the biological phenomenon in which trees of the same species leave neat, puzzle-like gaps between their upper canopies?",
     "answers": [
       "Crown shyness"
+    ],
+    "choices": [
+      "Crown shyness",
+      "Shade avoidance",
+      "Apical dominance",
+      "Leaf mosaic"
     ],
     "kind": "text",
     "note": "Botanists think the channels reduce wind-whipped branch breakage and stop leaf-eating insects jumping tree to tree.",
@@ -1760,6 +2570,12 @@
       "Sherlock Holmes",
       "Holmes"
     ],
+    "choices": [
+      "Sherlock Holmes",
+      "Father Brown",
+      "Lord Peter Wimsey",
+      "Albert Campion"
+    ],
     "kind": "name",
     "note": "Curiously, Arthur Conan Doyle never actually had him say the exact phrase 'Elementary, my dear Watson' in any book.",
     "family": "lit:sherlock",
@@ -1772,6 +2588,12 @@
     "prompt": "Which English playwright from Stratford-upon-Avon wrote 'Romeo and Juliet', 'Macbeth', and 'Hamlet'?",
     "answers": [
       "William Shakespeare"
+    ],
+    "choices": [
+      "William Shakespeare",
+      "Christopher Marlowe",
+      "Ben Jonson",
+      "John Webster"
     ],
     "kind": "name",
     "note": "He died on 23 April 1616—traditionally believed to be his 52nd birthday as well.",
@@ -1787,6 +2609,12 @@
       "Hogwarts",
       "Hogwarts School of Witchcraft and Wizardry"
     ],
+    "choices": [
+      "Hogwarts",
+      "Beauxbatons",
+      "Durmstrang",
+      "Ilvermorny"
+    ],
     "kind": "place",
     "note": "J.K. Rowling later said the name may have lodged in her memory from a plant called hogwort she saw at Kew Gardens.",
     "family": "lit:hogwarts"
@@ -1800,6 +2628,12 @@
       "White Rabbit",
       "The White Rabbit",
       "Rabbit"
+    ],
+    "choices": [
+      "White Rabbit",
+      "Cheshire Cat",
+      "March Hare",
+      "Caterpillar"
     ],
     "kind": "text",
     "note": "He is muttering 'Oh dear! Oh dear! I shall be late!' while checking his waistcoat pocket watch.",
@@ -1815,6 +2649,12 @@
       "Tolkien",
       "John Ronald Reuel Tolkien"
     ],
+    "choices": [
+      "J.R.R. Tolkien",
+      "C.S. Lewis",
+      "George R.R. Martin",
+      "Terry Pratchett"
+    ],
     "kind": "name",
     "note": "He famously jotted 'In a hole in the ground there lived a hobbit' on a blank page while grading exam papers at Oxford.",
     "family": "lit:tolkien",
@@ -1827,6 +2667,12 @@
     "prompt": "Which beloved Roald Dahl book features five golden tickets hidden inside Wonka chocolate bars?",
     "answers": [
       "Charlie and the Chocolate Factory"
+    ],
+    "choices": [
+      "Charlie and the Chocolate Factory",
+      "James and the Giant Peach",
+      "The BFG",
+      "Matilda"
     ],
     "kind": "text",
     "note": "Dahl drew on his schoolboy days at Repton, where Cadbury sent boxes of experimental chocolates for pupils to taste-test.",
@@ -1841,6 +2687,12 @@
       "Captain Ahab",
       "Ahab"
     ],
+    "choices": [
+      "Captain Ahab",
+      "Captain Peleg",
+      "Captain Bildad",
+      "Captain Boomer"
+    ],
     "kind": "name",
     "note": "The novel actually opens with the narrator's iconic line: 'Call me Ishmael.'",
     "family": "lit:moby-dick"
@@ -1854,6 +2706,12 @@
       "Count Dracula",
       "Dracula"
     ],
+    "choices": [
+      "Count Dracula",
+      "Van Helsing",
+      "Jonathan Harker",
+      "Renfield"
+    ],
     "kind": "name",
     "note": "Stoker never visited Transylvania in his life—he researched the region in London libraries.",
     "family": "lit:dracula"
@@ -1865,6 +2723,12 @@
     "prompt": "Who was just 18 years old when she began writing 'Frankenstein' during a rainy Swiss summer ghost-story contest?",
     "answers": [
       "Mary Shelley"
+    ],
+    "choices": [
+      "Mary Shelley",
+      "Percy Bysshe Shelley",
+      "Lord Byron",
+      "John Polidori"
     ],
     "kind": "name",
     "note": "Lord Byron proposed the contest at Villa Diodati in 1816, the 'Year Without a Summer' caused by Mount Tambora's eruption.",
@@ -1879,6 +2743,12 @@
     "answers": [
       "Jane Austen"
     ],
+    "choices": [
+      "Jane Austen",
+      "Charlotte Brontë",
+      "George Eliot",
+      "Elizabeth Gaskell"
+    ],
     "kind": "name",
     "note": "Her novels were originally published anonymously—'Sense and Sensibility' simply read 'By a Lady'.",
     "family": "lit:austen",
@@ -1891,6 +2761,12 @@
     "prompt": "In George Orwell's '1984', what is the name of the totalitarian leader whose face stares down from posters everywhere?",
     "answers": [
       "Big Brother"
+    ],
+    "choices": [
+      "Big Brother",
+      "Emmanuel Goldstein",
+      "O'Brien",
+      "Syme"
     ],
     "kind": "text",
     "note": "Orwell wrote the novel while gravely ill with tuberculosis on the remote Scottish island of Jura.",
@@ -1905,6 +2781,12 @@
       "Hercule Poirot",
       "Poirot"
     ],
+    "choices": [
+      "Hercule Poirot",
+      "Jules Maigret",
+      "C. Auguste Dupin",
+      "Arsène Lupin"
+    ],
     "kind": "name",
     "note": "When Christie killed him off in 'Curtain' in 1975, The New York Times ran a front-page obituary for him.",
     "family": "lit:poirot"
@@ -1917,6 +2799,12 @@
     "answers": [
       "42"
     ],
+    "choices": [
+      "42",
+      "24",
+      "37",
+      "54"
+    ],
     "kind": "number",
     "note": "Douglas Adams insisted it was completely arbitrary—he stared out into his garden and thought '42 will do.'",
     "family": "lit:hitchhiker-42"
@@ -1928,6 +2816,12 @@
     "prompt": "Which novel by Harper Lee is narrated by a young girl nicknamed Scout in Depression-era Alabama?",
     "answers": [
       "To Kill a Mockingbird"
+    ],
+    "choices": [
+      "To Kill a Mockingbird",
+      "Go Set a Watchman",
+      "The Heart Is a Lonely Hunter",
+      "The Sound and the Fury"
     ],
     "kind": "text",
     "note": "It won the Pulitzer Prize in 1961 and remained her only published novel for more than half a century.",
@@ -1942,6 +2836,12 @@
       "Windmills",
       "Windmill"
     ],
+    "choices": [
+      "Windmills",
+      "Inns",
+      "Fulling mills",
+      "Castles"
+    ],
     "kind": "text",
     "note": "That single chapter gave English the idiom 'tilting at windmills' for fighting imaginary enemies.",
     "family": "lit:quixote"
@@ -1953,6 +2853,12 @@
     "prompt": "Who wrote the 1965 science-fiction epic 'Dune', set on the desert planet Arrakis?",
     "answers": [
       "Frank Herbert"
+    ],
+    "choices": [
+      "Frank Herbert",
+      "Isaac Asimov",
+      "Arthur C. Clarke",
+      "Robert A. Heinlein"
     ],
     "kind": "name",
     "note": "Over twenty publishers rejected the manuscript before Chilton—best known for car repair manuals—took a chance on it.",
@@ -1967,6 +2873,12 @@
     "answers": [
       "Leo Tolstoy"
     ],
+    "choices": [
+      "Leo Tolstoy",
+      "Fyodor Dostoevsky",
+      "Ivan Turgenev",
+      "Nikolai Gogol"
+    ],
     "kind": "name",
     "note": "His wife Sophia hand-copied the entire 1,200-page manuscript of 'War and Peace' seven separate times by candlelight.",
     "family": "lit:tolstoy"
@@ -1978,6 +2890,12 @@
     "prompt": "In 'The Great Gatsby', what colour is the mysterious light at the end of Daisy Buchanan's dock?",
     "answers": [
       "Green"
+    ],
+    "choices": [
+      "Green",
+      "Yellow",
+      "White",
+      "Blue"
     ],
     "kind": "text",
     "note": "F. Scott Fitzgerald's novel sold modestly during his lifetime; it became an American classic after 150,000 paperback copies were shipped to WWII troops.",
@@ -1991,6 +2909,12 @@
     "answers": [
       "Aldous Huxley"
     ],
+    "choices": [
+      "Aldous Huxley",
+      "George Orwell",
+      "Ray Bradbury",
+      "Yevgeny Zamyatin"
+    ],
     "kind": "name",
     "note": "Huxley died on 22 November 1963—the exact same day as both C.S. Lewis and President John F. Kennedy.",
     "family": "lit:brave-new-world",
@@ -2003,6 +2927,12 @@
     "prompt": "Which Irish playwright wrote 'Waiting for Godot', in which two tramps wait endlessly for someone who never arrives?",
     "answers": [
       "Samuel Beckett"
+    ],
+    "choices": [
+      "Samuel Beckett",
+      "Oscar Wilde",
+      "Sean O'Casey",
+      "J.M. Synge"
     ],
     "kind": "name",
     "note": "Beckett originally wrote the play in French ('En attendant Godot') because he said it forced him to write 'without style'.",
@@ -2018,6 +2948,12 @@
       "Gabriel Garcia Marquez",
       "Garcia Marquez"
     ],
+    "choices": [
+      "Gabriel García Márquez",
+      "Álvaro Mutis",
+      "José Eustasio Rivera",
+      "Jorge Isaacs"
+    ],
     "kind": "name",
     "note": "To pay the postage for sending the finished manuscript to his publisher, he had to mail it in two halves—and sent the second half first by mistake.",
     "family": "lit:macondo"
@@ -2031,6 +2967,12 @@
       "Discworld",
       "The Discworld"
     ],
+    "choices": [
+      "Discworld",
+      "Ringworld",
+      "Flatland",
+      "Mid-World"
+    ],
     "kind": "text",
     "note": "The giant star turtle is named Great A'Tuin, and the series ran to 41 novels.",
     "family": "lit:discworld"
@@ -2042,6 +2984,12 @@
     "prompt": "Which reclusive American poet lived almost her entire life in Amherst, Massachusetts, leaving nearly 1,800 poems mostly unpublished until after her death?",
     "answers": [
       "Emily Dickinson"
+    ],
+    "choices": [
+      "Emily Dickinson",
+      "Henry Wadsworth Longfellow",
+      "Ralph Waldo Emerson",
+      "John Greenleaf Whittier"
     ],
     "kind": "name",
     "note": "Almost all of her poems fit common hymn metre—meaning you can sing them to the tune of 'Amazing Grace' or 'The Yellow Rose of Texas'.",
@@ -2056,6 +3004,12 @@
       "Eric Blair",
       "Eric Arthur Blair"
     ],
+    "choices": [
+      "Eric Blair",
+      "Samuel Clemens",
+      "Charles Dodgson",
+      "David Cornwell"
+    ],
     "kind": "name",
     "note": "He picked 'George Orwell' in 1933 after King George V and the River Orwell in Suffolk.",
     "family": "lit:orwell-realname",
@@ -2068,6 +3022,12 @@
     "prompt": "Which sprawling 1922 modernist novel by James Joyce follows Leopold Bloom through a single ordinary day in Dublin, 16 June 1904?",
     "answers": [
       "Ulysses"
+    ],
+    "choices": [
+      "Ulysses",
+      "Finnegans Wake",
+      "A Portrait of the Artist as a Young Man",
+      "Dubliners"
     ],
     "kind": "text",
     "note": "Fans around the world celebrate 'Bloomsday' every 16 June—the date Joyce first went on a walk with his future wife, Nora Barnacle.",
@@ -2082,6 +3042,12 @@
       "Epic of Gilgamesh",
       "The Epic of Gilgamesh",
       "Gilgamesh"
+    ],
+    "choices": [
+      "Epic of Gilgamesh",
+      "Enuma Elish",
+      "Epic of Atrahasis",
+      "Descent of Inanna"
     ],
     "kind": "text",
     "note": "Its eleventh tablet contains a striking flood myth closely resembling the biblical story of Noah's Ark.",
@@ -2098,6 +3064,12 @@
       "RUR",
       "Rossum's Universal Robots"
     ],
+    "choices": [
+      "R.U.R.",
+      "The Insect Play",
+      "The Makropulos Affair",
+      "The White Plague"
+    ],
     "kind": "text",
     "note": "Karel's brother Josef actually coined the word from the Czech 'robota', meaning forced labour.",
     "family": "lit:rur-robot"
@@ -2110,6 +3082,12 @@
     "answers": [
       "Murasaki Shikibu",
       "Lady Murasaki"
+    ],
+    "choices": [
+      "Murasaki Shikibu",
+      "Sei Shōnagon",
+      "Izumi Shikibu",
+      "Michitsuna no Haha"
     ],
     "kind": "name",
     "note": "Running over 1,000 pages in modern translations, it follows the courtly romances of Prince Genji.",
@@ -2124,6 +3102,12 @@
     "answers": [
       "Mikhail Bulgakov"
     ],
+    "choices": [
+      "Mikhail Bulgakov",
+      "Boris Pasternak",
+      "Isaac Babel",
+      "Yevgeny Zamyatin"
+    ],
     "kind": "name",
     "note": "Bulgakov burned an early draft in a stove before rewriting it; the novel was finally published 26 years after his death.",
     "family": "lit:bulgakov"
@@ -2136,6 +3120,12 @@
     "answers": [
       "A Void",
       "La Disparition"
+    ],
+    "choices": [
+      "A Void",
+      "Life: A User's Manual",
+      "W, or the Memory of Childhood",
+      "Things: A Story of the Sixties"
     ],
     "kind": "text",
     "note": "Even more astonishingly, Gilbert Adair translated it into English in 1994—still without a single letter 'E'.",
@@ -2150,6 +3140,12 @@
       "Jorge Luis Borges",
       "Borges"
     ],
+    "choices": [
+      "Jorge Luis Borges",
+      "Julio Cortázar",
+      "Adolfo Bioy Casares",
+      "Ernesto Sábato"
+    ],
     "kind": "name",
     "note": "He called the irony 'God's magnificent irony, giving me at once 800,000 books and darkness.'",
     "family": "lit:borges"
@@ -2161,6 +3157,12 @@
     "prompt": "What was the title of the 1939 English-language novel by Ernest Vincent Wright that contains over 50,000 words without a single letter 'E'?",
     "answers": [
       "Gadsby"
+    ],
+    "choices": [
+      "Gadsby",
+      "Ella Minnow Pea",
+      "Eunoia",
+      "The Wonderful O"
     ],
     "kind": "text",
     "note": "Wright reportedly tied down the 'E' key on his typewriter so his fingers couldn't slip.",
@@ -2175,6 +3177,12 @@
       "Laurence Sterne",
       "Sterne"
     ],
+    "choices": [
+      "Laurence Sterne",
+      "Oliver Goldsmith",
+      "Jonathan Swift",
+      "Henry Brooke"
+    ],
     "kind": "name",
     "note": "Tristram's digressions are so relentless that he does not even manage to get himself born until Volume III.",
     "family": "lit:tristram-shandy"
@@ -2188,6 +3196,12 @@
       "Woody",
       "Sheriff Woody"
     ],
+    "choices": [
+      "Woody",
+      "Jessie",
+      "Stinky Pete",
+      "Bullseye"
+    ],
     "kind": "name",
     "note": "His full canonical name is Woody Pride, named after western actor Woody Strode.",
     "family": "film:woody"
@@ -2199,6 +3213,12 @@
     "prompt": "In 'The Lion King', what is the name of Simba's villainous uncle?",
     "answers": [
       "Scar"
+    ],
+    "choices": [
+      "Scar",
+      "Mufasa",
+      "Zira",
+      "Banzai"
     ],
     "kind": "name",
     "note": "Jeremy Irons voiced him—and blew out his voice mid-way through recording 'Be Prepared', so Jim Cummings sang the final lines.",
@@ -2212,6 +3232,12 @@
     "answers": [
       "James Bond",
       "Bond"
+    ],
+    "choices": [
+      "James Bond",
+      "George Smiley",
+      "Harry Palmer",
+      "John Steed"
     ],
     "kind": "name",
     "note": "Ian Fleming pinched the name from the author of a real field guide titled 'Birds of the West Indies'.",
@@ -2228,6 +3254,12 @@
       "DeLorean DMC-12",
       "DMC-12"
     ],
+    "choices": [
+      "DeLorean",
+      "Toyota SR5",
+      "Chevrolet Bel Air",
+      "Ford Super De Luxe"
+    ],
     "kind": "text",
     "note": "In an early draft of the script, the time machine was a refrigerator hauled to a nuclear test site.",
     "family": "film:delorean"
@@ -2241,6 +3273,12 @@
       "The Simpsons",
       "Simpsons"
     ],
+    "choices": [
+      "The Simpsons",
+      "Family Guy",
+      "King of the Hill",
+      "The Flintstones"
+    ],
     "kind": "text",
     "note": "Matt Groening named the characters after his own family—swapping his own name for Bart, an anagram of 'brat'.",
     "family": "tv:simpsons"
@@ -2252,6 +3290,12 @@
     "prompt": "Which 1993 Steven Spielberg blockbuster brought cloned dinosaurs back to life on Isla Nublar?",
     "answers": [
       "Jurassic Park"
+    ],
+    "choices": [
+      "Jurassic Park",
+      "Jurassic World",
+      "The Lost World",
+      "King Kong"
     ],
     "kind": "text",
     "note": "Despite the film's title, most of its star dinosaurs—including T. rex and Velociraptor—actually lived in the Cretaceous period.",
@@ -2266,6 +3310,12 @@
       "Millennium Falcon",
       "The Millennium Falcon"
     ],
+    "choices": [
+      "Millennium Falcon",
+      "Slave I",
+      "Razor Crest",
+      "Tantive IV"
+    ],
     "kind": "text",
     "note": "Its saucer shape was supposedly inspired by George Lucas's lunch: a half-eaten hamburger with an olive on the side.",
     "family": "film:millennium-falcon"
@@ -2278,6 +3328,12 @@
     "answers": [
       "TARDIS",
       "The TARDIS"
+    ],
+    "choices": [
+      "TARDIS",
+      "Vortex manipulator",
+      "Time ring",
+      "SIDRAT"
     ],
     "kind": "text",
     "note": "It stands for Time and Relative Dimension in Space—and it is stuck as a 1960s police box because its chameleon circuit broke.",
@@ -2293,6 +3349,12 @@
       "Red pill",
       "The red pill"
     ],
+    "choices": [
+      "Red",
+      "Blue",
+      "Green",
+      "White"
+    ],
     "kind": "text",
     "note": "The falling green code in the Matrix was designed by scanning symbols from a Japanese sushi cookbook.",
     "family": "film:matrix-pill"
@@ -2304,6 +3366,12 @@
     "prompt": "Which 1975 thriller—whose mechanical shark kept breaking down—invented the modern summer blockbuster?",
     "answers": [
       "Jaws"
+    ],
+    "choices": [
+      "Jaws",
+      "Orca",
+      "Piranha",
+      "The Deep"
     ],
     "kind": "text",
     "note": "Because 'Bruce' the mechanical shark rarely worked, Spielberg hid him for most of the film—accidentally making it far scarier.",
@@ -2318,6 +3386,12 @@
       "Charlie Chaplin",
       "Charles Chaplin"
     ],
+    "choices": [
+      "Charlie Chaplin",
+      "Buster Keaton",
+      "Harold Lloyd",
+      "Stan Laurel"
+    ],
     "kind": "name",
     "note": "Chaplin once supposedly entered a Charlie Chaplin look-alike contest—and didn't even make the finals.",
     "family": "film:chaplin"
@@ -2330,6 +3404,12 @@
     "answers": [
       "Heisenberg"
     ],
+    "choices": [
+      "Heisenberg",
+      "Saul Goodman",
+      "Cap'n Cook",
+      "Chicken Man"
+    ],
     "kind": "name",
     "note": "He borrows the surname of German quantum physicist Werner Heisenberg, famed for the uncertainty principle.",
     "family": "tv:breaking-bad"
@@ -2341,6 +3421,12 @@
     "prompt": "What is the name of the fictional New York coffeehouse where the gang hangs out in 'Friends'?",
     "answers": [
       "Central Perk"
+    ],
+    "choices": [
+      "Central Perk",
+      "Moondance Diner",
+      "Allesandro's",
+      "Iridium"
     ],
     "kind": "place",
     "note": "Their giant orange couch was found in the basement of the Warner Bros. prop studio.",
@@ -2355,6 +3441,12 @@
       "Studio Ghibli",
       "Ghibli"
     ],
+    "choices": [
+      "Studio Ghibli",
+      "Studio Pierrot",
+      "Studio Trigger",
+      "Studio Bones"
+    ],
     "kind": "text",
     "note": "Hayao Miyazaki named it after an Italian reconnaissance plane, itself named for a hot Saharan wind.",
     "family": "film:ghibli"
@@ -2366,6 +3458,12 @@
     "prompt": "Which 2019 South Korean black-comedy thriller became the first non-English-language film to win the Oscar for Best Picture?",
     "answers": [
       "Parasite"
+    ],
+    "choices": [
+      "Parasite",
+      "Oldboy",
+      "The Handmaiden",
+      "Memories of Murder"
     ],
     "kind": "text",
     "note": "Director Bong Joon-ho famously joked in his Golden Globes speech about overcoming 'the one-inch-tall barrier of subtitles'.",
@@ -2380,6 +3478,12 @@
       "Overlook Hotel",
       "The Overlook",
       "The Overlook Hotel"
+    ],
+    "choices": [
+      "Overlook Hotel",
+      "Stanley Hotel",
+      "Timberline Lodge",
+      "Ahwahnee Hotel"
     ],
     "kind": "place",
     "note": "Stephen King was inspired after staying as the sole guest at the real Stanley Hotel right before it closed for winter.",
@@ -2396,6 +3500,12 @@
       "Horse head",
       "Severed horse head"
     ],
+    "choices": [
+      "A horse's head",
+      "A dead fish",
+      "A bullet in the eye",
+      "A garrote"
+    ],
     "kind": "text",
     "note": "Director Francis Ford Coppola used a real horse's head from a dog-food factory without telling actor John Marley—so his scream was genuine.",
     "family": "film:godfather-horse"
@@ -2407,6 +3517,12 @@
     "prompt": "What is the title of the classic 1941 Orson Welles film that opens with a dying newspaper tycoon whispering 'Rosebud'?",
     "answers": [
       "Citizen Kane"
+    ],
+    "choices": [
+      "Citizen Kane",
+      "The Magnificent Ambersons",
+      "The Maltese Falcon",
+      "How Green Was My Valley"
     ],
     "kind": "text",
     "note": "Welles directed, co-wrote, produced, and starred in it at just 25 years old.",
@@ -2423,6 +3539,12 @@
       "His rug",
       "The rug"
     ],
+    "choices": [
+      "A rug",
+      "A lamp",
+      "A sofa",
+      "A painting"
+    ],
     "kind": "text",
     "note": "The Dude himself was loosely based on real-life Los Angeles film promoter Jeff Dowd.",
     "family": "film:lebowski-rug"
@@ -2436,6 +3558,12 @@
       "Wilhelm scream",
       "The Wilhelm scream"
     ],
+    "choices": [
+      "Wilhelm scream",
+      "Howie scream",
+      "Goofy holler",
+      "Tarzan yell"
+    ],
     "kind": "text",
     "note": "First recorded for the 1951 western 'Distant Drums', sound designer Ben Burtt turned it into Hollywood's favourite inside joke.",
     "family": "film:wilhelm-scream"
@@ -2447,6 +3575,12 @@
     "prompt": "Which actor holds the record for the most Academy Award acting nominations in history, with 21?",
     "answers": [
       "Meryl Streep"
+    ],
+    "choices": [
+      "Meryl Streep",
+      "Katharine Hepburn",
+      "Jack Nicholson",
+      "Bette Davis"
     ],
     "kind": "name",
     "note": "She has won three Oscars—for 'Kramer vs. Kramer', 'Sophie's Choice', and 'The Iron Lady'.",
@@ -2461,6 +3595,12 @@
       "Cherry pie",
       "Cherry"
     ],
+    "choices": [
+      "Cherry pie",
+      "Apple pie",
+      "Blueberry pie",
+      "Peach pie"
+    ],
     "kind": "text",
     "note": "His exact verdict on the coffee: 'black as midnight on a moonless night'.",
     "family": "tv:twin-peaks"
@@ -2473,6 +3613,12 @@
     "answers": [
       "Psycho"
     ],
+    "choices": [
+      "Psycho",
+      "Vertigo",
+      "Rear Window",
+      "The Birds"
+    ],
     "kind": "text",
     "note": "Hitchcock bought up copies of Robert Bloch's original novel before release so audiences wouldn't spoil the shower-scene twist.",
     "family": "film:psycho"
@@ -2484,6 +3630,12 @@
     "prompt": "In 'The Wire', which US city serves as the gritty backdrop for all five seasons?",
     "answers": [
       "Baltimore"
+    ],
+    "choices": [
+      "Baltimore",
+      "Philadelphia",
+      "Newark",
+      "Detroit"
     ],
     "kind": "place",
     "note": "Creator David Simon spent twelve years covering the city's crime beat for The Baltimore Sun.",
@@ -2498,6 +3650,12 @@
       "Seven Samurai",
       "The Seven Samurai"
     ],
+    "choices": [
+      "Seven Samurai",
+      "Yojimbo",
+      "Rashomon",
+      "The Hidden Fortress"
+    ],
     "kind": "text",
     "note": "It practically invented the 'assembling the team' montage used in action movies ever since.",
     "family": "film:seven-samurai"
@@ -2509,6 +3667,12 @@
     "prompt": "Which silent 1927 science-fiction masterpiece by Fritz Lang depicted a futuristic dystopian city divided between towering skyscrapers and subterranean workers?",
     "answers": [
       "Metropolis"
+    ],
+    "choices": [
+      "Metropolis",
+      "Nosferatu",
+      "The Cabinet of Dr. Caligari",
+      "Woman in the Moon"
     ],
     "kind": "text",
     "note": "Its gleaming female robot Maria directly inspired the look of C-3PO fifty years later.",
@@ -2522,6 +3686,12 @@
     "answers": [
       "A Trip to the Moon",
       "Le Voyage dans la Lune"
+    ],
+    "choices": [
+      "A Trip to the Moon",
+      "The Impossible Voyage",
+      "The Astronomer's Dream",
+      "The Kingdom of the Fairies"
     ],
     "kind": "text",
     "note": "It ran only about 14 minutes and was hand-tinted frame by frame for luxury screenings.",
@@ -2537,6 +3707,12 @@
       "The Hays Code",
       "Production Code"
     ],
+    "choices": [
+      "Hays Code",
+      "Comics Code",
+      "MPAA Ratings",
+      "Paramount Decree"
+    ],
     "kind": "text",
     "note": "Its rules banned open-mouthed kissing, double beds for married couples, and any crime going unpunished.",
     "family": "film:hays-code"
@@ -2548,6 +3724,12 @@
     "prompt": "Which film won the very first Academy Award for Best Picture at the inaugural 1929 ceremony, remaining the only silent film to win until 'The Artist'?",
     "answers": [
       "Wings"
+    ],
+    "choices": [
+      "Wings",
+      "Sunrise",
+      "The Jazz Singer",
+      "The Broadway Melody"
     ],
     "kind": "text",
     "note": "Directed by William Wellman, its World War I aerial dogfights were filmed with cameras bolted directly onto real biplanes.",
@@ -2561,6 +3743,12 @@
     "answers": [
       "Alan Smithee",
       "Allen Smithee"
+    ],
+    "choices": [
+      "Alan Smithee",
+      "George Spelvin",
+      "Robert Rich",
+      "Roderick Jaynes"
     ],
     "kind": "name",
     "note": "The Directors Guild retired the pseudonym after the 1997 spoof 'An Alan Smithee Film: Burn Hollywood Burn' blew the secret wide open.",
@@ -2576,6 +3764,12 @@
       "Kuleshov effect",
       "The Kuleshov effect"
     ],
+    "choices": [
+      "Kuleshov effect",
+      "Intellectual montage",
+      "Creative geography",
+      "Metric montage"
+    ],
     "kind": "text",
     "note": "Lev Kuleshov cut the same deadpan close-up against a bowl of soup, a child in a coffin, and a woman on a couch—audiences praised the actor's subtle hunger, grief, and desire.",
     "family": "film:kuleshov"
@@ -2587,6 +3781,12 @@
     "prompt": "What four-character room number—named after a California Institute of the Arts animation classroom—appears hidden as an Easter egg in almost every Pixar film?",
     "answers": [
       "A113"
+    ],
+    "choices": [
+      "A113",
+      "A112",
+      "B113",
+      "A123"
     ],
     "kind": "short",
     "note": "You can spot it on Andy's mum's licence plate in 'Toy Story', the courtroom in 'Up', and the diver's camera in 'Finding Nemo'.",
@@ -2600,6 +3800,12 @@
     "answers": [
       "Apple box",
       "Apple boxes"
+    ],
+    "choices": [
+      "Apple box",
+      "Milk crate",
+      "Orange crate",
+      "Packing crate"
     ],
     "kind": "text",
     "note": "Early Hollywood grips literally grabbed empty wooden crates from California apple orchards to stand on, and the name stuck forever.",
@@ -2616,6 +3822,12 @@
       "Alice Guy-Blache",
       "Alice Guy"
     ],
+    "choices": [
+      "Alice Guy-Blaché",
+      "Germaine Dulac",
+      "Agnès Varda",
+      "Jacqueline Audry"
+    ],
     "kind": "name",
     "note": "She experimented with colour tinting, synced sound, and special effects years before Hollywood even existed.",
     "family": "film:alice-guy",
@@ -2630,6 +3842,12 @@
       "The Beatles",
       "Beatles"
     ],
+    "choices": [
+      "The Beatles",
+      "The Rolling Stones",
+      "The Who",
+      "The Kinks"
+    ],
     "kind": "text",
     "note": "Their 1969 album 'Abbey Road' took its cover photo on a zebra crossing outside the studio in just ten minutes.",
     "family": "mus:beatles",
@@ -2642,6 +3860,12 @@
     "prompt": "Which American pop icon, known as the 'King of Pop', released the best-selling album 'Thriller'?",
     "answers": [
       "Michael Jackson"
+    ],
+    "choices": [
+      "Michael Jackson",
+      "Stevie Wonder",
+      "Lionel Richie",
+      "Prince"
     ],
     "kind": "name",
     "note": "He first unveiled the moonwalk during the 1983 'Motown 25' television special while performing 'Billie Jean'.",
@@ -2657,6 +3881,12 @@
     "answers": [
       "Queen"
     ],
+    "choices": [
+      "Queen",
+      "Led Zeppelin",
+      "The Who",
+      "Deep Purple"
+    ],
     "kind": "text",
     "note": "Record executives initially worried it was far too long for radio play—until DJ Kenny Everett played it 14 times in one weekend.",
     "family": "mus:queen"
@@ -2668,6 +3898,12 @@
     "prompt": "How many strings does a standard modern acoustic or electric guitar have?",
     "answers": [
       "6"
+    ],
+    "choices": [
+      "6",
+      "4",
+      "7",
+      "12"
     ],
     "kind": "number",
     "note": "Standard tuning from lowest to highest is E–A–D–G–B–E, remembered by beginners as 'Eddy Ate Dynamite, Good Bye Eddy'.",
@@ -2681,6 +3917,12 @@
     "answers": [
       "ABBA"
     ],
+    "choices": [
+      "ABBA",
+      "Ace of Base",
+      "Roxette",
+      "The Cardigans"
+    ],
     "kind": "text",
     "note": "Their name comes from the initials of Agnetha, Björn, Benny, and Anni-Frid—and they had to ask a Swedish fish-canning company also called Abba for permission.",
     "family": "mus:abba"
@@ -2693,6 +3935,12 @@
     "answers": [
       "Ludwig van Beethoven",
       "Beethoven"
+    ],
+    "choices": [
+      "Ludwig van Beethoven",
+      "Johann Sebastian Bach",
+      "Georg Philipp Telemann",
+      "Johann Christian Bach"
     ],
     "kind": "name",
     "note": "At the 1824 premiere in Vienna, a singer gently turned Beethoven around so he could see the audience cheering behind him.",
@@ -2708,6 +3956,12 @@
       "Elvis Presley",
       "Elvis"
     ],
+    "choices": [
+      "Elvis Presley",
+      "Chuck Berry",
+      "Buddy Holly",
+      "Little Richard"
+    ],
     "kind": "name",
     "note": "Despite his global fame, Elvis only ever performed five concerts outside the United States—all of them in Canada.",
     "family": "mus:elvis",
@@ -2721,6 +3975,12 @@
     "answers": [
       "88"
     ],
+    "choices": [
+      "88",
+      "76",
+      "61",
+      "97"
+    ],
     "kind": "number",
     "note": "That breaks down into 52 white keys and 36 black keys—a layout standardised by Steinway in the 1880s.",
     "family": "mus:piano-keys"
@@ -2732,6 +3992,12 @@
     "prompt": "Which British rock band's 1973 album 'The Dark Side of the Moon' features a prism splitting white light into a rainbow on its cover?",
     "answers": [
       "Pink Floyd"
+    ],
+    "choices": [
+      "Pink Floyd",
+      "Led Zeppelin",
+      "Genesis",
+      "King Crimson"
     ],
     "kind": "text",
     "note": "The album spent more than 900 weeks on the Billboard 200 chart—over 17 years in total.",
@@ -2747,6 +4013,12 @@
       "Bob Marley",
       "Robert Nesta Marley"
     ],
+    "choices": [
+      "Bob Marley",
+      "Peter Tosh",
+      "Bunny Wailer",
+      "Jimmy Cliff"
+    ],
     "kind": "name",
     "note": "His 1984 posthumous greatest-hits compilation 'Legend' remains the best-selling reggae album in history.",
     "family": "mus:bob-marley"
@@ -2760,6 +4032,12 @@
       "Woodstock",
       "Woodstock Festival"
     ],
+    "choices": [
+      "Woodstock",
+      "Monterey Pop",
+      "Altamont",
+      "Newport Folk"
+    ],
     "kind": "text",
     "note": "Organisers expected roughly 50,000 attendees; more than 400,000 turned up and the fences were torn down.",
     "family": "mus:woodstock",
@@ -2772,6 +4050,12 @@
     "prompt": "Which French electronic duo—Thomas Bangalter and Guy-Manuel de Homem-Christo—famously wore robot helmets for almost their entire career?",
     "answers": [
       "Daft Punk"
+    ],
+    "choices": [
+      "Daft Punk",
+      "Justice",
+      "Air",
+      "Cassius"
     ],
     "kind": "text",
     "note": "Their name came from a snooty Melody Maker review that dismissed their early rock band Darlin' as 'a daft punky thrash'.",
@@ -2787,6 +4071,12 @@
       "Antonio Vivaldi",
       "Vivaldi"
     ],
+    "choices": [
+      "Antonio Vivaldi",
+      "Arcangelo Corelli",
+      "Tomaso Albinoni",
+      "Domenico Scarlatti"
+    ],
     "kind": "name",
     "note": "Each of the four violin concertos was published alongside a sonnet describing barking dogs, summer storms, and chattering teeth.",
     "family": "mus:vivaldi",
@@ -2799,6 +4089,12 @@
     "prompt": "What was the name of David Bowie's flamboyant, red-haired alien rockstar alter ego introduced in 1972?",
     "answers": [
       "Ziggy Stardust"
+    ],
+    "choices": [
+      "Ziggy Stardust",
+      "Aladdin Sane",
+      "The Thin White Duke",
+      "Halloween Jack"
     ],
     "kind": "name",
     "note": "Bowie dramatically 'killed off' Ziggy live on stage at London's Hammersmith Odeon in July 1973—taking even most of his band by surprise.",
@@ -2813,6 +4109,12 @@
     "answers": [
       "Nevermind"
     ],
+    "choices": [
+      "Nevermind",
+      "Ten",
+      "Badmotorfinger",
+      "Temple of the Dog"
+    ],
     "kind": "text",
     "note": "Its lead single 'Smells Like Teen Spirit' took its title from a friend spray-painting 'Kurt smells like Teen Spirit'—a deodorant brand—on his wall.",
     "family": "mus:nevermind"
@@ -2824,6 +4126,12 @@
     "prompt": "Which jazz trumpeter led the 1959 masterpiece 'Kind of Blue', the best-selling jazz album of all time?",
     "answers": [
       "Miles Davis"
+    ],
+    "choices": [
+      "Miles Davis",
+      "Dizzy Gillespie",
+      "Chet Baker",
+      "Clifford Brown"
     ],
     "kind": "name",
     "note": "Almost the entire album was recorded in first takes after Davis handed his band bare musical sketches in the studio.",
@@ -2839,6 +4147,12 @@
       "Rumours",
       "Rumors"
     ],
+    "choices": [
+      "Rumours",
+      "Tusk",
+      "Mirage",
+      "Fleetwood Mac"
+    ],
     "kind": "text",
     "note": "Lindsey Buckingham and Stevie Nicks ended up singing biting breakup lyrics directly at each other on stage for decades.",
     "family": "mus:rumours"
@@ -2851,6 +4165,12 @@
     "answers": [
       "Theremin"
     ],
+    "choices": [
+      "Theremin",
+      "Emiriton",
+      "Variophone",
+      "ANS synthesizer"
+    ],
     "kind": "text",
     "note": "Its eerie warble became a staple of 1950s sci-fi films, though The Beach Boys' 'Good Vibrations' actually used a cousin called an Electro-Theremin.",
     "family": "mus:theremin"
@@ -2862,6 +4182,12 @@
     "prompt": "Which country singer wrote and originally recorded 'I Will Always Love You' in 1973, nearly two decades before Whitney Houston's cover?",
     "answers": [
       "Dolly Parton"
+    ],
+    "choices": [
+      "Dolly Parton",
+      "Loretta Lynn",
+      "Tammy Wynette",
+      "Patsy Cline"
     ],
     "kind": "name",
     "note": "She wrote it as a tender farewell to her TV mentor Porter Wagoner—and turned down Elvis Presley after his manager demanded half the publishing rights.",
@@ -2876,6 +4202,12 @@
     "answers": [
       "Video Killed the Radio Star"
     ],
+    "choices": [
+      "Video Killed the Radio Star",
+      "She Won't Dance With Me",
+      "You Better You Bet",
+      "Little Suzi's on the Up"
+    ],
     "kind": "text",
     "note": "Performed by The Buggles, its video also featured a young Hans Zimmer playing keyboards in the background.",
     "family": "mus:mtv-first"
@@ -2887,6 +4219,12 @@
     "prompt": "Which American singer-songwriter won the 2016 Nobel Prize in Literature 'for having created new poetic expressions within the great American song tradition'?",
     "answers": [
       "Bob Dylan"
+    ],
+    "choices": [
+      "Bob Dylan",
+      "Paul Simon",
+      "Bruce Springsteen",
+      "Woody Guthrie"
     ],
     "kind": "name",
     "note": "He didn't attend the Stockholm ceremony, sending Patti Smith to sing 'A Hard Rain's a-Gonna Fall' in his place.",
@@ -2902,6 +4240,12 @@
       "Oboe",
       "The oboe"
     ],
+    "choices": [
+      "Oboe",
+      "Clarinet",
+      "Flute",
+      "Bassoon"
+    ],
     "kind": "text",
     "note": "Its piercing, double-reed pitch is hard to adjust and cuts cleanly across a noisy concert hall.",
     "family": "mus:oboe-tuning"
@@ -2916,6 +4260,12 @@
       "Stradivari",
       "Stradivarius"
     ],
+    "choices": [
+      "Antonio Stradivari",
+      "Giuseppe Guarneri",
+      "Nicolò Amati",
+      "Andrea Guarneri"
+    ],
     "kind": "name",
     "note": "Around 650 of his instruments survive today, with top specimens selling at auction for over $15 million.",
     "family": "mus:stradivari"
@@ -2929,6 +4279,12 @@
       "The Rite of Spring",
       "Rite of Spring",
       "Le Sacre du Printemps"
+    ],
+    "choices": [
+      "The Rite of Spring",
+      "The Firebird",
+      "The Nightingale",
+      "The Fairy's Kiss"
     ],
     "kind": "text",
     "note": "Police were reportedly called to the Théâtre des Champs-Élysées as modernists and traditionalists traded insults during the performance.",
@@ -2945,6 +4301,12 @@
       "Four minutes thirty-three seconds",
       "Four minutes and thirty-three seconds"
     ],
+    "choices": [
+      "4'33\"",
+      "4'32\"",
+      "3'33\"",
+      "5'33\""
+    ],
     "kind": "text",
     "note": "The point isn't silence at all—it is the ambient coughs, wind, and rustling seats of the concert hall becoming the music.",
     "family": "mus:433"
@@ -2957,6 +4319,12 @@
     "answers": [
       "Amen break",
       "The Amen break"
+    ],
+    "choices": [
+      "Amen break",
+      "Funky Drummer",
+      "Think Break",
+      "Apache break"
     ],
     "kind": "text",
     "note": "Played by drummer Gregory Coleman, it powers everything from N.W.A's 'Straight Outta Compton' to the 'Futurama' theme tune.",
@@ -2971,6 +4339,12 @@
       "The Velvet Underground & Nico",
       "The Velvet Underground and Nico"
     ],
+    "choices": [
+      "The Velvet Underground & Nico",
+      "White Light/White Heat",
+      "The Velvet Underground",
+      "Loaded"
+    ],
     "kind": "text",
     "note": "That quote is most often attributed to Brian Eno; the album sold roughly 30,000 copies in its first five years.",
     "family": "mus:velvet-nico"
@@ -2983,6 +4357,12 @@
     "answers": [
       "The Funk Brothers",
       "Funk Brothers"
+    ],
+    "choices": [
+      "The Funk Brothers",
+      "The Wrecking Crew",
+      "Booker T. & the M.G.'s",
+      "The Swampers"
     ],
     "kind": "text",
     "note": "They went largely uncredited on album sleeves until Marvin Gaye insisted on listing them on 'What's Going On' in 1971.",
@@ -2998,6 +4378,12 @@
       "Ambient 1: Music for Airports",
       "Music for Airports"
     ],
+    "choices": [
+      "Ambient 1: Music for Airports",
+      "Ambient 2: The Plateaux of Mirror",
+      "Ambient 3: Day of Radiance",
+      "Ambient 4: On Land"
+    ],
     "kind": "text",
     "note": "He actually had it played over the PA system at Cologne Bonn Airport after dreaming up ambient music while bedridden from a car accident.",
     "family": "mus:music-for-airports"
@@ -3012,6 +4398,12 @@
       "Shepard scale",
       "The Shepard tone"
     ],
+    "choices": [
+      "Shepard tone",
+      "Tritone paradox",
+      "Risset rhythm",
+      "Deutsch's scale illusion"
+    ],
     "kind": "text",
     "note": "Created by cognitive scientist Roger Shepard in 1964, it works like an audio barber's pole using overlapping octaves.",
     "family": "mus:shepard-tone"
@@ -3024,6 +4416,12 @@
     "answers": [
       "Diabolus in musica"
     ],
+    "choices": [
+      "Diabolus in musica",
+      "Musica ficta",
+      "Musica reservata",
+      "Musica mundana"
+    ],
     "kind": "text",
     "note": "Black Sabbath later built the chilling opening riff of their debut song directly around that exact interval.",
     "family": "mus:tritone"
@@ -3035,6 +4433,12 @@
     "prompt": "In Halberstadt, Germany, an automated church organ is currently performing John Cage's piece 'ASLSP' over a planned span of how many years?",
     "answers": [
       "639"
+    ],
+    "choices": [
+      "639",
+      "640",
+      "629",
+      "650"
     ],
     "kind": "number",
     "note": "Standing for 'As Slow as Possible', the performance began in 2001 and will finish in 2640—individual chords can last years.",
@@ -3049,6 +4453,12 @@
       "Serpent",
       "The serpent"
     ],
+    "choices": [
+      "Serpent",
+      "Ophicleide",
+      "Bass horn",
+      "Cimbasso"
+    ],
     "kind": "text",
     "note": "Played with a brass-style cupped mouthpiece, it was eventually replaced by the ophicleide and then the modern tuba.",
     "family": "mus:serpent"
@@ -3062,6 +4472,12 @@
       "Leonardo da Vinci",
       "Leonardo",
       "Da Vinci"
+    ],
+    "choices": [
+      "Leonardo da Vinci",
+      "Michelangelo",
+      "Raphael",
+      "Titian"
     ],
     "kind": "name",
     "note": "Its worldwide superstardom really exploded after an Italian handyman stole it from the Louvre in 1911 and hid it under his bed for two years.",
@@ -3078,6 +4494,12 @@
       "Louvre",
       "Louvre Museum"
     ],
+    "choices": [
+      "The Louvre",
+      "Musée d'Orsay",
+      "Centre Pompidou",
+      "Musée de l'Orangerie"
+    ],
     "kind": "place",
     "note": "Originally built as a medieval fortress and royal palace, it is the most visited art museum on Earth.",
     "family": "art:louvre"
@@ -3090,6 +4512,12 @@
     "answers": [
       "Vincent van Gogh",
       "Van Gogh"
+    ],
+    "choices": [
+      "Vincent van Gogh",
+      "Piet Mondrian",
+      "Rembrandt",
+      "Johannes Vermeer"
     ],
     "kind": "name",
     "note": "Despite painting over 2,000 artworks in a single decade, he sold almost nothing during his lifetime.",
@@ -3105,6 +4533,12 @@
       "Michelangelo",
       "Michelangelo Buonarroti"
     ],
+    "choices": [
+      "Michelangelo",
+      "Leonardo da Vinci",
+      "Raphael",
+      "Donatello"
+    ],
     "kind": "name",
     "note": "Contrary to the Hollywood myth, he painted standing upright on specially built scaffolding—not lying flat on his back.",
     "family": "art:michelangelo"
@@ -3118,6 +4552,12 @@
       "Pablo Picasso",
       "Picasso"
     ],
+    "choices": [
+      "Pablo Picasso",
+      "Juan Gris",
+      "Joan Miró",
+      "Francisco Goya"
+    ],
     "kind": "name",
     "note": "His full baptismal name ran to 23 words, including Pablo Diego José Francisco de Paula Juan Nepomuceno.",
     "family": "art:picasso"
@@ -3129,6 +4569,12 @@
     "prompt": "Which anonymous Bristol-born street artist became famous for stencilled works like 'Girl with Balloon'—one copy of which shredded itself live at auction?",
     "answers": [
       "Banksy"
+    ],
+    "choices": [
+      "Banksy",
+      "Inkie",
+      "Nick Walker",
+      "Robert Del Naja"
     ],
     "kind": "name",
     "note": "After shredding itself at Sotheby's in 2018, the renamed piece 'Love is in the Bin' later resold for over £18 million.",
@@ -3145,6 +4591,12 @@
       "Sphinx",
       "Great Sphinx of Giza"
     ],
+    "choices": [
+      "Great Sphinx",
+      "Sphinx of Hatshepsut",
+      "Alabaster Sphinx",
+      "Sphinx of Taharqo"
+    ],
     "kind": "place",
     "note": "Despite the popular legend, Napoleon's troops did not shoot off its nose—sketches show it was already missing decades earlier.",
     "family": "art:sphinx"
@@ -3157,6 +4609,12 @@
     "answers": [
       "Edvard Munch",
       "Munch"
+    ],
+    "choices": [
+      "Edvard Munch",
+      "Theodor Kittelsen",
+      "Christian Krohg",
+      "Harriet Backer"
     ],
     "kind": "name",
     "note": "He actually made four versions of it—and the figure isn't screaming so much as clapping its hands over its ears to block out a scream from nature.",
@@ -3173,6 +4631,12 @@
       "Dali",
       "Dalí"
     ],
+    "choices": [
+      "Salvador Dalí",
+      "René Magritte",
+      "Max Ernst",
+      "Joan Miró"
+    ],
     "kind": "name",
     "note": "Dalí said the soft watches came to him while staring at a warm wheel of Camembert cheese melting in the sun.",
     "family": "art:dali"
@@ -3185,6 +4649,12 @@
     "answers": [
       "Claude Monet",
       "Monet"
+    ],
+    "choices": [
+      "Claude Monet",
+      "Pierre-Auguste Renoir",
+      "Edgar Degas",
+      "Berthe Morisot"
     ],
     "kind": "name",
     "note": "He painted around 250 water-lily canvases, continuing even as cataracts altered how he perceived blues and yellows.",
@@ -3200,6 +4670,12 @@
       "Andy Warhol",
       "Warhol"
     ],
+    "choices": [
+      "Andy Warhol",
+      "Roy Lichtenstein",
+      "Keith Haring",
+      "Jasper Johns"
+    ],
     "kind": "name",
     "note": "He said he painted Campbell's soup because he had eaten the exact same soup for lunch almost every day for twenty years.",
     "family": "art:warhol",
@@ -3214,6 +4690,12 @@
       "Frida Kahlo",
       "Kahlo"
     ],
+    "choices": [
+      "Frida Kahlo",
+      "Diego Rivera",
+      "David Alfaro Siqueiros",
+      "José Clemente Orozco"
+    ],
     "kind": "name",
     "note": "She began painting in earnest while immobilised in a full-body cast after a horrific bus accident at age 18.",
     "family": "art:kahlo"
@@ -3227,6 +4709,12 @@
       "Johannes Vermeer",
       "Vermeer",
       "Jan Vermeer"
+    ],
+    "choices": [
+      "Johannes Vermeer",
+      "Rembrandt",
+      "Frans Hals",
+      "Pieter de Hooch"
     ],
     "kind": "name",
     "note": "Only about 35 paintings by Vermeer are known to survive—and experts doubt the oversized pearl could even have been real.",
@@ -3243,6 +4731,12 @@
       "Great Wave off Kanagawa",
       "The Great Wave"
     ],
+    "choices": [
+      "The Great Wave off Kanagawa",
+      "Thunderstorm Beneath the Summit",
+      "Sudden Shower over Shin-Ōhashi",
+      "Red Fuji"
+    ],
     "kind": "text",
     "note": "Its vivid Prussian blue pigment had only recently reached Japan from Europe, kicking off a printmaking craze.",
     "family": "art:great-wave",
@@ -3257,6 +4751,12 @@
       "Auguste Rodin",
       "Rodin"
     ],
+    "choices": [
+      "Auguste Rodin",
+      "Antoine Bourdelle",
+      "Camille Claudel",
+      "Aristide Maillol"
+    ],
     "kind": "name",
     "note": "The figure was initially intended to depict the poet Dante pondering the circles of Hell below him.",
     "family": "art:rodin",
@@ -3270,6 +4770,12 @@
     "answers": [
       "Gustav Klimt",
       "Klimt"
+    ],
+    "choices": [
+      "Gustav Klimt",
+      "Egon Schiele",
+      "Koloman Moser",
+      "Oskar Kokoschka"
     ],
     "kind": "name",
     "note": "Klimt's father was a gold engraver, which directly inspired his opulent 'Golden Phase' paintings.",
@@ -3286,6 +4792,12 @@
       "Gaudi",
       "Gaudí"
     ],
+    "choices": [
+      "Antoni Gaudí",
+      "Lluís Domènech i Montaner",
+      "Josep Puig i Cadafalch",
+      "Josep Maria Jujol"
+    ],
     "kind": "name",
     "note": "Construction began in 1882; Gaudí quipped when asked about the slow pace, 'My client is not in a hurry.'",
     "family": "art:gaudi"
@@ -3300,6 +4812,12 @@
       "Rene Magritte",
       "Magritte"
     ],
+    "choices": [
+      "René Magritte",
+      "Paul Delvaux",
+      "James Ensor",
+      "Fernand Khnopff"
+    ],
     "kind": "name",
     "note": "He also painted a realistic pipe captioned 'Ceci n'est pas une pipe'—'This is not a pipe', because it is only a painting of one.",
     "family": "art:magritte"
@@ -3312,6 +4830,12 @@
     "answers": [
       "Sandro Botticelli",
       "Botticelli"
+    ],
+    "choices": [
+      "Sandro Botticelli",
+      "Raphael",
+      "Titian",
+      "Filippino Lippi"
     ],
     "kind": "name",
     "note": "Unlike most Renaissance works painted on wooden panels, Botticelli painted it on cheap canvas, probably for a Medici country villa.",
@@ -3327,6 +4851,12 @@
       "Jackson Pollock",
       "Pollock"
     ],
+    "choices": [
+      "Jackson Pollock",
+      "Franz Kline",
+      "Barnett Newman",
+      "Clyfford Still"
+    ],
     "kind": "name",
     "note": "He worked in a converted barn on Long Island, using sticks, trowels, and hardened brushes instead of touching canvas directly.",
     "family": "art:pollock",
@@ -3340,6 +4870,12 @@
     "answers": [
       "Edward Hopper",
       "Hopper"
+    ],
+    "choices": [
+      "Edward Hopper",
+      "Grant Wood",
+      "Andrew Wyeth",
+      "Norman Rockwell"
     ],
     "kind": "name",
     "note": "Look closely at the diner in the painting and you will notice something unsettling: there is no door to get in or out.",
@@ -3356,6 +4892,12 @@
       "Escher",
       "Maurits Cornelis Escher"
     ],
+    "choices": [
+      "M.C. Escher",
+      "Piet Mondrian",
+      "Karel Appel",
+      "Theo van Doesburg"
+    ],
     "kind": "name",
     "note": "Though mathematicians adore his work, Escher had no formal maths training—he was inspired by the geometric tilework of Spain's Alhambra.",
     "family": "art:escher",
@@ -3370,6 +4912,12 @@
       "Yayoi Kusama",
       "Kusama"
     ],
+    "choices": [
+      "Yayoi Kusama",
+      "Takashi Murakami",
+      "Yoko Ono",
+      "Yoshitomo Nara"
+    ],
     "kind": "name",
     "note": "She has voluntarily lived in a psychiatric hospital in Tokyo since 1977, walking daily to her studio across the street.",
     "family": "art:kusama",
@@ -3382,6 +4930,12 @@
     "prompt": "Which 1917 Dada 'readymade' sculpture by Marcel Duchamp consisted simply of a porcelain urinal signed 'R. Mutt'?",
     "answers": [
       "Fountain"
+    ],
+    "choices": [
+      "Fountain",
+      "Bicycle Wheel",
+      "Bottle Rack",
+      "L.H.O.O.Q."
     ],
     "kind": "text",
     "note": "The original urinal vanished soon after being rejected from a New York exhibition, surviving only through a photograph by Alfred Stieglitz.",
@@ -3397,6 +4951,12 @@
       "Bauhaus",
       "The Bauhaus"
     ],
+    "choices": [
+      "Bauhaus",
+      "Deutscher Werkbund",
+      "Die Brücke",
+      "Der Blaue Reiter"
+    ],
     "kind": "text",
     "note": "Its instructors included Wassily Kandinsky, Paul Klee, and Mies van der Rohe, shaping modern furniture, architecture, and typography.",
     "family": "art:bauhaus"
@@ -3409,6 +4969,12 @@
     "answers": [
       "Hieronymus Bosch",
       "Bosch"
+    ],
+    "choices": [
+      "Hieronymus Bosch",
+      "Geertgen tot Sint Jans",
+      "Dieric Bouts",
+      "Albert van Ouwater"
     ],
     "kind": "name",
     "note": "Look closely at the Hell panel and you'll even find musical notation painted across a sinner's backside—which modern musicians have recorded.",
@@ -3425,6 +4991,12 @@
       "Trompe-l'œil",
       "Trompe l'œil"
     ],
+    "choices": [
+      "Trompe-l'oeil",
+      "Grisaille",
+      "Frottage",
+      "Papier collé"
+    ],
     "kind": "text",
     "note": "Ancient Greek painter Zeuxis supposedly painted grapes so realistic that real birds flew down to peck at the canvas.",
     "family": "art:trompe-loeil",
@@ -3438,6 +5010,12 @@
     "answers": [
       "Caravaggio",
       "Michelangelo Merisi da Caravaggio"
+    ],
+    "choices": [
+      "Caravaggio",
+      "Artemisia Gentileschi",
+      "Annibale Carracci",
+      "Guido Reni"
     ],
     "kind": "name",
     "note": "He spent his final years painting masterpieces on the run in Naples, Malta, and Sicily before dying at 38.",
@@ -3454,6 +5032,12 @@
       "Skull",
       "Human skull"
     ],
+    "choices": [
+      "A skull",
+      "A globe",
+      "A lute",
+      "An hourglass"
+    ],
     "kind": "text",
     "note": "It only snaps into proper proportion when you stand right up against the painting's right edge and look sideways across it.",
     "family": "art:ambassadors-skull"
@@ -3466,6 +5050,12 @@
     "answers": [
       "Yves Klein",
       "Klein"
+    ],
+    "choices": [
+      "Yves Klein",
+      "Pierre Soulages",
+      "Jean Dubuffet",
+      "Arman"
     ],
     "kind": "name",
     "note": "He called the pigment International Klein Blue (IKB), suspending raw ultramarine powder in a matte resin binder so it kept its electric glow.",
@@ -3481,6 +5071,12 @@
       "Ultramarine",
       "True ultramarine"
     ],
+    "choices": [
+      "Ultramarine",
+      "Azurite",
+      "Prussian blue",
+      "Cobalt blue"
+    ],
     "kind": "text",
     "note": "Its name literally means 'beyond the sea', because almost all of Europe's lapis lazuli had to be mined in Afghanistan and shipped west.",
     "family": "art:ultramarine"
@@ -3493,6 +5089,12 @@
     "answers": [
       "Ukiyo-e",
       "Ukiyoe"
+    ],
+    "choices": [
+      "Ukiyo-e",
+      "Sumi-e",
+      "Nihonga",
+      "Yamato-e"
     ],
     "kind": "text",
     "note": "Mass-produced cheaply in Edo-period Japan, these prints later blew the minds of French Impressionists when they arrived as wrapping paper for exported porcelain.",
@@ -3507,6 +5109,12 @@
       "Pentimento",
       "Pentimenti"
     ],
+    "choices": [
+      "Pentimento",
+      "Underdrawing",
+      "Craquelure",
+      "Impasto"
+    ],
     "kind": "text",
     "note": "Taken from the Italian word for 'repentance', pentimenti let conservators catch old masters changing their minds mid-canvas.",
     "family": "art:pentimento"
@@ -3518,6 +5126,12 @@
     "prompt": "How many interlocking coloured rings appear on the Olympic flag?",
     "answers": [
       "5"
+    ],
+    "choices": [
+      "5",
+      "4",
+      "6",
+      "7"
     ],
     "kind": "number",
     "note": "Pierre de Coubertin chose blue, yellow, black, green, and red on white because at least one of those colours appeared on every nation's flag in 1913.",
@@ -3532,6 +5146,12 @@
       "Wimbledon",
       "The Championships, Wimbledon"
     ],
+    "choices": [
+      "Wimbledon",
+      "Queen's Club",
+      "Halle",
+      "Eastbourne"
+    ],
     "kind": "text",
     "note": "Spectators consume well over 100,000 portions of strawberries and cream across the fortnight.",
     "family": "spo:wimbledon"
@@ -3543,6 +5163,12 @@
     "prompt": "How many players from one team are allowed on the pitch at the same time in association football (soccer)?",
     "answers": [
       "11"
+    ],
+    "choices": [
+      "11",
+      "10",
+      "13",
+      "15"
     ],
     "kind": "number",
     "note": "The Laws of the Game set the minimum at seven players before a match must be abandoned.",
@@ -3556,6 +5182,12 @@
     "answers": [
       "Usain Bolt",
       "Bolt"
+    ],
+    "choices": [
+      "Usain Bolt",
+      "Asafa Powell",
+      "Yohan Blake",
+      "Nesta Carter"
     ],
     "kind": "name",
     "note": "He clocked 9.58 seconds for the 100 metres in Berlin in 2009—peaking at nearly 45 km/h.",
@@ -3571,6 +5203,12 @@
       "A shuttlecock",
       "Birdie"
     ],
+    "choices": [
+      "Shuttlecock",
+      "Jianzi",
+      "Peteca",
+      "Indiaca"
+    ],
     "kind": "text",
     "note": "Top tournament shuttlecocks are made from 16 left-wing goose feathers—and a pro smash can leave the racket at over 500 km/h.",
     "family": "spo:shuttlecock"
@@ -3582,6 +5220,12 @@
     "prompt": "In golf, what is the standard number of holes on a full-size championship course?",
     "answers": [
       "18"
+    ],
+    "choices": [
+      "18",
+      "9",
+      "12",
+      "16"
     ],
     "kind": "number",
     "note": "St Andrews originally had 22 holes before trimming to 18 in 1764, accidentally setting the global standard.",
@@ -3595,6 +5239,12 @@
     "answers": [
       "Brazil"
     ],
+    "choices": [
+      "Brazil",
+      "Germany",
+      "Italy",
+      "Argentina"
+    ],
     "kind": "place",
     "note": "Brazil is also the only country to have qualified for every single World Cup since the tournament began in 1930.",
     "family": "spo:brazil-worldcup"
@@ -3606,6 +5256,12 @@
     "prompt": "In tennis, what word is used for a score of zero?",
     "answers": [
       "Love"
+    ],
+    "choices": [
+      "Love",
+      "Deuce",
+      "Advantage",
+      "Let"
     ],
     "kind": "text",
     "note": "A popular theory traces it to the French 'l'oeuf' (the egg) because a zero looks like an egg—though 'playing for love' (for nothing) is another rival origin.",
@@ -3619,6 +5275,12 @@
     "answers": [
       "Michael Phelps",
       "Phelps"
+    ],
+    "choices": [
+      "Michael Phelps",
+      "Mark Spitz",
+      "Ryan Lochte",
+      "Matt Biondi"
     ],
     "kind": "name",
     "note": "He swept all eight events he entered at the 2008 Beijing Games, breaking Mark Spitz's 36-year-old record.",
@@ -3634,6 +5296,12 @@
       "Knight",
       "The knight"
     ],
+    "choices": [
+      "Knight",
+      "Bishop",
+      "Rook",
+      "Queen"
+    ],
     "kind": "text",
     "note": "It always lands on a square of the opposite colour to the one it started on.",
     "family": "spo:chess-knight"
@@ -3648,6 +5316,12 @@
       "Yellow jersey",
       "Maillot jaune"
     ],
+    "choices": [
+      "Yellow",
+      "Green",
+      "White",
+      "Polka dot"
+    ],
     "kind": "text",
     "note": "Introduced in 1919, it matched the distinctive yellow newsprint of 'L'Auto', the newspaper that founded the race.",
     "family": "spo:yellow-jersey"
@@ -3659,6 +5333,12 @@
     "prompt": "What is the highest possible score you can get from throwing a single dart on a standard dartboard?",
     "answers": [
       "60"
+    ],
+    "choices": [
+      "60",
+      "50",
+      "57",
+      "40"
     ],
     "kind": "number",
     "note": "Treble twenty—meaning a perfect three-dart turn scores 180, and a perfect 501 leg takes just nine darts.",
@@ -3672,6 +5352,12 @@
     "answers": [
       "Curling"
     ],
+    "choices": [
+      "Curling",
+      "Bobsleigh",
+      "Luge",
+      "Skeleton"
+    ],
     "kind": "text",
     "note": "Almost all Olympic curling stones are carved from rare granite quarried on one tiny Scottish island: Ailsa Craig.",
     "family": "spo:curling"
@@ -3684,6 +5370,12 @@
     "answers": [
       "All Blacks",
       "The All Blacks"
+    ],
+    "choices": [
+      "All Blacks",
+      "Black Ferns",
+      "Māori All Blacks",
+      "Junior All Blacks"
     ],
     "kind": "text",
     "note": "A printer's typo during their 1905 British tour—printing 'All Blacks' instead of 'all backs'—supposedly cemented the name.",
@@ -3699,6 +5391,12 @@
       "Ali",
       "Cassius Clay"
     ],
+    "choices": [
+      "Muhammad Ali",
+      "Joe Frazier",
+      "Sonny Liston",
+      "Floyd Patterson"
+    ],
     "kind": "name",
     "note": "He used his famous 'rope-a-dope' tactic in Kinshasa, letting Foreman punch himself to exhaustion before knocking him out in round eight.",
     "family": "spo:muhammad-ali",
@@ -3713,6 +5411,12 @@
       "Turkey",
       "A turkey"
     ],
+    "choices": [
+      "Turkey",
+      "Goose",
+      "Duck",
+      "Buzzard"
+    ],
     "kind": "text",
     "note": "Back in the late 19th century, bowling alleys near Thanksgiving literally awarded a live turkey to anyone who rolled three strikes in a row.",
     "family": "spo:bowling-turkey"
@@ -3724,6 +5428,12 @@
     "prompt": "What is the highest possible single break in a standard game of snooker without a free ball?",
     "answers": [
       "147"
+    ],
+    "choices": [
+      "147",
+      "155",
+      "141",
+      "167"
     ],
     "kind": "number",
     "note": "That requires potting all 15 reds with 15 blacks, followed by all six colours in order—Ronnie O'Sullivan once did it in just 5 minutes and 8 seconds.",
@@ -3737,6 +5447,12 @@
     "answers": [
       "15"
     ],
+    "choices": [
+      "15",
+      "13",
+      "11",
+      "7"
+    ],
     "kind": "number",
     "note": "Rugby league plays with 13 a side after dropping two forwards in 1906 to open up more space on the pitch.",
     "family": "spo:rugby-15"
@@ -3748,6 +5464,12 @@
     "prompt": "Which country hosted the first modern Olympic Games in 1896?",
     "answers": [
       "Greece"
+    ],
+    "choices": [
+      "Greece",
+      "France",
+      "Italy",
+      "Britain"
     ],
     "kind": "place",
     "note": "First-place winners in Athens actually received silver medals and an olive branch—gold medals weren't awarded until 1904.",
@@ -3762,6 +5484,12 @@
     "answers": [
       "London"
     ],
+    "choices": [
+      "London",
+      "Rome",
+      "Paris",
+      "Stockholm"
+    ],
     "kind": "place",
     "note": "Before 1908, marathons varied wildly around 25 miles; the 1908 distance was formally standardised in 1921.",
     "family": "spo:marathon-distance"
@@ -3774,6 +5502,12 @@
     "answers": [
       "The Ashes",
       "Ashes"
+    ],
+    "choices": [
+      "The Ashes",
+      "Wisden Trophy",
+      "Pataudi Trophy",
+      "Border-Gavaskar Trophy"
     ],
     "kind": "text",
     "note": "After Australia's shock victory at The Oval in 1882, a mock obituary in 'The Sporting Times' declared English cricket dead and its body cremated.",
@@ -3788,6 +5522,12 @@
       "Albatross",
       "Double eagle"
     ],
+    "choices": [
+      "Albatross",
+      "Eagle",
+      "Condor",
+      "Birdie"
+    ],
     "kind": "text",
     "note": "Far rarer than a hole-in-one, Gene Sarazen sank the most famous albatross in history at the 1935 Masters—'the shot heard 'round the world'.",
     "family": "spo:albatross"
@@ -3800,6 +5540,12 @@
     "answers": [
       "Ayrton Senna",
       "Senna"
+    ],
+    "choices": [
+      "Ayrton Senna",
+      "Nelson Piquet",
+      "Emerson Fittipaldi",
+      "Rubens Barrichello"
     ],
     "kind": "name",
     "note": "At the rain-soaked 1993 European Grand Prix at Donington, he overtook four cars on the opening lap alone.",
@@ -3816,6 +5562,12 @@
       "Fosbury",
       "Richard Fosbury"
     ],
+    "choices": [
+      "Dick Fosbury",
+      "Dwight Stones",
+      "John Thomas",
+      "Ed Caruthers"
+    ],
     "kind": "name",
     "note": "The 'Fosbury Flop' only became practical once deep foam landing mats replaced sand and sawdust pits.",
     "family": "spo:fosbury",
@@ -3831,6 +5583,12 @@
       "Yachting",
       "Yacht racing"
     ],
+    "choices": [
+      "Sailing",
+      "Rowing",
+      "Powerboating",
+      "Windsurfing"
+    ],
     "kind": "text",
     "note": "Nicknamed the 'Auld Mug', it is named after the American schooner 'America' that beat 14 British yachts.",
     "family": "spo:americas-cup"
@@ -3844,6 +5602,12 @@
       "Maracanã",
       "Maracana",
       "Estádio do Maracanã"
+    ],
+    "choices": [
+      "Maracanã",
+      "São Januário",
+      "Nilton Santos",
+      "Estádio da Gávea"
     ],
     "kind": "place",
     "note": "Uruguay stunned the hosts 2–1 in the 'Maracanazo', plunging Brazil into national mourning.",
@@ -3861,6 +5625,12 @@
       "Comaneci",
       "Comăneci"
     ],
+    "choices": [
+      "Nadia Comăneci",
+      "Daniela Silivaș",
+      "Ecaterina Szabo",
+      "Simona Amânar"
+    ],
     "kind": "name",
     "note": "Omega's electronic scoreboard wasn't even programmed to show four digits, so it flashed '1.00' instead while the crowd roared.",
     "family": "spo:comaneci"
@@ -3873,6 +5643,12 @@
     "answers": [
       "Triple play",
       "A triple play"
+    ],
+    "choices": [
+      "Triple play",
+      "Double play",
+      "Force play",
+      "Caught stealing"
     ],
     "kind": "text",
     "note": "An unassisted triple play—made by one fielder alone—is even rarer than a perfect game.",
@@ -3887,6 +5663,12 @@
       "Eddie the Eagle",
       "Eddie Edwards",
       "Michael Edwards"
+    ],
+    "choices": [
+      "Eddie the Eagle",
+      "The Herminator",
+      "The Flying Tomato",
+      "The Kaiser"
     ],
     "kind": "name",
     "note": "Wearing thick fogged-up glasses and borrowed boots, he became a beloved global folk hero despite landing far behind the field.",
@@ -3903,6 +5685,12 @@
       "The marathon",
       "Men's marathon"
     ],
+    "choices": [
+      "Marathon",
+      "Race walk",
+      "Steeplechase",
+      "Cross country"
+    ],
     "kind": "text",
     "note": "Thomas Hicks was given strychnine and egg whites by his trainers as a crude stimulant—and had to be carried across the finish line.",
     "family": "spo:1904-marathon"
@@ -3917,6 +5705,12 @@
       "Pelota",
       "Cesta punta"
     ],
+    "choices": [
+      "Jai alai",
+      "Frontenis",
+      "Remonte",
+      "Xare"
+    ],
     "kind": "text",
     "note": "The goatskin-wrapped pelota can ricochet off the granite wall at speeds exceeding 300 km/h.",
     "family": "spo:jai-alai"
@@ -3928,6 +5722,12 @@
     "prompt": "In a chaotic 1994 Caribbean Cup qualifier against Grenada, which island nation deliberately scored an own goal to force extra time—where a golden goal counted double—and then had to defend BOTH goals?",
     "answers": [
       "Barbados"
+    ],
+    "choices": [
+      "Barbados",
+      "Jamaica",
+      "Trinidad",
+      "Antigua"
     ],
     "kind": "place",
     "note": "Needing a two-goal win, Barbados equalised against themselves late on to reach extra time, defended both nets for three frantic minutes, and won!",
@@ -3943,6 +5743,12 @@
       "Archers paradox",
       "The archer's paradox"
     ],
+    "choices": [
+      "Archer's paradox",
+      "Arrow paradox",
+      "Twin paradox",
+      "Olbers' paradox"
+    ],
     "kind": "text",
     "note": "Coined in the 1930s and revealed by high-speed photography, an arrow actually snakes horizontally left and right as it leaves the bow.",
     "family": "spo:archers-paradox"
@@ -3955,6 +5761,12 @@
     "answers": [
       "Avocado",
       "Avocados"
+    ],
+    "choices": [
+      "Avocado",
+      "Tomatillo",
+      "Chayote",
+      "Plantain"
     ],
     "kind": "text",
     "note": "The name guacamole comes from the Nahuatl word 'āhuacamolli', literally meaning avocado sauce.",
@@ -3970,6 +5782,12 @@
       "Pizza Margherita",
       "Margherita pizza"
     ],
+    "choices": [
+      "Margherita",
+      "Marinara",
+      "Capricciosa",
+      "Quattro Stagioni"
+    ],
     "kind": "text",
     "note": "Legend says Neapolitan pizzaiolo Raffaele Esposito created it in 1889 to honour Queen Margherita of Savoy.",
     "family": "food:margherita",
@@ -3982,6 +5800,12 @@
     "prompt": "Which Japanese dish consists of vinegared rice paired with ingredients such as raw fish, vegetables, or nori seaweed?",
     "answers": [
       "Sushi"
+    ],
+    "choices": [
+      "Sushi",
+      "Sashimi",
+      "Onigiri",
+      "Donburi"
     ],
     "kind": "text",
     "note": "Strictly speaking, 'sushi' refers to the seasoned rice rather than raw fish—plain sliced raw fish is sashimi.",
@@ -3996,6 +5820,12 @@
     "answers": [
       "Champagne"
     ],
+    "choices": [
+      "Champagne",
+      "Crémant",
+      "Blanquette de Limoux",
+      "Clairette de Die"
+    ],
     "kind": "text",
     "note": "Early English winemakers actually helped perfect the fizz because their coal-fired furnaces made thicker glass bottles that didn't explode.",
     "family": "food:champagne"
@@ -4007,6 +5837,12 @@
     "prompt": "Which famous dry Irish stout, brewed at St. James's Gate in Dublin since 1759, is famed for its velvety white head?",
     "answers": [
       "Guinness"
+    ],
+    "choices": [
+      "Guinness",
+      "Murphy's",
+      "Beamish",
+      "O'Hara's"
     ],
     "kind": "text",
     "note": "Arthur Guinness famously signed a 9,000-year lease on the Dublin brewery for £45 a year.",
@@ -4024,6 +5860,12 @@
       "Garbanzo beans",
       "Garbanzo bean"
     ],
+    "choices": [
+      "Chickpeas",
+      "Fava beans",
+      "Lentils",
+      "Split peas"
+    ],
     "kind": "text",
     "note": "Blended with tahini, lemon juice, and garlic, the Arabic word 'ḥummuṣ' simply means chickpeas.",
     "family": "food:hummus"
@@ -4036,6 +5878,12 @@
     "answers": [
       "Tiramisu",
       "Tiramisù"
+    ],
+    "choices": [
+      "Tiramisu",
+      "Affogato",
+      "Zabaglione",
+      "Panna cotta"
     ],
     "kind": "text",
     "note": "Made with espresso-soaked ladyfingers and mascarpone, it was popularised in Treviso in the late 1960s.",
@@ -4050,6 +5898,12 @@
     "answers": [
       "Saffron"
     ],
+    "choices": [
+      "Saffron",
+      "Vanilla",
+      "Cardamom",
+      "Mace"
+    ],
     "kind": "text",
     "note": "It takes roughly 150,000 individual crocus flowers to produce a single kilogram of dried saffron.",
     "family": "food:saffron"
@@ -4061,6 +5915,12 @@
     "prompt": "Which traditional Greek dip combines strained yoghurt, cucumber, garlic, olive oil, and herbs?",
     "answers": [
       "Tzatziki"
+    ],
+    "choices": [
+      "Tzatziki",
+      "Taramasalata",
+      "Skordalia",
+      "Melitzanosalata"
     ],
     "kind": "text",
     "note": "Its name traces back through Turkish 'cacık' to the Persian word for herbs.",
@@ -4074,6 +5934,12 @@
     "answers": [
       "Tequila"
     ],
+    "choices": [
+      "Tequila",
+      "Mezcal",
+      "Raicilla",
+      "Bacanora"
+    ],
     "kind": "text",
     "note": "Like Champagne, true tequila can only be produced in designated Mexican regions—principally the state of Jalisco.",
     "family": "food:tequila"
@@ -4085,6 +5951,12 @@
     "prompt": "Which famous British dark yeast-extract spread—whose slogan admits you either love it or hate it—was created in 1902 from leftover brewery yeast?",
     "answers": [
       "Marmite"
+    ],
+    "choices": [
+      "Marmite",
+      "Bovril",
+      "Gentleman's Relish",
+      "Branston Pickle"
     ],
     "kind": "text",
     "note": "It began in Burton upon Trent, putting spare yeast from the Bass brewery to work instead of throwing it away.",
@@ -4099,6 +5971,12 @@
     "answers": [
       "Wasabi"
     ],
+    "choices": [
+      "Wasabi",
+      "Karashi",
+      "Yuzu kosho",
+      "Gari"
+    ],
     "kind": "text",
     "note": "True wasabi rhizomes are notoriously finicky to grow and lose their aromatic punch within 15 minutes of being freshly grated.",
     "family": "food:wasabi"
@@ -4112,6 +5990,12 @@
       "Bergamot",
       "Bergamot orange"
     ],
+    "choices": [
+      "Bergamot",
+      "Yuzu",
+      "Seville orange",
+      "Citron"
+    ],
     "kind": "text",
     "note": "Most of the world's bergamot oil comes from a narrow strip of coastline in Calabria, southern Italy.",
     "family": "food:earl-grey"
@@ -4124,6 +6008,12 @@
     "answers": [
       "Poutine"
     ],
+    "choices": [
+      "Poutine",
+      "Tourtière",
+      "Bannock",
+      "Butter tart"
+    ],
     "kind": "text",
     "note": "Born in rural Quebec diners in the late 1950s, fresh curds should squeak against your teeth when you bite them.",
     "family": "food:poutine"
@@ -4135,6 +6025,12 @@
     "prompt": "Which fermented Korean side dish, most commonly made from napa cabbage and chilli paste, is served at almost every Korean meal?",
     "answers": [
       "Kimchi"
+    ],
+    "choices": [
+      "Kimchi",
+      "Jangajji",
+      "Namul",
+      "Jeotgal"
     ],
     "kind": "text",
     "note": "There are hundreds of regional varieties, and many Korean households keep a dedicated kimchi refrigerator.",
@@ -4150,6 +6046,12 @@
       "Worcester sauce",
       "Lea & Perrins"
     ],
+    "choices": [
+      "Worcestershire sauce",
+      "HP Sauce",
+      "Henderson's Relish",
+      "Daddies Sauce"
+    ],
     "kind": "text",
     "note": "Legend says their first experimental batch tasted so awful they left it to rot in a cellar—only to discover months later that fermentation had turned it delicious.",
     "family": "food:worcestershire"
@@ -4161,6 +6063,12 @@
     "prompt": "Which bitter botanical—originally taken to ward off malaria in colonial India—gave tonic water its distinctive flavour and fluorescent glow under UV light?",
     "answers": [
       "Quinine"
+    ],
+    "choices": [
+      "Quinine",
+      "Gentian",
+      "Wormwood",
+      "Quassia"
     ],
     "kind": "text",
     "note": "British officers mixed it with gin, lime, and sugar to make the bitter medicine go down, inventing the gin and tonic.",
@@ -4174,6 +6082,12 @@
     "answers": [
       "Durian"
     ],
+    "choices": [
+      "Durian",
+      "Jackfruit",
+      "Cempedak",
+      "Mangosteen"
+    ],
     "kind": "text",
     "note": "Writers have described its aroma as a baffling cross between sweet vanilla custard, rotten onions, and gym socks.",
     "family": "food:durian"
@@ -4186,6 +6100,12 @@
     "answers": [
       "Umami"
     ],
+    "choices": [
+      "Umami",
+      "Kokumi",
+      "Shibumi",
+      "Karami"
+    ],
     "kind": "text",
     "note": "Chemist Kikunae Ikeda identified it in 1908 after wondering what gave his wife's kombu kelp broth such mouth-filling richness.",
     "family": "food:umami"
@@ -4197,6 +6117,12 @@
     "prompt": "Which classic Italian pasta shape's name translates literally as 'little worms'?",
     "answers": [
       "Vermicelli"
+    ],
+    "choices": [
+      "Vermicelli",
+      "Capellini",
+      "Spaghettini",
+      "Fedelini"
     ],
     "kind": "text",
     "note": "Italian pasta names are delightfully literal: farfalle means butterflies, orecchiette means little ears, and strozzapreti means priest-stranglers.",
@@ -4212,6 +6138,12 @@
       "Maillard reaction",
       "The Maillard reaction"
     ],
+    "choices": [
+      "Maillard reaction",
+      "Caramelisation",
+      "Enzymatic browning",
+      "Strecker degradation"
+    ],
     "kind": "text",
     "note": "Named after French chemist Louis-Camille Maillard in 1912, it is separate from caramelisation and creates hundreds of savoury flavour compounds.",
     "family": "food:maillard"
@@ -4224,6 +6156,12 @@
     "answers": [
       "Negroni",
       "A Negroni"
+    ],
+    "choices": [
+      "Negroni",
+      "Americano",
+      "Negroni Sbagliato",
+      "Bellini"
     ],
     "kind": "text",
     "note": "Count Camillo Negroni asked bartender Fosco Scarselli to swap the soda water for gin and trade the lemon twist for orange peel.",
@@ -4238,6 +6176,12 @@
     "answers": [
       "Fugu"
     ],
+    "choices": [
+      "Fugu",
+      "Unagi",
+      "Anago",
+      "Hamo"
+    ],
     "kind": "text",
     "note": "Apprentice fugu chefs train for years and must pass a strict practical exam that includes eating the fish they just prepared.",
     "family": "food:fugu"
@@ -4249,6 +6193,12 @@
     "prompt": "Which classic French cooking phrase refers to chopping, measuring, and laying out every ingredient neatly before turning on the stove?",
     "answers": [
       "Mise en place"
+    ],
+    "choices": [
+      "Mise en place",
+      "En papillote",
+      "À la minute",
+      "Brigade de cuisine"
     ],
     "kind": "text",
     "note": "Literally 'putting in place', professional kitchens treat it as a religion rather than just a tidy habit.",
@@ -4263,6 +6213,12 @@
     "answers": [
       "Terroir"
     ],
+    "choices": [
+      "Terroir",
+      "Appellation",
+      "Climat",
+      "Cuvée"
+    ],
     "kind": "text",
     "note": "Taken from the French word 'terre' (land), winemakers insist two plots separated by a single stone wall can taste completely different.",
     "family": "food:terroir"
@@ -4275,6 +6231,12 @@
     "answers": [
       "Kopi luwak",
       "Civet coffee"
+    ],
+    "choices": [
+      "Kopi luwak",
+      "Kopi Gayo",
+      "Kopi Toraja",
+      "Kopi Mandailing"
     ],
     "kind": "text",
     "note": "Digestive enzymes reportedly smooth out the bean's bitterness, though animal-welfare concerns have led many chefs to boycott caged production.",
@@ -4289,6 +6251,12 @@
       "Casu marzu",
       "Casu martzu"
     ],
+    "choices": [
+      "Casu marzu",
+      "Fiore Sardo",
+      "Pecorino Sardo",
+      "Casu axedu"
+    ],
     "kind": "text",
     "note": "Its name literally means 'rotten cheese', and diners are advised to shield their eyes because disturbed maggots can leap 15 centimetres.",
     "family": "food:casu-marzu"
@@ -4301,6 +6269,12 @@
     "answers": [
       "Injera"
     ],
+    "choices": [
+      "Injera",
+      "Ambasha",
+      "Kitcha",
+      "Dabo"
+    ],
     "kind": "text",
     "note": "Diners tear off strips of injera with their right hand to scoop up spicy stews called wots.",
     "family": "food:injera"
@@ -4312,6 +6286,12 @@
     "prompt": "What is the French culinary name for the classic trio of diced onion, carrot, and celery that forms the aromatic base of countless soups and sauces?",
     "answers": [
       "Mirepoix"
+    ],
+    "choices": [
+      "Mirepoix",
+      "Matignon",
+      "Duxelles",
+      "Bouquet garni"
     ],
     "kind": "text",
     "note": "Named after the 18th-century Duke of Lévis-Mirepoix whose chef popularised it, Louisiana's Cajun 'holy trinity' swaps carrot for green bell pepper.",
@@ -4327,6 +6307,12 @@
       "Georges Auguste Escoffier",
       "Escoffier"
     ],
+    "choices": [
+      "Auguste Escoffier",
+      "Marie-Antoine Carême",
+      "Jules Gouffé",
+      "Urbain Dubois"
+    ],
     "kind": "name",
     "note": "He also created the modern kitchen brigade system while running the kitchens at London's Savoy and Ritz hotels.",
     "family": "food:escoffier",
@@ -4341,6 +6327,12 @@
       "Garum",
       "Liquamen"
     ],
+    "choices": [
+      "Garum",
+      "Allec",
+      "Muria",
+      "Defrutum"
+    ],
     "kind": "text",
     "note": "Factories around Pompeii produced it on an industrial scale—and modern Southeast Asian fish sauce is its closest living culinary relative.",
     "family": "food:garum"
@@ -4354,6 +6346,12 @@
       "Surströmming",
       "Surstromming"
     ],
+    "choices": [
+      "Surströmming",
+      "Gravlax",
+      "Inlagd sill",
+      "Lutfisk"
+    ],
     "kind": "text",
     "note": "Several major European airlines have banned tins of surströmming from luggage over fears the pressurised cans could burst mid-flight.",
     "family": "food:surstromming"
@@ -4365,6 +6363,12 @@
     "prompt": "What Spanish word names the prized, crispy caramelised layer of toasted rice that forms on the very bottom of a well-made paella pan?",
     "answers": [
       "Socarrat"
+    ],
+    "choices": [
+      "Socarrat",
+      "Sofrito",
+      "Fideuà",
+      "Allioli"
     ],
     "kind": "text",
     "note": "Cooks listen closely for a gentle crackling sound at the end of cooking—crossing the razor-thin line between golden socarrat and burnt rice.",
@@ -4379,6 +6383,12 @@
       "Palindrome",
       "A palindrome"
     ],
+    "choices": [
+      "Palindrome",
+      "Anagram",
+      "Homophone",
+      "Acronym"
+    ],
     "kind": "text",
     "note": "One of the finest full-sentence palindromes in English is 'A man, a plan, a canal: Panama!'",
     "family": "lang:palindrome"
@@ -4390,6 +6400,12 @@
     "prompt": "How many letters are in the standard modern English alphabet?",
     "answers": [
       "26"
+    ],
+    "choices": [
+      "26",
+      "24",
+      "27",
+      "29"
     ],
     "kind": "number",
     "note": "Until the early 19th century, British schoolchildren often recited the ampersand (&) at the end as an unofficial 27th character.",
@@ -4404,6 +6420,12 @@
       "Exclamation mark",
       "Exclamation point"
     ],
+    "choices": [
+      "Exclamation mark",
+      "Question mark",
+      "Quotation mark",
+      "Full stop"
+    ],
     "kind": "text",
     "note": "Printers used to call it a 'bang'—which is why '#!' in computing is still nicknamed a 'shebang'.",
     "family": "lang:exclamation"
@@ -4416,6 +6438,12 @@
     "answers": [
       "Portuguese"
     ],
+    "choices": [
+      "Portuguese",
+      "Spanish",
+      "French",
+      "Italian"
+    ],
     "kind": "text",
     "note": "Because of the 1494 Treaty of Tordesillas, Brazil alone accounts for over three-quarters of all Portuguese speakers on Earth.",
     "family": "lang:brazil-portuguese"
@@ -4427,6 +6455,12 @@
     "prompt": "What word describes a word—such as 'buzz', 'hiss', or 'splash'—that phonetically imitates the sound it describes?",
     "answers": [
       "Onomatopoeia"
+    ],
+    "choices": [
+      "Onomatopoeia",
+      "Alliteration",
+      "Assonance",
+      "Consonance"
     ],
     "kind": "text",
     "note": "Even animal noises vary wildly by language: dogs say 'woof' in English, 'wan-wan' in Japanese, and 'gav-gav' in Russian.",
@@ -4441,6 +6475,12 @@
       "Anagram",
       "An anagram"
     ],
+    "choices": [
+      "Anagram",
+      "Palindrome",
+      "Homophone",
+      "Spoonerism"
+    ],
     "kind": "text",
     "note": "Galileo once hid his discovery of Saturn's rings in a Latin anagram so he could claim priority before publishing.",
     "family": "lang:anagram"
@@ -4452,6 +6492,12 @@
     "prompt": "Which tiny three-letter word is the single most frequently used word in written English?",
     "answers": [
       "The"
+    ],
+    "choices": [
+      "The",
+      "And",
+      "For",
+      "Are"
     ],
     "kind": "short",
     "note": "It accounts for roughly 6% of every word printed in standard English prose—followed by 'be', 'to', 'of', and 'and'.",
@@ -4468,6 +6514,12 @@
       "Mandarin Chinese",
       "Chinese"
     ],
+    "choices": [
+      "Mandarin",
+      "Spanish",
+      "Hindi",
+      "English"
+    ],
     "kind": "text",
     "note": "More than 900 million people speak Mandarin as their mother tongue, ahead of Spanish and English.",
     "family": "lang:mandarin"
@@ -4481,6 +6533,12 @@
       "Whiskey",
       "Whisky"
     ],
+    "choices": [
+      "Whiskey",
+      "Wendy",
+      "Washington",
+      "William"
+    ],
     "kind": "text",
     "note": "The alphabet was carefully tested across accents so no two code words sound alike over a crackly radio.",
     "family": "lang:nato-whiskey"
@@ -4493,6 +6551,12 @@
     "answers": [
       "Haiku",
       "A haiku"
+    ],
+    "choices": [
+      "Haiku",
+      "Senryu",
+      "Hokku",
+      "Kyoka"
     ],
     "kind": "text",
     "note": "Traditional Japanese haiku also include a 'kigo'—a subtle seasonal word like cherry blossoms or autumn frogs.",
@@ -4508,6 +6572,12 @@
       "Idiom",
       "An idiom"
     ],
+    "choices": [
+      "Idiom",
+      "Metaphor",
+      "Proverb",
+      "Cliché"
+    ],
     "kind": "text",
     "note": "In German, saying someone 'has tomatoes on their eyes' means they are completely oblivious to what's right in front of them.",
     "family": "lang:idiom"
@@ -4521,6 +6591,12 @@
       "Ampersand",
       "The ampersand"
     ],
+    "choices": [
+      "Ampersand",
+      "Asterisk",
+      "Pilcrow",
+      "Obelus"
+    ],
     "kind": "text",
     "note": "The word comes from slurring 'and, per se, and' at the end of alphabet recitations.",
     "family": "lang:ampersand"
@@ -4533,6 +6609,12 @@
     "answers": [
       "Pangram",
       "A pangram"
+    ],
+    "choices": [
+      "Pangram",
+      "Lipogram",
+      "Palindrome",
+      "Acrostic"
     ],
     "kind": "text",
     "note": "Typographers love shorter ones like 'Sphinx of black quartz, judge my vow'—just 29 letters long.",
@@ -4548,6 +6630,12 @@
       "A portmanteau",
       "Portmanteau word"
     ],
+    "choices": [
+      "Portmanteau",
+      "Compound",
+      "Clipping",
+      "Calque"
+    ],
     "kind": "text",
     "note": "A portmanteau was originally a travelling suitcase that opened into two equal halves—packing two meanings into one word.",
     "family": "lang:portmanteau"
@@ -4561,6 +6649,12 @@
       "Oxymoron",
       "An oxymoron"
     ],
+    "choices": [
+      "Oxymoron",
+      "Paradox",
+      "Antithesis",
+      "Irony"
+    ],
     "kind": "text",
     "note": "The word itself is an oxymoron in Ancient Greek: 'oxys' (sharp) plus 'moros' (dull or foolish).",
     "family": "lang:oxymoron"
@@ -4572,6 +6666,12 @@
     "prompt": "Which German loanword—literally 'harm-joy'—describes taking guilty pleasure in someone else's misfortune?",
     "answers": [
       "Schadenfreude"
+    ],
+    "choices": [
+      "Schadenfreude",
+      "Fremdschämen",
+      "Weltschmerz",
+      "Sehnsucht"
     ],
     "kind": "text",
     "note": "English actually had its own 19th-century word for it—'epicaricacy'—but German's version won the popularity contest hands down.",
@@ -4585,6 +6685,12 @@
     "prompt": "Which famous English word—borrowed from the Japanese for 'empty orchestra'—describes singing along to backing tracks in a bar?",
     "answers": [
       "Karaoke"
+    ],
+    "choices": [
+      "Karaoke",
+      "Enka",
+      "Kabuki",
+      "Gagaku"
     ],
     "kind": "text",
     "note": "Inventor Daisuke Inoue never patented his 1971 karaoke machine, famously missing out on hundreds of millions—though he did win an Ig Nobel Peace Prize.",
@@ -4600,6 +6706,12 @@
       "Spoonerism",
       "A spoonerism"
     ],
+    "choices": [
+      "Spoonerism",
+      "Malapropism",
+      "Mondegreen",
+      "Eggcorn"
+    ],
     "kind": "text",
     "note": "Reverend William Archibald Spooner supposedly once toasted Queen Victoria as 'our queer old dean'.",
     "family": "lang:spoonerism"
@@ -4613,6 +6725,12 @@
       "Tilde",
       "A tilde"
     ],
+    "choices": [
+      "Tilde",
+      "Cedilla",
+      "Circumflex",
+      "Umlaut"
+    ],
     "kind": "text",
     "note": "Medieval scribes originally drew it as a tiny shortcut 'n' sitting on top of another 'n' to save expensive parchment.",
     "family": "lang:tilde"
@@ -4624,6 +6742,12 @@
     "prompt": "Which constructed international language—meaning 'one who hopes'—was published by Polish eye doctor L.L. Zamenhof in 1887?",
     "answers": [
       "Esperanto"
+    ],
+    "choices": [
+      "Esperanto",
+      "Volapük",
+      "Ido",
+      "Interlingua"
     ],
     "kind": "text",
     "note": "It has no irregular verbs at all, and an estimated one to two thousand people have been raised as native Esperanto speakers.",
@@ -4637,6 +6761,12 @@
     "answers": [
       "Salary"
     ],
+    "choices": [
+      "Salary",
+      "Stipend",
+      "Honorarium",
+      "Emolument"
+    ],
     "kind": "text",
     "note": "That same ancient root is behind the expression 'not worth one's salt'.",
     "family": "lang:salary"
@@ -4649,6 +6779,12 @@
     "answers": [
       "Basque",
       "Euskara"
+    ],
+    "choices": [
+      "Basque",
+      "Catalan",
+      "Galician",
+      "Occitan"
     ],
     "kind": "text",
     "note": "It predates the arrival of Indo-European languages in Western Europe by thousands of years.",
@@ -4664,6 +6800,12 @@
       "Hangul",
       "Hangeul"
     ],
+    "choices": [
+      "Hangul",
+      "Hanja",
+      "Idu",
+      "Hyangchal"
+    ],
     "kind": "text",
     "note": "Its consonant shapes were ingeniously designed to mirror the actual shape of the mouth and tongue when pronouncing each sound.",
     "family": "lang:hangul"
@@ -4677,6 +6819,12 @@
       "Interrobang",
       "An interrobang"
     ],
+    "choices": [
+      "Interrobang",
+      "Pilcrow",
+      "Obelus",
+      "Guillemet"
+    ],
     "kind": "text",
     "note": "Advertising executive Martin Speckter invented it in 1962 for incredulous headlines like 'You call that a hat‽'",
     "family": "lang:interrobang"
@@ -4689,6 +6837,12 @@
     "answers": [
       "Tittle",
       "A tittle"
+    ],
+    "choices": [
+      "Tittle",
+      "Macron",
+      "Umlaut",
+      "Obelus"
     ],
     "kind": "text",
     "note": "That is why the biblical phrase 'every jot and tittle' means down to the very smallest detail.",
@@ -4705,6 +6859,12 @@
       "Janus word",
       "Antagonym"
     ],
+    "choices": [
+      "Contronym",
+      "Antonym",
+      "Homonym",
+      "Polyseme"
+    ],
     "kind": "text",
     "note": "You can 'dust' a cake by adding sugar, or 'dust' a shelf by removing dust—and 'sanction' can mean either approve or penalise.",
     "family": "lang:contronym"
@@ -4717,6 +6877,12 @@
     "answers": [
       "Linear A"
     ],
+    "choices": [
+      "Linear A",
+      "Linear B",
+      "Cypro-Minoan",
+      "Linear Elamite"
+    ],
     "kind": "text",
     "note": "Architect Michael Ventris cracked Linear B in 1952 as an early form of Greek, but Linear A remains an unbroken puzzle.",
     "family": "lang:linear-a"
@@ -4728,6 +6894,12 @@
     "prompt": "Which vanished Old English letter 'þ' represented the 'th' sound—and explains why 'ye' in 'Ye Olde Pub' was actually pronounced 'the'?",
     "answers": [
       "Thorn"
+    ],
+    "choices": [
+      "Thorn",
+      "Eth",
+      "Wynn",
+      "Yogh"
     ],
     "kind": "text",
     "note": "Early printing presses imported from continental Europe lacked a thorn key, so printers substituted the closest-looking letter they had: 'y'.",
@@ -4742,6 +6914,12 @@
       "Silbo Gomero",
       "Silbo",
       "El Silbo"
+    ],
+    "choices": [
+      "Silbo Gomero",
+      "Silbo Herreño",
+      "Kuş Dili",
+      "Guanche"
     ],
     "kind": "text",
     "note": "It translates spoken Spanish into whistles audible over three kilometres away and is listed as UNESCO Intangible Cultural Heritage.",
@@ -4758,6 +6936,12 @@
       "Fictitious entry",
       "Nihilartikel"
     ],
+    "choices": [
+      "Mountweazel",
+      "Ghost word",
+      "Nonce word",
+      "Protologism"
+    ],
     "kind": "text",
     "note": "The name honours Lillian Virginia Mountweazel, a totally fictional fountain designer slipped into the 1975 New Columbia Encyclopedia.",
     "family": "lang:mountweazel"
@@ -4772,6 +6956,12 @@
       "Metanalysis",
       "Juncture loss"
     ],
+    "choices": [
+      "Rebracketing",
+      "Metathesis",
+      "Haplology",
+      "Epenthesis"
+    ],
     "kind": "text",
     "note": "The exact same slip gave English 'an adder' (from 'a nadder') and 'a newt' (from 'an ewt').",
     "family": "lang:rebracketing"
@@ -4785,6 +6975,12 @@
       "Hapax legomenon",
       "Hapax"
     ],
+    "choices": [
+      "Hapax legomenon",
+      "Dis legomenon",
+      "Nonce word",
+      "Ghost word"
+    ],
     "kind": "text",
     "note": "Literally meaning 'said once', scholars count hundreds of hapax legomena across Homer and the Hebrew Bible.",
     "family": "lang:hapax"
@@ -4797,6 +6993,12 @@
     "answers": [
       "Boustrophedon"
     ],
+    "choices": [
+      "Boustrophedon",
+      "Stoichedon",
+      "Sinistrograde",
+      "Dextrograde"
+    ],
     "kind": "text",
     "note": "Early Greek inscriptions and the Easter Island rongorongo script used this zigzag layout so readers' eyes never had to jump back across the tablet.",
     "family": "lang:boustrophedon"
@@ -4808,6 +7010,12 @@
     "prompt": "In Greek mythology, who was the king of the Olympian gods who wielded a thunderbolt?",
     "answers": [
       "Zeus"
+    ],
+    "choices": [
+      "Zeus",
+      "Poseidon",
+      "Hades",
+      "Apollo"
     ],
     "kind": "name",
     "note": "His Roman counterpart was Jupiter, which is why the largest planet in our Solar System shares his name.",
@@ -4822,6 +7030,12 @@
     "answers": [
       "Thor"
     ],
+    "choices": [
+      "Thor",
+      "Odin",
+      "Tyr",
+      "Freyr"
+    ],
     "kind": "name",
     "note": "Wednesday, Thursday, and Friday are all named after Norse and Germanic gods: Odin (Woden), Thor, and Frigg.",
     "family": "myth:thor",
@@ -4834,6 +7048,12 @@
     "prompt": "In Greek myth, which curious woman opened a forbidden box (originally a jar) and released all the world's evils, leaving only Hope inside?",
     "answers": [
       "Pandora"
+    ],
+    "choices": [
+      "Pandora",
+      "Psyche",
+      "Europa",
+      "Ariadne"
     ],
     "kind": "name",
     "note": "Erasmus mistranslated the Greek 'pithos' (storage jar) as 'pyxis' (box) in the 16th century, and the mistake stuck forever.",
@@ -4848,6 +7068,12 @@
     "answers": [
       "Medusa"
     ],
+    "choices": [
+      "Medusa",
+      "Lamia",
+      "Echidna",
+      "Scylla"
+    ],
     "kind": "name",
     "note": "The hero Perseus defeated her by looking only at her reflection in his polished bronze shield.",
     "family": "myth:medusa"
@@ -4859,6 +7085,12 @@
     "prompt": "Which legendary Greek warrior of the Trojan War had only a single vulnerable spot on the back of his heel?",
     "answers": [
       "Achilles"
+    ],
+    "choices": [
+      "Achilles",
+      "Ajax",
+      "Diomedes",
+      "Odysseus"
     ],
     "kind": "name",
     "note": "His mother Thetis dipped him into the River Styx for invulnerability, holding him tightly by that one dry heel.",
@@ -4873,6 +7105,12 @@
     "answers": [
       "Excalibur"
     ],
+    "choices": [
+      "Excalibur",
+      "Clarent",
+      "Arondight",
+      "Galatine"
+    ],
     "kind": "text",
     "note": "Depending on the medieval retelling, he either pulled it from a stone or received it from the Lady of the Lake.",
     "family": "myth:excalibur"
@@ -4885,6 +7123,12 @@
     "answers": [
       "Pegasus"
     ],
+    "choices": [
+      "Pegasus",
+      "Arion",
+      "Balius",
+      "Xanthus"
+    ],
     "kind": "name",
     "note": "Every time Pegasus struck Mount Helicon with a hoof, a sacred spring of poetic inspiration bubbled up.",
     "family": "myth:pegasus"
@@ -4896,6 +7140,12 @@
     "prompt": "Who flew too close to the Sun on wings made of feathers and wax, plummeting into the Aegean Sea?",
     "answers": [
       "Icarus"
+    ],
+    "choices": [
+      "Icarus",
+      "Phaethon",
+      "Bellerophon",
+      "Perseus"
     ],
     "kind": "name",
     "note": "His father Daedalus had built both pairs of wings to escape King Minos's imprisonment on Crete.",
@@ -4910,6 +7160,12 @@
       "Minotaur",
       "The Minotaur"
     ],
+    "choices": [
+      "Minotaur",
+      "Centaur",
+      "Satyr",
+      "Sphinx"
+    ],
     "kind": "text",
     "note": "Theseus found his way back out of the maze using a ball of thread given to him by Princess Ariadne.",
     "family": "myth:minotaur"
@@ -4921,6 +7177,12 @@
     "prompt": "In ancient Egyptian mythology, which jackal-headed god guided souls into the afterlife and weighed their hearts against a feather?",
     "answers": [
       "Anubis"
+    ],
+    "choices": [
+      "Anubis",
+      "Osiris",
+      "Thoth",
+      "Horus"
     ],
     "kind": "name",
     "note": "If a soul's heart weighed heavier than the feather of truth (Ma'at), the crocodile-headed Ammit devoured it.",
@@ -4934,6 +7196,12 @@
     "answers": [
       "Cerberus"
     ],
+    "choices": [
+      "Cerberus",
+      "Orthrus",
+      "Laelaps",
+      "Argos"
+    ],
     "kind": "name",
     "note": "Orpheus famously lulled him to sleep with his lyre, while Heracles simply wrestled him into submission for his twelfth labour.",
     "family": "myth:cerberus"
@@ -4945,6 +7213,12 @@
     "prompt": "In Norse mythology, what is the name of the great hall where warriors who die bravely in battle feast with Odin?",
     "answers": [
       "Valhalla"
+    ],
+    "choices": [
+      "Valhalla",
+      "Gladsheim",
+      "Sessrumnir",
+      "Bilskirnir"
     ],
     "kind": "place",
     "note": "Every day they fight each other to the death in the courtyard, wake up unharmed, and drink endless mead at night.",
@@ -4960,6 +7234,12 @@
       "King Midas",
       "Midas"
     ],
+    "choices": [
+      "King Midas",
+      "King Croesus",
+      "King Minos",
+      "King Priam"
+    ],
     "kind": "name",
     "note": "In another myth, Apollo also cursed Midas with donkey ears after he judged a music contest against the god.",
     "family": "myth:midas"
@@ -4972,6 +7252,12 @@
     "answers": [
       "Prometheus"
     ],
+    "choices": [
+      "Prometheus",
+      "Atlas",
+      "Epimetheus",
+      "Cronus"
+    ],
     "kind": "name",
     "note": "Mary Shelley's 'Frankenstein' even carries the subtitle 'The Modern Prometheus'.",
     "family": "myth:prometheus"
@@ -4983,6 +7269,12 @@
     "prompt": "In Greek myth, which cunning king was condemned to roll a massive boulder up a steep hill for eternity, only for it to roll back down every time?",
     "answers": [
       "Sisyphus"
+    ],
+    "choices": [
+      "Sisyphus",
+      "Tantalus",
+      "Ixion",
+      "Tityos"
     ],
     "kind": "name",
     "note": "He earned the punishment by cheating death twice—once even trapping Thanatos, the personification of Death, in his own chains.",
@@ -4998,6 +7290,12 @@
       "Mjölnir",
       "Mjolnir"
     ],
+    "choices": [
+      "Mjölnir",
+      "Gungnir",
+      "Gram",
+      "Tyrfing"
+    ],
     "kind": "text",
     "note": "Its handle came out unusually short because Loki disguised himself as a gadfly and bit the dwarf Brokkr on the eyelid while he worked the bellows.",
     "family": "myth:mjolnir",
@@ -5012,6 +7310,12 @@
       "Ganesha",
       "Ganesh"
     ],
+    "choices": [
+      "Ganesha",
+      "Kartikeya",
+      "Hanuman",
+      "Narasimha"
+    ],
     "kind": "name",
     "note": "He is also the patron of writers—tradition says he broke off one of his own tusks to use as a pen while transcribing the Mahabharata.",
     "family": "myth:ganesha"
@@ -5023,6 +7327,12 @@
     "prompt": "Which vain Greek youth fell hopelessly in love with his own reflection in a forest pool and wasted away beside it?",
     "answers": [
       "Narcissus"
+    ],
+    "choices": [
+      "Narcissus",
+      "Hyacinthus",
+      "Adonis",
+      "Endymion"
     ],
     "kind": "name",
     "note": "A white-and-gold daffodil—the narcissus flower—sprang up on the exact spot where he pined away.",
@@ -5037,6 +7347,12 @@
       "Māui",
       "Maui"
     ],
+    "choices": [
+      "Māui",
+      "Tāwhaki",
+      "Rata",
+      "Kupe"
+    ],
     "kind": "name",
     "note": "The Māori name for New Zealand's North Island is 'Te Ika-a-Māui'—literally 'the fish of Māui'.",
     "family": "myth:maui"
@@ -5048,6 +7364,12 @@
     "prompt": "In Greek mythology, who was the ferryman who rowed dead souls across the River Styx in exchange for a coin?",
     "answers": [
       "Charon"
+    ],
+    "choices": [
+      "Charon",
+      "Thanatos",
+      "Hermes",
+      "Minos"
     ],
     "kind": "name",
     "note": "Ancient Greeks tucked an obol coin under a deceased person's tongue so they wouldn't be left wandering the riverbank for a century.",
@@ -5062,6 +7384,12 @@
     "answers": [
       "Yggdrasil"
     ],
+    "choices": [
+      "Yggdrasil",
+      "Glasir",
+      "Barnstokkr",
+      "Hoddmimis holt"
+    ],
     "kind": "text",
     "note": "Its branches stretch across the heavens while its three mighty roots reach into Asgard, Jotunheim, and Niflheim.",
     "family": "myth:yggdrasil"
@@ -5074,6 +7402,12 @@
     "answers": [
       "Persephone",
       "Kore"
+    ],
+    "choices": [
+      "Persephone",
+      "Hecate",
+      "Nyx",
+      "Melinoe"
     ],
     "kind": "name",
     "note": "Her grieving mother Demeter's annual sorrow when Persephone descends explains the arrival of autumn and winter.",
@@ -5088,6 +7422,12 @@
     "answers": [
       "Janus"
     ],
+    "choices": [
+      "Janus",
+      "Portunus",
+      "Terminus",
+      "Saturn"
+    ],
     "kind": "name",
     "note": "The month of January is named after him, looking back at the old year and ahead to the new one.",
     "family": "myth:janus"
@@ -5099,6 +7439,12 @@
     "prompt": "In Slavic folklore, what is the name of the fearsome forest witch who flies through the sky in a mortar and lives in a hut perched on chicken legs?",
     "answers": [
       "Baba Yaga"
+    ],
+    "choices": [
+      "Baba Yaga",
+      "Kikimora",
+      "Rusalka",
+      "Baba Roga"
     ],
     "kind": "name",
     "note": "Rather than a broomstick, she steers with a pestle and sweeps away her tracks behind her with a silver birch broom.",
@@ -5113,6 +7459,12 @@
     "answers": [
       "Cassandra"
     ],
+    "choices": [
+      "Cassandra",
+      "Andromache",
+      "Polyxena",
+      "Hecuba"
+    ],
     "kind": "name",
     "note": "She warned the Trojans about the Wooden Horse right up to the moment they wheeled it through the gates.",
     "family": "myth:cassandra"
@@ -5124,6 +7476,12 @@
     "prompt": "In Greek myth, which king was punished in Tartarus by standing in a pool of water beneath fruit branches that always pulled just out of reach—giving English a familiar verb?",
     "answers": [
       "Tantalus"
+    ],
+    "choices": [
+      "Tantalus",
+      "Sisyphus",
+      "Ixion",
+      "Tityos"
     ],
     "kind": "name",
     "note": "His eternal frustration directly gave English the word 'tantalise'.",
@@ -5138,6 +7496,12 @@
     "answers": [
       "Quetzalcoatl"
     ],
+    "choices": [
+      "Quetzalcoatl",
+      "Tezcatlipoca",
+      "Huitzilopochtli",
+      "Tlaloc"
+    ],
     "kind": "name",
     "note": "His name blends the green quetzal bird with 'coatl' (serpent), and the Maya worshipped his counterpart Kukulkan.",
     "family": "myth:quetzalcoatl"
@@ -5150,6 +7514,12 @@
     "answers": [
       "Anansi",
       "Kwaku Anansi"
+    ],
+    "choices": [
+      "Anansi",
+      "Eshu",
+      "Legba",
+      "Ijapa"
     ],
     "kind": "name",
     "note": "Originating with the Akan people of Ghana, Anansi won all the world's stories from the sky god Nyame through sheer wit.",
@@ -5164,6 +7534,12 @@
       "Kelpie",
       "A kelpie"
     ],
+    "choices": [
+      "Kelpie",
+      "Each-uisge",
+      "Nuggle",
+      "Shoopiltee"
+    ],
     "kind": "text",
     "note": "Two towering 30-metre steel horse-head sculptures called The Kelpies now stand near Falkirk in honour of Scotland's working horses and myth.",
     "family": "myth:kelpie"
@@ -5176,6 +7552,12 @@
     "answers": [
       "Amaterasu",
       "Amaterasu-ōmikami"
+    ],
+    "choices": [
+      "Amaterasu",
+      "Tsukuyomi",
+      "Susanoo",
+      "Izanami"
     ],
     "kind": "name",
     "note": "The other gods coaxed her out by hanging a shiny bronze mirror outside the cave so she peered out curiously at her own radiance.",
@@ -5192,6 +7574,12 @@
       "Hugin",
       "Munin"
     ],
+    "choices": [
+      "Huginn",
+      "Vedrfolnir",
+      "Gullinkambi",
+      "Fjalar"
+    ],
     "kind": "name",
     "note": "Odin once remarked that he feared Huginn (Thought) might fail to return, yet feared even more for Muninn (Memory).",
     "family": "myth:odin-ravens",
@@ -5204,6 +7592,12 @@
     "prompt": "In Greek mythology, what was the name of the giant bronze automaton built by Hephaestus to patrol Crete and hurl boulders at invading ships?",
     "answers": [
       "Talos"
+    ],
+    "choices": [
+      "Talos",
+      "Orion",
+      "Geryon",
+      "Argus"
     ],
     "kind": "name",
     "note": "Often called history's first fictional robot, he had a single vein running down to a bronze nail in his ankle—which Medea tricked him into unplugging.",
@@ -5219,6 +7613,12 @@
       "Ratatoskr",
       "Ratatosk"
     ],
+    "choices": [
+      "Ratatoskr",
+      "Eikthyrnir",
+      "Heidrun",
+      "Duneyrr"
+    ],
     "kind": "name",
     "note": "His name roughly translates as 'drill-tooth' or 'bore-tooth', and his sole cosmic job is stirring up gossip between the two beasts.",
     "family": "myth:ratatoskr",
@@ -5233,6 +7633,12 @@
       "Apple",
       "Apple Inc"
     ],
+    "choices": [
+      "Apple",
+      "Microsoft",
+      "Google",
+      "Amazon"
+    ],
     "kind": "text",
     "note": "Its very first logo in 1976 was a detailed woodcut drawing of Isaac Newton sitting beneath an apple tree.",
     "family": "tech:apple",
@@ -5246,6 +7652,12 @@
     "answers": [
       "QWERTY"
     ],
+    "choices": [
+      "QWERTY",
+      "AZERTY",
+      "QWERTZ",
+      "Dvorak"
+    ],
     "kind": "text",
     "note": "Christopher Latham Sholes arranged it in the 1870s partly to reduce mechanical typebar jams when typists hit adjacent keys rapidly.",
     "family": "tech:qwerty"
@@ -5258,6 +7670,12 @@
     "answers": [
       "World Wide Web"
     ],
+    "choices": [
+      "World Wide Web",
+      "World Wide Wait",
+      "Wide World Web",
+      "Wide Area Network"
+    ],
     "kind": "text",
     "note": "Tim Berners-Lee invented it at CERN in 1989—and bizarrely, 'www' takes three times as many syllables to say out loud as 'World Wide Web'.",
     "family": "tech:www"
@@ -5269,6 +7687,12 @@
     "prompt": "Which Japanese video game company created Mario, The Legend of Zelda, and the Game Boy?",
     "answers": [
       "Nintendo"
+    ],
+    "choices": [
+      "Nintendo",
+      "Sega",
+      "Sony",
+      "Capcom"
     ],
     "kind": "text",
     "note": "Long before video games, Nintendo was founded in Kyoto in 1889 as a manufacturer of handmade hanafuda playing cards.",
@@ -5283,6 +7707,12 @@
     "answers": [
       "Bluetooth"
     ],
+    "choices": [
+      "Bluetooth",
+      "Wi-Fi",
+      "NFC",
+      "Zigbee"
+    ],
     "kind": "text",
     "note": "King Harald 'Bluetooth' Gormsson united Denmark and Norway; the Bluetooth logo combines his Nordic runes H and B.",
     "family": "tech:bluetooth"
@@ -5294,6 +7724,12 @@
     "prompt": "In computing, how many bits make up one standard byte?",
     "answers": [
       "8"
+    ],
+    "choices": [
+      "8",
+      "4",
+      "16",
+      "32"
     ],
     "kind": "number",
     "note": "A single 8-bit byte can represent 256 distinct values—from 0 to 255—and half a byte (4 bits) is affectionately called a nibble.",
@@ -5307,6 +7743,12 @@
     "answers": [
       "Wikipedia"
     ],
+    "choices": [
+      "Wikipedia",
+      "Encarta",
+      "Nupedia",
+      "Citizendium"
+    ],
     "kind": "text",
     "note": "Ward Cunningham borrowed 'wiki-wiki' from the Wiki Wiki Shuttle bus at Honolulu International Airport.",
     "family": "tech:wikipedia"
@@ -5318,6 +7760,12 @@
     "prompt": "Which iconic 1980s puzzle video game of falling four-block shapes was programmed by Soviet engineer Alexey Pajitnov?",
     "answers": [
       "Tetris"
+    ],
+    "choices": [
+      "Tetris",
+      "Columns",
+      "Dr. Mario",
+      "Puyo Puyo"
     ],
     "kind": "text",
     "note": "He coined the name by blending the Greek prefix 'tetra-' (four) with his favourite sport, tennis.",
@@ -5333,6 +7781,12 @@
       "GPS",
       "Global Positioning System"
     ],
+    "choices": [
+      "GPS",
+      "GIS",
+      "INS",
+      "BDS"
+    ],
     "kind": "short",
     "note": "Its satellite clocks have to be adjusted for Einstein's theory of relativity—otherwise locations would drift by about 10 kilometres every day.",
     "family": "tech:gps"
@@ -5345,6 +7799,12 @@
     "answers": [
       "Tim Berners-Lee",
       "Sir Tim Berners-Lee"
+    ],
+    "choices": [
+      "Tim Berners-Lee",
+      "Donald Davies",
+      "Peter Kirstein",
+      "Sophie Wilson"
     ],
     "kind": "name",
     "note": "During the 2012 London Olympics opening ceremony, he appeared live on stage and tweeted 'This is for everyone'.",
@@ -5359,6 +7819,12 @@
     "answers": [
       "404"
     ],
+    "choices": [
+      "404",
+      "403",
+      "401",
+      "410"
+    ],
     "kind": "number",
     "note": "A favourite internet legend blames room 404 at CERN, though no such room existed—the 4xx block simply groups client-side errors.",
     "family": "tech:http-404"
@@ -5370,6 +7836,12 @@
     "prompt": "Which programming language—named not after a snake, but after a British comedy troupe—was created by Guido van Rossum?",
     "answers": [
       "Python"
+    ],
+    "choices": [
+      "Python",
+      "Perl",
+      "Ruby",
+      "Java"
     ],
     "kind": "text",
     "note": "Van Rossum was reading published scripts from 'Monty Python's Flying Circus' while designing the language in 1989.",
@@ -5384,6 +7856,12 @@
       "Microwave",
       "Microwave oven"
     ],
+    "choices": [
+      "Microwave",
+      "Toaster",
+      "Blender",
+      "Dishwasher"
+    ],
     "kind": "text",
     "note": "To verify what had happened, he next aimed the radar tube at unpopped popcorn kernels—which promptly exploded across the lab.",
     "family": "tech:microwave"
@@ -5396,6 +7874,12 @@
     "answers": [
       "Linus Torvalds",
       "Torvalds"
+    ],
+    "choices": [
+      "Linus Torvalds",
+      "Tatu Ylönen",
+      "Jarkko Oikarinen",
+      "Mikko Hyppönen"
     ],
     "kind": "name",
     "note": "He originally wanted to call Linux 'Freax', until an FTP server administrator quietly renamed the folder 'Linux'.",
@@ -5411,6 +7895,12 @@
       "Quick Response code",
       "QR"
     ],
+    "choices": [
+      "QR code",
+      "Data Matrix",
+      "Aztec Code",
+      "Code One"
+    ],
     "kind": "text",
     "note": "Masahiro Hara at Denso Wave took inspiration for the black-and-white grid from playing the board game Go on his lunch break.",
     "family": "tech:qr-code"
@@ -5422,6 +7912,12 @@
     "prompt": "In 1997, which IBM chess supercomputer defeated reigning world champion Garry Kasparov in a six-game match?",
     "answers": [
       "Deep Blue"
+    ],
+    "choices": [
+      "Deep Blue",
+      "Deep Thought",
+      "Cray Blitz",
+      "HiTech"
     ],
     "kind": "text",
     "note": "Deep Blue could evaluate roughly 200 million chess positions every second.",
@@ -5436,6 +7932,12 @@
       "Ada Lovelace",
       "Augusta Ada King",
       "Lovelace"
+    ],
+    "choices": [
+      "Ada Lovelace",
+      "Mary Somerville",
+      "Caroline Herschel",
+      "Mary Anning"
     ],
     "kind": "name",
     "note": "She foresaw that Charles Babbage's Analytical Engine could one day compose music and manipulate symbols far beyond mere numbers.",
@@ -5452,6 +7954,12 @@
       "Bug",
       "Computer bug"
     ],
+    "choices": [
+      "Debugging",
+      "Patching",
+      "Logging",
+      "Compiling"
+    ],
     "kind": "text",
     "note": "They taped the moth right into the logbook with the caption 'First actual case of bug being found'—though engineers had used 'bug' for glitches since Edison's time.",
     "family": "tech:computer-bug"
@@ -5465,6 +7973,12 @@
       "Moore's Law",
       "Moores Law"
     ],
+    "choices": [
+      "Moore's Law",
+      "Metcalfe's Law",
+      "Amdahl's Law",
+      "Kryder's Law"
+    ],
     "kind": "text",
     "note": "Gordon Moore originally made it as a rough ten-year forecast for a magazine article, never expecting it to steer the semiconductor industry for half a century.",
     "family": "tech:moores-law"
@@ -5476,6 +7990,12 @@
     "prompt": "What does the 'P' stand for in the common web security acronym 'CAPTCHA', used to prove you are human?",
     "answers": [
       "Public"
+    ],
+    "choices": [
+      "Public",
+      "Private",
+      "Personal",
+      "Puzzle"
     ],
     "kind": "text",
     "note": "It stands for 'Completely Automated Public Turing test to tell Computers and Humans Apart'.",
@@ -5490,6 +8010,12 @@
       "Grace Hopper",
       "Hopper"
     ],
+    "choices": [
+      "Grace Hopper",
+      "Margaret Hamilton",
+      "Jean Sammet",
+      "Frances Allen"
+    ],
     "kind": "name",
     "note": "She famously handed out foot-long pieces of wire in lectures to show audiences how far light travels in a single nanosecond.",
     "family": "tech:grace-hopper"
@@ -5503,6 +8029,12 @@
       "Hedy Lamarr",
       "Lamarr"
     ],
+    "choices": [
+      "Hedy Lamarr",
+      "Ingrid Bergman",
+      "Marlene Dietrich",
+      "Greta Garbo"
+    ],
     "kind": "name",
     "note": "She worked on the idea at her piano alongside avant-garde composer George Antheil, modelling the frequency jumps on player-piano rolls.",
     "family": "tech:hedy-lamarr",
@@ -5515,6 +8047,12 @@
     "prompt": "What two-word Latin placeholder phrase—scrambled from a 1st-century BC philosophical text by Cicero—has been used by typesetters and web designers as dummy copy for centuries?",
     "answers": [
       "Lorem ipsum"
+    ],
+    "choices": [
+      "Lorem ipsum",
+      "Carpe diem",
+      "Mea culpa",
+      "Ad nauseam"
     ],
     "kind": "text",
     "note": "It comes from 'dolorem ipsum' ('pain itself') in Cicero's 'De finibus bonorum et malorum', chopped up so viewers focus on page layout instead of reading.",
@@ -5531,6 +8069,12 @@
       "Georges de Mestral",
       "De Mestral"
     ],
+    "choices": [
+      "George de Mestral",
+      "Auguste Piccard",
+      "Othmar Ammann",
+      "Hans Hilfiker"
+    ],
     "kind": "name",
     "note": "He coined the name by combining the French words 'velours' (velvet) and 'crochet' (hook).",
     "family": "tech:velcro"
@@ -5545,6 +8089,12 @@
       "LO",
       "Log in"
     ],
+    "choices": [
+      "LOGIN",
+      "LOGON",
+      "HELLO",
+      "START"
+    ],
     "kind": "short",
     "note": "UCLA student Charley Kline typed 'L' and 'O' to Stanford before the remote computer crashed, unintentionally making 'LO' the internet's prophetic first message.",
     "family": "tech:arpanet-lo"
@@ -5557,6 +8107,12 @@
     "answers": [
       "Antikythera mechanism",
       "The Antikythera mechanism"
+    ],
+    "choices": [
+      "Antikythera mechanism",
+      "Archimedes mechanism",
+      "Ctesibius mechanism",
+      "Hero's mechanism"
     ],
     "kind": "text",
     "note": "Often called the world's oldest known analogue computer, it contained at least 30 precision interlocking bronze gears.",
@@ -5573,6 +8129,12 @@
       "Im a teapot",
       "Teapot"
     ],
+    "choices": [
+      "I'm a teapot",
+      "Enhance Your Calm",
+      "Payment Required",
+      "No Response"
+    ],
     "kind": "text",
     "note": "Defined in RFC 2324 (Hyper Text Coffee Pot Control Protocol), it specifies that any attempt to brew coffee with a teapot should return 418.",
     "family": "tech:http-418"
@@ -5586,6 +8148,12 @@
       "Xerox PARC",
       "PARC",
       "Palo Alto Research Center"
+    ],
+    "choices": [
+      "Xerox PARC",
+      "Xerox Webster",
+      "Xerox EuroPARC",
+      "Xerox XRCC"
     ],
     "kind": "text",
     "note": "Steve Jobs famously visited PARC in 1979 and walked out dazzled by the Xerox Alto's overlapping windows and mouse pointer.",
@@ -5602,6 +8170,12 @@
       "Coffee machine",
       "Trojan Room coffee pot"
     ],
+    "choices": [
+      "A coffee pot",
+      "A kettle",
+      "A printer",
+      "A vending machine"
+    ],
     "kind": "text",
     "note": "The Trojan Room Coffee Cam streamed grainy greyscale snapshots of the pot for ten years before finally being switched off in 2001.",
     "family": "tech:coffee-cam"
@@ -5614,6 +8188,12 @@
     "answers": [
       "Claude Shannon",
       "Shannon"
+    ],
+    "choices": [
+      "Claude Shannon",
+      "John Tukey",
+      "Norbert Wiener",
+      "Harry Nyquist"
     ],
     "kind": "name",
     "note": "He was also an eccentric tinkerer who rode a unicycle down Bell Labs hallways while juggling and built a mechanical 'useless box' that switched itself off.",
@@ -5628,6 +8208,12 @@
       "Halting problem",
       "The halting problem"
     ],
+    "choices": [
+      "Halting problem",
+      "Busy beaver problem",
+      "Post correspondence problem",
+      "Hilbert's tenth problem"
+    ],
     "kind": "text",
     "note": "To prove it impossible, Turing invented the theoretical tape-reading device we now call a Turing machine.",
     "family": "tech:halting-problem",
@@ -5640,6 +8226,12 @@
     "prompt": "What is the name of the 1966 MIT chatbot written by Joseph Weizenbaum that mimicked a Rogerian psychotherapist—startling its creator when users began pouring their hearts out to it?",
     "answers": [
       "ELIZA"
+    ],
+    "choices": [
+      "ELIZA",
+      "PARRY",
+      "SHRDLU",
+      "ALICE"
     ],
     "kind": "text",
     "note": "Even Weizenbaum's own secretary reportedly asked him to leave the room so she could talk to ELIZA in private.",
@@ -5654,6 +8246,12 @@
       "Memex",
       "The Memex"
     ],
+    "choices": [
+      "Memex",
+      "Dynabook",
+      "Project Xanadu",
+      "Knowledge Navigator"
+    ],
     "kind": "text",
     "note": "Short for 'memory extender', the Memex inspired both Douglas Engelbart's mouse demo and Ted Nelson's invention of the word 'hypertext'.",
     "family": "tech:memex"
@@ -5666,6 +8264,12 @@
     "answers": [
       "180"
     ],
+    "choices": [
+      "180",
+      "360",
+      "90",
+      "270"
+    ],
     "kind": "number",
     "note": "Draw a triangle on a curved globe instead, and its angles can add up to more than 180°—even 270° with three right angles.",
     "family": "math:triangle-180"
@@ -5677,6 +8281,12 @@
     "prompt": "What is the name of the famous mathematical constant—roughly 3.14159—representing the ratio of a circle's circumference to its diameter?",
     "answers": [
       "Pi"
+    ],
+    "choices": [
+      "Pi",
+      "Phi",
+      "Tau",
+      "e"
     ],
     "kind": "text",
     "note": "Welsh mathematician William Jones first used the Greek letter π for it in 1706, and Leonhard Euler made it famous.",
@@ -5691,6 +8301,12 @@
     "answers": [
       "6"
     ],
+    "choices": [
+      "6",
+      "5",
+      "8",
+      "7"
+    ],
     "kind": "number",
     "note": "Mathematicians proved in 1999 that hexagonal tiles pack the most area using the smallest total wall perimeter—just as bees worked out millions of years ago.",
     "family": "math:hexagon"
@@ -5702,6 +8318,12 @@
     "prompt": "What is the only even prime number?",
     "answers": [
       "2"
+    ],
+    "choices": [
+      "2",
+      "1",
+      "0",
+      "4"
     ],
     "kind": "number",
     "note": "Every other even integer is divisible by 2—and 1 is excluded from the primes so every number has a unique prime factorisation.",
@@ -5717,6 +8339,12 @@
       "Hypotenuse",
       "The hypotenuse"
     ],
+    "choices": [
+      "Hypotenuse",
+      "Adjacent",
+      "Opposite",
+      "Cathetus"
+    ],
     "kind": "text",
     "note": "Its name comes from Greek meaning 'stretching under', because ancient diagrams drew the right angle at the top.",
     "family": "math:hypotenuse"
@@ -5729,6 +8357,12 @@
     "answers": [
       "50"
     ],
+    "choices": [
+      "50",
+      "100",
+      "10",
+      "500"
+    ],
     "kind": "number",
     "note": "Notice there is no Roman numeral for zero—Romans treated zero as an absence rather than a countable number.",
     "family": "math:roman-l"
@@ -5740,6 +8374,12 @@
     "prompt": "If a standard fair six-sided die is sitting on a pub table showing 5 on top, what number is on the face touching the table?",
     "answers": [
       "2"
+    ],
+    "choices": [
+      "2",
+      "1",
+      "6",
+      "3"
     ],
     "kind": "number",
     "note": "On every standard Western die, opposite faces always add up to 7.",
@@ -5755,6 +8395,12 @@
       "Fibonacci",
       "Fibonacci numbers"
     ],
+    "choices": [
+      "Fibonacci sequence",
+      "Lucas sequence",
+      "Pell sequence",
+      "Padovan sequence"
+    ],
     "kind": "text",
     "note": "Leonardo of Pisa introduced it to Europe in 1202 via a thought experiment about breeding rabbits—though Indian poets had studied it centuries earlier.",
     "family": "math:fibonacci"
@@ -5766,6 +8412,12 @@
     "prompt": "In a standard 52-card deck, how many cards belong to each of the four suits?",
     "answers": [
       "13"
+    ],
+    "choices": [
+      "13",
+      "12",
+      "14",
+      "10"
     ],
     "kind": "number",
     "note": "Neat coincidence: 4 suits match the 4 seasons, 13 cards per suit match the 13 weeks per season, and 52 cards match the 52 weeks in a year.",
@@ -5779,6 +8431,12 @@
     "answers": [
       "64"
     ],
+    "choices": [
+      "64",
+      "81",
+      "49",
+      "100"
+    ],
     "kind": "number",
     "note": "If you also count every larger 2×2, 3×3, up to 8×8 square hidden inside the grid, the total jumps all the way to 204.",
     "family": "math:chessboard-64"
@@ -5790,6 +8448,12 @@
     "prompt": "Which ancient Greek mathematician allegedly leapt from his bath shouting 'Eureka!' after realising how to measure irregular volumes by water displacement?",
     "answers": [
       "Archimedes"
+    ],
+    "choices": [
+      "Archimedes",
+      "Pythagoras",
+      "Euclid",
+      "Thales"
     ],
     "kind": "name",
     "note": "King Hiero II of Syracuse had asked him to check whether a goldsmith had secretly diluted a royal golden crown with cheap silver.",
@@ -5807,6 +8471,12 @@
       "Mobius band",
       "Möbius band"
     ],
+    "choices": [
+      "Möbius strip",
+      "Klein bottle",
+      "Boy's surface",
+      "Roman surface"
+    ],
     "kind": "text",
     "note": "Try cutting one lengthwise down the middle—instead of two loops, you magically get one single loop twice as long.",
     "family": "math:mobius"
@@ -5819,6 +8489,12 @@
     "answers": [
       "Googol",
       "A googol"
+    ],
+    "choices": [
+      "Googol",
+      "Googolplex",
+      "Centillion",
+      "Vigintillion"
     ],
     "kind": "text",
     "note": "Mathematician Edward Kasner's nephew Milton Sirotta invented it—and an accidental misspelling later gave the search engine Google its name.",
@@ -5835,6 +8511,12 @@
       "Golden mean",
       "Golden section"
     ],
+    "choices": [
+      "Golden ratio",
+      "Silver ratio",
+      "Bronze ratio",
+      "Supergolden ratio"
+    ],
     "kind": "text",
     "note": "Divide consecutive Fibonacci numbers as they grow larger and the ratio creeps ever closer to φ.",
     "family": "math:golden-ratio"
@@ -5847,6 +8529,12 @@
     "answers": [
       "4",
       "Four"
+    ],
+    "choices": [
+      "4",
+      "3",
+      "5",
+      "2"
     ],
     "kind": "number",
     "note": "Count the letters in any English number, then count the letters in that result, and repeat—every single number in the language eventually gets trapped at 4.",
@@ -5861,6 +8549,12 @@
     "answers": [
       "1"
     ],
+    "choices": [
+      "1",
+      "0",
+      "2",
+      "-1"
+    ],
     "kind": "number",
     "note": "There is exactly one way to arrange zero objects—do nothing—and defining 0! = 1 keeps almost every formula in combinatorics working cleanly.",
     "family": "math:zero-factorial"
@@ -5872,6 +8566,12 @@
     "prompt": "In a room of randomly chosen people, what is the smallest group size needed before the odds exceed 50% that at least two people share a birthday?",
     "answers": [
       "23"
+    ],
+    "choices": [
+      "23",
+      "47",
+      "50",
+      "30"
     ],
     "kind": "number",
     "note": "With 23 people there are 253 distinct pairs to compare—and by 70 people the probability passes 99.9%.",
@@ -5887,6 +8587,12 @@
       "Always switch",
       "Switch doors"
     ],
+    "choices": [
+      "Switch",
+      "Stick",
+      "Randomise",
+      "Either"
+    ],
     "kind": "text",
     "note": "Switching doubles your odds of winning the car from 1/3 to 2/3—a fact that prompted thousands of angry letters from PhDs when Marilyn vos Savant published it.",
     "family": "math:monty-hall"
@@ -5900,6 +8606,12 @@
       "Fractals",
       "Fractal"
     ],
+    "choices": [
+      "Fractals",
+      "Tessellations",
+      "Polyhedra",
+      "Manifolds"
+    ],
     "kind": "text",
     "note": "Taken from the Latin 'fractus' (broken), fractals can have fractional dimensions—a classic Koch snowflake sits at roughly 1.26 dimensions.",
     "family": "math:fractal"
@@ -5911,6 +8623,12 @@
     "prompt": "Which ancient Greek geometer wrote 'Elements', a 13-book textbook that remained the gold standard of mathematics for over two thousand years?",
     "answers": [
       "Euclid"
+    ],
+    "choices": [
+      "Euclid",
+      "Apollonius",
+      "Ptolemy",
+      "Diophantus"
     ],
     "kind": "name",
     "note": "When King Ptolemy asked for an easier shortcut to learn geometry, Euclid famously replied: 'There is no royal road to geometry.'",
@@ -5925,6 +8643,12 @@
     "answers": [
       "4"
     ],
+    "choices": [
+      "4",
+      "3",
+      "5",
+      "7"
+    ],
     "kind": "number",
     "note": "First conjectured in 1852, the Four Colour Theorem became the first major mathematical proof completed with the help of a computer in 1976.",
     "family": "math:four-colour"
@@ -5936,6 +8660,12 @@
     "prompt": "How many regular Platonic solids—3D shapes whose faces are all identical regular polygons—exist in three-dimensional space?",
     "answers": [
       "5"
+    ],
+    "choices": [
+      "5",
+      "13",
+      "4",
+      "6"
     ],
     "kind": "number",
     "note": "They are the tetrahedron, cube, octahedron, dodecahedron, and icosahedron—the exact shapes used in tabletop role-playing dice sets.",
@@ -5950,6 +8680,12 @@
       "Fields Medal",
       "The Fields Medal"
     ],
+    "choices": [
+      "Fields Medal",
+      "Abel Prize",
+      "Wolf Prize",
+      "Chern Medal"
+    ],
     "kind": "text",
     "note": "In 2014, Iranian mathematician Maryam Mirzakhani became the first woman to win it.",
     "family": "math:fields-medal"
@@ -5962,6 +8698,12 @@
     "answers": [
       "Pierre de Fermat",
       "Fermat"
+    ],
+    "choices": [
+      "Pierre de Fermat",
+      "Gilles de Roberval",
+      "Pierre de Carcavi",
+      "Jacques de Billy"
     ],
     "kind": "name",
     "note": "British mathematician Andrew Wiles finally proved Fermat's Last Theorem in 1994 after working on it in secrecy in his attic for seven years.",
@@ -5976,6 +8718,12 @@
       "Klein bottle",
       "A Klein bottle"
     ],
+    "choices": [
+      "Klein bottle",
+      "Boy's surface",
+      "Roman surface",
+      "Dyck's surface"
+    ],
     "kind": "text",
     "note": "In true 4D space it wouldn't even need to intersect itself; its name came from a pun on German 'Fläche' (surface) turning into 'Flasche' (bottle).",
     "family": "math:klein-bottle",
@@ -5989,6 +8737,12 @@
     "answers": [
       "5050"
     ],
+    "choices": [
+      "5050",
+      "10100",
+      "5000",
+      "4950"
+    ],
     "kind": "number",
     "note": "Legend says a young Carl Friedrich Gauss solved it in seconds as a schoolboy by pairing 1+100, 2+99, and so on into fifty pairs of 101.",
     "family": "math:gauss-5050"
@@ -6001,6 +8755,12 @@
     "answers": [
       "Leonhard Euler",
       "Euler"
+    ],
+    "choices": [
+      "Leonhard Euler",
+      "Daniel Bernoulli",
+      "Johann Bernoulli",
+      "Gabriel Cramer"
     ],
     "kind": "name",
     "note": "His celebrated identity e^(iπ) + 1 = 0 links five of mathematics' most fundamental constants in one tiny equation.",
@@ -6017,6 +8777,12 @@
       "Bridges of Konigsberg",
       "Seven Bridges of Konigsberg"
     ],
+    "choices": [
+      "Seven Bridges of Königsberg",
+      "The Four Color Problem",
+      "The Eight Queens Puzzle",
+      "The Thirty-six Officers Problem"
+    ],
     "kind": "text",
     "note": "Leonhard Euler proved it was impossible in 1736 because all four landmasses had an odd number of bridges attached to them.",
     "family": "math:konigsberg"
@@ -6028,6 +8794,12 @@
     "prompt": "Mathematician G.H. Hardy once remarked that his taxi's number seemed dull—until Srinivasa Ramanujan instantly noted it is the smallest number expressible as the sum of two positive cubes in two different ways. What is that four-digit number?",
     "answers": [
       "1729"
+    ],
+    "choices": [
+      "1729",
+      "4104",
+      "6174",
+      "1089"
     ],
     "kind": "number",
     "note": "1729 equals both 1³ + 12³ and 9³ + 10³, launching the entire family of 'taxicab numbers'.",
@@ -6043,6 +8815,12 @@
       "Benfords law",
       "Newcomb-Benford law"
     ],
+    "choices": [
+      "Benford's law",
+      "Zipf's law",
+      "Lotka's law",
+      "Heaps' law"
+    ],
     "kind": "text",
     "note": "Forensic accountants actually use Benford's law to catch cooked books, because humans faking numbers tend to spread starting digits too evenly.",
     "family": "math:benfords-law"
@@ -6056,6 +8834,12 @@
       "Collatz conjecture",
       "The Collatz conjecture",
       "3n + 1 problem"
+    ],
+    "choices": [
+      "Collatz conjecture",
+      "Goldbach conjecture",
+      "Twin prime conjecture",
+      "Legendre's conjecture"
     ],
     "kind": "text",
     "note": "Paul Erdős famously remarked that 'mathematics may not be ready for such problems'—even starting at 27 shoots up to 9,232 before tumbling to 1.",
@@ -6072,6 +8856,12 @@
       "Erdos",
       "Erdős"
     ],
+    "choices": [
+      "Paul Erdős",
+      "George Pólya",
+      "Gábor Szegő",
+      "Alfréd Rényi"
+    ],
     "kind": "name",
     "note": "Having co-authored a paper with him gives you an Erdős number of 1—and a select handful of people even hold a combined 'Erdős–Bacon number' with Kevin Bacon.",
     "family": "math:erdos"
@@ -6087,6 +8877,12 @@
       "Banach Tarski paradox",
       "Banach-Tarski theorem"
     ],
+    "choices": [
+      "Banach-Tarski paradox",
+      "Hausdorff paradox",
+      "Skolem paradox",
+      "Russell's paradox"
+    ],
     "kind": "text",
     "note": "It works only by invoking the Axiom of Choice to cut infinitely jagged, non-measurable sets—so sadly you cannot use it to duplicate solid gold spheres.",
     "family": "math:banach-tarski"
@@ -6100,6 +8896,12 @@
       "GO",
       "Go square"
     ],
+    "choices": [
+      "GO",
+      "Jail",
+      "Free Parking",
+      "Go to Jail"
+    ],
     "kind": "short",
     "note": "The game was originally inspired by Elizabeth Magie's 1903 'The Landlord's Game', designed to warn people about the dangers of land monopolies.",
     "family": "gk:monopoly-go"
@@ -6111,6 +8913,12 @@
     "prompt": "What traditional Japanese art gets its name from the words for 'folding' and 'paper'?",
     "answers": [
       "Origami"
+    ],
+    "choices": [
+      "Origami",
+      "Kirigami",
+      "Kirie",
+      "Origata"
     ],
     "kind": "text",
     "note": "Legend says folding one thousand paper cranes grants a wish—and engineers now use origami maths to fold giant space telescope mirrors into rockets.",
@@ -6124,6 +8932,12 @@
     "answers": [
       "6"
     ],
+    "choices": [
+      "6",
+      "8",
+      "4",
+      "12"
+    ],
     "kind": "number",
     "note": "Hungarian architecture professor Ernő Rubik invented it in 1974 to help students visualise 3D movement—and it took him a full month to solve his own cube the first time.",
     "family": "gk:rubiks-cube"
@@ -6135,6 +8949,12 @@
     "prompt": "Which famous Danish toy company's name is a contraction of the words 'leg godt', meaning 'play well'?",
     "answers": [
       "LEGO"
+    ],
+    "choices": [
+      "LEGO",
+      "Maileg",
+      "Plus-Plus",
+      "Dantoy"
     ],
     "kind": "text",
     "note": "By sheer volume of tiny rubber wheels produced each year, LEGO is technically the world's largest tyre manufacturer.",
@@ -6149,6 +8969,12 @@
     "answers": [
       "Red"
     ],
+    "choices": [
+      "Red",
+      "Green",
+      "Black",
+      "Blue"
+    ],
     "kind": "text",
     "note": "The London General Omnibus Company painted its fleet bright red in 1907 simply to stand out from rival bus operators.",
     "family": "gk:london-bus"
@@ -6160,6 +8986,12 @@
     "prompt": "In Morse code, which famous three-letter international distress signal is transmitted as three dots, three dashes, and three dots?",
     "answers": [
       "SOS"
+    ],
+    "choices": [
+      "SOS",
+      "CQD",
+      "XXX",
+      "TTT"
     ],
     "kind": "short",
     "note": "Contrary to popular myth, it never stood for 'Save Our Souls' or 'Save Our Ship'—it was chosen purely because ···---··· is unmistakable in radio static.",
@@ -6175,6 +9007,12 @@
       "An octagon",
       "Octagonal"
     ],
+    "choices": [
+      "Octagon",
+      "Hexagon",
+      "Pentagon",
+      "Heptagon"
+    ],
     "kind": "text",
     "note": "Its unique eight-sided silhouette lets drivers recognise a stop sign immediately even from behind or when coated in snow.",
     "family": "gk:stop-sign"
@@ -6188,6 +9026,12 @@
       "Elizabeth Tower",
       "The Elizabeth Tower"
     ],
+    "choices": [
+      "Elizabeth Tower",
+      "Victoria Tower",
+      "St Stephen's Tower",
+      "Clock Tower"
+    ],
     "kind": "place",
     "note": "Originally just called the Clock Tower, it was renamed in 2012 to mark Queen Elizabeth II's Diamond Jubilee.",
     "family": "gk:elizabeth-tower"
@@ -6199,6 +9043,12 @@
     "prompt": "In standard English Scrabble, how many points are the highest-scoring letter tiles—Q and Z—worth each?",
     "answers": [
       "10"
+    ],
+    "choices": [
+      "10",
+      "8",
+      "12",
+      "5"
     ],
     "kind": "number",
     "note": "Creator Alfred Mosher Butts calculated the tile frequencies in 1938 by patiently counting letters on the front page of The New York Times.",
@@ -6212,6 +9062,12 @@
     "answers": [
       "Silver"
     ],
+    "choices": [
+      "Silver",
+      "Gold",
+      "Platinum",
+      "Palladium"
+    ],
     "kind": "text",
     "note": "The last solid-gold Olympic medals were handed out at the 1912 Stockholm Games; modern ones are sterling silver plated with at least six grams of gold.",
     "family": "gk:olympic-gold"
@@ -6224,6 +9080,12 @@
     "answers": [
       "Statue of Liberty",
       "The Statue of Liberty"
+    ],
+    "choices": [
+      "Statue of Liberty",
+      "Empire State Building",
+      "Chrysler Building",
+      "Brooklyn Bridge"
     ],
     "kind": "place",
     "note": "Its internal iron skeleton was engineered by Gustave Eiffel—the same man who built Paris's famous tower three years later.",
@@ -6240,6 +9102,12 @@
       "Bright orange",
       "International orange"
     ],
+    "choices": [
+      "Orange",
+      "Yellow",
+      "Red",
+      "Green"
+    ],
     "kind": "text",
     "note": "Australian scientist David Warren invented the flight data recorder in 1953 after investigating crashes of the world's first commercial jetliner, the de Havilland Comet.",
     "family": "gk:black-box"
@@ -6252,6 +9120,12 @@
     "answers": [
       "Swiss Army knife",
       "Victorinox"
+    ],
+    "choices": [
+      "Swiss Army knife",
+      "Swiss Soldier knife",
+      "Swiss Officer's knife",
+      "Swiss Pioneer knife"
     ],
     "kind": "text",
     "note": "Founder Karl Elsener named his company 'Victorinox' by blending his mother's name, Victoria, with 'inox' for stainless steel.",
@@ -6266,6 +9140,12 @@
       "King of Hearts",
       "The King of Hearts"
     ],
+    "choices": [
+      "King of Hearts",
+      "King of Spades",
+      "King of Diamonds",
+      "King of Clubs"
+    ],
     "kind": "text",
     "note": "He is also the only king in the deck without a moustache—the result of centuries of careless woodblock copying from an earlier French axe-wielding king.",
     "family": "gk:king-of-hearts"
@@ -6279,6 +9159,12 @@
       "Nobel Prize",
       "Nobel Prizes",
       "The Nobel Prize"
+    ],
+    "choices": [
+      "Nobel Prize",
+      "Pulitzer Prize",
+      "Templeton Prize",
+      "Kyoto Prize"
     ],
     "kind": "text",
     "note": "Legend says Alfred Nobel set them up after a French newspaper mistakenly ran his obituary early with the headline 'The Merchant of Death is Dead'.",
@@ -6296,6 +9182,12 @@
       "Post-it Notes",
       "Sticky note"
     ],
+    "choices": [
+      "Post-it Note",
+      "Highland Note",
+      "Hopax Stick'n",
+      "Redi-Tag"
+    ],
     "kind": "text",
     "note": "His colleague Art Fry cracked the use case when paper bookmarks kept falling out of his church choir hymnal—and canary yellow was simply scrap paper from the lab next door.",
     "family": "gk:post-it"
@@ -6307,6 +9199,12 @@
     "prompt": "Which famous tyre company created the world's most prestigious restaurant star rating guide in 1900 to encourage French motorists to drive farther and wear out more tyres?",
     "answers": [
       "Michelin"
+    ],
+    "choices": [
+      "Michelin",
+      "Goodyear",
+      "Pirelli",
+      "Dunlop"
     ],
     "kind": "text",
     "note": "One star originally meant 'a very good restaurant in its category', two meant 'worth a detour', and three meant 'worth a special journey'.",
@@ -6322,6 +9220,12 @@
       "Aglet",
       "An aglet"
     ],
+    "choices": [
+      "Aglet",
+      "Ferrule",
+      "Grommet",
+      "Eyelet"
+    ],
     "kind": "text",
     "note": "The word comes from the Old French 'aiguillette', meaning little needle—and an entire episode of 'Phineas and Ferb' taught a generation of kids its name.",
     "family": "gk:aglet"
@@ -6333,6 +9237,12 @@
     "prompt": "What is the only letter of the English alphabet that does not appear anywhere in the name of any of the 50 US states?",
     "answers": [
       "Q"
+    ],
+    "choices": [
+      "Q",
+      "X",
+      "Z",
+      "J"
     ],
     "kind": "short",
     "note": "Meanwhile, J appears only once (New Jersey) and Z appears only once (Arizona).",
@@ -6348,6 +9258,12 @@
       "Kintsugi",
       "Kintsukuroi"
     ],
+    "choices": [
+      "Kintsugi",
+      "Maki-e",
+      "Urushi",
+      "Raku"
+    ],
     "kind": "text",
     "note": "Rather than hiding cracks, kintsugi treats breakage and repair as an honest, beautiful chapter in an object's history.",
     "family": "gk:kintsugi"
@@ -6359,6 +9275,12 @@
     "prompt": "What is the official name of the pleasant earthy smell rising from dry ground right after the first rain falls?",
     "answers": [
       "Petrichor"
+    ],
+    "choices": [
+      "Petrichor",
+      "Geosmin",
+      "Psithurism",
+      "Apricity"
     ],
     "kind": "text",
     "note": "Coined in 1964 by two Australian scientists from Greek 'petra' (stone) and 'ichor' (the fluid of the gods), much of it comes from a soil compound called geosmin.",
@@ -6374,6 +9296,12 @@
       "Knots",
       "A knot"
     ],
+    "choices": [
+      "Knot",
+      "Fathom",
+      "League",
+      "Cable"
+    ],
     "kind": "text",
     "note": "Sailors tossed a wooden board (the 'log') overboard and counted how many knots slipped through their fingers before a sandglass ran out.",
     "family": "gk:knot"
@@ -6385,6 +9313,12 @@
     "prompt": "Which famous luxury Swiss watchmaker is actually owned by a non-profit charitable foundation headquartered in Geneva?",
     "answers": [
       "Rolex"
+    ],
+    "choices": [
+      "Rolex",
+      "Omega",
+      "Tudor",
+      "Longines"
     ],
     "kind": "text",
     "note": "Founder Hans Wilsdorf left his entire ownership stake to the Hans Wilsdorf Foundation upon his death in 1960.",
@@ -6401,6 +9335,12 @@
       "Ig Nobel",
       "Ig Nobel Prizes"
     ],
+    "choices": [
+      "Ig Nobel Prize",
+      "Alternative Nobel Prize",
+      "Green Nobel Prize",
+      "Nobel Memorial Prize"
+    ],
     "kind": "text",
     "note": "Physicist Andre Geim won an Ig Nobel in 2000 for magnetically levitating a live frog—and a real Nobel Prize in Physics ten years later for graphene.",
     "family": "gk:ig-nobel"
@@ -6413,6 +9353,12 @@
     "answers": [
       "The Knowledge",
       "Knowledge"
+    ],
+    "choices": [
+      "The Knowledge",
+      "The Highway Code",
+      "The Green Badge",
+      "The Appearances"
     ],
     "kind": "text",
     "note": "Neuroscientists scanning cabbies' brains discovered that passing 'The Knowledge' measurably enlarges the posterior hippocampus—the brain's spatial-memory hub.",
@@ -6429,6 +9375,12 @@
       "The Voynich manuscript",
       "Voynich"
     ],
+    "choices": [
+      "Voynich manuscript",
+      "Copiale manuscript",
+      "Rohonc manuscript",
+      "Soyga manuscript"
+    ],
     "kind": "text",
     "note": "Radiocarbon dating placed its calfskin vellum between 1404 and 1438, and even WWII codebreakers failed to crack a single word.",
     "family": "gk:voynich"
@@ -6444,6 +9396,12 @@
       "Baader-Meinhof",
       "Baader Meinhof"
     ],
+    "choices": [
+      "Baader-Meinhof phenomenon",
+      "Mandela effect",
+      "Tetris effect",
+      "Spotlight effect"
+    ],
     "kind": "text",
     "note": "It got its odd name in 1994 when a Minnesota newspaper reader wrote in saying he'd noticed the German militant group mentioned twice in 24 hours after first hearing of it.",
     "family": "gk:baader-meinhof"
@@ -6455,6 +9413,12 @@
     "prompt": "What Japanese word describes the relatable habit of buying piles of books and letting them stack up unread at home?",
     "answers": [
       "Tsundoku"
+    ],
+    "choices": [
+      "Tsundoku",
+      "Ikigai",
+      "Mottainai",
+      "Danshari"
     ],
     "kind": "text",
     "note": "Coined in the late 19th century, it playfully blends 'tsunde-oku' (piling things up) with 'dokusho' (reading books).",
@@ -6470,6 +9434,12 @@
       "A folly",
       "Follies"
     ],
+    "choices": [
+      "Folly",
+      "Gazebo",
+      "Belvedere",
+      "Grotto"
+    ],
     "kind": "text",
     "note": "Some eccentric wealthy landowners even advertised for 'ornamental hermits' to live inside their garden grottos and look pensive for dinner guests.",
     "family": "gk:folly"
@@ -6484,6 +9454,12 @@
       "A punt",
       "Kick-up"
     ],
+    "choices": [
+      "Punt",
+      "Ullage",
+      "Bung",
+      "Lees"
+    ],
     "kind": "text",
     "note": "Originally a practical leftover from glassblowing pontil rods, it still helps strengthen champagne bottles against high pressure and catches sediment.",
     "family": "gk:wine-punt"
@@ -6496,6 +9472,12 @@
     "answers": [
       "John Harrison",
       "Harrison"
+    ],
+    "choices": [
+      "John Harrison",
+      "Nevil Maskelyne",
+      "Thomas Mudge",
+      "John Arnold"
     ],
     "kind": "name",
     "note": "His pocket-watch-sized H4 timepiece lost just five seconds across an 81-day Atlantic crossing to Jamaica in 1761.",
@@ -6510,6 +9492,12 @@
       "Philtrum",
       "The philtrum"
     ],
+    "choices": [
+      "Philtrum",
+      "Glabella",
+      "Frenulum",
+      "Tragus"
+    ],
     "kind": "text",
     "note": "It marks the exact seam where the left and right sides of your face fused together while you were developing in the womb.",
     "family": "gk:philtrum"
@@ -6523,6 +9511,12 @@
       "Phosphenes",
       "Phosphene"
     ],
+    "choices": [
+      "Phosphenes",
+      "Photopsia",
+      "Myodesopsia",
+      "Teichopsia"
+    ],
     "kind": "text",
     "note": "Mechanical pressure physically stimulates retinal cells into firing signals to your visual cortex even with zero light entering the eye.",
     "family": "gk:phosphenes"
@@ -6535,6 +9529,12 @@
     "answers": [
       "Zarf",
       "A zarf"
+    ],
+    "choices": [
+      "Zarf",
+      "Souk",
+      "Hajj",
+      "Wadi"
     ],
     "kind": "short",
     "note": "Originally ornate silver or brass holders for handleless Turkish coffee cups, patent lawyers revived the word for modern paper sleeves.",
