@@ -220,9 +220,22 @@ function ptsLabel(value: number): string {
   return `${formatPoints(value)} pts`;
 }
 
-function stakePillClass(level: number, compact = false): string {
+function stakePillClass(level: number): string {
   const clamped = Math.min(5, Math.max(1, Math.round(level)));
-  return `stake-pill stake-pill-${clamped}${compact ? " stake-pill-compact" : ""}`;
+  return `stake-pill stake-pill-compact stake-pill-${clamped}`;
+}
+
+function StakePill({
+  points,
+  difficulty,
+  className = "",
+}: {
+  points: number;
+  difficulty: number;
+  className?: string;
+}) {
+  const label = points > 0 ? `${formatSignedPoints(points)} pts` : "0 pts";
+  return <span className={`${stakePillClass(difficulty)} tabular-nums ${className}`}>{label}</span>;
 }
 
 function subjectIcon(question: Question): LucideIcon {
@@ -329,7 +342,6 @@ export function Quiz() {
   const nextRef = useRef<HTMLButtonElement>(null);
   const answerModeRef = useRef(answerMode);
   const question = round[index];
-  const stake = question ? stakePoints(question.difficulty, answerMode) : 0;
 
   useEffect(() => {
     answerModeRef.current = answerMode;
@@ -612,12 +624,11 @@ export function Quiz() {
                     Your answer — {typedStake} points if correct
                   </Label>
                   <div className="relative">
-                    <span
-                      className={`pointer-events-none absolute top-1/2 right-3 z-10 -translate-y-1/2 select-none sm:right-4 ${stakePillClass(question.difficulty, true)}`}
-                      aria-hidden
-                    >
-                      {stake} pts
-                    </span>
+                    <StakePill
+                      points={typedStake}
+                      difficulty={question.difficulty}
+                      className="pointer-events-none absolute top-1/2 right-3 z-10 -translate-y-1/2 select-none sm:right-4"
+                    />
                     <Input
                       ref={inputRef}
                       id="answer"
@@ -647,37 +658,28 @@ export function Quiz() {
                     <Button
                       type="button"
                       variant="outline"
-                      className="h-11 flex-1 gap-2 text-base sm:h-12 sm:max-w-52"
+                      className="h-11 flex-1 gap-2 text-base sm:h-12 sm:max-w-56"
                       title={`Four answers · ${formatSignedPoints(tierScore(question.difficulty).mcqCorrect)} if you are right, ${formatSignedPoints(tierScore(question.difficulty).mcqWrong)} if not`}
                       onClick={switchToChoices}
                     >
                       <LayoutGrid className="size-5" />
-                      Multichoice ({ptsLabel(mcqStake)})
+                      <span className="inline-flex items-center gap-2">
+                        <span>Multichoice</span>
+                        <StakePill points={mcqStake} difficulty={question.difficulty} />
+                      </span>
                     </Button>
                   </div>
                 </form>
               ) : (
                 <div className="mt-5">
-                  <div className="relative mb-3 flex min-h-[3.75rem] items-center rounded-lg border border-input bg-white/50 px-4 sm:min-h-[4.25rem] sm:px-5">
-                    <span className="text-sm text-ink-soft sm:text-base">Pick an answer below</span>
-                    <span
-                      className={`absolute top-1/2 right-3 -translate-y-1/2 sm:right-4 ${stakePillClass(question.difficulty, true)}`}
-                    >
-                      {stake} pts
-                    </span>
-                  </div>
-                  <p className="mb-2 text-xs tracking-wide text-ink-soft">
-                    Pick one — right{" "}
-                    <span className="font-medium text-moss">{formatSignedPoints(mcqStake)}</span>
-                    {tierScore(question.difficulty).mcqWrong < 0 ? (
-                      <>
-                        , wrong{" "}
-                        <span className="font-medium text-claret">
-                          {formatSignedPoints(tierScore(question.difficulty).mcqWrong)}
-                        </span>
-                      </>
-                    ) : null}
-                  </p>
+                  {tierScore(question.difficulty).mcqWrong < 0 ? (
+                    <p className="mb-2 text-xs text-ink-soft">
+                      Wrong pick scores{" "}
+                      <span className="font-medium tabular-nums text-claret">
+                        {formatSignedPoints(tierScore(question.difficulty).mcqWrong)}
+                      </span>
+                    </p>
+                  ) : null}
                   <div className="grid gap-2 sm:grid-cols-2">
                     {choiceOptions.map((option) => (
                       <Button
@@ -688,11 +690,9 @@ export function Quiz() {
                         title={`${formatSignedPoints(mcqStake)} if this is right`}
                         onClick={() => gradeChoice(option)}
                       >
-                        <span className="flex w-full items-center justify-between gap-2">
+                        <span className="flex w-full items-center justify-between gap-3">
                           <span className="min-w-0 flex-1">{option}</span>
-                          <span className="shrink-0 font-sans text-xs font-semibold text-moss tabular-nums">
-                            {formatSignedPoints(mcqStake)}
-                          </span>
+                          <StakePill points={mcqStake} difficulty={question.difficulty} className="shrink-0" />
                         </span>
                       </Button>
                     ))}

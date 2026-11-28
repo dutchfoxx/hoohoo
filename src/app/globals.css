@@ -216,23 +216,16 @@
   display: inline-block;
   border-radius: 9999px;
   border: 1px solid;
-  padding: 0.18rem 0.7rem;
-  font-family: var(--font-display), Georgia, serif;
-  font-size: 0.95rem;
-  font-weight: 500;
-  letter-spacing: 0.04em;
   line-height: 1.2;
-  text-transform: none;
   white-space: nowrap;
 }
 
 .stake-pill-compact {
-  padding: 0.12rem 0.45rem;
+  padding: 0.14rem 0.5rem;
   font-family: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
-  font-size: 0.6875rem;
+  font-size: 0.75rem;
   font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  letter-spacing: 0.02em;
   vertical-align: middle;
 }
 
@@ -322,26 +315,24 @@
 }
 
 .stake-pill-5 {
-  border-color: rgba(141, 53, 66, 0.7);
-  background: linear-gradient(180deg, #f3c5cb, #c45a68 52%, #8d3542);
+  border-color: rgba(141, 53, 66, 0.55);
+  background: linear-gradient(180deg, #efd0d4, #b04a58 55%, #8d3542);
   color: #f4ecdf;
-  box-shadow:
-    0 0 14px rgba(141, 53, 66, 0.45),
-    0 0 4px rgba(226, 196, 138, 0.4);
-  animation: stake-glow 1.8s ease-in-out infinite;
+  box-shadow: 0 0 8px rgba(141, 53, 66, 0.28);
+  animation: stake-glow 2.8s ease-in-out infinite;
 }
 
 @keyframes stake-glow {
   0%,
   100% {
     box-shadow:
-      0 0 10px rgba(141, 53, 66, 0.35),
-      0 0 2px rgba(226, 196, 138, 0.25);
+      0 0 6px rgba(141, 53, 66, 0.22),
+      0 0 1px rgba(226, 196, 138, 0.2);
   }
   50% {
     box-shadow:
-      0 0 22px rgba(141, 53, 66, 0.7),
-      0 0 8px rgba(226, 196, 138, 0.55);
+      0 0 16px rgba(141, 53, 66, 0.48),
+      0 0 5px rgba(226, 196, 138, 0.35);
   }
 }
 
