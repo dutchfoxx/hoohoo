@@ -1,0 +1,2 @@
+scripts/bank/*.json export-ignore
+scripts/maps.tar.gz export-ignore
