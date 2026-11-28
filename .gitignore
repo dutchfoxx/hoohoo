@@ -25,6 +25,7 @@
 *.pem
 __pycache__/
 *.pyc
+scripts/.font-cache/
 scripts/source/*.geojson
 # Unpacked from scripts/maps.tar.gz
 /public/maps/*.svg

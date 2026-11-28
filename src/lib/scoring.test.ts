@@ -5,6 +5,7 @@ import {
   formatSignedPoints,
   markPoints,
   maxPointsFor,
+  stakeColorTier,
   stakePoints,
   tierScore,
 } from "./scoring.ts";
@@ -46,6 +47,14 @@ describe("scoring matrix", () => {
     assert.equal(maxPointsFor(1), 20);
     assert.equal(maxPointsFor(5), 100);
     assert.equal(tierScore(3).mcqCorrect, 20);
+  });
+
+  it("maps stake pill colour from points, not difficulty", () => {
+    assert.equal(stakeColorTier(stakePoints(5, "choice")), 4);
+    assert.equal(stakeColorTier(stakePoints(5, "type")), 5);
+    assert.equal(stakeColorTier(stakePoints(1, "choice")), 1);
+    assert.equal(stakeColorTier(stakePoints(3, "choice")), 2);
+    assert.equal(stakeColorTier(0), 1);
   });
 
   it("shows the stake for typed or multichoice", () => {

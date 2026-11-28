@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import json
 import math
+import sys
 import urllib.request
 from pathlib import Path
 
@@ -41,6 +42,33 @@ CONTINENT_BOUNDS = {
     "South America": (-82.0, -56.0, -34.0, 13.0),
     "Oceania": (110.0, -48.0, 180.0, 2.0),
 }
+
+CONTINENT_SLUG = {
+    "Africa": "africa",
+    "Europe": "europe",
+    "Asia": "asia",
+    "North America": "north-america",
+    "South America": "south-america",
+    "Oceania": "oceania",
+}
+
+PIN_SKIP = {
+    "ALD",
+    "ABW",
+    "CUW",
+    "GRL",
+    "GGY",
+    "HKG",
+    "IMN",
+    "JEY",
+    "MAC",
+    "CYN",
+    "SXM",
+    "SOL",
+    "ATA",
+}
+PIN_WIDTH = 900
+PIN_HEIGHT = 640
 
 PAPER = "#f3ead8"
 LAND = "#e0d2b4"
@@ -539,6 +567,57 @@ def render_city(
     return svg(body)
 
 
+def _pin_clickable(feature: dict, continent: str) -> bool:
+    props = feature["properties"]
+    code = country_code(feature)
+    if not code or code in PIN_SKIP:
+        return False
+    if str(props.get("CONTINENT") or "") != continent:
+        return False
+    if props.get("CONTINENT") == "Antarctica":
+        return False
+    kind = props.get("TYPE")
+    return kind in {"Sovereign country", "Country", "Sovereignty", "Disputed"} or code == "PSX"
+
+
+def render_pin(countries: list[dict], continent: str) -> str:
+    box = CONTINENT_BOUNDS.get(continent)
+    if box is None:
+        raise SystemExit(f"No continent frame for pin map {continent}")
+    proj = Projector(box, PIN_WIDTH, PIN_HEIGHT)
+    view = expand(box, 1.2)
+    body: list[str] = []
+    hits: list[str] = []
+    for feature in countries:
+        d = path_polygons(polygons(feature["geometry"]), proj, clip=view)
+        if not d:
+            continue
+        if _pin_clickable(feature, continent):
+            code = country_code(feature)
+            name = str(feature["properties"].get("NAME") or code).replace('"', "")
+            body.append(
+                f'<path class="pin-country" data-code="{code}" data-name="{name}" '
+                f'fill="{LAND}" stroke="{LAND_EDGE}" stroke-width="1" fill-rule="evenodd" d="{d}"/>'
+            )
+            fbox = feature_bbox(feature)
+            if fbox is not None:
+                x0, y0 = proj.xy(fbox[0], fbox[3])
+                x1, y1 = proj.xy(fbox[2], fbox[1])
+                if min(abs(x1 - x0), abs(y1 - y0)) < 10:
+                    cx = (x0 + x1) / 2
+                    cy = (y0 + y1) / 2
+                    hits.append(
+                        f'<circle class="pin-country pin-hit" data-code="{code}" data-name="{name}" '
+                        f'cx="{cx:.1f}" cy="{cy:.1f}" r="8" fill="{LAND}" fill-opacity="0.01" '
+                        f'stroke="{INK}" stroke-width="1.2"/>'
+                    )
+        else:
+            body.append(
+                f'<path fill="{LAND}" stroke="{LAND_EDGE}" stroke-width="1" fill-rule="evenodd" d="{d}"/>'
+            )
+    return svg("".join(body) + "".join(hits), PIN_WIDTH, PIN_HEIGHT)
+
+
 def render_spec(spec: dict, layers: dict[str, list[dict]]) -> str:
     kind = spec["type"]
     if kind == "silhouette":
@@ -557,31 +636,56 @@ def render_spec(spec: dict, layers: dict[str, list[dict]]) -> str:
             code=spec.get("country"),
             also=spec.get("also") or [],
         )
+    if kind == "pin":
+        return render_pin(layers["countries"], spec["continent"])
     raise SystemExit(f"Unknown map type {kind}")
 
 
+def render_pin_maps(countries: list[dict]) -> list[str]:
+    OUT.mkdir(parents=True, exist_ok=True)
+    written: list[str] = []
+    for continent, slug in CONTINENT_SLUG.items():
+        filename = f"pin-{slug}.svg"
+        (OUT / filename).write_text(render_pin(countries, continent), encoding="utf-8")
+        written.append(filename)
+    return written
+
+
 def main() -> None:
+    pin_only = "--pin-only" in sys.argv
+    if pin_only:
+        countries = load_layer("countries")
+        written = render_pin_maps(countries)
+        print(f"Wrote {len(written)} pin maps to {OUT}: {', '.join(written)}")
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from unpack_maps import pack
+
+        pack()
+        return
+
     bank = json.loads(BANK.read_text(encoding="utf-8"))
     layers = {key: load_layer(key) for key in FILES}
     OUT.mkdir(parents=True, exist_ok=True)
     written = 0
     wanted: set[str] = set()
+    rendered: set[str] = set()
     for entry in bank:
         spec = entry.get("map")
         image = entry.get("image")
         if not spec or not image:
             raise SystemExit(f"Maps entry missing map/image: {entry.get('prompt')}")
         filename = Path(image).name
+        wanted.add(filename)
+        if filename in rendered:
+            continue
         svg_text = render_spec(spec, layers)
         (OUT / filename).write_text(svg_text, encoding="utf-8")
         written += 1
-        wanted.add(filename)
+        rendered.add(filename)
     for leftover in OUT.glob("*.svg"):
         if leftover.name not in wanted:
             leftover.unlink()
     print(f"Wrote {written} maps to {OUT}")
-    import sys
-
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     from unpack_maps import pack
 

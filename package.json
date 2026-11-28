@@ -12,7 +12,7 @@
     "lint": "eslint",
     "test": "node --experimental-strip-types --test src/lib/match.test.ts src/lib/questions.test.ts src/lib/choices.test.ts src/lib/scoring.test.ts",
     "maps": "python3 scripts/build_maps.py && python3 scripts/render_maps.py",
-    "questions": "python3 scripts/build_maps.py && python3 scripts/render_maps.py && python3 scripts/seed_images.py && python3 scripts/build_questions.py"
+    "questions": "python3 scripts/build_maps.py && python3 scripts/render_maps.py && python3 scripts/seed_new_subjects.py && python3 scripts/enrich_banks.py && python3 scripts/seed_images.py && python3 scripts/render_languages.py && python3 scripts/fetch_images.py && python3 scripts/build_questions.py"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",

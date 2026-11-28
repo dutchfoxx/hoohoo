@@ -1,0 +1,661 @@
+[
+  {
+    "difficulty": 1,
+    "prompt": "Which Italian plumber, created by Nintendo, is the hero of Super Mario Bros.?",
+    "answers": [
+      "Mario"
+    ],
+    "kind": "name",
+    "note": "Shigeru Miyamoto named him after Nintendo of America's landlord; the moustache read clearly on 1980s pixels.",
+    "family": "game:mario",
+    "choices": [
+      "Mario",
+      "Luigi",
+      "Wario",
+      "Yoshi"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which yellow pocket monster, the mascot of Pokémon, has a lightning-bolt tail?",
+    "answers": [
+      "Pikachu"
+    ],
+    "kind": "text",
+    "note": "Satoshi Tajiri's insects-in-jars childhood became a 1996 Game Boy hit and a still-running anime.",
+    "family": "game:pikachu",
+    "choices": [
+      "Pikachu",
+      "Charmander",
+      "Squirtle",
+      "Jigglypuff"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which British indie studio makes Minecraft, the block-building game Mojang first released in 2011?",
+    "answers": [
+      "Mojang"
+    ],
+    "kind": "text",
+    "note": "Microsoft bought Mojang in 2014; Markus 'Notch' Persson designed the first versions.",
+    "family": "game:mojang",
+    "choices": [
+      "Mojang",
+      "Epic Games",
+      "Valve",
+      "Blizzard"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is the name of Nintendo's handheld line that began in 2004 with two screens, one of them a touchscreen?",
+    "answers": [
+      "Nintendo DS",
+      "DS"
+    ],
+    "kind": "text",
+    "note": "DS stood for Dual Screen; the 3DS later added stereoscopic 3D without glasses.",
+    "family": "game:ds",
+    "choices": [
+      "Nintendo DS",
+      "Game Boy",
+      "PSP",
+      "Switch"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which Sony home console, launched in 1994 in Japan, used CD-ROMs and made PlayStation a household word?",
+    "answers": [
+      "PlayStation",
+      "PS1",
+      "PSX"
+    ],
+    "kind": "text",
+    "note": "A broken Nintendo partnership pushed Sony to build its own machine; it outsold the N64 and Saturn.",
+    "family": "game:ps1",
+    "choices": [
+      "PlayStation",
+      "Xbox",
+      "Dreamcast",
+      "GameCube"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which battle-royale game by Epic Games dropped players onto an island with a pickaxe and building pieces?",
+    "answers": [
+      "Fortnite"
+    ],
+    "kind": "text",
+    "note": "The free Fortnite Battle Royale mode in 2017 turned a zombie survival project into a cultural weather system.",
+    "family": "game:fortnite",
+    "choices": [
+      "Fortnite",
+      "PUBG",
+      "Apex Legends",
+      "Warzone"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which blue hedgehog, Sega's mascot, first rolled through Green Hill Zone in 1991?",
+    "answers": [
+      "Sonic",
+      "Sonic the Hedgehog"
+    ],
+    "kind": "name",
+    "note": "He was designed to look fast on the Mega Drive and to rival Mario's friendlier pace.",
+    "family": "game:sonic",
+    "choices": [
+      "Sonic",
+      "Tails",
+      "Knuckles",
+      "Shadow"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which Microsoft console brand launched in 2001 with a big black 'X' as its name?",
+    "answers": [
+      "Xbox"
+    ],
+    "kind": "text",
+    "note": "Halo: Combat Evolved was the pack-in that made living-room shooters a Monday-night habit in the West.",
+    "family": "game:xbox",
+    "choices": [
+      "Xbox",
+      "PlayStation",
+      "GameCube",
+      "Dreamcast"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 1980 Namco maze game starred a yellow circle eating dots and fleeing ghosts?",
+    "answers": [
+      "Pac-Man"
+    ],
+    "kind": "text",
+    "note": "Toru Iwatani wanted a game women would play in arcades; the Japanese title was Puck Man.",
+    "family": "game:pacman",
+    "choices": [
+      "Pac-Man",
+      "Donkey Kong",
+      "Space Invaders",
+      "Galaga"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Valve first-person game of 2004, set in City 17, opens with Gordon Freeman on a train?",
+    "answers": [
+      "Half-Life 2",
+      "Half Life 2"
+    ],
+    "kind": "text",
+    "note": "The Source engine's physics and the silent protagonist became a decade's design gospel.",
+    "family": "game:hl2",
+    "choices": [
+      "Half-Life 2",
+      "Half-Life",
+      "Portal",
+      "Team Fortress 2"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Japanese role-playing series from Square Enix numbers its mainline entries and often stars a warrior named Cloud or Tidus?",
+    "answers": [
+      "Final Fantasy"
+    ],
+    "kind": "text",
+    "note": "The first game in 1987 was meant to be Square's last; it instead named a franchise.",
+    "family": "game:final-fantasy",
+    "choices": [
+      "Final Fantasy",
+      "Dragon Quest",
+      "Persona",
+      "Kingdom Hearts"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 2013 Naughty Dog story follows Joel and Ellie across a fungus-ruined America?",
+    "answers": [
+      "The Last of Us"
+    ],
+    "kind": "text",
+    "note": "A 2023 HBO series retold it; a 2020 sequel split players over its second protagonist.",
+    "family": "game:tlou",
+    "choices": [
+      "The Last of Us",
+      "The Walking Dead",
+      "Days Gone",
+      "Horizon Zero Dawn"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Nintendo series sends a silent hero in a green cap to rescue Princess Zelda from Ganon?",
+    "answers": [
+      "The Legend of Zelda",
+      "Zelda"
+    ],
+    "kind": "text",
+    "note": "Miyamoto mixed playground caves with a fantasy title; Link is the boy you play, not Zelda.",
+    "family": "game:zelda",
+    "choices": [
+      "The Legend of Zelda",
+      "Secret of Mana",
+      "Skyrim",
+      "Dark Souls"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 2011 Bethesda open world lets you shout dragon words as the Last Dragonborn in Skyrim?",
+    "answers": [
+      "The Elder Scrolls V: Skyrim",
+      "Skyrim"
+    ],
+    "kind": "text",
+    "note": "It became a meme machine of mods, marriage, and the same ten songs on a lute.",
+    "family": "game:skyrim",
+    "choices": [
+      "The Elder Scrolls V: Skyrim",
+      "Oblivion",
+      "Witcher 3",
+      "Dragon Age"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which company created World of Warcraft, StarCraft, and Overwatch?",
+    "answers": [
+      "Blizzard",
+      "Blizzard Entertainment"
+    ],
+    "kind": "text",
+    "note": "The Irvine studio's battle.net defined PC multiplayer in the late 1990s; it is now part of Microsoft.",
+    "family": "game:blizzard",
+    "choices": [
+      "Blizzard",
+      "Valve",
+      "Epic Games",
+      "Riot Games"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 2016 Pokémon mobile game used real maps and gyms so players walked into traffic for a Snorlax?",
+    "answers": [
+      "Pokémon GO",
+      "Pokemon Go"
+    ],
+    "kind": "text",
+    "note": "Niantic built it on Ingress; the 2016 summer made parks look like conventions.",
+    "family": "game:pokemon-go",
+    "choices": [
+      "Pokémon GO",
+      "Harry Potter: Wizards Unite",
+      "Ingress",
+      "Monster Hunter Now"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which FromSoftware action-RPG of 2011 coined 'git gud' as a community greeting and named a whole difficulty mood?",
+    "answers": [
+      "Dark Souls"
+    ],
+    "kind": "text",
+    "note": "Hidetaka Miyazaki's punishing bonfires and cryptic lore spawned the 'Soulslike' label.",
+    "family": "game:dark-souls",
+    "choices": [
+      "Dark Souls",
+      "Elden Ring",
+      "Bloodborne",
+      "Sekiro"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 2015 CD Projekt role-playing game follows Geralt of Rivia across a war-torn Continent?",
+    "answers": [
+      "The Witcher 3",
+      "The Witcher 3: Wild Hunt"
+    ],
+    "kind": "text",
+    "note": "It completed a trilogy based on Andrzej Sapkowski's books and later gained two large expansions.",
+    "family": "game:witcher3",
+    "choices": [
+      "The Witcher 3",
+      "Dragon Age: Inquisition",
+      "Skyrim",
+      "Kingdom Come"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 2017 Nintendo open-air Zelda dropped the numbered dungeons for a vast Hyrule you could climb?",
+    "answers": [
+      "Breath of the Wild",
+      "The Legend of Zelda: Breath of the Wild"
+    ],
+    "kind": "text",
+    "note": "It reset open-world design as thoroughly as Ocarina of Time had reset 3D cameras.",
+    "family": "game:botw",
+    "choices": [
+      "Breath of the Wild",
+      "Tears of the Kingdom",
+      "Skyward Sword",
+      "Twilight Princess"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which tactical shooter by Riot Games, launched in 2020, mixes gunplay with agent abilities on small maps?",
+    "answers": [
+      "Valorant"
+    ],
+    "kind": "text",
+    "note": "It was Riot's answer to Counter-Strike, with a hero-shooter coat of paint.",
+    "family": "game:valorant",
+    "choices": [
+      "Valorant",
+      "Overwatch",
+      "CS:GO",
+      "Apex Legends"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1998 Rare Nintendo 64 adventure starred a bear, a bird, and collectible jigsaw pieces called Jiggies?",
+    "answers": [
+      "Banjo-Kazooie"
+    ],
+    "kind": "text",
+    "note": "Grunty the witch was the villain; a 2008 sequel on Xbox 360 split the fanbase.",
+    "family": "game:banjo",
+    "choices": [
+      "Banjo-Kazooie",
+      "Donkey Kong 64",
+      "Mario 64",
+      "Conker"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Finnish studio makes Clash of Clans, Clash Royale, and Hay Day?",
+    "answers": [
+      "Supercell"
+    ],
+    "kind": "text",
+    "note": "The Helsinki company is known for a handful of live games rather than a huge catalogue.",
+    "family": "game:supercell",
+    "choices": [
+      "Supercell",
+      "King",
+      "Niantic",
+      "Rovio"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 2007 Valve puzzle game is set in the Aperture Science labs and stars a silent woman and a sarcastic AI?",
+    "answers": [
+      "Portal"
+    ],
+    "kind": "text",
+    "note": "GLaDOS and the cake joke outlived the short runtime; Portal 2 doubled down on the story.",
+    "family": "game:portal",
+    "choices": [
+      "Portal",
+      "Half-Life 2",
+      "The Talos Principle",
+      "Antichamber"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1993 id Software shooter popularised the term 'Doom clone' for the whole first-person genre?",
+    "answers": [
+      "Doom"
+    ],
+    "kind": "text",
+    "note": "John Carmack's engine and heavy-metal demons made PCs feel dangerous in offices worldwide.",
+    "family": "game:doom",
+    "choices": [
+      "Doom",
+      "Wolfenstein 3D",
+      "Quake",
+      "Duke Nukem 3D"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 2019 FromSoftware title, directed with George R. R. Martin on myth notes, is set in the Lands Between?",
+    "answers": [
+      "Elden Ring"
+    ],
+    "kind": "text",
+    "note": "Open-world Souls combat became 2022's Game of the Year and a new bar for exploration.",
+    "family": "game:elden-ring",
+    "choices": [
+      "Elden Ring",
+      "Dark Souls 3",
+      "Bloodborne",
+      "Sekiro"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 2004 Blizzard MMO, still running, began in Azeroth with orcs, humans, and a very long queue?",
+    "answers": [
+      "World of Warcraft",
+      "WoW"
+    ],
+    "kind": "text",
+    "note": "The Burning Crusade and Wrath of the Lich King defined a generation of raid nights.",
+    "family": "game:wow",
+    "choices": [
+      "World of Warcraft",
+      "EverQuest",
+      "Final Fantasy XIV",
+      "Guild Wars 2"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1996 3D Mario game on the Nintendo 64 made analogue-stick camera platforming the new default?",
+    "answers": [
+      "Super Mario 64"
+    ],
+    "kind": "text",
+    "note": "Painting-portals in Peach's castle replaced linear levels; speedrunners still find new skips.",
+    "family": "game:mario64",
+    "choices": [
+      "Super Mario 64",
+      "Mario Sunshine",
+      "Ocarina of Time",
+      "Banjo-Kazooie"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 2016 indie Metroidvania by Team Cherry is set in the ruined bug kingdom of Hallownest?",
+    "answers": [
+      "Hollow Knight"
+    ],
+    "kind": "text",
+    "note": "A sequel, Silksong, became a meme for how long it took; it finally arrived in 2025.",
+    "family": "game:hollow-knight",
+    "choices": [
+      "Hollow Knight",
+      "Ori and the Blind Forest",
+      "Dead Cells",
+      "Blasphemous"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1997 PlayStation RPG by Squaresoft follows squat characters named Cloud, Tifa, and Sephiroth?",
+    "answers": [
+      "Final Fantasy VII",
+      "FF7",
+      "Final Fantasy 7"
+    ],
+    "kind": "text",
+    "note": "Aerith's death and a Midgar that looked like a city on a plate made JRPGs a Western living-room habit.",
+    "family": "game:ff7",
+    "choices": [
+      "Final Fantasy VII",
+      "Final Fantasy VIII",
+      "Chrono Trigger",
+      "Xenogears"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 2018 Rockstar western follows Arthur Morgan in a dying outlaw gang at the end of the 19th century?",
+    "answers": [
+      "Red Dead Redemption 2",
+      "RDR2"
+    ],
+    "kind": "text",
+    "note": "It is a prequel to 2010's Red Dead Redemption; the camp's chores became a joke and a masterpiece at once.",
+    "family": "game:rdr2",
+    "choices": [
+      "Red Dead Redemption 2",
+      "Red Dead Redemption",
+      "GTA V",
+      "The Last of Us"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 2001 GameCube Super Smash Bros. title is still the backbone of a major competitive scene?",
+    "answers": [
+      "Super Smash Bros. Melee",
+      "Melee"
+    ],
+    "kind": "text",
+    "note": "Its wavedashing and short hops were accidents of physics that became a sport.",
+    "family": "game:melee",
+    "choices": [
+      "Super Smash Bros. Melee",
+      "Smash 64",
+      "Brawl",
+      "Ultimate"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Edmund McMillen roguelike casts a crying child in a basement of biblical monsters?",
+    "answers": [
+      "The Binding of Isaac"
+    ],
+    "kind": "text",
+    "note": "It began as a Flash game about Isaac's mother hearing God; Rebirth rebuilt it in 2014.",
+    "family": "game:isaac",
+    "choices": [
+      "The Binding of Isaac",
+      "Enter the Gungeon",
+      "Hades",
+      "Spelunky"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1998 3D Zelda introduced Z-targeting and time travel between child and adult Link?",
+    "answers": [
+      "The Legend of Zelda: Ocarina of Time",
+      "Ocarina of Time"
+    ],
+    "kind": "text",
+    "note": "It was so large for the N64 that it shipped on a 256-megabit cartridge, then the biggest.",
+    "family": "game:oot",
+    "choices": [
+      "The Legend of Zelda: Ocarina of Time",
+      "Majora's Mask",
+      "Wind Waker",
+      "Twilight Princess"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 2007 Bungie campaign ended the original Halo trilogy on Xbox 360?",
+    "answers": [
+      "Halo 3"
+    ],
+    "kind": "text",
+    "note": "Its midnight launches were a pop-culture event; the story closed the fight with the Covenant and the Flood.",
+    "family": "game:halo3",
+    "choices": [
+      "Halo 3",
+      "Halo 2",
+      "Halo: Reach",
+      "Gears of War"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 2010 PlayStation 3 game by Thatgamecompany is a wordless journey across desert and mountain scored by Austin Wintory?",
+    "answers": [
+      "Journey"
+    ],
+    "kind": "text",
+    "note": "Players could only chirp at strangers; it won the 2013 Grammy nomination for its score.",
+    "family": "game:journey",
+    "choices": [
+      "Journey",
+      "Flower",
+      "Abzû",
+      "Sky"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1997 Nintendo 64 rail shooter is known as Lylat Wars in Europe?",
+    "answers": [
+      "Star Fox 64",
+      "Lylat Wars",
+      "Star Fox 64 3D"
+    ],
+    "kind": "text",
+    "note": "Its Rumble Pak and 'Do a barrel roll' entered the language; Europe got the Lylat Wars title.",
+    "family": "game:starfox64",
+    "choices": [
+      "Star Fox 64",
+      "Star Fox Adventures",
+      "F-Zero X",
+      "Wave Race"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Supergiant dungeon crawler, fully released in 2020, casts you as Zagreus fighting out of the Underworld?",
+    "answers": [
+      "Hades"
+    ],
+    "kind": "text",
+    "note": "It was an early-access darling; its voice cast and boon system made dying feel like plot.",
+    "family": "game:hades",
+    "choices": [
+      "Hades",
+      "Dead Cells",
+      "Hades II",
+      "Bastion"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1994 SNES RPG by Square, often listed among the best ever, follows Crono through time gates in 12,000 BC to 2300 AD?",
+    "answers": [
+      "Chrono Trigger"
+    ],
+    "kind": "text",
+    "note": "Akira Toriyama drew the characters; multiple endings rewarded New Game Plus before that was a phrase.",
+    "family": "game:chrono-trigger",
+    "choices": [
+      "Chrono Trigger",
+      "Final Fantasy VI",
+      "EarthBound",
+      "Secret of Mana"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1986 Metroid game on the NES hid the identity of bounty hunter Samus Aran until a low-percentage ending?",
+    "answers": [
+      "Metroid"
+    ],
+    "kind": "text",
+    "note": "The 'zero suit' reveal was a 1980s shock; the formula named the Metroidvania genre.",
+    "family": "game:metroid",
+    "choices": [
+      "Metroid",
+      "Zelda II",
+      "Kid Icarus",
+      "Castlevania"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Lucas Pope game puts you at an Arstotzka border booth stamping passports in 1982?",
+    "answers": [
+      "Papers, Please"
+    ],
+    "kind": "text",
+    "note": "It turns bureaucracy into a moral engine; the Grestin checkpoint is a short story in stamps.",
+    "family": "game:papers-please",
+    "choices": [
+      "Papers, Please",
+      "Return of the Obra Dinn",
+      "Not a Hero",
+      "Beholder"
+    ]
+  }
+]

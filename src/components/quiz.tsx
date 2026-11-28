@@ -1,14 +1,14 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent } from "react";
-import { Popover } from "@base-ui/react/popover";
 import {
   ArrowRight,
-  Ellipsis,
+  Brain,
   Image as ImageIcon,
   LayoutGrid,
   Map,
   SendHorizontal,
+  Play,
   SkipForward,
   Trophy,
   User,
@@ -17,9 +17,9 @@ import {
 } from "lucide-react";
 import bank from "@/data/questions.json";
 import { FunFact } from "@/components/fun-fact";
-import { HomeButton } from "@/components/home-button";
 import { LanguageMenu } from "@/components/language-menu";
-import { MapFigure } from "@/components/map-figure";
+import { MapFigure, MediaCredit, preloadPicture } from "@/components/map-figure";
+import { PinMap } from "@/components/pin-map";
 import { SubjectChip } from "@/components/subject-chip";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -42,6 +42,7 @@ import {
   formatSignedPoints,
   markPoints,
   maxPointsFor,
+  stakeColorTier,
   stakePoints,
   tierScore,
   type AnswerMode,
@@ -60,14 +61,24 @@ import {
 import { CATEGORY_ICONS, IMAGE_TOPIC_ICONS, MAP_TOPIC_ICONS } from "@/lib/subject-icons";
 
 const QUESTIONS = bank as Question[];
-const STORAGE_KEY = "the-snug-v5";
+const STORAGE_KEY = "whos-the-hoohoo-v1";
+const LEGACY_STORAGE_KEYS = ["last-orders-v1", "the-snug-v5"];
+const REVEAL_AUTO_ADVANCE_SECONDS = 10;
 
-const COUNTS = [5, 10, 15, 20, 30];
+const ROUND_LENGTHS = [10, 20, 30, 40, 50] as const;
 const TIMERS: { seconds: TimerSeconds; label: string }[] = [
   { seconds: 0, label: "Off" },
-  { seconds: 5, label: "5 seconds" },
-  { seconds: 10, label: "10 seconds" },
+  { seconds: 5, label: "5s" },
+  { seconds: 10, label: "10s" },
+  { seconds: 15, label: "15s" },
+  { seconds: 20, label: "20s" },
 ];
+
+function snapRoundCount(count: number): number {
+  return ROUND_LENGTHS.reduce((best, step) =>
+    Math.abs(step - count) < Math.abs(best - count) ? step : best,
+  );
+}
 
 type Screen = "start" | "play" | "results";
 
@@ -94,25 +105,58 @@ const DEFAULTS: RoundSettings = {
 function parseSettings(raw: string): RoundSettings | null {
   try {
     const value = JSON.parse(raw) as Partial<RoundSettings>;
-    const categories = (value.categories ?? []).filter((category): category is Category =>
+    const renamed: Record<string, string> = {
+      Language: "Linguistics",
+      History: "History & Treaties",
+      Treaties: "History & Treaties",
+      Science: "Science & Astronomy",
+      Astronomy: "Science & Astronomy",
+    };
+    let categories = [
+      ...new Set((value.categories ?? []).map((category) => renamed[String(category)] ?? category)),
+    ].filter((category): category is Category =>
       (GENERAL_CATEGORIES as readonly string[]).includes(category),
     );
-    const imageTopics = (value.imageTopics ?? []).filter((topic): topic is ImageTopic =>
-      (IMAGE_TOPICS as readonly string[]).includes(topic),
-    );
-    const mapTopics = (value.mapTopics ?? []).filter((topic): topic is MapTopic =>
-      (MAP_TOPICS as readonly string[]).includes(topic),
-    );
+    if (categories.length >= 14) {
+      categories = [...GENERAL_CATEGORIES];
+    }
+    let imageTopics = (value.imageTopics ?? [])
+      .map((topic) => (String(topic) === "Art" ? "Art pieces" : topic))
+      .filter((topic): topic is ImageTopic =>
+        (IMAGE_TOPICS as readonly string[]).includes(topic),
+      );
+    if (imageTopics.length >= 5) {
+      imageTopics = [...IMAGE_TOPICS];
+    } else if (value.imageTopics === undefined) {
+      imageTopics = [...IMAGE_TOPICS];
+    }
+    let mapTopics = [
+      ...new Set(
+        (value.mapTopics ?? []).map((topic) =>
+          topic === "Rivers" || topic === "Lakes" ? "Rivers & Lakes" : topic,
+        ),
+      ),
+    ].filter((topic): topic is MapTopic => (MAP_TOPICS as readonly string[]).includes(topic));
+    if (mapTopics.length >= MAP_TOPICS.length - 1) {
+      mapTopics = [...MAP_TOPICS];
+    } else if (value.mapTopics === undefined) {
+      mapTopics = [...MAP_TOPICS];
+    }
     const count = Number(value.count);
     const minDifficulty = Number(value.minDifficulty);
     const maxDifficulty = Number(value.maxDifficulty);
     const timerSeconds: TimerSeconds =
-      value.timerSeconds === 5 || value.timerSeconds === 10 ? value.timerSeconds : 0;
+      value.timerSeconds === 5 ||
+      value.timerSeconds === 10 ||
+      value.timerSeconds === 15 ||
+      value.timerSeconds === 20
+        ? value.timerSeconds
+        : 0;
     const playMode: PlayMode = value.playMode === "multi" ? "multi" : "single";
+    const roundCount = snapRoundCount(count);
     if (
       !Number.isInteger(count) ||
-      count < 1 ||
-      count > 50 ||
+      !ROUND_LENGTHS.includes(roundCount as (typeof ROUND_LENGTHS)[number]) ||
       !Number.isInteger(minDifficulty) ||
       !Number.isInteger(maxDifficulty) ||
       minDifficulty < 1 ||
@@ -124,7 +168,7 @@ function parseSettings(raw: string): RoundSettings | null {
       categories,
       imageTopics,
       mapTopics,
-      count,
+      count: roundCount,
       minDifficulty,
       maxDifficulty,
       timerSeconds,
@@ -167,7 +211,10 @@ function serverSettings(): RoundSettings {
 function readSettings(): RoundSettings {
   if (!loaded) {
     loaded = true;
-    const saved = window.localStorage.getItem(STORAGE_KEY);
+    const saved =
+      window.localStorage.getItem(STORAGE_KEY) ??
+      LEGACY_STORAGE_KEYS.map((key) => window.localStorage.getItem(key)).find(Boolean) ??
+      null;
     memory = saved ? (parseSettings(saved) ?? DEFAULTS) : DEFAULTS;
   }
   return memory;
@@ -175,13 +222,6 @@ function readSettings(): RoundSettings {
 
 function numbers(value: number | readonly number[]): number[] {
   return typeof value === "number" ? [value] : [...value];
-}
-
-function bandLabel(min: number, max: number): string {
-  const low = Math.min(min, max);
-  const high = Math.max(min, max);
-  if (low === high) return `${difficultyLabel(low)} only`;
-  return `${difficultyLabel(low)} through ${difficultyLabel(high)}`;
 }
 
 function pointsOf(mark: Mark): number {
@@ -192,16 +232,45 @@ function pointsOf(mark: Mark): number {
   });
 }
 
-function verdictCopy(mark: Mark): string {
-  const delta = formatSignedPoints(pointsOf(mark));
-  if (mark.status === "passed") return "Passed.";
-  if (mark.status === "timed") return "Time.";
-  if (mark.status === "close") return "Close.";
-  if (mark.status === "wrong") {
-    return mark.mode === "choice" ? `No (${delta}).` : "No.";
-  }
-  if (mark.via === "typo") return `Near enough — ${delta}.`;
-  return `Yes — ${delta}.`;
+function verdictPhrase(mark: Mark): string {
+  if (mark.status === "passed") return "You bottled it.";
+  if (mark.status === "timed") return "Too slow. Hoohoo.";
+  if (mark.status === "close") return "Hoohoo-adjacent.";
+  if (mark.status === "wrong") return "Hoohoo.";
+  if (mark.via === "typo") return "Near enough.";
+  return "Not a hoohoo.";
+}
+
+function VerdictPoints({ value }: { value: number }) {
+  const [shown, setShown] = useState(0);
+
+  useEffect(() => {
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduced || value === 0) {
+      setShown(value);
+      return;
+    }
+    let frame = 0;
+    const started = performance.now();
+    const tick = (now: number) => {
+      const t = Math.min(1, (now - started) / 680);
+      const eased = 1 - (1 - t) ** 3;
+      setShown(Math.round(value * eased));
+      if (t < 1) frame = requestAnimationFrame(tick);
+      else setShown(value);
+    };
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+  }, [value]);
+
+  if (value === 0) return null;
+  const label = shown === 0 ? (value > 0 ? "+0" : "0") : formatSignedPoints(shown);
+  return (
+    <span className={`verdict-points tabular-nums ${value > 0 ? "is-up" : "is-down"}`}>
+      {label}
+      <span className="verdict-points-unit">pts</span>
+    </span>
+  );
 }
 
 function tone(status: Mark["status"]): string {
@@ -215,9 +284,21 @@ function ptsLabel(value: number): string {
   return `${formatPoints(value)} pts`;
 }
 
-function stakePillClass(level: number): string {
-  const clamped = Math.min(5, Math.max(1, Math.round(level)));
-  return `stake-pill stake-pill-${clamped}`;
+function isPinQuestion(question: Question): boolean {
+  return question.topic === "Pin the country";
+}
+
+const JACKPOT_STAKE = stakePoints(5, "type");
+
+function stakePillClass(points: number): string {
+  const tier = stakeColorTier(points);
+  const jackpot = points === JACKPOT_STAKE ? " stake-pill-jackpot" : "";
+  return `stake-pill stake-pill-compact stake-pill-${tier}${jackpot}`;
+}
+
+function StakePill({ points, className = "" }: { points: number; className?: string }) {
+  const label = points > 0 ? `${formatSignedPoints(points)} pts` : "0 pts";
+  return <span className={`${stakePillClass(points)} tabular-nums ${className}`}>{label}</span>;
 }
 
 function subjectIcon(question: Question): LucideIcon {
@@ -245,7 +326,7 @@ function ScoreHud({ score, onCard = false }: { score: number; onCard?: boolean }
     const to = score;
     if (from === to) return;
     const change = to - from;
-    setFlash(change > 0 ? "up" : "down");
+     setFlash(change > 0 ? "up" : "down");
     setPop(change);
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduced) {
@@ -287,10 +368,12 @@ function ScoreHud({ score, onCard = false }: { score: number; onCard?: boolean }
   const pts = onCard ? "text-ink-soft" : "text-chalk/55";
 
   return (
-    <div className="relative min-w-20 text-right" aria-live="polite">
-      <p className={`font-display text-3xl leading-none tabular-nums transition-colors duration-300 sm:text-4xl ${idle}`}>
+    <div className="relative shrink-0 min-w-[4.5rem] text-right" aria-live="polite">
+      <p
+        className={`font-display text-xl leading-none tabular-nums transition-colors duration-300 sm:text-2xl ${idle}`}
+      >
         {formatPoints(shown)}
-        <span className={`ml-1.5 align-middle font-sans text-sm tracking-normal ${pts}`}>pts</span>
+        <span className={`ml-1 align-middle font-sans text-xs tracking-normal sm:text-sm ${pts}`}>pts</span>
       </p>
       {pop !== null && pop !== 0 ? (
         <p
@@ -317,15 +400,23 @@ export function Quiz() {
   const [choiceOptions, setChoiceOptions] = useState<string[]>([]);
   const [missedOnly, setMissedOnly] = useState(false);
   const [timer, setTimer] = useState<{ id: string; seconds: number } | null>(null);
+  const [revealCountdown, setRevealCountdown] = useState<number | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const nextRef = useRef<HTMLButtonElement>(null);
   const answerModeRef = useRef(answerMode);
   const question = round[index];
-  const stake = question ? stakePoints(question.difficulty, answerMode) : 0;
 
   useEffect(() => {
     answerModeRef.current = answerMode;
   }, [answerMode]);
+
+  useEffect(() => {
+    if (screen !== "play" || round.length === 0) return;
+    const sources = [round[index]?.image, round[index + 1]?.image].filter(
+      (src): src is string => Boolean(src),
+    );
+    for (const src of sources) preloadPicture(src);
+  }, [screen, round, index]);
 
   useEffect(() => {
     if (screen !== "play") return;
@@ -334,38 +425,59 @@ export function Quiz() {
       return;
     }
     if (!revealed) return;
-    if (document.activeElement !== inputRef.current) nextRef.current?.focus();
-  }, [screen, index, revealed, answerMode]);
+    nextRef.current?.focus();
+  }, [screen, index, revealed]);
+
+  function advance() {
+    if (!revealed) return;
+    const nextMarks = [...marks, revealed];
+    if (index + 1 >= round.length) {
+      setMarks(nextMarks);
+      setScreen("results");
+      setRevealed(null);
+      return;
+    }
+    setMarks(nextMarks);
+    setIndex(index + 1);
+    setDraft("");
+    setRevealed(null);
+    const next = round[index + 1];
+    setAnswerMode(next && isPinQuestion(next) ? "pin" : "type");
+    setChoiceOptions([]);
+  }
+
+  const advanceRef = useRef(advance);
+  advanceRef.current = advance;
 
   useEffect(() => {
     if (screen !== "play" || !revealed) return;
-    const mark = revealed;
-    const at = index;
-    const soFar = marks;
-    const total = round.length;
     function onKey(event: KeyboardEvent) {
       if (event.key !== "Enter" || event.repeat || event.isComposing) return;
       if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
-      // The answer field stays focused and read-only after grading. Enter there
-      // does not submit the form, so catch it before the field sees the key.
       event.preventDefault();
-      const nextMarks = [...soFar, mark];
-      if (at + 1 >= total) {
-        setMarks(nextMarks);
-        setScreen("results");
-        setRevealed(null);
-        return;
-      }
-      setMarks(nextMarks);
-      setIndex(at + 1);
-      setDraft("");
-      setRevealed(null);
-      setAnswerMode("type");
-      setChoiceOptions([]);
+      advanceRef.current();
     }
     window.addEventListener("keydown", onKey, true);
     return () => window.removeEventListener("keydown", onKey, true);
-  }, [screen, revealed, index, marks, round.length]);
+  }, [screen, revealed]);
+
+  useEffect(() => {
+    if (screen !== "play" || !revealed) {
+      setRevealCountdown(null);
+      return;
+    }
+    const end = Date.now() + REVEAL_AUTO_ADVANCE_SECONDS * 1000;
+    setRevealCountdown(REVEAL_AUTO_ADVANCE_SECONDS);
+    const tick = window.setInterval(() => {
+      const left = Math.max(0, Math.ceil((end - Date.now()) / 1000));
+      setRevealCountdown(left);
+      if (left <= 0) {
+        window.clearInterval(tick);
+        advanceRef.current();
+      }
+    }, 200);
+    return () => window.clearInterval(tick);
+  }, [screen, revealed, index]);
 
   useEffect(() => {
     const limit = settings.timerSeconds ?? 0;
@@ -439,10 +551,22 @@ export function Quiz() {
     setMarks([]);
     setDraft("");
     setRevealed(null);
-    setAnswerMode("type");
+    setAnswerMode(dealt[0] && isPinQuestion(dealt[0]) ? "pin" : "type");
     setChoiceOptions([]);
     setMissedOnly(false);
     setScreen("play");
+  }
+
+  function gradePin(code: string, name: string) {
+    if (!question || revealed) return;
+    const target = (question.pinTarget ?? "").toUpperCase();
+    setRevealed({
+      question,
+      input: name,
+      status: code.toUpperCase() === target ? "correct" : "wrong",
+      mode: "pin",
+      matched: code,
+    });
   }
 
   function switchToChoices() {
@@ -481,23 +605,6 @@ export function Quiz() {
     setRevealed(mark);
   }
 
-  function advance() {
-    if (!revealed) return;
-    const nextMarks = [...marks, revealed];
-    if (index + 1 >= round.length) {
-      setMarks(nextMarks);
-      setScreen("results");
-      setRevealed(null);
-      return;
-    }
-    setMarks(nextMarks);
-    setIndex(index + 1);
-    setDraft("");
-    setRevealed(null);
-    setAnswerMode("type");
-    setChoiceOptions([]);
-  }
-
   function onSubmit(event: FormEvent) {
     event.preventDefault();
     if (revealed) advance();
@@ -515,13 +622,17 @@ export function Quiz() {
   const SubjectIcon = question ? subjectIcon(question) : Map;
 
   return (
-    <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col px-4 py-6 sm:px-6 sm:py-10">
-      <header className="mb-6 flex items-center justify-between gap-3">
-        <h1 className="font-display text-4xl leading-none text-chalk sm:text-5xl">The Snug</h1>
-        <div className="flex items-center gap-2">
-          <HomeButton onClick={goHome} />
-          <LanguageMenu />
+    <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col px-4 py-5 sm:px-6 sm:py-8">
+      <header className="mb-4 flex items-center justify-between gap-3 sm:mb-5">
+        <div className="brand-mark">
+          <button type="button" className="brand-icon" aria-label="Home" onClick={goHome}>
+            <Brain className="size-5" strokeWidth={1.9} />
+          </button>
+          <h1 className="font-display min-w-0 text-[1.35rem] leading-[1.05] tracking-tight text-chalk sm:text-[2.05rem]">
+            Who’s the hoohoo?
+          </h1>
         </div>
+        <LanguageMenu />
       </header>
 
       {screen === "start" ? (
@@ -537,28 +648,37 @@ export function Quiz() {
       ) : null}
 
       {screen === "play" && question ? (
+        <div>
         <section className="paper rise overflow-hidden rounded-2xl">
-          <div className="h-1.5 bg-paper-edge" aria-hidden>
+          <div
+            className="relative h-8 w-full bg-paper-edge"
+            role="progressbar"
+            aria-valuemin={1}
+            aria-valuemax={round.length}
+            aria-valuenow={index + 1}
+            aria-valuetext={`Question ${index + 1} of ${round.length}`}
+          >
             <div
-              className="h-full bg-brass-deep transition-[width] duration-300 ease-out"
+              className="absolute inset-y-0 left-0 bg-brass-deep/90 transition-[width] duration-300 ease-out"
               style={{ width: `${((index + (revealed ? 1 : 0)) / round.length) * 100}%` }}
             />
+            <p className="relative z-10 flex h-full items-center justify-center px-3 text-center">
+              <span className="rounded bg-paper/92 px-2.5 py-0.5 text-[0.6875rem] font-sans tracking-normal text-ink shadow-sm">
+                Question {index + 1} of {round.length}
+              </span>
+            </p>
           </div>
-          <div className="p-5 sm:p-8">
-            <div className="flex items-start justify-between gap-3">
-              <div className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-2 text-xs tracking-[0.16em] text-brass-deep uppercase">
-                <span>Q{index + 1}</span>
-                <span aria-hidden>-</span>
-                <span className="inline-flex items-center gap-1.5">
-                  <SubjectIcon aria-hidden className="size-4 shrink-0" strokeWidth={1.85} />
+          <div className="p-4 sm:p-6">
+            <div className="flex items-start justify-between gap-4">
+              <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-1.5 text-xs tracking-[0.14em] text-brass-deep uppercase">
+                <span className="inline-flex items-center gap-1.5 font-medium">
+                  <SubjectIcon aria-hidden className="size-3.5 shrink-0" strokeWidth={1.85} />
                   {subjectLine(question)}
                 </span>
-                <span aria-hidden>-</span>
-                <span>{difficultyLabel(question.difficulty)}</span>
-                <span aria-hidden>-</span>
-                <span className={stakePillClass(question.difficulty)}>
-                  For <span className="font-bold">{stake}</span> points
+                <span className="text-ink-soft/70" aria-hidden>
+                  ·
                 </span>
+                <span>{difficultyLabel(question.difficulty)}</span>
                 {remainingSeconds !== null ? (
                   <span
                     className={`font-sans tracking-normal ${
@@ -573,106 +693,165 @@ export function Quiz() {
               </div>
               <ScoreHud key={round[0]?.id ?? "score"} score={scoreSoFar} onCard />
             </div>
-            <h2 className="font-display mt-3 text-3xl leading-tight text-ink sm:text-4xl">
+            <h2 className="font-display mt-3 text-[1.375rem] leading-snug text-ink sm:mt-4 sm:text-[1.5rem]">
               {question.prompt}
             </h2>
-            {question.image ? (
-              <MapFigure
+            {isPinQuestion(question) && question.image ? (
+              <PinMap
                 src={question.image}
-                alt={question.imageAlt}
-                credit={question.imageCredit}
+                target={question.pinTarget ?? ""}
+                pickedCode={revealed?.matched}
+                disabled={Boolean(revealed)}
+                onPick={gradePin}
               />
+            ) : question.image ? (
+              <MapFigure src={question.image} badge={question.topic === "Brands"} />
             ) : null}
-            {answerMode === "type" ? (
-              <form onSubmit={onSubmit} className="mt-6">
-                <Label htmlFor="answer" className="sr-only">
-                  Your answer
-                </Label>
-                <Input
-                  ref={inputRef}
-                  id="answer"
-                  value={draft}
-                  autoComplete="off"
-                  autoCapitalize="off"
-                  spellCheck={false}
-                  enterKeyHint={revealed ? "next" : draft.trim() ? "done" : "go"}
-                  placeholder="Type the answer · Enter to pass"
-                  readOnly={revealed !== null}
-                  onChange={(event) => setDraft(event.target.value)}
-                  className="h-20! min-h-20 bg-white/50 px-5 py-4 text-xl! md:text-xl!"
-                />
-                <div className="mt-3 flex flex-col gap-2 sm:flex-row">
-                  {revealed ? (
-                    <Button ref={nextRef} type="submit" className="h-12 flex-1 gap-2 text-base">
-                      {lastQuestion ? <Trophy className="size-5" /> : <ArrowRight className="size-5" />}
-                      {lastQuestion ? "See the scores" : "Next"}
+            {!revealed && isPinQuestion(question) ? (
+              <div className="mt-4">
+                <p className="sr-only">
+                  A correct tap scores {typedStake} points.
+                </p>
+                <Button
+                  type="button"
+                  variant="outline"
+                  className="h-10 w-full gap-2 text-sm sm:h-11 sm:text-base"
+                  onClick={() => grade(true)}
+                >
+                  <SkipForward className="size-4 sm:size-5" />
+                  Pass ({ptsLabel(0)})
+                </Button>
+              </div>
+            ) : !revealed ? (
+              answerMode === "type" ? (
+                <form onSubmit={onSubmit} className="mt-5">
+                  <Label htmlFor="answer" className="sr-only">
+                    Your answer — {typedStake} points if correct
+                  </Label>
+                  <div className="relative">
+                    <StakePill
+                      points={typedStake}
+                      className="pointer-events-none absolute top-1/2 right-3 z-10 -translate-y-1/2 select-none sm:right-4"
+                    />
+                    <Input
+                      ref={inputRef}
+                      id="answer"
+                      value={draft}
+                      autoComplete="off"
+                      autoCapitalize="off"
+                      spellCheck={false}
+                      enterKeyHint={draft.trim() ? "done" : "go"}
+                      placeholder="Type the answer · Enter to pass"
+                      onChange={(event) => setDraft(event.target.value)}
+                      aria-describedby="answer-stake"
+                      className="min-h-11! h-auto! bg-white/50 py-2.5 pr-[6.25rem] pl-3.5 text-lg! sm:min-h-12! sm:py-3 sm:pr-32 sm:pl-4 sm:text-xl!"
+                    />
+                    <span id="answer-stake" className="sr-only">
+                      A correct typed answer scores {typedStake} points.
+                    </span>
+                  </div>
+                  <div className="mt-2.5 flex flex-col gap-2 sm:flex-row">
+                    <Button type="submit" className="h-10 flex-1 gap-2 text-sm sm:h-11 sm:text-base">
+                      {draft.trim() ? (
+                        <SendHorizontal className="size-4 sm:size-5" />
+                      ) : (
+                        <SkipForward className="size-4 sm:size-5" />
+                      )}
+                      {draft.trim() ? `Answer (${ptsLabel(typedStake)})` : `Pass (${ptsLabel(0)})`}
                     </Button>
-                  ) : (
-                    <>
-                      <Button type="submit" className="h-12 flex-1 gap-2 text-base">
-                        {draft.trim() ? (
-                          <SendHorizontal className="size-5" />
-                        ) : (
-                          <SkipForward className="size-5" />
-                        )}
-                        {draft.trim() ? `Answer (${ptsLabel(typedStake)})` : `Pass (${ptsLabel(0)})`}
-                      </Button>
-                      <Button
-                        type="button"
-                        variant="outline"
-                        className="h-12 flex-1 gap-2 text-base sm:max-w-56"
-                        title={`Four answers · ${formatSignedPoints(tierScore(question.difficulty).mcqCorrect)} if you are right, ${formatSignedPoints(tierScore(question.difficulty).mcqWrong)} if not`}
-                        onClick={switchToChoices}
-                      >
-                        <LayoutGrid className="size-5" />
-                        Multichoice ({ptsLabel(mcqStake)})
-                      </Button>
-                    </>
-                  )}
-                </div>
-              </form>
-            ) : (
-              <div className="mt-6">
-                <div className="grid gap-2 sm:grid-cols-2">
-                  {choiceOptions.map((option) => (
                     <Button
-                      key={option}
                       type="button"
                       variant="outline"
-                      disabled={revealed !== null}
-                      className="h-auto min-h-12 whitespace-normal px-4 py-3 text-left text-base"
-                      onClick={() => gradeChoice(option)}
+                      className="h-10 flex-1 gap-2 text-sm sm:h-11 sm:max-w-56 sm:text-base"
+                      title={`Four answers · ${formatSignedPoints(tierScore(question.difficulty).mcqCorrect)} if you are right, ${formatSignedPoints(tierScore(question.difficulty).mcqWrong)} if not`}
+                      onClick={switchToChoices}
                     >
-                      {option}
+                      <LayoutGrid className="size-4 sm:size-5" />
+                      <span className="inline-flex items-center gap-2">
+                        <span>Multichoice</span>
+                        <StakePill points={mcqStake} />
+                      </span>
                     </Button>
-                  ))}
-                </div>
-                {revealed ? (
-                  <Button
-                    ref={nextRef}
-                    type="button"
-                    className="mt-3 h-12 w-full gap-2 text-base"
-                    onClick={advance}
-                  >
-                    {lastQuestion ? <Trophy className="size-5" /> : <ArrowRight className="size-5" />}
-                    {lastQuestion ? "See the scores" : "Next"}
-                  </Button>
-                ) : (
+                  </div>
+                </form>
+              ) : (
+                <div className="mt-5">
+                  {tierScore(question.difficulty).mcqWrong < 0 ? (
+                    <p className="mb-2 text-xs text-ink-soft">
+                      Wrong pick scores{" "}
+                      <span className="font-medium tabular-nums text-claret">
+                        {formatSignedPoints(tierScore(question.difficulty).mcqWrong)}
+                      </span>
+                    </p>
+                  ) : null}
+                  <div className="grid gap-2 sm:grid-cols-2">
+                    {choiceOptions.map((option) => (
+                      <Button
+                        key={option}
+                        type="button"
+                        variant="outline"
+                        className="h-auto min-h-10 whitespace-normal px-3 py-2 text-left text-sm sm:min-h-11 sm:py-2.5 sm:text-base"
+                        title={`${formatSignedPoints(mcqStake)} if this is right`}
+                        onClick={() => gradeChoice(option)}
+                      >
+                        <span className="flex w-full items-center justify-between gap-3">
+                          <span className="min-w-0 flex-1">{option}</span>
+                          <StakePill points={mcqStake} className="shrink-0" />
+                        </span>
+                      </Button>
+                    ))}
+                  </div>
                   <Button
                     type="button"
                     variant="outline"
-                    className="mt-3 h-12 w-full gap-2 text-base"
+                    className="mt-3 h-10 w-full gap-2 text-sm sm:h-11 sm:text-base"
                     onClick={() => grade(true)}
                   >
-                    <SkipForward className="size-5" />
+                    <SkipForward className="size-4 sm:size-5" />
                     Pass ({ptsLabel(0)})
                   </Button>
-                )}
+                </div>
+              )
+            ) : (
+              <div className="mt-5">
+                <Reveal mark={revealed} />
+                <div className="relative mt-4 w-full overflow-hidden rounded-lg">
+                  <Button
+                    ref={nextRef}
+                    type="button"
+                    className="h-10 w-full justify-center text-sm sm:h-11 sm:text-base"
+                    onClick={advance}
+                  >
+                    <span className="inline-flex items-center justify-center gap-2">
+                      {lastQuestion ? (
+                        <Trophy className="size-4 sm:size-5" />
+                      ) : (
+                        <ArrowRight className="size-4 sm:size-5" />
+                      )}
+                      <span>{lastQuestion ? "See the scores" : "Next"}</span>
+                      {revealCountdown !== null ? (
+                        <span className="font-sans text-sm font-normal text-ink-soft">
+                          · {revealCountdown}s
+                        </span>
+                      ) : null}
+                    </span>
+                  </Button>
+                  {revealCountdown !== null ? (
+                    <div className="reveal-advance-bar pointer-events-none" aria-hidden>
+                      <span
+                        style={{
+                          width: `${(revealCountdown / REVEAL_AUTO_ADVANCE_SECONDS) * 100}%`,
+                        }}
+                      />
+                    </div>
+                  ) : null}
+                </div>
               </div>
             )}
-            {revealed ? <Reveal mark={revealed} /> : null}
           </div>
         </section>
+        {question.image ? <MediaCredit text={question.imageCredit} /> : null}
+        </div>
       ) : null}
 
       {screen === "results" ? (
@@ -699,84 +878,96 @@ function streakOf(marks: Mark[]): number {
 }
 
 function chipClass(on: boolean): string {
-  return `min-h-10 rounded-full border px-3 text-sm ${
+  return `min-h-9 rounded-full border px-2.5 text-xs sm:text-sm ${
     on ? "border-ink bg-ink text-paper" : "border-paper-edge text-ink-soft"
   }`;
 }
 
-function RoundOptions({
-  settings,
-  onSettings,
+function SegmentedSelector<T extends string | number>({
+  value,
+  options,
+  onChange,
+  ariaLabel,
 }: {
-  settings: RoundSettings;
-  onSettings: (next: RoundSettings | ((current: RoundSettings) => RoundSettings)) => void;
+  value: T;
+  options: { value: T; label: string }[];
+  onChange: (value: T) => void;
+  ariaLabel: string;
 }) {
-  const timer = settings.timerSeconds ?? 0;
+  const segment = (on: boolean) =>
+    `inline-flex h-7 flex-1 items-center justify-center rounded-full px-2 text-xs transition-colors ${
+      on ? "bg-ink text-paper shadow-sm" : "text-ink-soft hover:text-ink"
+    }`;
 
   return (
-    <Popover.Root>
-      <Popover.Trigger
-        aria-label="Round options"
-        className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-lg border border-paper-edge bg-transparent text-ink hover:border-ink hover:bg-ink/5 aria-expanded:border-ink aria-expanded:bg-ink aria-expanded:text-paper"
-      >
-        <Ellipsis className="size-6" strokeWidth={2} />
-      </Popover.Trigger>
-      <Popover.Portal>
-        <Popover.Positioner align="end" side="top" sideOffset={8} className="z-50">
-          <Popover.Popup className="paper w-[min(22rem,calc(100vw-2rem))] rounded-2xl p-5 shadow-lg outline-none">
-            <div className="flex items-baseline justify-between gap-3">
-              <Popover.Title className="font-display text-2xl text-ink">How many</Popover.Title>
-              <p className="text-sm text-ink-soft">{settings.count}</p>
-            </div>
-            <Slider
-              min={1}
-              max={50}
-              step={1}
-              value={[settings.count]}
-              onValueChange={(value) => {
-                const [count] = numbers(value);
-                if (count) onSettings((current) => ({ ...current, count }));
-              }}
-              className="mt-4"
-              aria-label="Number of questions"
-            />
-            <div className="mt-4 flex flex-wrap gap-2">
-              {COUNTS.map((count) => (
-                <button
-                  key={count}
-                  type="button"
-                  aria-pressed={settings.count === count}
-                  onClick={() => onSettings((current) => ({ ...current, count }))}
-                  className={chipClass(settings.count === count)}
-                >
-                  {count}
-                </button>
-              ))}
-            </div>
-
-            <div className="mt-6 flex items-baseline justify-between gap-3">
-              <p className="font-display text-2xl text-ink">Timer</p>
-              <p className="text-sm text-ink-soft">{timer === 0 ? "Off" : `${timer}s`}</p>
-            </div>
-            <div className="mt-3 flex flex-wrap gap-2">
-              {TIMERS.map((choice) => (
-                <button
-                  key={choice.seconds}
-                  type="button"
-                  aria-pressed={timer === choice.seconds}
-                  onClick={() => onSettings((current) => ({ ...current, timerSeconds: choice.seconds }))}
-                  className={chipClass(timer === choice.seconds)}
-                >
-                  {choice.label}
-                </button>
-              ))}
-            </div>
-          </Popover.Popup>
-        </Popover.Positioner>
-      </Popover.Portal>
-    </Popover.Root>
+    <div
+      className="flex w-full rounded-full border border-paper-edge bg-white/40 p-px"
+      role="group"
+      aria-label={ariaLabel}
+    >
+      {options.map((option) => (
+        <button
+          key={String(option.value)}
+          type="button"
+          aria-pressed={value === option.value}
+          className={segment(value === option.value)}
+          onClick={() => onChange(option.value)}
+        >
+          {option.label}
+        </button>
+      ))}
+    </div>
   );
 }
+
+function PlayModeToggle({
+  playMode,
+  onChange,
+}: {
+  playMode: PlayMode;
+  onChange: (mode: PlayMode) => void;
+}) {
+  const single = (playMode ?? "single") === "single";
+  const segment = (on: boolean) =>
+    `inline-flex h-7 flex-1 items-center justify-center gap-1 rounded-full px-2.5 text-xs transition-colors ${
+      on ? "bg-ink text-paper shadow-sm" : "text-ink-soft hover:text-ink"
+    }`;
+
+  return (
+    <div
+      className="flex w-full rounded-full border border-paper-edge bg-white/40 p-px"
+      role="group"
+      aria-label="Play mode"
+    >
+      <button
+        type="button"
+        aria-pressed={single}
+        className={segment(single)}
+        onClick={() => onChange("single")}
+      >
+        <User aria-hidden className="size-4 shrink-0" strokeWidth={1.75} />
+        Single
+      </button>
+      <button
+        type="button"
+        aria-pressed={!single}
+        className={segment(!single)}
+        onClick={() => onChange("multi")}
+      >
+        <Users aria-hidden className="size-4 shrink-0" strokeWidth={1.75} />
+        Multiplayer
+      </button>
+    </div>
+  );
+}
+
+const SETTINGS_GRID =
+  "grid w-full grid-cols-1 gap-x-4 gap-y-4 sm:grid-cols-[5.25rem_minmax(0,1fr)] sm:items-center";
+const SETTING_LABEL =
+  "text-xs font-semibold tracking-[0.1em] text-ink-soft uppercase";
+const SETTING_LABEL_SLIDER = `${SETTING_LABEL} pt-0 sm:self-start sm:pt-[0.5625rem]`;
+const SETTING_FIELD = "flex w-full min-w-0 items-center";
+const SECTION_TITLE = "font-display text-lg text-ink sm:text-xl";
 
 function Start({
   settings,
@@ -797,30 +988,76 @@ function Start({
 }) {
   const low = Math.min(settings.minDifficulty, settings.maxDifficulty);
   const high = Math.max(settings.minDifficulty, settings.maxDifficulty);
-  const deal = Math.min(settings.count, pool);
+  const deal = pool > 0 ? settings.count : 0;
+  const timer = settings.timerSeconds ?? 0;
 
   return (
     <div className="flex flex-col gap-4">
-      <section className="paper rounded-2xl p-5 sm:p-7">
-        <h2 className="font-display text-2xl text-ink">Mode</h2>
-        <div className="mt-4 flex flex-wrap gap-2">
-          <SubjectChip
-            icon={User}
-            label="Single"
-            pressed={(settings.playMode ?? "single") === "single"}
-            onClick={() => onSettings((current) => ({ ...current, playMode: "single" }))}
-          />
-          <SubjectChip
-            icon={Users}
-            label="Multiplayer"
-            pressed={settings.playMode === "multi"}
-            onClick={() => onSettings((current) => ({ ...current, playMode: "multi" }))}
-          />
+      <section className="paper rounded-2xl p-4 sm:p-6">
+        <div className={SETTINGS_GRID}>
+          <Label className={SETTING_LABEL}>Mode</Label>
+          <div className={SETTING_FIELD}>
+            <PlayModeToggle
+              playMode={settings.playMode ?? "single"}
+              onChange={(playMode) => onSettings((current) => ({ ...current, playMode }))}
+            />
+          </div>
+
+          <Label className={SETTING_LABEL}>Timer</Label>
+          <div className={SETTING_FIELD}>
+            <SegmentedSelector
+              value={timer}
+              ariaLabel="Round timer"
+              options={TIMERS.map((choice) => ({ value: choice.seconds, label: choice.label }))}
+              onChange={(seconds) =>
+                onSettings((current) => ({ ...current, timerSeconds: seconds }))
+              }
+            />
+          </div>
+
+          <Label className={SETTING_LABEL_SLIDER}>Difficulty</Label>
+          <div className={`${SETTING_FIELD} sm:items-start`}>
+            <Slider
+              min={1}
+              max={MAX_DIFFICULTY}
+              step={1}
+              minStepsBetweenValues={0}
+              value={[low, high]}
+              onValueChange={(value) => {
+                const [minDifficulty, maxDifficulty] = numbers(value);
+                if (minDifficulty && maxDifficulty) {
+                  onSettings((current) => ({ ...current, minDifficulty, maxDifficulty }));
+                }
+              }}
+              className="w-full"
+              thumbLabels
+              aria-label={`Difficulty ${low} to ${high}`}
+            />
+          </div>
+
+          <Label className={SETTING_LABEL_SLIDER}>Questions</Label>
+          <div className={`${SETTING_FIELD} sm:items-start`}>
+            <Slider
+              min={10}
+              max={50}
+              step={10}
+              value={[snapRoundCount(settings.count)]}
+              onValueChange={(value) => {
+                const [count] = numbers(value);
+                if (count) onSettings((current) => ({ ...current, count: snapRoundCount(count) }));
+              }}
+              className="w-full"
+              thumbLabels
+              aria-label={`${snapRoundCount(settings.count)} questions per round`}
+            />
+          </div>
         </div>
 
-        <div className="mt-8 flex items-baseline justify-between gap-3">
-          <h2 className="font-display text-2xl text-ink">General</h2>
-          <div className="flex gap-3 text-sm">
+        <hr className="mt-6 border-paper-edge" />
+
+        <div className="mt-6 flex items-baseline justify-between gap-3">
+          <h2 className={SECTION_TITLE}>Subjects</h2>
+          <div className="flex gap-2 text-xs sm:text-sm">
             <button
               type="button"
               className="text-ink-soft underline-offset-4 hover:underline"
@@ -839,7 +1076,7 @@ function Start({
             </button>
           </div>
         </div>
-        <div className="mt-4 flex flex-wrap gap-2">
+        <div className="mt-3 flex flex-wrap gap-1.5 sm:gap-2">
           {GENERAL_CATEGORIES.map((category) => (
             <SubjectChip
               key={category}
@@ -851,9 +1088,9 @@ function Start({
           ))}
         </div>
 
-        <div className="mt-8 flex items-baseline justify-between gap-3">
-          <h2 className="font-display text-2xl text-ink">Images</h2>
-          <div className="flex gap-3 text-sm">
+        <div className="mt-6 flex items-baseline justify-between gap-3">
+          <h2 className={SECTION_TITLE}>Images</h2>
+          <div className="flex gap-2 text-xs sm:text-sm">
             <button
               type="button"
               className="text-ink-soft underline-offset-4 hover:underline"
@@ -870,10 +1107,7 @@ function Start({
             </button>
           </div>
         </div>
-        <p className="mt-2 text-sm text-ink-soft">
-          Who is this, what landmark, which flag, which painting.
-        </p>
-        <div className="mt-4 flex flex-wrap gap-2">
+        <div className="mt-3 flex flex-wrap gap-1.5 sm:gap-2">
           {IMAGE_TOPICS.map((topic) => (
             <SubjectChip
               key={topic}
@@ -885,9 +1119,9 @@ function Start({
           ))}
         </div>
 
-        <div className="mt-8 flex items-baseline justify-between gap-3">
-          <h2 className="font-display text-2xl text-ink">Maps</h2>
-          <div className="flex gap-3 text-sm">
+        <div className="mt-6 flex items-baseline justify-between gap-3">
+          <h2 className={SECTION_TITLE}>Maps</h2>
+          <div className="flex gap-2 text-xs sm:text-sm">
             <button
               type="button"
               className="text-ink-soft underline-offset-4 hover:underline"
@@ -904,10 +1138,7 @@ function Start({
             </button>
           </div>
         </div>
-        <p className="mt-2 text-sm text-ink-soft">
-          Unlabelled maps. Name the country, outline, capital, river, or lake.
-        </p>
-        <div className="mt-4 flex flex-wrap gap-2">
+        <div className="mt-3 flex flex-wrap gap-1.5 sm:gap-2">
           {MAP_TOPICS.map((topic) => (
             <SubjectChip
               key={topic}
@@ -919,55 +1150,28 @@ function Start({
           ))}
         </div>
 
-        <div className="mt-8">
-          <div className="flex items-baseline justify-between gap-3">
-            <Label className="font-display text-2xl text-ink">Difficulty</Label>
-            <p className="text-right text-sm text-ink-soft">
-              {low === high ? low : `${low}–${high}`} · {bandLabel(low, high)}
-            </p>
-          </div>
-          <Slider
-            min={1}
-            max={MAX_DIFFICULTY}
-            step={1}
-            minStepsBetweenValues={0}
-            value={[low, high]}
-            onValueChange={(value) => {
-              const [minDifficulty, maxDifficulty] = numbers(value);
-              if (minDifficulty && maxDifficulty) {
-                onSettings((current) => ({ ...current, minDifficulty, maxDifficulty }));
-              }
-            }}
-            className="mt-4"
-            aria-label="Difficulty range"
-          />
-          <div className="mt-4 flex justify-between text-xs text-ink-soft">
-            <span>Level 1</span>
-            <span>Level 5</span>
-          </div>
-        </div>
+        <hr className="mt-6 border-paper-edge" />
 
-        <div className="mt-8 flex gap-2">
-          <Button
-            type="button"
-            className="h-12 min-w-0 flex-1 text-base"
-            disabled={pool === 0}
-            onClick={onStart}
-          >
-            {pool === 0
-              ? "Widen the mix"
-              : pool < settings.count
-                ? `Start with the ${deal} we have`
-                : `Start ${deal} question${deal === 1 ? "" : "s"}`}
-          </Button>
-          <RoundOptions settings={settings} onSettings={onSettings} />
-        </div>
-        {pool > 0 && pool < settings.count ? (
-          <p className="mt-3 text-center text-sm text-ink-soft">
-            {pool.toLocaleString("en-GB")} questions match those subjects and that difficulty.
-          </p>
-        ) : null}
+        <Button
+          type="button"
+          className="mt-6 h-11 w-full gap-2 text-sm sm:text-base"
+          disabled={pool === 0}
+          onClick={onStart}
+        >
+          {pool > 0 ? <Play className="size-4 sm:size-5" aria-hidden /> : null}
+          {pool === 0
+            ? "Choose at least one subject"
+            : `Start ${deal} question${deal === 1 ? "" : "s"}`}
+        </Button>
       </section>
+      <p
+        className="picture-credit mt-2 text-right text-[0.6875rem] leading-snug tracking-wide text-ink-soft"
+        aria-live="polite"
+      >
+        {pool === 0
+          ? "No questions in this mix"
+          : `${pool.toLocaleString("en-GB")} question${pool === 1 ? "" : "s"} in this mix`}
+      </p>
     </div>
   );
 }
@@ -976,11 +1180,16 @@ function Reveal({ mark }: { mark: Mark }) {
   const answer = mark.question.answers[0] ?? "";
 
   return (
-    <div className="rise mt-6 border-t border-paper-edge pt-5" aria-live="polite">
-      <p className={`font-display text-2xl ${tone(mark.status)}`}>{verdictCopy(mark)}</p>
-      <p className="mt-2 text-lg text-ink">{answer}</p>
+    <div className="rise border-t border-paper-edge pt-4" aria-live="polite">
+      <p className={`font-display text-lg sm:text-xl ${tone(mark.status)}`}>
+        {verdictPhrase(mark)}
+        <VerdictPoints value={pointsOf(mark)} />
+      </p>
+      <p className="mt-1.5 text-sm leading-snug text-ink sm:text-base">{answer}</p>
       {mark.input && mark.status !== "correct" ? (
-        <p className="mt-1 text-sm text-ink-soft">You wrote “{mark.input}”.</p>
+        <p className="mt-1 text-sm text-ink-soft">
+          You {mark.mode === "pin" ? "tapped" : "wrote"} “{mark.input}”.
+        </p>
       ) : null}
       <FunFact text={mark.question.note} />
     </div>
@@ -1006,30 +1215,30 @@ function Results({
 
   return (
     <div className="flex flex-col gap-4">
-      <section className="board rounded-sm px-5 py-7 text-center sm:px-8">
-        <p className="text-xs tracking-[0.28em] text-brass uppercase">The scores</p>
-        <p className="font-display mt-2 text-6xl text-chalk">
+      <section className="board rounded-sm px-4 py-6 text-center sm:px-7 sm:py-7">
+        <p className="text-[0.6875rem] tracking-[0.22em] text-brass uppercase">The scores</p>
+        <p className="font-display mt-1.5 text-5xl text-chalk sm:text-6xl">
           {formatPoints(earned)}
-          <span className="text-3xl text-chalk/60"> / {formatPoints(available)}</span>
+          <span className="text-2xl text-chalk/60 sm:text-3xl"> / {formatPoints(available)}</span>
         </p>
-        <p className="font-display mt-3 text-2xl text-chalk">{scoreLine(earned, available)}</p>
+        <p className="font-display mt-2 text-lg text-chalk sm:text-xl">{scoreLine(earned, available)}</p>
       </section>
-      <section className="paper rounded-2xl p-5 sm:p-7">
-        <div className="flex flex-col gap-3 sm:flex-row">
-          <Button type="button" className="h-12 flex-1 text-base" onClick={onAgain}>
+      <section className="paper rounded-2xl p-4 sm:p-6">
+        <div className="flex flex-col gap-2 sm:flex-row">
+          <Button type="button" className="h-10 flex-1 text-sm sm:h-11 sm:text-base" onClick={onAgain}>
             Same settings, new questions
           </Button>
-          <Button type="button" variant="outline" className="h-12 text-base sm:w-40" onClick={onSetup}>
+          <Button type="button" variant="outline" className="h-10 text-sm sm:h-11 sm:w-40 sm:text-base" onClick={onSetup}>
             Change the mix
           </Button>
         </div>
-        <div className="mt-6 flex items-center justify-between gap-3">
-          <h2 className="font-display text-2xl text-ink">Review</h2>
+        <div className="mt-5 flex items-center justify-between gap-3">
+          <h2 className="font-display text-lg text-ink sm:text-xl">Review</h2>
           <button
             type="button"
             aria-pressed={missedOnly}
             onClick={() => onMissedOnly(!missedOnly)}
-            className={`min-h-10 rounded-full border px-3 text-sm ${
+            className={`min-h-9 rounded-full border px-2.5 text-xs sm:text-sm ${
               missedOnly ? "border-ink bg-ink text-paper" : "border-paper-edge text-ink-soft"
             }`}
           >
@@ -1037,7 +1246,7 @@ function Results({
           </button>
         </div>
         {visible.length === 0 ? (
-          <p className="mt-4 text-sm text-ink-soft">Nothing missed. The bar really is buying.</p>
+          <p className="mt-4 text-sm text-ink-soft">Nothing missed. Not a hoohoo in the room.</p>
         ) : (
           <ol className="mt-4 divide-y divide-paper-edge">
             {visible.map((mark) => (
@@ -1046,28 +1255,34 @@ function Results({
                   {subjectLine(mark.question)} · {difficultyLabel(mark.question.difficulty)}
                 </p>
                 <p className="mt-1 text-ink">{mark.question.prompt}</p>
-                {mark.question.image ? (
-                  <MapFigure
-                    src={mark.question.image}
-                    alt={mark.question.imageAlt}
-                    credit={mark.question.imageCredit}
-                    compact
-                  />
+                {isPinQuestion(mark.question) && mark.question.image ? (
+                  <>
+                    <PinMap
+                      src={mark.question.image}
+                      target={mark.question.pinTarget ?? ""}
+                      pickedCode={mark.matched}
+                      disabled
+                      compact
+                    />
+                    <MediaCredit text={mark.question.imageCredit} />
+                  </>
+                ) : mark.question.image ? (
+                  <>
+                    <MapFigure
+                      src={mark.question.image}
+                      compact
+                      badge={mark.question.topic === "Brands"}
+                    />
+                    <MediaCredit text={mark.question.imageCredit} />
+                  </>
                 ) : null}
                 <p className={`mt-1 text-sm ${tone(mark.status)}`}>
-                  {mark.status === "passed"
-                    ? "Passed"
-                    : mark.status === "timed"
-                      ? "Time"
-                      : mark.status === "correct"
-                        ? `Yes (${formatSignedPoints(pointsOf(mark))})`
-                        : mark.status === "close"
-                          ? "Close"
-                          : mark.mode === "choice"
-                            ? `No (${formatSignedPoints(pointsOf(mark))})`
-                            : "No"}
-                  . {mark.question.answers[0]}
-                  {mark.input && mark.status !== "correct" ? ` You wrote “${mark.input}”.` : ""}
+                  {verdictPhrase(mark)}
+                  {pointsOf(mark) !== 0 ? ` · ${formatSignedPoints(pointsOf(mark))} pts` : ""}.{" "}
+                  {mark.question.answers[0]}
+                  {mark.input && mark.status !== "correct"
+                    ? ` You ${mark.mode === "pin" ? "tapped" : "wrote"} “${mark.input}”.`
+                    : ""}
                 </p>
                 <FunFact text={mark.question.note} />
               </li>

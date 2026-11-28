@@ -19,7 +19,7 @@ from map_difficulty import (  # noqa: E402
     river_difficulty,
 )
 from map_facts import capital_fact, country_fact, lake_fact, river_fact  # noqa: E402
-from render_maps import country_code, feature_bbox, load_layer  # noqa: E402
+from render_maps import CONTINENT_SLUG, country_code, feature_bbox, load_layer  # noqa: E402
 
 OUT = Path(__file__).resolve().parent / "bank" / "maps.json"
 
@@ -490,8 +490,9 @@ def card(
     image: str,
     image_alt: str,
     spec: dict,
+    pin_target: str | None = None,
 ) -> dict:
-    return {
+    item = {
         "difficulty": difficulty,
         "prompt": prompt,
         "answers": answers,
@@ -505,6 +506,9 @@ def card(
         "imageAlt": image_alt,
         "map": spec,
     }
+    if pin_target:
+        item["pinTarget"] = pin_target
+    return item
 
 
 def lake_area(feature: dict) -> float:
@@ -596,6 +600,8 @@ def collect_lakes(lakes: list[dict]) -> list[tuple[str, str, list[str], int]]:
         canon = answers[0]
         famous = any(token.casefold() in english.casefold() or token.casefold() in name.casefold() for token in FAMOUS_LAKES)
         if not famous and area < 0.35 and len(picked) > 40:
+            continue
+        if lake_difficulty(canon) >= 5:
             continue
         key = canon.casefold()
         if "aral" in key:
@@ -703,6 +709,24 @@ def main() -> None:
                 spec={"type": "silhouette", "country": code, "pad": 6},
             )
         )
+        slug = CONTINENT_SLUG.get(continent)
+        if slug:
+            items.append(
+                card(
+                    topic="Pin the country",
+                    difficulty=difficulty,
+                    prompt=f"Where is {name}?",
+                    answers=[name, *aliases],
+                    choices=[name, *extra],
+                    note=fact,
+                    family=f"maps:pin:{code.lower()}",
+                    subtype="map-pin",
+                    image=f"/maps/pin-{slug}.svg",
+                    image_alt=f"Unlabelled map of {continent}",
+                    spec={"type": "pin", "continent": continent},
+                    pin_target=code,
+                )
+            )
 
     for code, name, aliases, difficulty, continent, also in capital_rows:
         extra = foils(code, continent, capital_pool)
@@ -729,7 +753,7 @@ def main() -> None:
         extra = foils(key, "", river_pool)
         items.append(
             card(
-                topic="Rivers",
+                topic="Rivers & Lakes",
                 difficulty=river_difficulty(answers[0]),
                 prompt="Which river is highlighted on this map?",
                 answers=answers,
@@ -747,7 +771,7 @@ def main() -> None:
         extra = foils(key, "", lake_pool)
         items.append(
             card(
-                topic="Lakes",
+                topic="Rivers & Lakes",
                 difficulty=lake_difficulty(answers[0]),
                 prompt="Which lake is filled in on this map?",
                 answers=answers,

@@ -1,25 +1,32 @@
 export const GENERAL_CATEGORIES = [
   "Geography",
-  "History",
-  "Treaties",
-  "Science",
+  "History & Treaties",
+  "Politics",
+  "Science & Astronomy",
   "Nature",
   "Literature",
   "Film & Television",
   "Music",
   "Art",
   "Sports",
+  "Gaming",
   "Food & Drink",
-  "Language",
+  "Linguistics",
   "Mythology",
   "Technology",
   "Mathematics",
   "Miscellaneous",
 ] as const;
 
-export const IMAGE_TOPICS = ["People", "Landmarks", "Flags", "Art"] as const;
+export const IMAGE_TOPICS = ["People", "Landmarks", "Flags", "Art pieces", "Brands", "Languages"] as const;
 
-export const MAP_TOPICS = ["Countries", "Outlines", "Capitals", "Rivers", "Lakes"] as const;
+export const MAP_TOPICS = [
+  "Countries",
+  "Outlines",
+  "Capitals",
+  "Pin the country",
+  "Rivers & Lakes",
+] as const;
 
 export const CATEGORIES = [...GENERAL_CATEGORIES, "Images", "Maps"] as const;
 
@@ -61,6 +68,8 @@ export type Question = {
   image?: string;
   imageAlt?: string;
   imageCredit?: string;
+  /** ISO A3 code of the country to tap, for Maps › Pin the country. */
+  pinTarget?: string;
 };
 
 export type MatchVia =
