@@ -37,10 +37,11 @@ export function maxPointsFor(difficulty: number): number {
   return tierScore(difficulty).typedCorrect;
 }
 
-/** Distance score for Pin the capital: 100 on the spot, 0 at the far edge, never negative. */
+/** Distance score for Pin the capital: 100 on the spot, 0 at the far edge, never negative.
+ *  The 100-point zone is a fraction of the country, so a fitted Singapore is not easier than Russia. */
 export function pinCapitalPoints(distance: number, maxDistance: number): number {
   if (!(maxDistance > 0) || !(distance >= 0)) return 0;
-  const snap = Math.min(8, maxDistance * 0.03);
+  const snap = maxDistance * 0.03;
   if (distance <= snap) return 100;
   const t = Math.min(1, (distance - snap) / (maxDistance - snap));
   return Math.max(0, Math.round(100 * (1 - t)));

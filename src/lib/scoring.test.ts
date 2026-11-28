@@ -70,6 +70,8 @@ describe("scoring matrix", () => {
   it("scores pin-the-capital by distance with a 100-to-0 scale and no negatives", () => {
     assert.equal(pinCapitalPoints(0, 200), 100);
     assert.equal(pinCapitalPoints(4, 200), 100);
+    assert.equal(pinCapitalPoints(6, 200), 100);
+    assert.ok(pinCapitalPoints(6, 40) < 100, "small countries use a smaller 100-point zone");
     assert.equal(pinCapitalPoints(200, 200), 0);
     assert.equal(pinCapitalPoints(400, 200), 0);
     assert.equal(pinCapitalPoints(-1, 200), 0);

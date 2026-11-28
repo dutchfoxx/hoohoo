@@ -273,6 +273,11 @@
   cursor: grabbing;
 }
 
+.pin-stage-aim,
+.pin-stage-aim:active {
+  cursor: default;
+}
+
 .pin-svg {
   display: block;
   width: 100%;

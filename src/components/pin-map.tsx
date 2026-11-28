@@ -335,7 +335,7 @@ export function PinMap({
     <div className={`pin-map ${compact ? "pin-map-compact" : ""}`}>
       <div
         ref={stageRef}
-        className="pin-stage"
+        className={`pin-stage${mode === "capital" ? " pin-stage-aim" : ""}`}
         onPointerDown={onPointerDown}
         onPointerMove={onPointerMove}
         onPointerUp={endDrag}

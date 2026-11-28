@@ -633,7 +633,8 @@ def render_pin_capital(
     lat = float(place["properties"]["LATITUDE"])
     feature = find_country(countries, code)
     polys = keep_around_point(feature, lon, lat, 6)
-    box = expand(union_bbox([poly_bbox(poly) for poly in polys]), 1.5)
+    box = union_bbox([poly_bbox(poly) for poly in polys])
+    # Fit the country to the card. Degree padding made Singapore a speck and Russia a poster.
     proj = Projector(box)
     d = path_polygons(polys, proj)
     body = (
