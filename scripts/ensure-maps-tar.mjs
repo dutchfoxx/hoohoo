@@ -162,6 +162,9 @@ async function fetchMapsTar(pin) {
 }
 
 export function mapsBuildMayStub() {
+  if (process.env.MAPS_FETCH_REQUIRED === "1") return false;
+  // `prebuild` runs before `next build`, so CI / NEXT_PHASE are often unset on publish hosts.
+  if (process.env.npm_lifecycle_event === "prebuild") return true;
   return (
     process.env.NEXT_PHASE === "phase-production-build" ||
     process.env.CI === "true" ||

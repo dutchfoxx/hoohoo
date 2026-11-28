@@ -1,8 +1,9 @@
+export const runtime = "nodejs";
+
 export async function register() {
-  if (process.env.NEXT_RUNTIME !== "nodejs") return;
-  const pending = await import("node:fs").then((fs) =>
-    fs.existsSync(`${process.cwd()}/public/maps/.unpack-pending`),
-  );
+  const { existsSync } = await import("node:fs");
+  const { join } = await import("node:path");
+  const pending = existsSync(join(process.cwd(), "public", "maps", ".unpack-pending"));
   if (!pending) return;
   const { ensureMapsUnpacked } = await import("../scripts/ensure-maps-tar.mjs");
   await ensureMapsUnpacked();
