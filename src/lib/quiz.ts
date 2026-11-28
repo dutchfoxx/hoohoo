@@ -7,6 +7,8 @@ import {
 
 export type TimerSeconds = 0 | 5 | 10;
 
+export type PlayMode = "single" | "multi";
+
 export type RoundSettings = {
   categories: Category[];
   mapTopics: MapTopic[];
@@ -15,6 +17,8 @@ export type RoundSettings = {
   maxDifficulty: number;
   /** Per-question countdown; 0 means no timer. */
   timerSeconds?: TimerSeconds;
+  /** Multiplayer is stored, but play is still single-player until it is wired. */
+  playMode?: PlayMode;
 };
 
 export function bucketKey(question: Question): string {

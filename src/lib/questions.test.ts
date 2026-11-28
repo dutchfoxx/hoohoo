@@ -67,7 +67,7 @@ describe("question bank", () => {
     }
   });
 
-  it("calibrates easy warm-ups low and specialist wipeouts high across presets", () => {
+  it("calibrates easy warm-ups low and specialist wipeouts high across difficulty bands", () => {
     const byFamily = new Map(questions.map((question) => [question.family, question.difficulty]));
     const atMost = (family: string, level: number) => {
       assert.ok((byFamily.get(family) ?? 99) <= level, `${family} is ${byFamily.get(family)}`);
@@ -99,14 +99,14 @@ describe("question bank", () => {
     atLeast("maps:lake:lake-nettilling", 5);
     atLeast("maps:river:kolyma", 5);
 
-    const gentle = questions.filter((q) => q.difficulty >= 1 && q.difficulty <= 2);
-    const pub = questions.filter((q) => q.difficulty >= 2 && q.difficulty <= 3);
-    const keen = questions.filter((q) => q.difficulty >= 3 && q.difficulty <= 4);
-    const fiendish = questions.filter((q) => q.difficulty >= 4 && q.difficulty <= 5);
-    assert.ok(gentle.length >= 150, `gentle pool too small: ${gentle.length}`);
-    assert.ok(pub.length >= 200, `pub pool too small: ${pub.length}`);
-    assert.ok(keen.length >= 200, `keen pool too small: ${keen.length}`);
-    assert.ok(fiendish.length >= 150, `fiendish pool too small: ${fiendish.length}`);
+    const levels12 = questions.filter((q) => q.difficulty >= 1 && q.difficulty <= 2);
+    const levels23 = questions.filter((q) => q.difficulty >= 2 && q.difficulty <= 3);
+    const levels34 = questions.filter((q) => q.difficulty >= 3 && q.difficulty <= 4);
+    const levels45 = questions.filter((q) => q.difficulty >= 4 && q.difficulty <= 5);
+    assert.ok(levels12.length >= 150, `levels 1–2 pool too small: ${levels12.length}`);
+    assert.ok(levels23.length >= 200, `levels 2–3 pool too small: ${levels23.length}`);
+    assert.ok(levels34.length >= 200, `levels 3–4 pool too small: ${levels34.length}`);
+    assert.ok(levels45.length >= 150, `levels 4–5 pool too small: ${levels45.length}`);
   });
 
   it("accepts English and native names for mapped capitals and countries", () => {

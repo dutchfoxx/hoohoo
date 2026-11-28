@@ -10,6 +10,8 @@ import {
   SendHorizontal,
   SkipForward,
   Trophy,
+  User,
+  Users,
   type LucideIcon,
 } from "lucide-react";
 import bank from "@/data/questions.json";
@@ -28,6 +30,7 @@ import {
   poolFor,
   scoreLine,
   subjectLine,
+  type PlayMode,
   type RoundSettings,
   type TimerSeconds,
 } from "@/lib/quiz";
@@ -54,14 +57,6 @@ import { CATEGORY_ICONS, MAP_TOPIC_ICONS } from "@/lib/subject-icons";
 const QUESTIONS = bank as Question[];
 const STORAGE_KEY = "the-snug-v4";
 
-const PRESETS: { label: string; min: number; max: number }[] = [
-  { label: "Gentle", min: 1, max: 2 },
-  { label: "Pub", min: 2, max: 3 },
-  { label: "Keen", min: 3, max: 4 },
-  { label: "Fiendish", min: 4, max: 5 },
-  { label: "The lot", min: 1, max: 5 },
-];
-
 const COUNTS = [5, 10, 15, 20, 30];
 const TIMERS: { seconds: TimerSeconds; label: string }[] = [
   { seconds: 0, label: "Off" },
@@ -87,6 +82,7 @@ const DEFAULTS: RoundSettings = {
   minDifficulty: 2,
   maxDifficulty: 3,
   timerSeconds: 0,
+  playMode: "single",
 };
 
 function parseSettings(raw: string): RoundSettings | null {
@@ -103,6 +99,7 @@ function parseSettings(raw: string): RoundSettings | null {
     const maxDifficulty = Number(value.maxDifficulty);
     const timerSeconds: TimerSeconds =
       value.timerSeconds === 5 || value.timerSeconds === 10 ? value.timerSeconds : 0;
+    const playMode: PlayMode = value.playMode === "multi" ? "multi" : "single";
     if (
       !Number.isInteger(count) ||
       count < 1 ||
@@ -114,7 +111,7 @@ function parseSettings(raw: string): RoundSettings | null {
     ) {
       return null;
     }
-    return { categories, mapTopics, count, minDifficulty, maxDifficulty, timerSeconds };
+    return { categories, mapTopics, count, minDifficulty, maxDifficulty, timerSeconds, playMode };
   } catch {
     return null;
   }
@@ -770,7 +767,23 @@ function Start({
   return (
     <div className="flex flex-col gap-4">
       <section className="paper rounded-2xl p-5 sm:p-7">
-        <div className="flex items-baseline justify-between gap-3">
+        <h2 className="font-display text-2xl text-ink">Mode</h2>
+        <div className="mt-4 flex flex-wrap gap-2">
+          <SubjectChip
+            icon={User}
+            label="Single"
+            pressed={(settings.playMode ?? "single") === "single"}
+            onClick={() => onSettings((current) => ({ ...current, playMode: "single" }))}
+          />
+          <SubjectChip
+            icon={Users}
+            label="Multiplayer"
+            pressed={settings.playMode === "multi"}
+            onClick={() => onSettings((current) => ({ ...current, playMode: "multi" }))}
+          />
+        </div>
+
+        <div className="mt-8 flex items-baseline justify-between gap-3">
           <h2 className="font-display text-2xl text-ink">Maps</h2>
           <div className="flex gap-3 text-sm">
             <button
@@ -859,30 +872,6 @@ function Start({
           <div className="mt-4 flex justify-between text-xs text-ink-soft">
             <span>Level 1</span>
             <span>Level 5</span>
-          </div>
-          <div className="mt-3 flex flex-wrap gap-2">
-            {PRESETS.map((preset) => {
-              const on = low === preset.min && high === preset.max;
-              return (
-                <button
-                  key={preset.label}
-                  type="button"
-                  aria-pressed={on}
-                  onClick={() =>
-                    onSettings((current) => ({
-                      ...current,
-                      minDifficulty: preset.min,
-                      maxDifficulty: preset.max,
-                    }))
-                  }
-                  className={`min-h-10 rounded-full border px-3 text-sm ${
-                    on ? "border-ink bg-ink text-paper" : "border-paper-edge text-ink-soft"
-                  }`}
-                >
-                  {preset.label}
-                </button>
-              );
-            })}
           </div>
         </div>
 
