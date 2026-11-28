@@ -151,7 +151,7 @@ export async function createRoom(): Promise<{ code: string; hostSecret: string }
     const hostSecret = randomId();
     try {
       await sql(
-        "insert into rooms (code, host_secret, phase) values ($1, $2, 'lobby')",
+        "insert into rooms (code, host_secret, phase, host_plays) values ($1, $2, 'lobby', true)",
         [code, hostSecret],
       );
       return { code, hostSecret };
