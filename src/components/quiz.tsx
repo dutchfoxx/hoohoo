@@ -1,10 +1,8 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent } from "react";
-import { Popover } from "@base-ui/react/popover";
 import {
   ArrowRight,
-  Ellipsis,
   Image as ImageIcon,
   LayoutGrid,
   Map,
@@ -737,79 +735,8 @@ function PlayModeToggle({
   );
 }
 
-function RoundOptions({
-  settings,
-  onSettings,
-}: {
-  settings: RoundSettings;
-  onSettings: (next: RoundSettings | ((current: RoundSettings) => RoundSettings)) => void;
-}) {
-  const timer = settings.timerSeconds ?? 0;
-
-  return (
-    <Popover.Root>
-      <Popover.Trigger
-        aria-label="Round options"
-        className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-lg border border-paper-edge bg-transparent text-ink hover:border-ink hover:bg-ink/5 aria-expanded:border-ink aria-expanded:bg-ink aria-expanded:text-paper"
-      >
-        <Ellipsis className="size-6" strokeWidth={2} />
-      </Popover.Trigger>
-      <Popover.Portal>
-        <Popover.Positioner align="end" side="top" sideOffset={8} className="z-50">
-          <Popover.Popup className="paper w-[min(22rem,calc(100vw-2rem))] rounded-2xl p-5 shadow-lg outline-none">
-            <div className="flex items-baseline justify-between gap-3">
-              <Popover.Title className="font-display text-2xl text-ink">How many</Popover.Title>
-              <p className="text-sm text-ink-soft">{settings.count}</p>
-            </div>
-            <Slider
-              min={1}
-              max={50}
-              step={1}
-              value={[settings.count]}
-              onValueChange={(value) => {
-                const [count] = numbers(value);
-                if (count) onSettings((current) => ({ ...current, count }));
-              }}
-              className="mt-4"
-              aria-label="Number of questions"
-            />
-            <div className="mt-4 flex flex-wrap gap-2">
-              {COUNTS.map((count) => (
-                <button
-                  key={count}
-                  type="button"
-                  aria-pressed={settings.count === count}
-                  onClick={() => onSettings((current) => ({ ...current, count }))}
-                  className={chipClass(settings.count === count)}
-                >
-                  {count}
-                </button>
-              ))}
-            </div>
-
-            <div className="mt-6 flex items-baseline justify-between gap-3">
-              <p className="font-display text-2xl text-ink">Timer</p>
-              <p className="text-sm text-ink-soft">{timer === 0 ? "Off" : `${timer}s`}</p>
-            </div>
-            <div className="mt-3 flex flex-wrap gap-2">
-              {TIMERS.map((choice) => (
-                <button
-                  key={choice.seconds}
-                  type="button"
-                  aria-pressed={timer === choice.seconds}
-                  onClick={() => onSettings((current) => ({ ...current, timerSeconds: choice.seconds }))}
-                  className={chipClass(timer === choice.seconds)}
-                >
-                  {choice.label}
-                </button>
-              ))}
-            </div>
-          </Popover.Popup>
-        </Popover.Positioner>
-      </Popover.Portal>
-    </Popover.Root>
-  );
-}
+const START_CONTROL_COLUMN =
+  "w-full min-w-[18rem] flex-1 basis-96 max-w-2xl sm:ml-auto sm:max-w-[min(32rem,calc(100vw-3rem))]";
 
 function Start({
   settings,
@@ -831,15 +758,14 @@ function Start({
   const low = Math.min(settings.minDifficulty, settings.maxDifficulty);
   const high = Math.max(settings.minDifficulty, settings.maxDifficulty);
   const deal = Math.min(settings.count, pool);
-  const controlColumn =
-    "w-full min-w-[18rem] flex-1 basis-96 max-w-2xl sm:ml-auto sm:max-w-[min(32rem,calc(100vw-3rem))]";
+  const timer = settings.timerSeconds ?? 0;
 
   return (
     <div className="flex flex-col gap-4">
       <section className="paper rounded-2xl p-5 sm:p-7">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <Label className="font-display shrink-0 text-2xl text-ink">Mode</Label>
-          <div className={controlColumn}>
+          <div className={START_CONTROL_COLUMN}>
             <PlayModeToggle
               playMode={settings.playMode ?? "single"}
               onChange={(playMode) => onSettings((current) => ({ ...current, playMode }))}
@@ -849,7 +775,7 @@ function Start({
 
         <div className="mt-6 flex flex-wrap items-start justify-between gap-4">
           <Label className="font-display shrink-0 text-2xl text-ink">Difficulty</Label>
-          <div className={controlColumn}>
+          <div className={START_CONTROL_COLUMN}>
             <Slider
               min={1}
               max={MAX_DIFFICULTY}
@@ -872,6 +798,56 @@ function Start({
                 </span>
               ))}
             </div>
+          </div>
+        </div>
+
+        <div className="mt-6 flex flex-wrap items-start justify-between gap-4">
+          <Label className="font-display shrink-0 text-2xl text-ink">How many</Label>
+          <div className={START_CONTROL_COLUMN}>
+            <Slider
+              min={1}
+              max={50}
+              step={1}
+              value={[settings.count]}
+              onValueChange={(value) => {
+                const [count] = numbers(value);
+                if (count) onSettings((current) => ({ ...current, count }));
+              }}
+              className="w-full"
+              aria-label="Number of questions"
+            />
+            <div className="mt-3 flex flex-wrap gap-2">
+              {COUNTS.map((count) => (
+                <button
+                  key={count}
+                  type="button"
+                  aria-pressed={settings.count === count}
+                  onClick={() => onSettings((current) => ({ ...current, count }))}
+                  className={chipClass(settings.count === count)}
+                >
+                  {count}
+                </button>
+              ))}
+            </div>
+          </div>
+        </div>
+
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-4">
+          <Label className="font-display shrink-0 text-2xl text-ink">Timer</Label>
+          <div className={`${START_CONTROL_COLUMN} flex flex-wrap gap-2`}>
+            {TIMERS.map((choice) => (
+              <button
+                key={choice.seconds}
+                type="button"
+                aria-pressed={timer === choice.seconds}
+                onClick={() =>
+                  onSettings((current) => ({ ...current, timerSeconds: choice.seconds }))
+                }
+                className={`${chipClass(timer === choice.seconds)} min-h-10 flex-1`}
+              >
+                {choice.label}
+              </button>
+            ))}
           </div>
         </div>
 
@@ -972,21 +948,18 @@ function Start({
           ))}
         </div>
 
-        <div className="mt-8 flex gap-2">
-          <Button
-            type="button"
-            className="h-12 min-w-0 flex-1 text-base"
-            disabled={pool === 0}
-            onClick={onStart}
-          >
-            {pool === 0
-              ? "Widen the mix"
-              : pool < settings.count
-                ? `Start with the ${deal} we have`
-                : `Start ${deal} question${deal === 1 ? "" : "s"}`}
-          </Button>
-          <RoundOptions settings={settings} onSettings={onSettings} />
-        </div>
+        <Button
+          type="button"
+          className="mt-8 h-12 w-full text-base"
+          disabled={pool === 0}
+          onClick={onStart}
+        >
+          {pool === 0
+            ? "Widen the mix"
+            : pool < settings.count
+              ? `Start with the ${deal} we have`
+              : `Start ${deal} question${deal === 1 ? "" : "s"}`}
+        </Button>
         {pool > 0 && pool < settings.count ? (
           <p className="mt-3 text-center text-sm text-ink-soft">
             {pool.toLocaleString("en-GB")} questions match those subjects and that difficulty.
