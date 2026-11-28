@@ -29,7 +29,10 @@ export function PubTable({
             Pub table
           </p>
           <p className="font-display mt-1 text-4xl tracking-[0.18em] text-ink">{code}</p>
-          <p className="mt-1 text-sm text-ink-soft">Phones scan the code or open {joinUrl.replace(/^https?:\/\//, "")}</p>
+          <p className="mt-1 text-sm text-ink-soft">
+            Phones scan the code or open {joinUrl.replace(/^https?:\/\//, "")}. Guests only need a pub
+            name — no login.
+          </p>
           <label className="mt-3 flex items-center gap-2 text-sm text-ink">
             <input
               type="checkbox"
