@@ -1,1 +1,9 @@
-refs/tags/maps-assets
+# Immutable maps archive (see tag maps-assets @ 6b2a532 on Origin).
+# Publish builds use HTTPS — no system git required.
+sha256=7c53b317e5db6f24cfff2c39da6423a214a8fb5f8c01683df5a98012b2c54cd3
+size=17488499
+# Optional public HTTPS URL. Override at build time with MAPS_TAR_URL.
+url=
+ref=maps-assets
+git=https://origin.cursor.com/git/xavier-bertrandias/the-snug.git
+path=scripts/maps.tar.gz

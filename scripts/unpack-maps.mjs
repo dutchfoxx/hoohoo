@@ -7,6 +7,6 @@ import { ensureMapsTar } from "./ensure-maps-tar.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const out = join(root, "public", "maps");
-ensureMapsTar();
+await ensureMapsTar();
 mkdirSync(out, { recursive: true });
 execSync(`tar -xzf "${join(root, "scripts", "maps.tar.gz")}" -C "${out}"`, { stdio: "inherit" });
