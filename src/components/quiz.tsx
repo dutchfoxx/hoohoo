@@ -587,7 +587,7 @@ export function Quiz() {
                   placeholder="Type the answer · Enter to pass"
                   readOnly={revealed !== null}
                   onChange={(event) => setDraft(event.target.value)}
-                  className="h-20! min-h-20 bg-white/50 px-5 py-4 text-xl! md:text-xl!"
+                  className="h-24! min-h-24 bg-white/50 px-5 py-4 text-2xl! md:text-2xl!"
                 />
                 <div className="mt-3 flex flex-col gap-2 sm:flex-row">
                   {revealed ? (
