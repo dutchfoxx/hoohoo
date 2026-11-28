@@ -85,14 +85,43 @@ describe("typed answers", () => {
   it("marks years and numbers strictly, with a near miss", () => {
     const hastings = matchAnswer("AD 1066", question({ prompt: "In which year was the Battle of Hastings?", answers: ["1066"], kind: "year" }));
     assert.equal(hastings.status, "correct");
+    const spokenHastings = matchAnswer(
+      "ten sixty six",
+      question({ prompt: "In which year was the Battle of Hastings?", answers: ["1066"], kind: "year" }),
+    );
+    assert.equal(spokenHastings.status, "correct");
     const off = matchAnswer("1065", question({ prompt: "In which year was the Battle of Hastings?", answers: ["1066"], kind: "year" }));
     assert.equal(off.status, "close");
+    const apollo = matchAnswer(
+      "nineteen sixty nine",
+      question({ prompt: "In which year did Apollo 11 land on the Moon?", answers: ["1969"], kind: "year" }),
+    );
+    assert.equal(apollo.status, "correct");
+    const apolloClose = matchAnswer(
+      "nineteen sixty eight",
+      question({ prompt: "In which year did Apollo 11 land on the Moon?", answers: ["1969"], kind: "year" }),
+    );
+    assert.equal(apolloClose.status, "close");
+    const millennium = matchAnswer(
+      "two thousand and one",
+      question({ prompt: "In which year?", answers: ["2001"], kind: "year" }),
+    );
+    assert.equal(millennium.status, "correct");
+    const ohFive = matchAnswer(
+      "nineteen oh five",
+      question({ prompt: "In which year?", answers: ["1905"], kind: "year" }),
+    );
+    assert.equal(ohFive.status, "correct");
     const bones = matchAnswer("two hundred and six", question({ prompt: "How many bones are in the adult human body?", answers: ["206"], kind: "number" }));
     assert.equal(bones.status, "correct");
+    const hyphen = matchAnswer("twenty-six", question({ prompt: "How many letters?", answers: ["26"], kind: "number" }));
+    assert.equal(hyphen.status, "correct");
     const eleven = matchAnswer("eleven", question({ prompt: "How many players are on a football team?", answers: ["11"], kind: "number" }));
     assert.equal(eleven.status, "correct");
     const twelve = matchAnswer("12", question({ prompt: "How many players are on a football team?", answers: ["11"], kind: "number" }));
     assert.equal(twelve.status, "close");
+    const misspelt = matchAnswer("fourty", question({ prompt: "How many?", answers: ["40"], kind: "number" }));
+    assert.equal(misspelt.status, "correct");
   });
 
   it("reads chemical formulas generously", () => {
