@@ -437,7 +437,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
   const answerModeRef = useRef(answerMode);
   const [table, setTable] = useState<Table | null>(null);
   const [roomPlayers, setRoomPlayers] = useState<PublicPlayer[]>([]);
-  const [hostPlays, setHostPlays] = useState(false);
+  const [hostPlays, setHostPlays] = useState(true);
   const [hostPlayerId, setHostPlayerId] = useState<string | null>(null);
   const [tableBusy, setTableBusy] = useState(false);
   const [tableError, setTableError] = useState<string | null>(null);
@@ -476,7 +476,21 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
     setTableBusy(true);
     setTableError(null);
     void openTable()
-      .then((created) => setTable(created))
+      .then(async (created) => {
+        setTable(created);
+        try {
+          await postRoom(created.code, {
+            type: "HOST_PLAYS",
+            hostSecret: created.hostSecret,
+            on: true,
+          });
+          const joined = await postRoom(created.code, { type: "JOIN", playerName: "Host" });
+          if (joined.playerId) setHostPlayerId(joined.playerId);
+          setHostPlays(true);
+        } catch {
+          setTableError("Could not ready the room.");
+        }
+      })
       .catch((error) => {
         setTableError(error instanceof Error ? error.message : "Could not open a table.");
       })
@@ -964,7 +978,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
               <PubTable
                 code={table.code}
                 joinUrl={table.joinUrl}
-                players={roomPlayers}
+                players={roomPlayers.filter((player) => player.name !== "Host")}
                 onKick={(playerId) => {
                   void postRoom(table.code, {
                     type: "KICK",
@@ -1403,13 +1417,7 @@ function Start({
   const timer = settings.timerSeconds ?? 0;
   const multi = (settings.playMode ?? "single") === "multi";
   const startLabel =
-    pool === 0
-      ? "Choose at least one subject"
-      : multi
-        ? startBusy && !hasTable
-          ? "Preparing join QR…"
-          : `Start ${deal} question${deal === 1 ? "" : "s"}`
-        : `Start ${deal} question${deal === 1 ? "" : "s"}`;
+    pool === 0 ? "Choose at least one subject" : `Start ${deal} question${deal === 1 ? "" : "s"}`;
 
   return (
     <div className="flex flex-col gap-4">
@@ -1417,7 +1425,7 @@ function Start({
         <div className="order-first">
           {table ?? (
             <div className="rounded-2xl border border-paper-edge bg-paper p-6 text-sm text-ink-soft">
-              Preparing join QR…
+              Waiting for players
             </div>
           )}
         </div>
