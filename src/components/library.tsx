@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useRef, useState } from "react";
+import { FunFact } from "@/components/fun-fact";
 import { MapFigure } from "@/components/map-figure";
 import { SubjectChip } from "@/components/subject-chip";
 import { Button } from "@/components/ui/button";
@@ -233,8 +234,8 @@ export function Library({ questions }: { questions: Question[] }) {
             aria-label="Difficulty range"
           />
           <div className="mt-4 flex justify-between text-xs text-ink-soft">
-            <span>1 Opening</span>
-            <span>5 Wipeout</span>
+            <span>Level 1</span>
+            <span>Level 5</span>
           </div>
           <div className="mt-3 flex flex-wrap gap-2">
             {BANDS.map((band) => {
@@ -351,7 +352,7 @@ function Card({ question, showAnswers }: { question: Question; showAnswers: bool
           {rest.length > 0 ? (
             <p className="mt-1 text-sm text-ink-soft">Also fair: {rest.join(", ")}.</p>
           ) : null}
-          {question.note ? <p className="mt-2 text-sm leading-relaxed text-ink-soft">{question.note}</p> : null}
+          <FunFact text={question.note} />
         </>
       ) : null}
     </div>

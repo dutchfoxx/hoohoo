@@ -5,12 +5,16 @@ import {
   type Question,
 } from "./types.ts";
 
+export type TimerSeconds = 0 | 5 | 10;
+
 export type RoundSettings = {
   categories: Category[];
   mapTopics: MapTopic[];
   count: number;
   minDifficulty: number;
   maxDifficulty: number;
+  /** Per-question countdown; 0 means no timer. */
+  timerSeconds?: TimerSeconds;
 };
 
 export function bucketKey(question: Question): string {
@@ -97,10 +101,9 @@ export function scoreLine(correct: number, total: number): string {
   return "The quizmaster wins this one. Have a crisp.";
 }
 
-export const DIFFICULTY_LABELS = ["Opening", "Easy", "Steady", "Tricky", "Wipeout"] as const;
-
 export function difficultyLabel(level: number): string {
-  return DIFFICULTY_LABELS[Math.min(MAX_DIFFICULTY, Math.max(1, level)) - 1] ?? "Quiz";
+  const clamped = Math.min(MAX_DIFFICULTY, Math.max(1, level));
+  return `Level ${clamped}`;
 }
 
 export function subjectLine(question: Question): string {

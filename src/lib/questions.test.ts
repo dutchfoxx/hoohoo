@@ -30,7 +30,8 @@ describe("question bank", () => {
       assert.equal(question.choices.length, 4, `missing choices: ${question.prompt}`);
       assert.equal(question.choices[0], question.answers[0], question.prompt);
       assert.ok(question.prompt.endsWith("?"), question.prompt);
-      assert.ok(question.note && question.note.trim().length > 0, `missing note: ${question.prompt}`);
+      assert.ok(question.note && question.note.trim().length >= 40, `thin note: ${question.prompt}`);
+      assert.ok(!/natural earth/i.test(question.note ?? ""), `boilerplate note: ${question.family}`);
       if (question.category === "Maps") {
         assert.ok(question.topic && MAP_TOPICS.includes(question.topic), question.prompt);
         assert.ok(question.image, `Maps card missing image: ${question.prompt}`);
@@ -82,6 +83,8 @@ describe("question bank", () => {
     atMost("food:guacamole", 1);
     atMost("maps:country:ita", 1);
     atMost("maps:outline:ita", 1);
+    atMost("maps:lake:lake-baikal", 1);
+    atMost("maps:river:nile", 1);
 
     atLeast("geo:bir-tawil", 5);
     atLeast("lang:hapax", 5);
@@ -91,6 +94,8 @@ describe("question bank", () => {
     atLeast("maps:country:btn", 4);
     atLeast("maps:country:lso", 4);
     atLeast("maps:outline:btn", 4);
+    atLeast("maps:lake:lake-nettilling", 5);
+    atLeast("maps:river:kolyma", 5);
 
     const gentle = questions.filter((q) => q.difficulty >= 1 && q.difficulty <= 2);
     const pub = questions.filter((q) => q.difficulty >= 2 && q.difficulty <= 3);

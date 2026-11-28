@@ -1,6 +1,6 @@
 export type AnswerMode = "type" | "choice";
 
-export type MarkStatus = "correct" | "close" | "wrong" | "passed";
+export type MarkStatus = "correct" | "close" | "wrong" | "passed" | "timed";
 
 export type RoundMark = {
   status: MarkStatus;

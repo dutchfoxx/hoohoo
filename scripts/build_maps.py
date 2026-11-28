@@ -11,6 +11,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from map_difficulty import (  # noqa: E402
+    capital_difficulty,
+    country_difficulty,
+    lake_difficulty,
+    outline_difficulty,
+    river_difficulty,
+)
+from map_facts import capital_fact, country_fact, lake_fact, river_fact  # noqa: E402
 from render_maps import country_code, feature_bbox, load_layer  # noqa: E402
 
 OUT = Path(__file__).resolve().parent / "bank" / "maps.json"
@@ -516,7 +524,7 @@ def collect_rivers(rivers: list[dict]) -> list[tuple[str, list[str], list[str], 
         for name in RIVER_DRAW.get(canon, []):
             entry["draw"].add(name)
         answers = [canon, *RIVER_ALIASES.get(canon, [])]
-        extra.append((slug(canon), answers, sorted(entry["draw"]), difficulty_from_rank(entry["rank"])))
+        extra.append((slug(canon), answers, sorted(entry["draw"]), river_difficulty(canon)))
     extra.sort(key=lambda item: (item[3], item[1][0]))
     return extra
 
@@ -549,14 +557,13 @@ def collect_lakes(lakes: list[dict]) -> list[tuple[str, str, list[str], int]]:
             key = "aral sea"
             canon = "Aral Sea"
             answers = ["Aral Sea", "Aral", "North Aral Sea", "South Aral Sea"]
+        if "nyanza" in key or "victoria" in key:
+            key = "lake victoria"
+            canon = "Lake Victoria"
+            answers = ["Lake Victoria", "Victoria", "Nyanza", "Lake Nyanza"]
         if key in picked and picked[key][3] >= area:
             continue
-        rank = 1 if famous or area > 2 else 2 if area > 1 else 3 if area > 0.5 else 4 if famous or area > 0.3 else 5
-        if famous and area > 1:
-            rank = min(rank, 2)
-        if famous and area > 2:
-            rank = 1
-        picked[key] = (name, answers, rank, area)
+        picked[key] = (name, answers, lake_difficulty(canon), area)
 
     items = []
     for key, (match, answers, rank, _area) in sorted(picked.items(), key=lambda item: item[1][3], reverse=True):
@@ -583,7 +590,7 @@ def main() -> None:
         continent = str(feature["properties"].get("CONTINENT") or "Unknown")
         iso = str(feature["properties"].get("ISO_A3") or "")
         also = [iso] if iso and iso not in {code, "-99"} else []
-        difficulty = difficulty_from_rank(feature["properties"].get("LABELRANK"))
+        difficulty = country_difficulty(code, feature["properties"].get("LABELRANK"))
         country_rows.append((code, name, aliases, difficulty, continent, also))
         country_pool.append((code, name, continent))
 
@@ -617,6 +624,7 @@ def main() -> None:
     items: list[dict] = []
     for code, name, aliases, difficulty, continent, also in country_rows:
         extra = foils(code, continent, country_pool)
+        fact = country_fact(code, name)
         items.append(
             card(
                 topic="Countries",
@@ -624,7 +632,7 @@ def main() -> None:
                 prompt="Which country is highlighted on this map?",
                 answers=[name, *aliases],
                 choices=[name, *extra],
-                note="Natural Earth, public domain. The country is filled on an unlabelled map of its continent.",
+                note=fact,
                 family=f"maps:country:{code.lower()}",
                 subtype="map-country",
                 image=f"/maps/country-{code.lower()}.svg",
@@ -635,11 +643,11 @@ def main() -> None:
         items.append(
             card(
                 topic="Outlines",
-                difficulty=difficulty,
+                difficulty=outline_difficulty(code, difficulty),
                 prompt="Which country's outline is this?",
                 answers=[name, *aliases],
                 choices=[name, *extra],
-                note="Natural Earth, public domain. Only the unlabelled outline is shown.",
+                note=fact,
                 family=f"maps:outline:{code.lower()}",
                 subtype="map-outline",
                 image=f"/maps/outline-{code.lower()}.svg",
@@ -656,11 +664,11 @@ def main() -> None:
         items.append(
             card(
                 topic="Capitals",
-                difficulty=difficulty,
+                difficulty=capital_difficulty(code, difficulty),
                 prompt="Which capital is marked on this map?",
                 answers=[name, *aliases],
                 choices=[name, *extra],
-                note="The marker sits on the country's Natural Earth capital.",
+                note=capital_fact(code, name),
                 family=f"maps:capital:{code.lower()}",
                 subtype="map-capital",
                 image=f"/maps/capital-{code.lower()}.svg",
@@ -674,11 +682,11 @@ def main() -> None:
         items.append(
             card(
                 topic="Rivers",
-                difficulty=difficulty,
+                difficulty=river_difficulty(answers[0]),
                 prompt="Which river is highlighted on this map?",
                 answers=answers,
                 choices=[answers[0], *extra],
-                note="Natural Earth river centreline, drawn on unlabelled land.",
+                note=river_fact(key, answers[0]),
                 family=f"maps:river:{key}",
                 subtype="map-river",
                 image=f"/maps/river-{key}.svg",
@@ -692,11 +700,11 @@ def main() -> None:
         items.append(
             card(
                 topic="Lakes",
-                difficulty=difficulty,
+                difficulty=lake_difficulty(answers[0]),
                 prompt="Which lake is filled in on this map?",
                 answers=answers,
                 choices=[answers[0], *extra],
-                note="Natural Earth lake polygon, filled darker than its neighbours.",
+                note=lake_fact(key, answers[0]),
                 family=f"maps:lake:{key}",
                 subtype="map-lake",
                 image=f"/maps/lake-{key}.svg",

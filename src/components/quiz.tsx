@@ -1,7 +1,10 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent } from "react";
+import { Popover } from "@base-ui/react/popover";
+import { Ellipsis } from "lucide-react";
 import bank from "@/data/questions.json";
+import { FunFact } from "@/components/fun-fact";
 import { Library } from "@/components/library";
 import { MapFigure } from "@/components/map-figure";
 import { SubjectChip } from "@/components/subject-chip";
@@ -18,6 +21,7 @@ import {
   scoreLine,
   subjectLine,
   type RoundSettings,
+  type TimerSeconds,
 } from "@/lib/quiz";
 import { formatPoints, markPoints, type AnswerMode } from "@/lib/scoring";
 import {
@@ -43,13 +47,18 @@ const PRESETS: { label: string; min: number; max: number }[] = [
 ];
 
 const COUNTS = [5, 10, 15, 20, 30];
+const TIMERS: { seconds: TimerSeconds; label: string }[] = [
+  { seconds: 0, label: "Off" },
+  { seconds: 5, label: "5 seconds" },
+  { seconds: 10, label: "10 seconds" },
+];
 
 type Screen = "start" | "play" | "results" | "library";
 
 type Mark = {
   question: Question;
   input: string;
-  status: "correct" | "close" | "wrong" | "passed";
+  status: "correct" | "close" | "wrong" | "passed" | "timed";
   mode: AnswerMode;
   via?: MatchVia;
   matched?: string;
@@ -61,6 +70,7 @@ const DEFAULTS: RoundSettings = {
   count: 10,
   minDifficulty: 2,
   maxDifficulty: 3,
+  timerSeconds: 0,
 };
 
 function parseSettings(raw: string): RoundSettings | null {
@@ -75,6 +85,8 @@ function parseSettings(raw: string): RoundSettings | null {
     const count = Number(value.count);
     const minDifficulty = Number(value.minDifficulty);
     const maxDifficulty = Number(value.maxDifficulty);
+    const timerSeconds: TimerSeconds =
+      value.timerSeconds === 5 || value.timerSeconds === 10 ? value.timerSeconds : 0;
     if (
       !Number.isInteger(count) ||
       count < 1 ||
@@ -86,7 +98,7 @@ function parseSettings(raw: string): RoundSettings | null {
     ) {
       return null;
     }
-    return { categories, mapTopics, count, minDifficulty, maxDifficulty };
+    return { categories, mapTopics, count, minDifficulty, maxDifficulty, timerSeconds };
   } catch {
     return null;
   }
@@ -143,6 +155,7 @@ function bandLabel(min: number, max: number): string {
 
 function verdictCopy(mark: Mark): string {
   if (mark.status === "passed") return "Passed.";
+  if (mark.status === "timed") return "Time.";
   if (mark.status === "close") return "Close.";
   if (mark.status === "wrong") return "No.";
   if (mark.status === "correct" && mark.mode === "choice") return "Yes — half a point.";
@@ -153,6 +166,7 @@ function verdictCopy(mark: Mark): string {
 function tone(status: Mark["status"]): string {
   if (status === "correct") return "text-moss";
   if (status === "close") return "text-brass-deep";
+  if (status === "timed") return "text-brass-deep";
   return "text-claret";
 }
 
@@ -175,8 +189,15 @@ export function Quiz() {
   const [answerMode, setAnswerMode] = useState<AnswerMode>("type");
   const [choiceOptions, setChoiceOptions] = useState<string[]>([]);
   const [missedOnly, setMissedOnly] = useState(false);
+  const [timer, setTimer] = useState<{ id: string; seconds: number } | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const nextRef = useRef<HTMLButtonElement>(null);
+  const answerModeRef = useRef(answerMode);
+  const question = round[index];
+
+  useEffect(() => {
+    answerModeRef.current = answerMode;
+  }, [answerMode]);
 
   useEffect(() => {
     if (screen !== "play") return;
@@ -218,11 +239,35 @@ export function Quiz() {
     return () => window.removeEventListener("keydown", onKey, true);
   }, [screen, revealed, index, marks, round.length]);
 
+  useEffect(() => {
+    const limit = settings.timerSeconds ?? 0;
+    if (screen !== "play" || revealed || !question || limit <= 0) return;
+    const questionId = question.id;
+    const end = Date.now() + limit * 1000;
+    const id = window.setInterval(() => {
+      const seconds = Math.max(0, Math.ceil((end - Date.now()) / 1000));
+      setTimer({ id: questionId, seconds });
+      if (Date.now() >= end) {
+        window.clearInterval(id);
+        setRevealed({
+          question,
+          input: "",
+          status: "timed",
+          mode: answerModeRef.current,
+        });
+      }
+    }, 100);
+    return () => window.clearInterval(id);
+  }, [screen, revealed, question, settings.timerSeconds]);
+
   const pool = useMemo(() => poolFor(QUESTIONS, settings), [settings]);
-  const question = round[index];
   const settled = revealed ? [...marks, revealed] : marks;
   const correctCount = settled.reduce((sum, mark) => sum + markPoints(mark), 0);
   const streak = streakOf(settled);
+  const remainingSeconds =
+    timer && question && timer.id === question.id && screen === "play" && !revealed
+      ? timer.seconds
+      : null;
 
   function updateSettings(next: RoundSettings | ((current: RoundSettings) => RoundSettings)) {
     commitSettings(typeof next === "function" ? next(settings) : next);
@@ -386,6 +431,11 @@ export function Quiz() {
               {streak >= 2 ? <span className="text-moss"> · {streak} in a row</span> : null}
             </p>
             <p>
+              {remainingSeconds !== null ? (
+                <span className={remainingSeconds <= 3 ? "text-claret" : undefined}>
+                  {remainingSeconds}s ·{" "}
+                </span>
+              ) : null}
               {formatPoints(correctCount)} point{correctCount === 1 ? "" : "s"}
             </p>
           </div>
@@ -508,6 +558,86 @@ function streakOf(marks: Mark[]): number {
   return count;
 }
 
+function chipClass(on: boolean): string {
+  return `min-h-10 rounded-full border px-3 text-sm ${
+    on ? "border-ink bg-ink text-paper" : "border-paper-edge text-ink-soft"
+  }`;
+}
+
+function RoundOptions({
+  settings,
+  onSettings,
+}: {
+  settings: RoundSettings;
+  onSettings: (next: RoundSettings | ((current: RoundSettings) => RoundSettings)) => void;
+}) {
+  const timer = settings.timerSeconds ?? 0;
+
+  return (
+    <Popover.Root>
+      <Popover.Trigger
+        aria-label="Round options"
+        className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-lg border border-paper-edge bg-transparent text-ink hover:border-ink hover:bg-ink/5 aria-expanded:border-ink aria-expanded:bg-ink aria-expanded:text-paper"
+      >
+        <Ellipsis className="size-6" strokeWidth={2} />
+      </Popover.Trigger>
+      <Popover.Portal>
+        <Popover.Positioner align="end" side="top" sideOffset={8} className="z-50">
+          <Popover.Popup className="paper w-[min(22rem,calc(100vw-2rem))] rounded-2xl p-5 shadow-lg outline-none">
+            <div className="flex items-baseline justify-between gap-3">
+              <Popover.Title className="font-display text-2xl text-ink">How many</Popover.Title>
+              <p className="text-sm text-ink-soft">{settings.count}</p>
+            </div>
+            <Slider
+              min={1}
+              max={50}
+              step={1}
+              value={[settings.count]}
+              onValueChange={(value) => {
+                const [count] = numbers(value);
+                if (count) onSettings((current) => ({ ...current, count }));
+              }}
+              className="mt-4"
+              aria-label="Number of questions"
+            />
+            <div className="mt-4 flex flex-wrap gap-2">
+              {COUNTS.map((count) => (
+                <button
+                  key={count}
+                  type="button"
+                  aria-pressed={settings.count === count}
+                  onClick={() => onSettings((current) => ({ ...current, count }))}
+                  className={chipClass(settings.count === count)}
+                >
+                  {count}
+                </button>
+              ))}
+            </div>
+
+            <div className="mt-6 flex items-baseline justify-between gap-3">
+              <p className="font-display text-2xl text-ink">Timer</p>
+              <p className="text-sm text-ink-soft">{timer === 0 ? "Off" : `${timer}s`}</p>
+            </div>
+            <div className="mt-3 flex flex-wrap gap-2">
+              {TIMERS.map((choice) => (
+                <button
+                  key={choice.seconds}
+                  type="button"
+                  aria-pressed={timer === choice.seconds}
+                  onClick={() => onSettings((current) => ({ ...current, timerSeconds: choice.seconds }))}
+                  className={chipClass(timer === choice.seconds)}
+                >
+                  {choice.label}
+                </button>
+              ))}
+            </div>
+          </Popover.Popup>
+        </Popover.Positioner>
+      </Popover.Portal>
+    </Popover.Root>
+  );
+}
+
 function Start({
   settings,
   pool,
@@ -596,45 +726,6 @@ function Start({
 
         <div className="mt-8">
           <div className="flex items-baseline justify-between gap-3">
-            <Label htmlFor="count" className="font-display text-2xl text-ink">
-              How many
-            </Label>
-            <p className="text-sm text-ink-soft">{settings.count}</p>
-          </div>
-          <Slider
-            id="count"
-            min={1}
-            max={50}
-            step={1}
-            value={[settings.count]}
-            onValueChange={(value) => {
-              const [count] = numbers(value);
-              if (count) onSettings((current) => ({ ...current, count }));
-            }}
-            className="mt-4"
-            aria-label="Number of questions"
-          />
-          <div className="mt-4 flex flex-wrap gap-2">
-            {COUNTS.map((count) => (
-              <button
-                key={count}
-                type="button"
-                aria-pressed={settings.count === count}
-                onClick={() => onSettings((current) => ({ ...current, count }))}
-                className={`min-h-10 rounded-full border px-3 text-sm ${
-                  settings.count === count
-                    ? "border-ink bg-ink text-paper"
-                    : "border-paper-edge text-ink-soft"
-                }`}
-              >
-                {count}
-              </button>
-            ))}
-          </div>
-        </div>
-
-        <div className="mt-8">
-          <div className="flex items-baseline justify-between gap-3">
             <Label className="font-display text-2xl text-ink">Difficulty</Label>
             <p className="text-right text-sm text-ink-soft">
               {low === high ? low : `${low}–${high}`} · {bandLabel(low, high)}
@@ -656,8 +747,8 @@ function Start({
             aria-label="Difficulty range"
           />
           <div className="mt-4 flex justify-between text-xs text-ink-soft">
-            <span>1 Opening</span>
-            <span>5 Wipeout</span>
+            <span>Level 1</span>
+            <span>Level 5</span>
           </div>
           <div className="mt-3 flex flex-wrap gap-2">
             {PRESETS.map((preset) => {
@@ -685,18 +776,21 @@ function Start({
           </div>
         </div>
 
-        <Button
-          type="button"
-          className="mt-8 h-12 w-full text-base"
-          disabled={pool === 0}
-          onClick={onStart}
-        >
-          {pool === 0
-            ? "Widen the mix"
-            : pool < settings.count
-              ? `Start with the ${deal} we have`
-              : `Start ${deal} question${deal === 1 ? "" : "s"}`}
-        </Button>
+        <div className="mt-8 flex gap-2">
+          <Button
+            type="button"
+            className="h-12 min-w-0 flex-1 text-base"
+            disabled={pool === 0}
+            onClick={onStart}
+          >
+            {pool === 0
+              ? "Widen the mix"
+              : pool < settings.count
+                ? `Start with the ${deal} we have`
+                : `Start ${deal} question${deal === 1 ? "" : "s"}`}
+          </Button>
+          <RoundOptions settings={settings} onSettings={onSettings} />
+        </div>
         {pool > 0 && pool < settings.count ? (
           <p className="mt-3 text-center text-sm text-ink-soft">
             {pool.toLocaleString("en-GB")} questions match those subjects and that difficulty.
@@ -717,9 +811,7 @@ function Reveal({ mark }: { mark: Mark }) {
       {mark.input && mark.status !== "correct" ? (
         <p className="mt-1 text-sm text-ink-soft">You wrote “{mark.input}”.</p>
       ) : null}
-      {mark.question.note ? (
-        <p className="mt-3 text-sm leading-relaxed text-ink-soft">{mark.question.note}</p>
-      ) : null}
+      <FunFact text={mark.question.note} />
     </div>
   );
 }
@@ -788,16 +880,19 @@ function Results({
                 <p className={`mt-1 text-sm ${tone(mark.status)}`}>
                   {mark.status === "passed"
                     ? "Passed"
-                    : mark.status === "correct"
-                      ? mark.mode === "choice"
-                        ? "Yes (½ pt)"
-                        : "Yes"
-                      : mark.status === "close"
-                        ? "Close"
-                        : "No"}
+                    : mark.status === "timed"
+                      ? "Time"
+                      : mark.status === "correct"
+                        ? mark.mode === "choice"
+                          ? "Yes (½ pt)"
+                          : "Yes"
+                        : mark.status === "close"
+                          ? "Close"
+                          : "No"}
                   . {mark.question.answers[0]}
                   {mark.input && mark.status !== "correct" ? ` You wrote “${mark.input}”.` : ""}
                 </p>
+                <FunFact text={mark.question.note} />
               </li>
             ))}
           </ol>
