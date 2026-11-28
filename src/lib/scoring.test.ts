@@ -7,6 +7,7 @@ import {
   markPoints,
   maxPointsFor,
   pinCapitalPoints,
+  pinCapitalStatus,
   stakeColorTier,
   stakePoints,
   tierScore,
@@ -76,6 +77,11 @@ describe("scoring matrix", () => {
     assert.ok(mid > 0 && mid < 100, `mid-distance should be partial, got ${mid}`);
     assert.equal(cardMaxPoints({ difficulty: 2, pinMax: 100 }), 100);
     assert.equal(cardMaxPoints({ difficulty: 2 }), 30);
+    assert.equal(pinCapitalStatus(100, 100), "correct");
+    assert.equal(pinCapitalStatus(50, 100), "correct");
+    assert.equal(pinCapitalStatus(49, 100), "close");
+    assert.equal(pinCapitalStatus(1, 100), "close");
+    assert.equal(pinCapitalStatus(0, 100), "wrong");
   });
 
   it("formats signed point deltas for the verdict line", () => {

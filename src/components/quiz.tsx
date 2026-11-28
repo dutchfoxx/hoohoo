@@ -42,6 +42,7 @@ import {
   formatPoints,
   formatSignedPoints,
   markPoints,
+  pinCapitalStatus,
   stakeColorTier,
   stakePoints,
   tierScore,
@@ -240,9 +241,16 @@ function pointsOf(mark: Mark): number {
 function verdictPhrase(mark: Mark): string {
   if (mark.status === "passed") return "You bottled it.";
   if (mark.status === "timed") return "Too slow. Hoohoo.";
-  if (mark.status === "close") return "Hoohoo-adjacent.";
+  if (typeof mark.pinPoints === "number") {
+    const max = mark.question.pinMax ?? 100;
+    if (mark.pinPoints <= 0) return "Hoohoo.";
+    if (mark.pinPoints < max * 0.5) return "Hoohoo-adjacent.";
+    if (mark.pinPoints < max) return "We'll accept it!";
+    return "Not a hoohoo.";
+  }
   if (mark.status === "wrong") return "Hoohoo.";
-  if (mark.via === "typo") return "Near enough.";
+  if (mark.status === "close") return "Close.";
+  if (mark.via === "typo") return "We'll accept it!";
   return "Not a hoohoo.";
 }
 
@@ -588,7 +596,7 @@ export function Quiz() {
     setRevealed({
       question,
       input: `${Math.round(point.x)},${Math.round(point.y)}`,
-      status: points >= 100 ? "correct" : points > 0 ? "close" : "wrong",
+      status: pinCapitalStatus(points, question.pinMax ?? 100),
       mode: "pin",
       pinPoints: points,
       pinGuess: { x: point.x, y: point.y },

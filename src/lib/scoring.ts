@@ -46,6 +46,14 @@ export function pinCapitalPoints(distance: number, maxDistance: number): number 
   return Math.max(0, Math.round(100 * (1 - t)));
 }
 
+/** Hoohoo-adjacent only below half the points on offer. */
+export function pinCapitalStatus(points: number, maxPoints = 100): "correct" | "close" | "wrong" {
+  const max = maxPoints > 0 ? maxPoints : 100;
+  if (!(points > 0)) return "wrong";
+  if (points < max * 0.5) return "close";
+  return "correct";
+}
+
 export function cardMaxPoints(question: { difficulty: number; pinMax?: number }): number {
   return question.pinMax ?? maxPointsFor(question.difficulty);
 }
