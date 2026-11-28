@@ -7,6 +7,7 @@ import {
   LayoutGrid,
   Map,
   SendHorizontal,
+  Play,
   SkipForward,
   Trophy,
   User,
@@ -1054,12 +1055,15 @@ function Start({
           ))}
         </div>
 
+        <hr className="mt-8 border-paper-edge" />
+
         <Button
           type="button"
-          className="mt-8 h-12 w-full text-base"
+          className="mt-8 h-12 w-full gap-2 text-base"
           disabled={pool === 0}
           onClick={onStart}
         >
+          {pool > 0 ? <Play className="size-5" aria-hidden /> : null}
           {pool === 0
             ? "Choose at least one subject"
             : `Start ${deal} question${deal === 1 ? "" : "s"}`}
