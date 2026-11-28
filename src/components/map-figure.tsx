@@ -27,6 +27,7 @@ export function MapFigure({
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
   const [ticket, setTicket] = useState(0);
+  const [slow, setSlow] = useState(false);
   const ticketRef = useRef(ticket);
   const retryTimer = useRef<number | null>(null);
 
@@ -35,10 +36,17 @@ export function MapFigure({
   const resolvedSrc = imageSrc(src, attempt);
 
   useEffect(() => {
+    if (loaded || failed) return;
+    const wait = window.setTimeout(() => setSlow(true), 160);
+    return () => window.clearTimeout(wait);
+  }, [loaded, failed, src, attempt]);
+
+  useEffect(() => {
     setTicket((value) => value + 1);
     setLoaded(false);
     setFailed(false);
     setAttempt(0);
+    setSlow(false);
     if (retryTimer.current !== null) {
       window.clearTimeout(retryTimer.current);
       retryTimer.current = null;
@@ -90,7 +98,7 @@ export function MapFigure({
       }${badge ? " picture-frame-badge" : ""}`}
     >
       <div className="picture-frame-inner relative flex w-full items-center justify-center bg-paper-edge/20">
-        {!loaded && !failed ? (
+        {!loaded && !failed && slow ? (
           <span className="absolute inset-0 flex items-center justify-center py-8 text-xs text-ink-soft">
             Loading picture…
           </span>

@@ -19,7 +19,7 @@ import bank from "@/data/questions.json";
 import { FunFact } from "@/components/fun-fact";
 import { LanguageMenu } from "@/components/language-menu";
 import { MapFigure, MediaCredit, preloadPicture } from "@/components/map-figure";
-import { PinMap } from "@/components/pin-map";
+import { PinMap, preloadPinMap } from "@/components/pin-map";
 import { SubjectChip } from "@/components/subject-chip";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -433,10 +433,14 @@ export function Quiz() {
 
   useEffect(() => {
     if (screen !== "play" || round.length === 0) return;
-    const sources = [round[index]?.image, round[index + 1]?.image].filter(
-      (src): src is string => Boolean(src),
-    );
-    for (const src of sources) preloadPicture(src);
+    const sources = round
+      .slice(index, index + 3)
+      .map((card) => card.image)
+      .filter((src): src is string => Boolean(src));
+    for (const src of sources) {
+      if (src.startsWith("/maps/pin")) preloadPinMap(src);
+      else preloadPicture(src);
+    }
   }, [screen, round, index]);
 
   useEffect(() => {

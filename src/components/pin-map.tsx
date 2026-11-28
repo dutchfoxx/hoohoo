@@ -17,6 +17,8 @@ type PinPath = {
 const MIN_ZOOM = 1;
 const MAX_ZOOM = 8;
 
+const pinCache = new Map<string, Promise<ReturnType<typeof parseSvg>>>();
+
 function parseSvg(markup: string): {
   viewBox: string;
   land: string[];
@@ -56,6 +58,28 @@ function parseSvg(markup: string): {
     else land.push(d);
   }
   return { viewBox, land, pins, capital };
+}
+
+function loadPinSvg(src: string): Promise<ReturnType<typeof parseSvg>> {
+  let pending = pinCache.get(src);
+  if (!pending) {
+    pending = fetch(src)
+      .then((response) => {
+        if (!response.ok) throw new Error(String(response.status));
+        return response.text();
+      })
+      .then(parseSvg)
+      .catch((error) => {
+        pinCache.delete(src);
+        throw error;
+      });
+    pinCache.set(src, pending);
+  }
+  return pending;
+}
+
+export function preloadPinMap(src: string): void {
+  void loadPinSvg(src);
 }
 
 function svgPoint(svg: SVGSVGElement, clientX: number, clientY: number): { x: number; y: number } | null {
@@ -212,17 +236,12 @@ export function PinMap({
 
   useEffect(() => {
     let cancelled = false;
-    setReady(null);
     setFailed(false);
     setZoom(1);
     setPan({ x: 0, y: 0 });
-    fetch(src)
-      .then((response) => {
-        if (!response.ok) throw new Error(String(response.status));
-        return response.text();
-      })
-      .then((markup) => {
-        if (!cancelled) setReady(parseSvg(markup));
+    loadPinSvg(src)
+      .then((parsed) => {
+        if (!cancelled) setReady(parsed);
       })
       .catch(() => {
         if (!cancelled) setFailed(true);
