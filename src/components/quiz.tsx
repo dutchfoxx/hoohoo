@@ -645,6 +645,18 @@ export function Quiz() {
               </form>
             ) : (
               <div className="mt-6">
+                <p className="mb-2 text-xs tracking-wide text-ink-soft">
+                  Pick one — right{" "}
+                  <span className="font-medium text-moss">{formatSignedPoints(mcqStake)}</span>
+                  {tierScore(question.difficulty).mcqWrong < 0 ? (
+                    <>
+                      , wrong{" "}
+                      <span className="font-medium text-claret">
+                        {formatSignedPoints(tierScore(question.difficulty).mcqWrong)}
+                      </span>
+                    </>
+                  ) : null}
+                </p>
                 <div className="grid gap-2 sm:grid-cols-2">
                   {choiceOptions.map((option) => (
                     <Button
@@ -653,9 +665,17 @@ export function Quiz() {
                       variant="outline"
                       disabled={revealed !== null}
                       className="h-auto min-h-12 whitespace-normal px-4 py-3 text-left text-base"
+                      title={`${formatSignedPoints(mcqStake)} if this is right`}
                       onClick={() => gradeChoice(option)}
                     >
-                      {option}
+                      <span className="flex w-full items-start justify-between gap-3">
+                        <span className="min-w-0 flex-1">{option}</span>
+                        <span
+                          className={`shrink-0 font-sans text-xs font-semibold tracking-wide ${stakePillClass(question.difficulty)} px-2 py-0.5`}
+                        >
+                          {formatSignedPoints(mcqStake)}
+                        </span>
+                      </span>
                     </Button>
                   ))}
                 </div>
