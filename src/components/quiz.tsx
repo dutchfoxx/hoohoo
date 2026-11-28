@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEv
 import bank from "@/data/questions.json";
 import { Library } from "@/components/library";
 import { MapFigure } from "@/components/map-figure";
+import { SubjectChip } from "@/components/subject-chip";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -28,6 +29,7 @@ import {
   type MatchVia,
   type Question,
 } from "@/lib/types";
+import { CATEGORY_ICONS, MAP_TOPIC_ICONS } from "@/lib/subject-icons";
 
 const QUESTIONS = bank as Question[];
 const STORAGE_KEY = "the-snug-v2";
@@ -331,45 +333,36 @@ export function Quiz() {
 
   return (
     <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col px-4 py-6 sm:px-6 sm:py-10">
-      <header className="mb-6 flex flex-wrap items-end justify-between gap-x-4 gap-y-3">
-        <div>
-          <p className="text-xs tracking-[0.28em] text-brass uppercase">Quiz night</p>
-          {screen === "start" ? (
-            <h1 className="font-display text-4xl leading-none text-chalk sm:text-5xl">The Snug</h1>
-          ) : (
-            <button
-              type="button"
-              onClick={goHome}
-              className="font-display text-left text-4xl leading-none text-chalk sm:text-5xl"
-            >
-              The Snug
-            </button>
-          )}
-        </div>
-        <div className="flex flex-col items-end gap-2">
-          <nav aria-label="Sections" className="flex flex-wrap justify-end gap-2">
-            <button
-              type="button"
-              onClick={goHome}
-              aria-current={screen === "start" ? "page" : undefined}
-              className={headerButton(screen === "start")}
-            >
-              Home
-            </button>
-            <button
-              type="button"
-              onClick={openLibrary}
-              aria-current={screen === "library" ? "page" : undefined}
-              className={headerButton(screen === "library")}
-            >
-              All questions
-            </button>
-          </nav>
-          <p className="text-right text-sm text-chalk/70">
-            {QUESTIONS.length.toLocaleString("en-GB")} questions
-            <span className="hidden sm:inline"> on the bar</span>
-          </p>
-        </div>
+      <header className="mb-6 flex flex-wrap items-center justify-between gap-x-4 gap-y-3">
+        {screen === "start" ? (
+          <h1 className="font-display text-4xl leading-none text-chalk sm:text-5xl">The Snug</h1>
+        ) : (
+          <button
+            type="button"
+            onClick={goHome}
+            className="font-display text-left text-4xl leading-none text-chalk sm:text-5xl"
+          >
+            The Snug
+          </button>
+        )}
+        <nav aria-label="Sections" className="flex flex-wrap justify-end gap-2">
+          <button
+            type="button"
+            onClick={goHome}
+            aria-current={screen === "start" ? "page" : undefined}
+            className={headerButton(screen === "start")}
+          >
+            Home
+          </button>
+          <button
+            type="button"
+            onClick={openLibrary}
+            aria-current={screen === "library" ? "page" : undefined}
+            className={headerButton(screen === "library")}
+          >
+            All questions
+          </button>
+        </nav>
       </header>
 
       {screen === "start" ? (
@@ -380,7 +373,6 @@ export function Quiz() {
           onToggleTopic={toggleMapTopic}
           onSettings={updateSettings}
           onStart={begin}
-          onBrowse={openLibrary}
         />
       ) : null}
 
@@ -523,7 +515,6 @@ function Start({
   onToggleTopic,
   onSettings,
   onStart,
-  onBrowse,
 }: {
   settings: RoundSettings;
   pool: number;
@@ -531,7 +522,6 @@ function Start({
   onToggleTopic: (topic: MapTopic) => void;
   onSettings: (next: RoundSettings | ((current: RoundSettings) => RoundSettings)) => void;
   onStart: () => void;
-  onBrowse: () => void;
 }) {
   const low = Math.min(settings.minDifficulty, settings.maxDifficulty);
   const high = Math.max(settings.minDifficulty, settings.maxDifficulty);
@@ -539,28 +529,6 @@ function Start({
 
   return (
     <div className="flex flex-col gap-4">
-      <section className="board rounded-sm px-5 py-6 sm:px-7">
-        <p className="font-display text-2xl leading-snug text-chalk sm:text-3xl">
-          {pool === 0
-            ? "Nothing in that mix."
-            : `${deal} question${deal === 1 ? "" : "s"}, ${bandLabel(low, high).toLowerCase()}.`}
-        </p>
-        <p className="mt-2 max-w-xl text-sm leading-relaxed text-chalk/75">
-          Type the answer for full points. A slip of the spelling still scores, and a question with
-          more than one fair answer will take any of them. Maps sit above the general subjects —
-          pick countries, capitals, rivers, or lakes, each with a Natural Earth picture and the same
-          response box. On any card you can switch to four answers instead — right picks earn half a
-          point.
-        </p>
-        <button
-          type="button"
-          onClick={onBrowse}
-          className="mt-4 text-sm text-brass underline-offset-4 hover:underline"
-        >
-          All questions, by subject
-        </button>
-      </section>
-
       <section className="paper rounded-2xl p-5 sm:p-7">
         <div className="flex items-baseline justify-between gap-3">
           <h2 className="font-display text-2xl text-ink">Maps</h2>
@@ -581,29 +549,16 @@ function Start({
             </button>
           </div>
         </div>
-        <p className="mt-1 text-sm text-ink-soft">
-          Unlabelled outlines, capitals, rivers, and lakes. Mix them with the general subjects, or
-          play maps on their own.
-        </p>
         <div className="mt-4 flex flex-wrap gap-2">
-          {MAP_TOPICS.map((topic) => {
-            const on = settings.mapTopics.includes(topic);
-            return (
-              <button
-                key={topic}
-                type="button"
-                aria-pressed={on}
-                onClick={() => onToggleTopic(topic)}
-                className={`min-h-11 rounded-full border px-3.5 text-sm transition-colors ${
-                  on
-                    ? "border-ink bg-ink text-paper"
-                    : "border-paper-edge bg-white/40 text-ink-soft hover:border-brass-deep"
-                }`}
-              >
-                {topic}
-              </button>
-            );
-          })}
+          {MAP_TOPICS.map((topic) => (
+            <SubjectChip
+              key={topic}
+              icon={MAP_TOPIC_ICONS[topic]}
+              label={topic}
+              pressed={settings.mapTopics.includes(topic)}
+              onClick={() => onToggleTopic(topic)}
+            />
+          ))}
         </div>
 
         <div className="mt-8 flex items-baseline justify-between gap-3">
@@ -628,24 +583,15 @@ function Start({
           </div>
         </div>
         <div className="mt-4 flex flex-wrap gap-2">
-          {GENERAL_CATEGORIES.map((category) => {
-            const on = settings.categories.includes(category);
-            return (
-              <button
-                key={category}
-                type="button"
-                aria-pressed={on}
-                onClick={() => onToggle(category)}
-                className={`min-h-11 rounded-full border px-3.5 text-sm transition-colors ${
-                  on
-                    ? "border-ink bg-ink text-paper"
-                    : "border-paper-edge bg-white/40 text-ink-soft hover:border-brass-deep"
-                }`}
-              >
-                {category}
-              </button>
-            );
-          })}
+          {GENERAL_CATEGORIES.map((category) => (
+            <SubjectChip
+              key={category}
+              icon={CATEGORY_ICONS[category]}
+              label={category}
+              pressed={settings.categories.includes(category)}
+              onClick={() => onToggle(category)}
+            />
+          ))}
         </div>
 
         <div className="mt-8">

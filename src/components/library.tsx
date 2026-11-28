@@ -2,6 +2,7 @@
 
 import { useMemo, useRef, useState } from "react";
 import { MapFigure } from "@/components/map-figure";
+import { SubjectChip } from "@/components/subject-chip";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -19,6 +20,12 @@ import {
   type BrowseFilters,
 } from "@/lib/browse";
 import { difficultyLabel, subjectLine } from "@/lib/quiz";
+import {
+  ALL_MAPS_ICON,
+  ALL_SUBJECTS_ICON,
+  CATEGORY_ICONS,
+  MAP_TOPIC_ICONS,
+} from "@/lib/subject-icons";
 import { GENERAL_CATEGORIES, MAP_TOPICS, MAX_DIFFICULTY, type Question } from "@/lib/types";
 
 const PAGE_SIZE = 20;
@@ -152,6 +159,7 @@ export function Library({ questions }: { questions: Question[] }) {
         </div>
         <div className="mt-4 flex flex-wrap gap-2">
           <SubjectChip
+            icon={ALL_MAPS_ICON}
             label={`All maps · ${counts.Maps.toLocaleString("en-GB")}`}
             pressed={filters.category === "Maps" && filters.topic === "all"}
             onClick={() => patch({ category: "Maps", topic: "all" })}
@@ -159,6 +167,7 @@ export function Library({ questions }: { questions: Question[] }) {
           {MAP_TOPICS.map((topic) => (
             <SubjectChip
               key={topic}
+              icon={MAP_TOPIC_ICONS[topic]}
               label={`${topic} · ${maps[topic].toLocaleString("en-GB")}`}
               pressed={filters.category === "Maps" && filters.topic === topic}
               onClick={() => patch({ category: "Maps", topic })}
@@ -171,6 +180,7 @@ export function Library({ questions }: { questions: Question[] }) {
         </div>
         <div className="mt-4 flex flex-wrap gap-2">
           <SubjectChip
+            icon={ALL_SUBJECTS_ICON}
             label={`All · ${matchCount.toLocaleString("en-GB")}`}
             pressed={filters.category === "all"}
             onClick={() => patch({ category: "all", topic: "all" })}
@@ -178,6 +188,7 @@ export function Library({ questions }: { questions: Question[] }) {
           {GENERAL_CATEGORIES.map((category) => (
             <SubjectChip
               key={category}
+              icon={CATEGORY_ICONS[category]}
               label={`${category} · ${counts[category].toLocaleString("en-GB")}`}
               pressed={filters.category === category}
               onClick={() => patch({ category, topic: "all" })}
@@ -322,31 +333,6 @@ export function Library({ questions }: { questions: Question[] }) {
         )}
       </section>
     </div>
-  );
-}
-
-function SubjectChip({
-  label,
-  pressed,
-  onClick,
-}: {
-  label: string;
-  pressed: boolean;
-  onClick: () => void;
-}) {
-  return (
-    <button
-      type="button"
-      aria-pressed={pressed}
-      onClick={onClick}
-      className={`min-h-11 rounded-full border px-3.5 text-sm transition-colors ${
-        pressed
-          ? "border-ink bg-ink text-paper"
-          : "border-paper-edge bg-white/40 text-ink-soft hover:border-brass-deep"
-      }`}
-    >
-      {label}
-    </button>
   );
 }
 
