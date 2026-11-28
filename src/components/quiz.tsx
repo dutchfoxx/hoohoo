@@ -924,6 +924,20 @@ function Start({
           </div>
         </div>
 
+        <div className="mt-5 flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
+          <Label className={SETTING_LABEL}>Timer</Label>
+          <div className={SETTING_FIELD}>
+            <SegmentedSelector
+              value={timer}
+              ariaLabel="Round timer"
+              options={TIMERS.map((choice) => ({ value: choice.seconds, label: choice.label }))}
+              onChange={(seconds) =>
+                onSettings((current) => ({ ...current, timerSeconds: seconds }))
+              }
+            />
+          </div>
+        </div>
+
         <div className="mt-5 flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4">
           <Label className={SETTING_LABEL}>Difficulty</Label>
           <div className={SETTING_FIELD}>
@@ -965,20 +979,6 @@ function Start({
               values={[snapRoundCount(settings.count)]}
               min={10}
               max={50}
-            />
-          </div>
-        </div>
-
-        <div className="mt-5 flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
-          <Label className={SETTING_LABEL}>Timer</Label>
-          <div className={SETTING_FIELD}>
-            <SegmentedSelector
-              value={timer}
-              ariaLabel="Round timer"
-              options={TIMERS.map((choice) => ({ value: choice.seconds, label: choice.label }))}
-              onChange={(seconds) =>
-                onSettings((current) => ({ ...current, timerSeconds: seconds }))
-              }
             />
           </div>
         </div>
