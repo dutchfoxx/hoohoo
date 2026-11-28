@@ -304,10 +304,10 @@ function ScoreHud({ score, onCard = false }: { score: number; onCard?: boolean }
   return (
     <div className="relative shrink-0 min-w-[4.5rem] text-right" aria-live="polite">
       <p
-        className={`font-display text-2xl leading-none tabular-nums transition-colors duration-300 sm:text-3xl ${idle}`}
+        className={`font-display text-xl leading-none tabular-nums transition-colors duration-300 sm:text-2xl ${idle}`}
       >
         {formatPoints(shown)}
-        <span className={`ml-1.5 align-middle font-sans text-sm tracking-normal ${pts}`}>pts</span>
+        <span className={`ml-1 align-middle font-sans text-xs tracking-normal sm:text-sm ${pts}`}>pts</span>
       </p>
       {pop !== null && pop !== 0 ? (
         <p
@@ -543,9 +543,9 @@ export function Quiz() {
   const SubjectIcon = question ? subjectIcon(question) : Map;
 
   return (
-    <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col px-4 py-6 sm:px-6 sm:py-10">
-      <header className="mb-5 flex items-center justify-between gap-3 sm:mb-6">
-        <h1 className="font-display text-3xl leading-none text-chalk sm:text-[2.65rem]">The Snug</h1>
+    <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col px-4 py-5 sm:px-6 sm:py-8">
+      <header className="mb-4 flex items-center justify-between gap-3 sm:mb-5">
+        <h1 className="font-display text-[1.75rem] leading-none text-chalk sm:text-[2.35rem]">The Snug</h1>
         <div className="flex items-center gap-3">
           <HomeButton onClick={goHome} />
           <LanguageMenu />
@@ -585,7 +585,7 @@ export function Quiz() {
               </span>
             </p>
           </div>
-          <div className="p-5 sm:p-7">
+          <div className="p-4 sm:p-6">
             <div className="flex items-start justify-between gap-4">
               <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-1.5 text-xs tracking-[0.14em] text-brass-deep uppercase">
                 <span className="inline-flex items-center gap-1.5 font-medium">
@@ -610,7 +610,7 @@ export function Quiz() {
               </div>
               <ScoreHud key={round[0]?.id ?? "score"} score={scoreSoFar} onCard />
             </div>
-            <h2 className="font-display mt-4 text-[1.65rem] leading-snug text-ink sm:text-[1.875rem]">
+            <h2 className="font-display mt-3 text-[1.375rem] leading-snug text-ink sm:mt-4 sm:text-[1.5rem]">
               {question.prompt}
             </h2>
             {question.image ? <MapFigure src={question.image} /> : null}
@@ -636,29 +636,29 @@ export function Quiz() {
                       placeholder="Type the answer · Enter to pass"
                       onChange={(event) => setDraft(event.target.value)}
                       aria-describedby="answer-stake"
-                      className="min-h-[3.75rem]! h-auto! bg-white/50 py-3 pr-[6.5rem] pl-4 text-xl! sm:min-h-[4.25rem]! sm:py-4 sm:pr-36 sm:pl-5 sm:text-2xl!"
+                      className="min-h-11! h-auto! bg-white/50 py-2.5 pr-[6.25rem] pl-3.5 text-lg! sm:min-h-12! sm:py-3 sm:pr-32 sm:pl-4 sm:text-xl!"
                     />
                     <span id="answer-stake" className="sr-only">
                       A correct typed answer scores {typedStake} points.
                     </span>
                   </div>
                   <div className="mt-2.5 flex flex-col gap-2 sm:flex-row">
-                    <Button type="submit" className="h-11 flex-1 gap-2 text-base sm:h-12">
+                    <Button type="submit" className="h-10 flex-1 gap-2 text-sm sm:h-11 sm:text-base">
                       {draft.trim() ? (
-                        <SendHorizontal className="size-5" />
+                        <SendHorizontal className="size-4 sm:size-5" />
                       ) : (
-                        <SkipForward className="size-5" />
+                        <SkipForward className="size-4 sm:size-5" />
                       )}
                       {draft.trim() ? `Answer (${ptsLabel(typedStake)})` : `Pass (${ptsLabel(0)})`}
                     </Button>
                     <Button
                       type="button"
                       variant="outline"
-                      className="h-11 flex-1 gap-2 text-base sm:h-12 sm:max-w-56"
+                      className="h-10 flex-1 gap-2 text-sm sm:h-11 sm:max-w-56 sm:text-base"
                       title={`Four answers · ${formatSignedPoints(tierScore(question.difficulty).mcqCorrect)} if you are right, ${formatSignedPoints(tierScore(question.difficulty).mcqWrong)} if not`}
                       onClick={switchToChoices}
                     >
-                      <LayoutGrid className="size-5" />
+                      <LayoutGrid className="size-4 sm:size-5" />
                       <span className="inline-flex items-center gap-2">
                         <span>Multichoice</span>
                         <StakePill points={mcqStake} />
@@ -682,7 +682,7 @@ export function Quiz() {
                         key={option}
                         type="button"
                         variant="outline"
-                        className="h-auto min-h-11 whitespace-normal px-3 py-2.5 text-left text-base"
+                        className="h-auto min-h-10 whitespace-normal px-3 py-2 text-left text-sm sm:min-h-11 sm:py-2.5 sm:text-base"
                         title={`${formatSignedPoints(mcqStake)} if this is right`}
                         onClick={() => gradeChoice(option)}
                       >
@@ -696,10 +696,10 @@ export function Quiz() {
                   <Button
                     type="button"
                     variant="outline"
-                    className="mt-3 h-12 w-full gap-2 text-base"
+                    className="mt-3 h-10 w-full gap-2 text-sm sm:h-11 sm:text-base"
                     onClick={() => grade(true)}
                   >
-                    <SkipForward className="size-5" />
+                    <SkipForward className="size-4 sm:size-5" />
                     Pass ({ptsLabel(0)})
                   </Button>
                 </div>
@@ -711,14 +711,14 @@ export function Quiz() {
                   <Button
                     ref={nextRef}
                     type="button"
-                    className="h-11 w-full justify-center text-base sm:h-12"
+                    className="h-10 w-full justify-center text-sm sm:h-11 sm:text-base"
                     onClick={advance}
                   >
                     <span className="inline-flex items-center justify-center gap-2">
                       {lastQuestion ? (
-                        <Trophy className="size-5" />
+                        <Trophy className="size-4 sm:size-5" />
                       ) : (
-                        <ArrowRight className="size-5" />
+                        <ArrowRight className="size-4 sm:size-5" />
                       )}
                       <span>{lastQuestion ? "See the scores" : "Next"}</span>
                       {revealCountdown !== null ? (
@@ -770,7 +770,7 @@ function streakOf(marks: Mark[]): number {
 }
 
 function chipClass(on: boolean): string {
-  return `min-h-10 rounded-full border px-3 text-sm ${
+  return `min-h-9 rounded-full border px-2.5 text-xs sm:text-sm ${
     on ? "border-ink bg-ink text-paper" : "border-paper-edge text-ink-soft"
   }`;
 }
@@ -787,13 +787,13 @@ function SegmentedSelector<T extends string | number>({
   ariaLabel: string;
 }) {
   const segment = (on: boolean) =>
-    `inline-flex min-h-10 flex-1 items-center justify-center rounded-full px-2 text-sm transition-colors ${
+    `inline-flex min-h-9 flex-1 items-center justify-center rounded-full px-2 text-xs sm:text-sm transition-colors ${
       on ? "bg-ink text-paper shadow-sm" : "text-ink-soft hover:text-ink"
     }`;
 
   return (
     <div
-      className="inline-flex w-full rounded-full border border-paper-edge bg-white/40 p-1"
+      className="inline-flex w-full rounded-full border border-paper-edge bg-white/40 p-0.5"
       role="group"
       aria-label={ariaLabel}
     >
@@ -821,13 +821,13 @@ function PlayModeToggle({
 }) {
   const single = (playMode ?? "single") === "single";
   const segment = (on: boolean) =>
-    `inline-flex min-h-10 flex-1 items-center justify-center gap-1.5 rounded-full px-4 text-sm transition-colors ${
+    `inline-flex min-h-9 flex-1 items-center justify-center gap-1.5 rounded-full px-3 text-xs sm:text-sm transition-colors ${
       on ? "bg-ink text-paper shadow-sm" : "text-ink-soft hover:text-ink"
     }`;
 
   return (
     <div
-      className="inline-flex w-full rounded-full border border-paper-edge bg-white/40 p-1"
+      className="inline-flex w-full rounded-full border border-paper-edge bg-white/40 p-0.5"
       role="group"
       aria-label="Play mode"
     >
@@ -853,8 +853,10 @@ function PlayModeToggle({
   );
 }
 
-const START_CONTROL_COLUMN =
-  "w-full min-w-[18rem] flex-1 basis-96 max-w-2xl sm:ml-auto sm:max-w-[min(32rem,calc(100vw-3rem))]";
+const SETTING_LABEL =
+  "w-[5.25rem] shrink-0 pt-1.5 text-xs font-semibold tracking-[0.1em] text-ink-soft uppercase sm:w-24";
+const SETTING_FIELD = "min-w-0 w-full flex-1 sm:max-w-[17.5rem] sm:ml-auto";
+const SECTION_TITLE = "font-display text-lg text-ink sm:text-xl";
 
 function Start({
   settings,
@@ -880,10 +882,10 @@ function Start({
 
   return (
     <div className="flex flex-col gap-4">
-      <section className="paper rounded-2xl p-5 sm:p-7">
-        <div className="flex flex-wrap items-center justify-between gap-4">
-          <Label className="font-display shrink-0 text-2xl text-ink">Mode</Label>
-          <div className={START_CONTROL_COLUMN}>
+      <section className="paper rounded-2xl p-4 sm:p-6">
+        <div className="flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4">
+          <Label className={SETTING_LABEL}>Mode</Label>
+          <div className={SETTING_FIELD}>
             <PlayModeToggle
               playMode={settings.playMode ?? "single"}
               onChange={(playMode) => onSettings((current) => ({ ...current, playMode }))}
@@ -891,9 +893,9 @@ function Start({
           </div>
         </div>
 
-        <div className="mt-6 flex flex-wrap items-start justify-between gap-4">
-          <Label className="font-display shrink-0 text-2xl text-ink">Difficulty</Label>
-          <div className={START_CONTROL_COLUMN}>
+        <div className="mt-5 flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4">
+          <Label className={SETTING_LABEL}>Difficulty</Label>
+          <div className={SETTING_FIELD}>
             <Slider
               min={1}
               max={MAX_DIFFICULTY}
@@ -919,9 +921,9 @@ function Start({
           </div>
         </div>
 
-        <div className="mt-6 flex flex-wrap items-start justify-between gap-4">
-          <Label className="font-display shrink-0 text-2xl text-ink">Questions</Label>
-          <div className={START_CONTROL_COLUMN}>
+        <div className="mt-5 flex flex-col gap-2 sm:flex-row sm:items-start sm:gap-4">
+          <Label className={SETTING_LABEL}>Questions</Label>
+          <div className={SETTING_FIELD}>
             <Slider
               min={10}
               max={50}
@@ -944,9 +946,9 @@ function Start({
           </div>
         </div>
 
-        <div className="mt-6 flex flex-wrap items-center justify-between gap-4">
-          <Label className="font-display shrink-0 text-2xl text-ink">Timer</Label>
-          <div className={START_CONTROL_COLUMN}>
+        <div className="mt-5 flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4">
+          <Label className={SETTING_LABEL}>Timer</Label>
+          <div className={SETTING_FIELD}>
             <SegmentedSelector
               value={timer}
               ariaLabel="Round timer"
@@ -958,11 +960,11 @@ function Start({
           </div>
         </div>
 
-        <hr className="mt-8 border-paper-edge" />
+        <hr className="mt-6 border-paper-edge" />
 
-        <div className="mt-8 flex items-baseline justify-between gap-3">
-          <h2 className="font-display text-2xl text-ink">Subjects</h2>
-          <div className="flex gap-3 text-sm">
+        <div className="mt-6 flex items-baseline justify-between gap-3">
+          <h2 className={SECTION_TITLE}>Subjects</h2>
+          <div className="flex gap-2 text-xs sm:text-sm">
             <button
               type="button"
               className="text-ink-soft underline-offset-4 hover:underline"
@@ -981,7 +983,7 @@ function Start({
             </button>
           </div>
         </div>
-        <div className="mt-4 flex flex-wrap gap-2">
+        <div className="mt-3 flex flex-wrap gap-1.5 sm:gap-2">
           {GENERAL_CATEGORIES.map((category) => (
             <SubjectChip
               key={category}
@@ -993,9 +995,9 @@ function Start({
           ))}
         </div>
 
-        <div className="mt-8 flex items-baseline justify-between gap-3">
-          <h2 className="font-display text-2xl text-ink">Images</h2>
-          <div className="flex gap-3 text-sm">
+        <div className="mt-6 flex items-baseline justify-between gap-3">
+          <h2 className={SECTION_TITLE}>Images</h2>
+          <div className="flex gap-2 text-xs sm:text-sm">
             <button
               type="button"
               className="text-ink-soft underline-offset-4 hover:underline"
@@ -1012,7 +1014,7 @@ function Start({
             </button>
           </div>
         </div>
-        <div className="mt-4 flex flex-wrap gap-2">
+        <div className="mt-3 flex flex-wrap gap-1.5 sm:gap-2">
           {IMAGE_TOPICS.map((topic) => (
             <SubjectChip
               key={topic}
@@ -1024,9 +1026,9 @@ function Start({
           ))}
         </div>
 
-        <div className="mt-8 flex items-baseline justify-between gap-3">
-          <h2 className="font-display text-2xl text-ink">Maps</h2>
-          <div className="flex gap-3 text-sm">
+        <div className="mt-6 flex items-baseline justify-between gap-3">
+          <h2 className={SECTION_TITLE}>Maps</h2>
+          <div className="flex gap-2 text-xs sm:text-sm">
             <button
               type="button"
               className="text-ink-soft underline-offset-4 hover:underline"
@@ -1043,7 +1045,7 @@ function Start({
             </button>
           </div>
         </div>
-        <div className="mt-4 flex flex-wrap gap-2">
+        <div className="mt-3 flex flex-wrap gap-1.5 sm:gap-2">
           {MAP_TOPICS.map((topic) => (
             <SubjectChip
               key={topic}
@@ -1055,15 +1057,15 @@ function Start({
           ))}
         </div>
 
-        <hr className="mt-8 border-paper-edge" />
+        <hr className="mt-6 border-paper-edge" />
 
         <Button
           type="button"
-          className="mt-8 h-12 w-full gap-2 text-base"
+          className="mt-6 h-11 w-full gap-2 text-sm sm:text-base"
           disabled={pool === 0}
           onClick={onStart}
         >
-          {pool > 0 ? <Play className="size-5" aria-hidden /> : null}
+          {pool > 0 ? <Play className="size-4 sm:size-5" aria-hidden /> : null}
           {pool === 0
             ? "Choose at least one subject"
             : `Start ${deal} question${deal === 1 ? "" : "s"}`}
@@ -1078,8 +1080,8 @@ function Reveal({ mark }: { mark: Mark }) {
 
   return (
     <div className="rise border-t border-paper-edge pt-4" aria-live="polite">
-      <p className={`font-display text-xl sm:text-2xl ${tone(mark.status)}`}>{verdictCopy(mark)}</p>
-      <p className="mt-2 text-base leading-snug text-ink sm:text-lg">{answer}</p>
+      <p className={`font-display text-lg sm:text-xl ${tone(mark.status)}`}>{verdictCopy(mark)}</p>
+      <p className="mt-1.5 text-sm leading-snug text-ink sm:text-base">{answer}</p>
       {mark.input && mark.status !== "correct" ? (
         <p className="mt-1 text-sm text-ink-soft">You wrote “{mark.input}”.</p>
       ) : null}
@@ -1107,30 +1109,30 @@ function Results({
 
   return (
     <div className="flex flex-col gap-4">
-      <section className="board rounded-sm px-5 py-7 text-center sm:px-8">
-        <p className="text-xs tracking-[0.28em] text-brass uppercase">The scores</p>
-        <p className="font-display mt-2 text-6xl text-chalk">
+      <section className="board rounded-sm px-4 py-6 text-center sm:px-7 sm:py-7">
+        <p className="text-[0.6875rem] tracking-[0.22em] text-brass uppercase">The scores</p>
+        <p className="font-display mt-1.5 text-5xl text-chalk sm:text-6xl">
           {formatPoints(earned)}
-          <span className="text-3xl text-chalk/60"> / {formatPoints(available)}</span>
+          <span className="text-2xl text-chalk/60 sm:text-3xl"> / {formatPoints(available)}</span>
         </p>
-        <p className="font-display mt-3 text-2xl text-chalk">{scoreLine(earned, available)}</p>
+        <p className="font-display mt-2 text-lg text-chalk sm:text-xl">{scoreLine(earned, available)}</p>
       </section>
-      <section className="paper rounded-2xl p-5 sm:p-7">
-        <div className="flex flex-col gap-3 sm:flex-row">
-          <Button type="button" className="h-12 flex-1 text-base" onClick={onAgain}>
+      <section className="paper rounded-2xl p-4 sm:p-6">
+        <div className="flex flex-col gap-2 sm:flex-row">
+          <Button type="button" className="h-10 flex-1 text-sm sm:h-11 sm:text-base" onClick={onAgain}>
             Same settings, new questions
           </Button>
-          <Button type="button" variant="outline" className="h-12 text-base sm:w-40" onClick={onSetup}>
+          <Button type="button" variant="outline" className="h-10 text-sm sm:h-11 sm:w-40 sm:text-base" onClick={onSetup}>
             Change the mix
           </Button>
         </div>
-        <div className="mt-6 flex items-center justify-between gap-3">
-          <h2 className="font-display text-2xl text-ink">Review</h2>
+        <div className="mt-5 flex items-center justify-between gap-3">
+          <h2 className="font-display text-lg text-ink sm:text-xl">Review</h2>
           <button
             type="button"
             aria-pressed={missedOnly}
             onClick={() => onMissedOnly(!missedOnly)}
-            className={`min-h-10 rounded-full border px-3 text-sm ${
+            className={`min-h-9 rounded-full border px-2.5 text-xs sm:text-sm ${
               missedOnly ? "border-ink bg-ink text-paper" : "border-paper-edge text-ink-soft"
             }`}
           >

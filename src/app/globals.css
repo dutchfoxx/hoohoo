@@ -149,8 +149,8 @@
 
 .chrome-circle {
   display: inline-flex;
-  height: 3.375rem;
-  width: 3.375rem;
+  height: 2.75rem;
+  width: 2.75rem;
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
