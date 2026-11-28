@@ -478,6 +478,30 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
     return () => window.clearTimeout(id);
   }, [multi]);
 
+  const openingTable = useRef(false);
+
+  function ensureMultiTable() {
+    if (screen !== "start" || !multi || table || openingTable.current) return;
+    openingTable.current = true;
+    setTableBusy(true);
+    setTableError(null);
+    void openTable()
+      .then((created) => setTable(created))
+      .catch((error) => {
+        setTableError(error instanceof Error ? error.message : "Could not open a table.");
+      })
+      .finally(() => {
+        openingTable.current = false;
+        setTableBusy(false);
+      });
+  }
+
+  useEffect(() => {
+    if (screen !== "start" || !multi || table) return;
+    const id = window.setTimeout(() => ensureMultiTable(), 0);
+    return () => window.clearTimeout(id);
+  }, [screen, multi, table]);
+
   useEffect(() => {
     if (!table) {
       const id = window.setTimeout(() => setRoomPlayers([]), 0);
@@ -778,19 +802,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
   }
 
   async function openOrBegin() {
-    if (multi && !table) {
-      setTableBusy(true);
-      setTableError(null);
-      try {
-        const created = await openTable();
-        setTable(created);
-      } catch (error) {
-        setTableError(error instanceof Error ? error.message : "Could not open a table.");
-      } finally {
-        setTableBusy(false);
-      }
-      return;
-    }
+    if (multi && !table) return;
     await begin();
   }
 
@@ -871,26 +883,6 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
     setRevealed({ question, input: "", status: "passed", mode: "type" });
   }
 
-  async function changeHostPlays(on: boolean) {
-    if (!table) return;
-    try {
-      await postRoom(table.code, { type: "HOST_PLAYS", hostSecret: table.hostSecret, on });
-      if (on) {
-        const joined = await postRoom(table.code, {
-          type: "JOIN",
-          playerName: "Host",
-          playerId: hostPlayerId ?? undefined,
-        });
-        if (joined.playerId) setHostPlayerId(joined.playerId);
-      } else if (hostPlayerId) {
-        await postRoom(table.code, { type: "KICK", hostSecret: table.hostSecret, playerId: hostPlayerId });
-        setHostPlayerId(null);
-      }
-    } catch {
-      setTableError("Could not update the host stool.");
-    }
-  }
-
   function goHome() {
     setScreen("start");
     window.scrollTo({ top: 0 });
@@ -927,11 +919,8 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
           table={
             table ? (
               <PubTable
-                code={table.code}
                 joinUrl={table.joinUrl}
                 players={roomPlayers}
-                hostPlays={hostPlays}
-                onHostPlays={(on) => void changeHostPlays(on)}
                 onKick={(playerId) => {
                   void postRoom(table.code, {
                     type: "KICK",
@@ -946,6 +935,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
           onToggleImage={toggleImageTopic}
           onToggleTopic={toggleMapTopic}
           onSettings={updateSettings}
+          onMultiTable={ensureMultiTable}
           onStart={() => void openOrBegin()}
         />
       ) : null}
@@ -1380,6 +1370,7 @@ function Start({
   onToggleImage,
   onToggleTopic,
   onSettings,
+  onMultiTable,
   onStart,
 }: {
   settings: RoundSettings;
@@ -1392,6 +1383,7 @@ function Start({
   onToggleImage: (topic: ImageTopic) => void;
   onToggleTopic: (topic: MapTopic) => void;
   onSettings: (next: RoundSettings | ((current: RoundSettings) => RoundSettings)) => void;
+  onMultiTable: () => void;
   onStart: () => void;
 }) {
   const low = Math.min(settings.minDifficulty, settings.maxDifficulty);
@@ -1407,7 +1399,10 @@ function Start({
           <div className={SETTING_FIELD}>
             <PlayModeToggle
               playMode={settings.playMode ?? "single"}
-              onChange={(playMode) => onSettings((current) => ({ ...current, playMode }))}
+              onChange={(playMode) => {
+                onSettings((current) => ({ ...current, playMode }));
+                if (playMode === "multi") onMultiTable();
+              }}
             />
           </div>
 
@@ -1571,19 +1566,17 @@ function Start({
         <Button
           type="button"
           className="mt-6 h-11 w-full gap-2 text-sm sm:text-base"
-          disabled={pool === 0 || startBusy}
+          disabled={pool === 0 || (startBusy && !hasTable) || ((settings.playMode ?? "single") === "multi" && !hasTable)}
           onClick={onStart}
         >
           {pool > 0 ? <Play className="size-4 sm:size-5" aria-hidden /> : null}
           {pool === 0
             ? "Choose at least one subject"
-            : (settings.playMode ?? "single") === "multi" && !hasTable
-              ? startBusy
-                ? "Opening a table…"
-                : "Open a table"
-              : (settings.playMode ?? "single") === "multi"
-                ? `Deal ${deal} question${deal === 1 ? "" : "s"}`
-                : `Start ${deal} question${deal === 1 ? "" : "s"}`}
+            : (settings.playMode ?? "single") === "multi"
+              ? startBusy && !hasTable
+                ? "Preparing join QR…"
+                : `Start multiplayer with ${deal} question${deal === 1 ? "" : "s"}`
+              : `Start ${deal} question${deal === 1 ? "" : "s"}`}
         </Button>
         {tableError ? <p className="mt-2 text-sm text-claret">{tableError}</p> : null}
       </section>
