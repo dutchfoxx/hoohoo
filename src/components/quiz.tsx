@@ -919,6 +919,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
           table={
             table ? (
               <PubTable
+                code={table.code}
                 joinUrl={table.joinUrl}
                 players={roomPlayers}
                 onKick={(playerId) => {
