@@ -704,6 +704,47 @@ function chipClass(on: boolean): string {
   }`;
 }
 
+function PlayModeToggle({
+  playMode,
+  onChange,
+}: {
+  playMode: PlayMode;
+  onChange: (mode: PlayMode) => void;
+}) {
+  const single = (playMode ?? "single") === "single";
+  const segment = (on: boolean) =>
+    `inline-flex min-h-10 flex-1 items-center justify-center gap-1.5 rounded-full px-4 text-sm transition-colors ${
+      on ? "bg-ink text-paper shadow-sm" : "text-ink-soft hover:text-ink"
+    }`;
+
+  return (
+    <div
+      className="inline-flex w-full min-w-[13rem] rounded-full border border-paper-edge bg-white/40 p-1 sm:w-auto"
+      role="group"
+      aria-label="Play mode"
+    >
+      <button
+        type="button"
+        aria-pressed={single}
+        className={segment(single)}
+        onClick={() => onChange("single")}
+      >
+        <User aria-hidden className="size-4 shrink-0" strokeWidth={1.75} />
+        Single
+      </button>
+      <button
+        type="button"
+        aria-pressed={!single}
+        className={segment(!single)}
+        onClick={() => onChange("multi")}
+      >
+        <Users aria-hidden className="size-4 shrink-0" strokeWidth={1.75} />
+        Multiplayer
+      </button>
+    </div>
+  );
+}
+
 function RoundOptions({
   settings,
   onSettings,
@@ -802,21 +843,43 @@ function Start({
   return (
     <div className="flex flex-col gap-4">
       <section className="paper rounded-2xl p-5 sm:p-7">
-        <h2 className="font-display text-2xl text-ink">Mode</h2>
-        <div className="mt-4 flex flex-wrap gap-2">
-          <SubjectChip
-            icon={User}
-            label="Single"
-            pressed={(settings.playMode ?? "single") === "single"}
-            onClick={() => onSettings((current) => ({ ...current, playMode: "single" }))}
-          />
-          <SubjectChip
-            icon={Users}
-            label="Multiplayer"
-            pressed={settings.playMode === "multi"}
-            onClick={() => onSettings((current) => ({ ...current, playMode: "multi" }))}
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <Label className="font-display text-2xl text-ink">Mode</Label>
+          <PlayModeToggle
+            playMode={settings.playMode ?? "single"}
+            onChange={(playMode) => onSettings((current) => ({ ...current, playMode }))}
           />
         </div>
+
+        <div className="mt-6">
+          <div className="flex items-baseline justify-between gap-3">
+            <Label className="font-display text-2xl text-ink">Difficulty</Label>
+            <p className="text-right text-sm text-ink-soft">
+              {low === high ? low : `${low}–${high}`} · {bandLabel(low, high)}
+            </p>
+          </div>
+          <Slider
+            min={1}
+            max={MAX_DIFFICULTY}
+            step={1}
+            minStepsBetweenValues={0}
+            value={[low, high]}
+            onValueChange={(value) => {
+              const [minDifficulty, maxDifficulty] = numbers(value);
+              if (minDifficulty && maxDifficulty) {
+                onSettings((current) => ({ ...current, minDifficulty, maxDifficulty }));
+              }
+            }}
+            className="mt-4"
+            aria-label="Difficulty range"
+          />
+          <div className="mt-4 flex justify-between text-xs text-ink-soft">
+            <span>Level 1</span>
+            <span>Level 5</span>
+          </div>
+        </div>
+
+        <hr className="mt-8 border-paper-edge" />
 
         <div className="mt-8 flex items-baseline justify-between gap-3">
           <h2 className="font-display text-2xl text-ink">General</h2>
@@ -870,9 +933,6 @@ function Start({
             </button>
           </div>
         </div>
-        <p className="mt-2 text-sm text-ink-soft">
-          Who is this, what landmark, which flag, which painting.
-        </p>
         <div className="mt-4 flex flex-wrap gap-2">
           {IMAGE_TOPICS.map((topic) => (
             <SubjectChip
@@ -904,9 +964,6 @@ function Start({
             </button>
           </div>
         </div>
-        <p className="mt-2 text-sm text-ink-soft">
-          Unlabelled maps. Name the country, outline, capital, river, or lake.
-        </p>
         <div className="mt-4 flex flex-wrap gap-2">
           {MAP_TOPICS.map((topic) => (
             <SubjectChip
@@ -917,34 +974,6 @@ function Start({
               onClick={() => onToggleTopic(topic)}
             />
           ))}
-        </div>
-
-        <div className="mt-8">
-          <div className="flex items-baseline justify-between gap-3">
-            <Label className="font-display text-2xl text-ink">Difficulty</Label>
-            <p className="text-right text-sm text-ink-soft">
-              {low === high ? low : `${low}–${high}`} · {bandLabel(low, high)}
-            </p>
-          </div>
-          <Slider
-            min={1}
-            max={MAX_DIFFICULTY}
-            step={1}
-            minStepsBetweenValues={0}
-            value={[low, high]}
-            onValueChange={(value) => {
-              const [minDifficulty, maxDifficulty] = numbers(value);
-              if (minDifficulty && maxDifficulty) {
-                onSettings((current) => ({ ...current, minDifficulty, maxDifficulty }));
-              }
-            }}
-            className="mt-4"
-            aria-label="Difficulty range"
-          />
-          <div className="mt-4 flex justify-between text-xs text-ink-soft">
-            <span>Level 1</span>
-            <span>Level 5</span>
-          </div>
         </div>
 
         <div className="mt-8 flex gap-2">
