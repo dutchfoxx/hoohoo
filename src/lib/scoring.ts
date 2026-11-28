@@ -37,6 +37,16 @@ export function maxPointsFor(difficulty: number): number {
   return tierScore(difficulty).typedCorrect;
 }
 
+/** Visual tier for stake pills — driven by points on offer, not question difficulty. */
+export function stakeColorTier(points: number): 1 | 2 | 3 | 4 | 5 {
+  const stake = Math.max(0, points);
+  if (stake <= 10) return 1;
+  if (stake <= 20) return 2;
+  if (stake <= 30) return 3;
+  if (stake <= 50) return 4;
+  return 5;
+}
+
 /** Points on offer for a correct answer in the current mode. */
 export function stakePoints(difficulty: number, mode: AnswerMode): number {
   const tier = tierScore(difficulty);

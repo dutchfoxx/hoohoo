@@ -40,6 +40,7 @@ import {
   formatSignedPoints,
   markPoints,
   maxPointsFor,
+  stakeColorTier,
   stakePoints,
   tierScore,
   type AnswerMode,
@@ -222,25 +223,15 @@ function ptsLabel(value: number): string {
 
 const JACKPOT_STAKE = stakePoints(5, "type");
 
-function stakePillClass(level: number, points: number): string {
-  const clamped = Math.min(5, Math.max(1, Math.round(level)));
+function stakePillClass(points: number): string {
+  const tier = stakeColorTier(points);
   const jackpot = points === JACKPOT_STAKE ? " stake-pill-jackpot" : "";
-  return `stake-pill stake-pill-compact stake-pill-${clamped}${jackpot}`;
+  return `stake-pill stake-pill-compact stake-pill-${tier}${jackpot}`;
 }
 
-function StakePill({
-  points,
-  difficulty,
-  className = "",
-}: {
-  points: number;
-  difficulty: number;
-  className?: string;
-}) {
+function StakePill({ points, className = "" }: { points: number; className?: string }) {
   const label = points > 0 ? `${formatSignedPoints(points)} pts` : "0 pts";
-  return (
-    <span className={`${stakePillClass(difficulty, points)} tabular-nums ${className}`}>{label}</span>
-  );
+  return <span className={`${stakePillClass(points)} tabular-nums ${className}`}>{label}</span>;
 }
 
 function subjectIcon(question: Question): LucideIcon {
@@ -631,7 +622,6 @@ export function Quiz() {
                   <div className="relative">
                     <StakePill
                       points={typedStake}
-                      difficulty={question.difficulty}
                       className="pointer-events-none absolute top-1/2 right-3 z-10 -translate-y-1/2 select-none sm:right-4"
                     />
                     <Input
@@ -670,7 +660,7 @@ export function Quiz() {
                       <LayoutGrid className="size-5" />
                       <span className="inline-flex items-center gap-2">
                         <span>Multichoice</span>
-                        <StakePill points={mcqStake} difficulty={question.difficulty} />
+                        <StakePill points={mcqStake} />
                       </span>
                     </Button>
                   </div>
@@ -697,7 +687,7 @@ export function Quiz() {
                       >
                         <span className="flex w-full items-center justify-between gap-3">
                           <span className="min-w-0 flex-1">{option}</span>
-                          <StakePill points={mcqStake} difficulty={question.difficulty} className="shrink-0" />
+                          <StakePill points={mcqStake} className="shrink-0" />
                         </span>
                       </Button>
                     ))}
