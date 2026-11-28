@@ -937,11 +937,6 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
   const mcqStake = question ? stakePoints(question.difficulty, "choice") : 0;
   const lastQuestion = index + 1 >= round.length;
   const topicIcon = question ? subjectIcon(question) : MapIcon;
-  const cardStake = question
-    ? answerMode === "choice"
-      ? mcqStake
-      : typedStake
-    : 0;
 
   return (
     <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col px-4 py-5 sm:px-6 sm:py-8">
@@ -1012,11 +1007,11 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
           </div>
           <div className="p-4 sm:p-6">
             <div className="flex items-start justify-between gap-3">
-              <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-1 text-sm tracking-[0.12em] text-brass-deep uppercase sm:text-base">
+              <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-1 text-[0.9375rem] tracking-[0.1em] text-brass-deep uppercase sm:text-lg">
                 <span className="inline-flex items-center gap-2 font-semibold text-ink">
                   {createElement(topicIcon, {
                     "aria-hidden": true,
-                    className: "size-4 shrink-0 sm:size-[1.15rem]",
+                    className: "size-[1.05rem] shrink-0 sm:size-5",
                     strokeWidth: 1.85,
                   })}
                   {subjectLine(question)}
@@ -1027,10 +1022,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
                   </span>
                 ) : null}
               </div>
-              <div className="flex shrink-0 items-start gap-2">
-                <StakePill points={cardStake} level={question.difficulty} stacked className="shrink-0" />
-                <ScoreHud key={round[0]?.id ?? "score"} score={scoreSoFar} onCard />
-              </div>
+              <ScoreHud key={round[0]?.id ?? "score"} score={scoreSoFar} onCard />
             </div>
             <h2 className="font-display mt-2.5 text-[1.375rem] leading-snug text-ink sm:mt-3 sm:text-[1.5rem]">
               {question.prompt}
@@ -1108,6 +1100,12 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
                     Your answer — {typedStake} points if correct
                   </Label>
                   <div className="relative">
+                    <StakePill
+                      points={typedStake}
+                      level={question.difficulty}
+                      stacked
+                      className="pointer-events-none absolute top-1/2 right-2.5 z-10 -translate-y-1/2 select-none sm:right-3"
+                    />
                     <Input
                       ref={inputRef}
                       id="answer"
@@ -1119,10 +1117,10 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
                       placeholder="Type the answer · Enter to pass"
                       onChange={(event) => setDraft(event.target.value)}
                       aria-describedby="answer-stake"
-                      className="min-h-11! h-auto! bg-white/50 py-2.5 pl-3.5 text-lg! sm:min-h-12! sm:py-3 sm:pl-4 sm:text-xl!"
+                      className="min-h-11! h-auto! bg-white/50 py-2.5 pr-[5.75rem] pl-3.5 text-lg! sm:min-h-12! sm:py-3 sm:pr-[6.5rem] sm:pl-4 sm:text-xl!"
                     />
                     <span id="answer-stake" className="sr-only">
-                      A correct typed answer scores {typedStake} points.
+                      Level {question.difficulty}. A correct typed answer scores {typedStake} points.
                     </span>
                   </div>
                   <div className="mt-2.5 flex flex-col gap-2 sm:flex-row">
@@ -1148,6 +1146,9 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
                 </form>
               ) : (
                 <div className="mt-5">
+                  <div className="mb-2 flex justify-end">
+                    <StakePill points={mcqStake} level={question.difficulty} stacked />
+                  </div>
                   {tierScore(question.difficulty).mcqWrong < 0 ? (
                     <p className="mb-2 text-xs text-ink-soft">
                       Wrong pick scores{" "}
