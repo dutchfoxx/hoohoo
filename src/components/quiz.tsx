@@ -177,13 +177,6 @@ function numbers(value: number | readonly number[]): number[] {
   return typeof value === "number" ? [value] : [...value];
 }
 
-function bandLabel(min: number, max: number): string {
-  const low = Math.min(min, max);
-  const high = Math.max(min, max);
-  if (low === high) return `${difficultyLabel(low)} only`;
-  return `${difficultyLabel(low)} through ${difficultyLabel(high)}`;
-}
-
 function pointsOf(mark: Mark): number {
   return markPoints({
     status: mark.status,
@@ -850,31 +843,31 @@ function Start({
           />
         </div>
 
-        <div className="mt-6">
-          <div className="flex items-baseline justify-between gap-3">
-            <Label className="font-display text-2xl text-ink">Difficulty</Label>
-            <p className="text-right text-sm text-ink-soft">
-              {low === high ? low : `${low}–${high}`} · {bandLabel(low, high)}
-            </p>
-          </div>
-          <Slider
-            min={1}
-            max={MAX_DIFFICULTY}
-            step={1}
-            minStepsBetweenValues={0}
-            value={[low, high]}
-            onValueChange={(value) => {
-              const [minDifficulty, maxDifficulty] = numbers(value);
-              if (minDifficulty && maxDifficulty) {
-                onSettings((current) => ({ ...current, minDifficulty, maxDifficulty }));
-              }
-            }}
-            className="mt-4"
-            aria-label="Difficulty range"
-          />
-          <div className="mt-4 flex justify-between text-xs text-ink-soft">
-            <span>Level 1</span>
-            <span>Level 5</span>
+        <div className="mt-6 flex flex-wrap items-start justify-between gap-4">
+          <Label className="font-display text-2xl text-ink">Difficulty</Label>
+          <div className="w-full min-w-[13rem] sm:w-56">
+            <Slider
+              min={1}
+              max={MAX_DIFFICULTY}
+              step={1}
+              minStepsBetweenValues={0}
+              value={[low, high]}
+              onValueChange={(value) => {
+                const [minDifficulty, maxDifficulty] = numbers(value);
+                if (minDifficulty && maxDifficulty) {
+                  onSettings((current) => ({ ...current, minDifficulty, maxDifficulty }));
+                }
+              }}
+              className="w-full"
+              aria-label="Difficulty range"
+            />
+            <div className="pointer-events-none flex justify-between px-0.5 text-[0.6875rem] tabular-nums text-ink-soft">
+              {Array.from({ length: MAX_DIFFICULTY }, (_, index) => (
+                <span key={index + 1} className="w-0 text-center">
+                  <span className="relative left-1/2 -translate-x-1/2">{index + 1}</span>
+                </span>
+              ))}
+            </div>
           </div>
         </div>
 
