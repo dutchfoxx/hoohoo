@@ -263,6 +263,7 @@ describe("question bank", () => {
     atLeast("gk:zarf", 5);
     atLeast("treaty:picquigny", 5);
     atLeast("lit:waste-land", 5);
+    atLeast("nat:monarch-butterfly", 4);
     atLeast("maps:country:btn", 4);
     atLeast("maps:country:lso", 4);
     atLeast("maps:outline:btn", 4);
