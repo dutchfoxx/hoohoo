@@ -286,8 +286,26 @@ function stakePillClass(points: number): string {
   return `stake-pill stake-pill-compact stake-pill-${tier}${jackpot}`;
 }
 
-function StakePill({ points, className = "" }: { points: number; className?: string }) {
+function StakePill({
+  points,
+  level,
+  stacked = false,
+  className = "",
+}: {
+  points: number;
+  level?: number;
+  stacked?: boolean;
+  className?: string;
+}) {
   const label = points > 0 ? `${formatSignedPoints(points)} pts` : "0 pts";
+  if (stacked && level != null) {
+    return (
+      <span className={`${stakePillClass(points)} stake-pill-stack tabular-nums ${className}`}>
+        <span className="stake-pill-level">Level {level}</span>
+        <span className="stake-pill-points">{label}</span>
+      </span>
+    );
+  }
   return <span className={`${stakePillClass(points)} tabular-nums ${className}`}>{label}</span>;
 }
 
@@ -919,6 +937,11 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
   const mcqStake = question ? stakePoints(question.difficulty, "choice") : 0;
   const lastQuestion = index + 1 >= round.length;
   const topicIcon = question ? subjectIcon(question) : MapIcon;
+  const cardStake = question
+    ? answerMode === "choice"
+      ? mcqStake
+      : typedStake
+    : 0;
 
   return (
     <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col px-4 py-5 sm:px-6 sm:py-8">
@@ -988,27 +1011,28 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
             </p>
           </div>
           <div className="p-4 sm:p-6">
-            <div className="flex items-start justify-between gap-4">
-              <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-1.5 text-xs tracking-[0.14em] text-brass-deep uppercase">
-                <span className="inline-flex items-center gap-1.5 font-medium">
+            <div className="flex items-start justify-between gap-3">
+              <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-1 text-sm tracking-[0.12em] text-brass-deep uppercase sm:text-base">
+                <span className="inline-flex items-center gap-2 font-semibold text-ink">
                   {createElement(topicIcon, {
                     "aria-hidden": true,
-                    className: "size-3.5 shrink-0",
+                    className: "size-4 shrink-0 sm:size-[1.15rem]",
                     strokeWidth: 1.85,
                   })}
                   {subjectLine(question)}
                 </span>
-                <span className="text-ink-soft/70" aria-hidden>
-                  ·
-                </span>
-                <span>{difficultyLabel(question.difficulty)}</span>
                 {streak >= 2 ? (
-                  <span className="font-sans tracking-normal text-moss">{streak} in a row</span>
+                  <span className="text-xs font-sans font-medium tracking-normal text-moss sm:text-sm">
+                    {streak} in a row
+                  </span>
                 ) : null}
               </div>
-              <ScoreHud key={round[0]?.id ?? "score"} score={scoreSoFar} onCard />
+              <div className="flex shrink-0 items-start gap-2">
+                <StakePill points={cardStake} level={question.difficulty} stacked className="shrink-0" />
+                <ScoreHud key={round[0]?.id ?? "score"} score={scoreSoFar} onCard />
+              </div>
             </div>
-            <h2 className="font-display mt-3 text-[1.375rem] leading-snug text-ink sm:mt-4 sm:text-[1.5rem]">
+            <h2 className="font-display mt-2.5 text-[1.375rem] leading-snug text-ink sm:mt-3 sm:text-[1.5rem]">
               {question.prompt}
             </h2>
             {table && (playerResults?.length || roomPlayers.length > 0) ? (
@@ -1084,10 +1108,6 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
                     Your answer — {typedStake} points if correct
                   </Label>
                   <div className="relative">
-                    <StakePill
-                      points={typedStake}
-                      className="pointer-events-none absolute top-1/2 right-3 z-10 -translate-y-1/2 select-none sm:right-4"
-                    />
                     <Input
                       ref={inputRef}
                       id="answer"
@@ -1099,7 +1119,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
                       placeholder="Type the answer · Enter to pass"
                       onChange={(event) => setDraft(event.target.value)}
                       aria-describedby="answer-stake"
-                      className="min-h-11! h-auto! bg-white/50 py-2.5 pr-[6.25rem] pl-3.5 text-lg! sm:min-h-12! sm:py-3 sm:pr-32 sm:pl-4 sm:text-xl!"
+                      className="min-h-11! h-auto! bg-white/50 py-2.5 pl-3.5 text-lg! sm:min-h-12! sm:py-3 sm:pl-4 sm:text-xl!"
                     />
                     <span id="answer-stake" className="sr-only">
                       A correct typed answer scores {typedStake} points.
@@ -1122,10 +1142,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
                       onClick={switchToChoices}
                     >
                       <LayoutGrid className="size-4 sm:size-5" />
-                      <span className="inline-flex items-center gap-2">
-                        <span>Multichoice</span>
-                        <StakePill points={mcqStake} />
-                      </span>
+                      Multichoice ({ptsLabel(mcqStake)})
                     </Button>
                   </div>
                 </form>
@@ -1149,10 +1166,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
                         title={`${formatSignedPoints(mcqStake)} if this is right`}
                         onClick={() => gradeChoice(option)}
                       >
-                        <span className="flex w-full items-center justify-between gap-3">
-                          <span className="min-w-0 flex-1">{option}</span>
-                          <StakePill points={mcqStake} className="shrink-0" />
-                        </span>
+                      {option}
                       </Button>
                     ))}
                   </div>
