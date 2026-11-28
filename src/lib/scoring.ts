@@ -10,18 +10,16 @@ export type RoundMark = {
 
 type TierScore = {
   typedCorrect: number;
-  typedWrong: number;
   mcqCorrect: number;
   mcqWrong: number;
 };
 
-/** Scaled option B: typed answers pay more; multichoice pays less and can go negative. */
 export const TIER_SCORES: Record<1 | 2 | 3 | 4 | 5, TierScore> = {
-  1: { typedCorrect: 20, typedWrong: 0, mcqCorrect: 10, mcqWrong: -5 },
-  2: { typedCorrect: 30, typedWrong: 0, mcqCorrect: 10, mcqWrong: -5 },
-  3: { typedCorrect: 50, typedWrong: 0, mcqCorrect: 20, mcqWrong: -10 },
-  4: { typedCorrect: 70, typedWrong: 0, mcqCorrect: 30, mcqWrong: -15 },
-  5: { typedCorrect: 100, typedWrong: 0, mcqCorrect: 40, mcqWrong: -20 },
+  1: { typedCorrect: 20, mcqCorrect: 10, mcqWrong: -5 },
+  2: { typedCorrect: 30, mcqCorrect: 10, mcqWrong: -5 },
+  3: { typedCorrect: 50, mcqCorrect: 20, mcqWrong: -10 },
+  4: { typedCorrect: 70, mcqCorrect: 30, mcqWrong: -15 },
+  5: { typedCorrect: 100, mcqCorrect: 40, mcqWrong: -20 },
 };
 
 function clampTier(difficulty: number): 1 | 2 | 3 | 4 | 5 {
@@ -82,14 +80,13 @@ export function markPoints(mark: RoundMark): number {
     return mark.mode === "choice" ? tier.mcqCorrect : tier.typedCorrect;
   }
   if (mark.status === "wrong") {
-    return mark.mode === "choice" ? tier.mcqWrong : tier.typedWrong;
+    return mark.mode === "choice" ? tier.mcqWrong : 0;
   }
   return 0;
 }
 
 export function formatPoints(total: number): string {
-  if (Number.isInteger(total)) return String(total);
-  return total.toFixed(1).replace(/\.0$/, "");
+  return String(Math.trunc(total));
 }
 
 export function formatSignedPoints(total: number): string {

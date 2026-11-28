@@ -136,14 +136,10 @@ function CapitalReveal({
   const targetLabelY = capital.y + (capital.y > guess.y ? 22 : -16);
 
   useEffect(() => {
-    if (!animate) {
-      setShown(points);
-      return;
-    }
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (reduced || points === 0) {
-      setShown(points);
-      return;
+    if (!animate || reduced || points === 0) {
+      const id = window.setTimeout(() => setShown(points), 0);
+      return () => window.clearTimeout(id);
     }
     let frame = 0;
     const started = performance.now();
@@ -236,9 +232,11 @@ export function PinMap({
 
   useEffect(() => {
     let cancelled = false;
-    setFailed(false);
-    setZoom(1);
-    setPan({ x: 0, y: 0 });
+    const reset = window.setTimeout(() => {
+      setFailed(false);
+      setZoom(1);
+      setPan({ x: 0, y: 0 });
+    }, 0);
     loadPinSvg(src)
       .then((parsed) => {
         if (!cancelled) setReady(parsed);
@@ -248,6 +246,7 @@ export function PinMap({
       });
     return () => {
       cancelled = true;
+      window.clearTimeout(reset);
     };
   }, [src]);
 

@@ -14,7 +14,7 @@ import {
 } from "./scoring.ts";
 
 describe("scoring matrix", () => {
-  it("pays typed answers on the scaled option B table", () => {
+  it("pays typed answers more than multichoice", () => {
     assert.equal(markPoints({ status: "correct", mode: "type", difficulty: 1 }), 20);
     assert.equal(markPoints({ status: "correct", mode: "type", difficulty: 2 }), 30);
     assert.equal(markPoints({ status: "correct", mode: "type", difficulty: 3 }), 50);

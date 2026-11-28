@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent, type ReactNode } from "react";
+import { createElement, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent, type ReactNode } from "react";
 import {
   ArrowRight,
   Brain,
@@ -15,10 +15,10 @@ import {
   Users,
   type LucideIcon,
 } from "lucide-react";
-import bank from "@/data/questions.json";
 import { FunFact } from "@/components/fun-fact";
 import { LanguageMenu } from "@/components/language-menu";
-import { MapFigure, MediaCredit, preloadPicture } from "@/components/map-figure";
+import { MediaCredit, QuestionFigure, preloadPicture } from "@/components/map-figure";
+import { CopyFeedbackButton, QuestionFeedback } from "@/components/question-feedback";
 import { PinMap, preloadPinMap } from "@/components/pin-map";
 import { PubTable } from "@/components/pub-table";
 import { SubjectChip } from "@/components/subject-chip";
@@ -27,14 +27,15 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Slider } from "@/components/ui/slider";
 import { buildFourChoices, isChoiceCorrect } from "@/lib/choices";
+import { dealQuestions } from "@/lib/deal-round";
 import { matchAnswer } from "@/lib/match";
 import {
-  dealRound,
   difficultyLabel,
   poolFor,
   scoreLine,
   subjectLine,
   type PlayMode,
+  type PoolCard,
   type RoundSettings,
   type TimerSeconds,
 } from "@/lib/quiz";
@@ -67,7 +68,6 @@ import { fetchAnswers, listenRoom, openTable, postRoom, type Table } from "@/lib
 import { gradeLockedAnswer, standingsFromResults, toPlayerResults } from "@/lib/multiplayer/grade";
 import type { ClientQuestion, PlayerResult, PublicPlayer, WireMessage } from "@/lib/multiplayer/protocol";
 
-const QUESTIONS = bank as Question[];
 const STORAGE_KEY = "whos-the-hoohoo-v1";
 const LEGACY_STORAGE_KEYS = ["last-orders-v1", "the-snug-v5"];
 const REVEAL_AUTO_ADVANCE_SECONDS = 10;
@@ -167,6 +167,8 @@ function parseSettings(raw: string): RoundSettings | null {
       !Number.isInteger(minDifficulty) ||
       !Number.isInteger(maxDifficulty) ||
       minDifficulty < 1 ||
+      maxDifficulty < 1 ||
+      minDifficulty > MAX_DIFFICULTY ||
       maxDifficulty > MAX_DIFFICULTY
     ) {
       return null;
@@ -432,7 +434,7 @@ function ScoreHud({ score, onCard = false }: { score: number; onCard?: boolean }
   );
 }
 
-export function Quiz() {
+export function Quiz({ catalog }: { catalog: PoolCard[] }) {
   const settings = useSyncExternalStore(subscribeSettings, readSettings, serverSettings);
   const [screen, setScreen] = useState<Screen>("start");
   const [round, setRound] = useState<Question[]>([]);
@@ -443,8 +445,9 @@ export function Quiz() {
   const [answerMode, setAnswerMode] = useState<AnswerMode>("type");
   const [choiceOptions, setChoiceOptions] = useState<string[]>([]);
   const [missedOnly, setMissedOnly] = useState(false);
-  const [timer, setTimer] = useState<{ id: string; remaining: number; limit: number } | null>(null);
+  const [timer, setTimer] = useState<{ id: string; seconds: number; limit: number } | null>(null);
   const [revealCountdown, setRevealCountdown] = useState<number | null>(null);
+  const [feedbackOpen, setFeedbackOpen] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
   const nextRef = useRef<HTMLButtonElement>(null);
   const answerModeRef = useRef(answerMode);
@@ -570,7 +573,7 @@ export function Quiz() {
     }
     if (!revealed) return;
     nextRef.current?.focus();
-  }, [screen, index, revealed]);
+  }, [screen, index, revealed, answerMode]);
 
   function advance() {
     if (!revealed) return;
@@ -578,6 +581,7 @@ export function Quiz() {
     if (index + 1 >= round.length) {
       setMarks(nextMarks);
       setScreen("results");
+      setFeedbackOpen(false);
       setRevealed(null);
       setPlayerResults(null);
       const open = tableRef.current;
@@ -602,6 +606,7 @@ export function Quiz() {
     setMarks(nextMarks);
     setIndex(index + 1);
     setDraft("");
+    setFeedbackOpen(false);
     setRevealed(null);
     setPlayerResults(null);
     revealKeyRef.current = null;
@@ -626,26 +631,23 @@ export function Quiz() {
   useEffect(() => {
     if (screen !== "play" || !revealed) return;
     function onKey(event: KeyboardEvent) {
+      if (feedbackOpen) return;
       if (event.key !== "Enter" || event.repeat || event.isComposing) return;
       if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+      const target = event.target;
+      if (target instanceof HTMLTextAreaElement) return;
       event.preventDefault();
       advanceRef.current();
     }
     window.addEventListener("keydown", onKey, true);
     return () => window.removeEventListener("keydown", onKey, true);
-  }, [screen, revealed]);
+  }, [screen, revealed, feedbackOpen]);
 
   useEffect(() => {
-    if (screen !== "play" || !revealed) {
-      setRevealCountdown(null);
-      return;
-    }
-    if (table && playerResults === null) {
-      setRevealCountdown(null);
-      return;
-    }
+    if (screen !== "play" || !revealed || feedbackOpen) return;
+    if (table && playerResults === null) return;
     const end = Date.now() + REVEAL_AUTO_ADVANCE_SECONDS * 1000;
-    setRevealCountdown(REVEAL_AUTO_ADVANCE_SECONDS);
+    const arm = window.setTimeout(() => setRevealCountdown(REVEAL_AUTO_ADVANCE_SECONDS), 0);
     const tick = window.setInterval(() => {
       const left = Math.max(0, Math.ceil((end - Date.now()) / 1000));
       setRevealCountdown(left);
@@ -654,47 +656,51 @@ export function Quiz() {
         advanceRef.current();
       }
     }, 200);
-    return () => window.clearInterval(tick);
-  }, [screen, revealed, index, table, playerResults]);
+    return () => {
+      window.clearTimeout(arm);
+      window.clearInterval(tick);
+    };
+  }, [screen, revealed, index, table, playerResults, feedbackOpen]);
 
   useEffect(() => {
     const limit = settings.timerSeconds ?? 0;
-    if (screen !== "play" || revealed || !question || limit <= 0) {
-      setTimer(null);
-      return;
-    }
+    if (screen !== "play" || revealed || !question || limit <= 0) return;
     const questionId = question.id;
     const end = Date.now() + limit * 1000;
-    const tick = () => {
-      const remaining = Math.max(0, (end - Date.now()) / 1000);
-      setTimer({ id: questionId, remaining, limit });
-      if (remaining <= 0) {
+    const id = window.setInterval(() => {
+      const seconds = Math.max(0, Math.ceil((end - Date.now()) / 1000));
+      setTimer({ id: questionId, seconds, limit });
+      if (seconds <= 0) {
+        window.clearInterval(id);
         setRevealed({
           question,
           input: "",
           status: "timed",
           mode: answerModeRef.current,
         });
-        return false;
       }
-      return true;
-    };
-    tick();
-    const id = window.setInterval(() => {
-      if (!tick()) window.clearInterval(id);
-    }, 80);
+    }, 1000);
     return () => window.clearInterval(id);
   }, [screen, revealed, question, settings.timerSeconds]);
 
-  const pool = useMemo(() => poolFor(QUESTIONS, settings), [settings]);
+  const pool = useMemo(() => poolFor(catalog, settings), [catalog, settings]);
   const settled = revealed ? [...marks, revealed] : marks;
   const scoreSoFar = settled.reduce((sum, mark) => sum + pointsOf(mark), 0);
   const streak = streakOf(settled);
-  const remainingSeconds =
-    timer && question && timer.id === question.id && screen === "play" && !revealed
-      ? timer.remaining
-      : null;
-  const timerLimit = timer && remainingSeconds !== null ? timer.limit : 0;
+  const timerLimitNow = settings.timerSeconds ?? 0;
+  const timerLive = screen === "play" && !revealed && Boolean(question) && timerLimitNow > 0;
+  const remainingSeconds = timerLive
+    ? timer && question && timer.id === question.id
+      ? timer.seconds
+      : timerLimitNow
+    : null;
+  const shownCountdown =
+    revealed && !feedbackOpen && !(table && playerResults === null) ? revealCountdown : null;
+  const onFeedbackOpen = useCallback((open: boolean) => {
+    setFeedbackOpen(open);
+    if (!open) setRevealCountdown(REVEAL_AUTO_ADVANCE_SECONDS);
+  }, []);
+  const timerLimit = timerLive ? (timer?.limit ?? timerLimitNow) : 0;
   const timerUrgent =
     remainingSeconds !== null && timerLimit > 0
       ? remainingSeconds <= Math.max(4, timerLimit * 0.3)
@@ -735,7 +741,7 @@ export function Quiz() {
   }
 
   async function begin() {
-    const dealt = dealRound(QUESTIONS, settings);
+    const dealt = await dealQuestions(settings);
     if (dealt.length === 0) return;
     const open = tableRef.current;
     if (open) {
@@ -814,7 +820,7 @@ export function Quiz() {
   function switchToChoices() {
     if (!question || revealed) return;
     setAnswerMode("choice");
-    setChoiceOptions(buildFourChoices(question, QUESTIONS));
+    setChoiceOptions(buildFourChoices(question));
     setDraft("");
   }
 
@@ -893,7 +899,7 @@ export function Quiz() {
     : 0;
   const mcqStake = question ? stakePoints(question.difficulty, "choice") : 0;
   const lastQuestion = index + 1 >= round.length;
-  const SubjectIcon = question ? subjectIcon(question) : MapIcon;
+  const topicIcon = question ? subjectIcon(question) : MapIcon;
 
   return (
     <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col px-4 py-5 sm:px-6 sm:py-8">
@@ -967,7 +973,11 @@ export function Quiz() {
             <div className="flex items-start justify-between gap-4">
               <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-1.5 text-xs tracking-[0.14em] text-brass-deep uppercase">
                 <span className="inline-flex items-center gap-1.5 font-medium">
-                  <SubjectIcon aria-hidden className="size-3.5 shrink-0" strokeWidth={1.85} />
+                  {createElement(topicIcon, {
+                    "aria-hidden": true,
+                    className: "size-3.5 shrink-0",
+                    strokeWidth: 1.85,
+                  })}
                   {subjectLine(question)}
                 </span>
                 <span className="text-ink-soft/70" aria-hidden>
@@ -1025,7 +1035,7 @@ export function Quiz() {
                 onDrop={gradePinCapital}
               />
             ) : question.image ? (
-              <MapFigure src={question.image} badge={question.topic === "Brands"} />
+              <QuestionFigure src={question.image} badge={question.topic === "Brands"} />
             ) : null}
             {!revealed && table && !hostPlays ? (
               <div className="mt-5">
@@ -1187,18 +1197,18 @@ export function Quiz() {
                         <ArrowRight className="size-4 sm:size-5" />
                       )}
                       <span>{lastQuestion ? "See the scores" : "Next"}</span>
-                      {revealCountdown !== null ? (
+                      {shownCountdown !== null ? (
                         <span className="font-sans text-sm font-normal text-ink-soft">
-                          · {revealCountdown}s
+                          · {shownCountdown}s
                         </span>
                       ) : null}
                     </span>
                   </Button>
-                  {revealCountdown !== null ? (
+                  {shownCountdown !== null ? (
                     <div className="reveal-advance-bar pointer-events-none" aria-hidden>
                       <span
                         style={{
-                          width: `${(revealCountdown / REVEAL_AUTO_ADVANCE_SECONDS) * 100}%`,
+                          width: `${(shownCountdown / REVEAL_AUTO_ADVANCE_SECONDS) * 100}%`,
                         }}
                       />
                     </div>
@@ -1215,14 +1225,14 @@ export function Quiz() {
             aria-live="off"
             aria-valuemin={0}
             aria-valuemax={timerLimit}
-            aria-valuenow={Math.ceil(remainingSeconds)}
-            aria-valuetext={`${Math.ceil(remainingSeconds)} seconds left`}
+            aria-valuenow={remainingSeconds}
+            aria-valuetext={`${remainingSeconds} seconds left`}
           >
             <div
               className={`absolute inset-y-0 left-0 ${timerUrgent ? "bg-claret" : "bg-brass-deep/90"}`}
               style={{
                 width: `${Math.max(0, Math.min(100, (remainingSeconds / timerLimit) * 100))}%`,
-                transition: "width 80ms linear, background-color 350ms ease",
+                transition: "width 1s linear, background-color 350ms ease",
               }}
             />
             <p className="relative z-10 flex h-full items-center justify-center px-3 text-center">
@@ -1231,12 +1241,19 @@ export function Quiz() {
                   timerUrgent ? "text-claret" : "text-ink"
                 }`}
               >
-                {Math.ceil(remainingSeconds)}s
+                {remainingSeconds}s
               </span>
             </p>
           </div>
         ) : null}
-        {question.image ? <MediaCredit text={question.imageCredit} /> : null}
+        <div className="mt-2 flex items-start justify-between gap-3">
+          {revealed ? (
+            <QuestionFeedback key={question.id} question={question} onOpenChange={onFeedbackOpen} />
+          ) : (
+            <span />
+          )}
+          {question.image ? <MediaCredit text={question.imageCredit} /> : null}
+        </div>
         </div>
       ) : null}
 
@@ -1665,6 +1682,8 @@ function Results({
         </div>
         <div className="mt-5 flex items-center justify-between gap-3">
           <h2 className="font-display text-lg text-ink sm:text-xl">Review</h2>
+          <div className="flex items-center gap-2">
+            <CopyFeedbackButton />
           <button
             type="button"
             aria-pressed={missedOnly}
@@ -1675,6 +1694,7 @@ function Results({
           >
             Missed only
           </button>
+          </div>
         </div>
         {visible.length === 0 ? (
           <p className="mt-4 text-sm text-ink-soft">Nothing missed. Not a hoohoo in the room.</p>
@@ -1702,7 +1722,7 @@ function Results({
                   </>
                 ) : mark.question.image ? (
                   <>
-                    <MapFigure
+                    <QuestionFigure
                       src={mark.question.image}
                       compact
                       badge={mark.question.topic === "Brands"}
@@ -1719,6 +1739,9 @@ function Results({
                     : ""}
                 </p>
                 <FunFact text={mark.question.note} />
+                <div className="mt-2">
+                  <QuestionFeedback question={mark.question} />
+                </div>
               </li>
             ))}
           </ol>

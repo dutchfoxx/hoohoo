@@ -1,5 +1,6 @@
 "use client";
 
+import NextImage from "next/image";
 import { useEffect, useRef, useState } from "react";
 
 const MAX_LOAD_ATTEMPTS = 6;
@@ -14,7 +15,7 @@ function imageSrc(src: string, attempt: number): string {
   return `${src}${src.includes("?") ? "&" : "?"}retry=${attempt}`;
 }
 
-export function MapFigure({
+export function QuestionFigure({
   src,
   compact = false,
   badge = false,
@@ -31,8 +32,6 @@ export function MapFigure({
   const ticketRef = useRef(ticket);
   const retryTimer = useRef<number | null>(null);
 
-  ticketRef.current = ticket;
-
   const resolvedSrc = imageSrc(src, attempt);
 
   useEffect(() => {
@@ -42,16 +41,21 @@ export function MapFigure({
   }, [loaded, failed, src, attempt]);
 
   useEffect(() => {
-    setTicket((value) => value + 1);
-    setLoaded(false);
-    setFailed(false);
-    setAttempt(0);
-    setSlow(false);
+    let alive = true;
+    queueMicrotask(() => {
+      if (!alive) return;
+      setTicket((value) => value + 1);
+      setLoaded(false);
+      setFailed(false);
+      setAttempt(0);
+      setSlow(false);
+    });
     if (retryTimer.current !== null) {
       window.clearTimeout(retryTimer.current);
       retryTimer.current = null;
     }
     return () => {
+      alive = false;
       if (retryTimer.current !== null) window.clearTimeout(retryTimer.current);
     };
   }, [src]);
@@ -88,6 +92,7 @@ export function MapFigure({
 
   const bindImage = (img: HTMLImageElement | null, seen: number) => {
     if (!img) return;
+    ticketRef.current = seen;
     markLoaded(img, () => handleLoad(seen));
   };
 
@@ -109,21 +114,38 @@ export function MapFigure({
           </span>
         ) : null}
         {!failed ? (
-          /* eslint-disable-next-line @next/next/no-img-element */
-          <img
-            key={`${src}-${attempt}`}
-            ref={(img) => bindImage(img, ticketRef.current)}
-            src={resolvedSrc}
-            alt=""
-            aria-hidden
-            decoding="async"
-            referrerPolicy={src.startsWith("/") ? undefined : "no-referrer"}
-            onLoad={() => handleLoad(ticketRef.current)}
-            onError={() => handleError(ticketRef.current)}
-            className={`picture-frame-img transition-opacity duration-200 ${
-              loaded ? "opacity-100" : "opacity-0"
-            }`}
-          />
+          src.startsWith("http://") || src.startsWith("https://") ? (
+            <NextImage
+              key={`${src}-${attempt}`}
+              src={resolvedSrc}
+              alt=""
+              aria-hidden
+              width={800}
+              height={600}
+              referrerPolicy="no-referrer"
+              onLoad={() => handleLoad(ticketRef.current)}
+              onError={() => handleError(ticketRef.current)}
+              className={`picture-frame-img transition-opacity duration-200 ${
+                loaded ? "opacity-100" : "opacity-0"
+              }`}
+            />
+          ) : (
+            /* Local maps are SVGs; Next Image is a poor fit for those, and local clues already live under /images. */
+            /* eslint-disable-next-line @next/next/no-img-element */
+            <img
+              key={`${src}-${attempt}`}
+              ref={(img) => bindImage(img, ticketRef.current)}
+              src={resolvedSrc}
+              alt=""
+              aria-hidden
+              decoding="async"
+              onLoad={() => handleLoad(ticketRef.current)}
+              onError={() => handleError(ticketRef.current)}
+              className={`picture-frame-img transition-opacity duration-200 ${
+                loaded ? "opacity-100" : "opacity-0"
+              }`}
+            />
+          )
         ) : null}
       </div>
     </figure>
