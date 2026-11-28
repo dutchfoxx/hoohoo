@@ -17,9 +17,8 @@ export function MapFigure({
   const frameClass = `overflow-hidden rounded-xl border border-paper-edge bg-white/40 ${
     compact ? "mt-3" : "mt-5"
   }`;
-  const maxHeightClass = compact
-    ? "max-h-40"
-    : "max-h-[min(70vh,28rem)]";
+  const maxHeightClass = compact ? "max-h-36" : "max-h-52 sm:max-h-60";
+  const maxWidthClass = compact ? "max-w-full" : "max-w-lg";
   const cacheBust =
     attempt > 0 ? `${src}${src.includes("?") ? "&" : "?"}retry=${attempt}` : src;
 
@@ -41,8 +40,8 @@ export function MapFigure({
   return (
     <figure className={frameClass}>
       <div
-        className={`relative flex w-full justify-center bg-paper-edge/25 px-4 py-3 ${
-          !loaded && !failed ? "min-h-[8rem]" : ""
+        className={`relative mx-auto flex w-full justify-center bg-paper-edge/25 px-3 py-2.5 sm:px-4 sm:py-3 ${maxWidthClass} ${
+          !loaded && !failed ? "min-h-[6.5rem]" : ""
         }`}
       >
         {!loaded && !failed ? (
@@ -68,7 +67,7 @@ export function MapFigure({
             setFailed(false);
           }}
           onError={handleError}
-          className={`block w-auto max-w-full object-contain transition-opacity duration-200 ${maxHeightClass} ${
+          className={`block h-auto w-auto max-w-full object-contain transition-opacity duration-200 ${maxHeightClass} ${maxWidthClass} ${
             loaded && !failed ? "opacity-100" : failed ? "hidden" : "opacity-0"
           }`}
         />

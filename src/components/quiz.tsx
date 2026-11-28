@@ -59,6 +59,7 @@ import { CATEGORY_ICONS, IMAGE_TOPIC_ICONS, MAP_TOPIC_ICONS } from "@/lib/subjec
 
 const QUESTIONS = bank as Question[];
 const STORAGE_KEY = "the-snug-v5";
+const REVEAL_AUTO_ADVANCE_SECONDS = 10;
 
 const ROUND_LENGTHS = [10, 20, 30, 40, 50] as const;
 const TIMERS: { seconds: TimerSeconds; label: string }[] = [
@@ -314,6 +315,7 @@ export function Quiz() {
   const [choiceOptions, setChoiceOptions] = useState<string[]>([]);
   const [missedOnly, setMissedOnly] = useState(false);
   const [timer, setTimer] = useState<{ id: string; seconds: number } | null>(null);
+  const [revealCountdown, setRevealCountdown] = useState<number | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const nextRef = useRef<HTMLButtonElement>(null);
   const answerModeRef = useRef(answerMode);
@@ -339,38 +341,58 @@ export function Quiz() {
       return;
     }
     if (!revealed) return;
-    if (document.activeElement !== inputRef.current) nextRef.current?.focus();
-  }, [screen, index, revealed, answerMode]);
+    nextRef.current?.focus();
+  }, [screen, index, revealed]);
+
+  function advance() {
+    if (!revealed) return;
+    const nextMarks = [...marks, revealed];
+    if (index + 1 >= round.length) {
+      setMarks(nextMarks);
+      setScreen("results");
+      setRevealed(null);
+      return;
+    }
+    setMarks(nextMarks);
+    setIndex(index + 1);
+    setDraft("");
+    setRevealed(null);
+    setAnswerMode("type");
+    setChoiceOptions([]);
+  }
+
+  const advanceRef = useRef(advance);
+  advanceRef.current = advance;
 
   useEffect(() => {
     if (screen !== "play" || !revealed) return;
-    const mark = revealed;
-    const at = index;
-    const soFar = marks;
-    const total = round.length;
     function onKey(event: KeyboardEvent) {
       if (event.key !== "Enter" || event.repeat || event.isComposing) return;
       if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
-      // The answer field stays focused and read-only after grading. Enter there
-      // does not submit the form, so catch it before the field sees the key.
       event.preventDefault();
-      const nextMarks = [...soFar, mark];
-      if (at + 1 >= total) {
-        setMarks(nextMarks);
-        setScreen("results");
-        setRevealed(null);
-        return;
-      }
-      setMarks(nextMarks);
-      setIndex(at + 1);
-      setDraft("");
-      setRevealed(null);
-      setAnswerMode("type");
-      setChoiceOptions([]);
+      advanceRef.current();
     }
     window.addEventListener("keydown", onKey, true);
     return () => window.removeEventListener("keydown", onKey, true);
-  }, [screen, revealed, index, marks, round.length]);
+  }, [screen, revealed]);
+
+  useEffect(() => {
+    if (screen !== "play" || !revealed) {
+      setRevealCountdown(null);
+      return;
+    }
+    const end = Date.now() + REVEAL_AUTO_ADVANCE_SECONDS * 1000;
+    setRevealCountdown(REVEAL_AUTO_ADVANCE_SECONDS);
+    const tick = window.setInterval(() => {
+      const left = Math.max(0, Math.ceil((end - Date.now()) / 1000));
+      setRevealCountdown(left);
+      if (left <= 0) {
+        window.clearInterval(tick);
+        advanceRef.current();
+      }
+    }, 200);
+    return () => window.clearInterval(tick);
+  }, [screen, revealed, index]);
 
   useEffect(() => {
     const limit = settings.timerSeconds ?? 0;
@@ -486,23 +508,6 @@ export function Quiz() {
     setRevealed(mark);
   }
 
-  function advance() {
-    if (!revealed) return;
-    const nextMarks = [...marks, revealed];
-    if (index + 1 >= round.length) {
-      setMarks(nextMarks);
-      setScreen("results");
-      setRevealed(null);
-      return;
-    }
-    setMarks(nextMarks);
-    setIndex(index + 1);
-    setDraft("");
-    setRevealed(null);
-    setAnswerMode("type");
-    setChoiceOptions([]);
-  }
-
   function onSubmit(event: FormEvent) {
     event.preventDefault();
     if (revealed) advance();
@@ -595,101 +600,78 @@ export function Quiz() {
             {question.image ? (
               <MapFigure src={question.image} />
             ) : null}
-            {answerMode === "type" ? (
-              <form onSubmit={onSubmit} className="mt-6">
-                <Label htmlFor="answer" className="sr-only">
-                  Your answer
-                </Label>
-                <Input
-                  ref={inputRef}
-                  id="answer"
-                  value={draft}
-                  autoComplete="off"
-                  autoCapitalize="off"
-                  spellCheck={false}
-                  enterKeyHint={revealed ? "next" : draft.trim() ? "done" : "go"}
-                  placeholder="Type the answer · Enter to pass"
-                  readOnly={revealed !== null}
-                  onChange={(event) => setDraft(event.target.value)}
-                  className="h-24! min-h-24 bg-white/50 px-5 py-4 text-2xl! md:text-2xl!"
-                />
-                <div className="mt-3 flex flex-col gap-2 sm:flex-row">
-                  {revealed ? (
-                    <Button ref={nextRef} type="submit" className="h-12 flex-1 gap-2 text-base">
-                      {lastQuestion ? <Trophy className="size-5" /> : <ArrowRight className="size-5" />}
-                      {lastQuestion ? "See the scores" : "Next"}
+            {!revealed ? (
+              answerMode === "type" ? (
+                <form onSubmit={onSubmit} className="mt-6">
+                  <Label htmlFor="answer" className="sr-only">
+                    Your answer
+                  </Label>
+                  <Input
+                    ref={inputRef}
+                    id="answer"
+                    value={draft}
+                    autoComplete="off"
+                    autoCapitalize="off"
+                    spellCheck={false}
+                    enterKeyHint={draft.trim() ? "done" : "go"}
+                    placeholder="Type the answer · Enter to pass"
+                    onChange={(event) => setDraft(event.target.value)}
+                    className="h-24! min-h-24 bg-white/50 px-5 py-4 text-2xl! md:text-2xl!"
+                  />
+                  <div className="mt-3 flex flex-col gap-2 sm:flex-row">
+                    <Button type="submit" className="h-12 flex-1 gap-2 text-base">
+                      {draft.trim() ? (
+                        <SendHorizontal className="size-5" />
+                      ) : (
+                        <SkipForward className="size-5" />
+                      )}
+                      {draft.trim() ? `Answer (${ptsLabel(typedStake)})` : `Pass (${ptsLabel(0)})`}
                     </Button>
-                  ) : (
-                    <>
-                      <Button type="submit" className="h-12 flex-1 gap-2 text-base">
-                        {draft.trim() ? (
-                          <SendHorizontal className="size-5" />
-                        ) : (
-                          <SkipForward className="size-5" />
-                        )}
-                        {draft.trim() ? `Answer (${ptsLabel(typedStake)})` : `Pass (${ptsLabel(0)})`}
-                      </Button>
-                      <Button
-                        type="button"
-                        variant="outline"
-                        className="h-12 flex-1 gap-2 text-base sm:max-w-56"
-                        title={`Four answers · ${formatSignedPoints(tierScore(question.difficulty).mcqCorrect)} if you are right, ${formatSignedPoints(tierScore(question.difficulty).mcqWrong)} if not`}
-                        onClick={switchToChoices}
-                      >
-                        <LayoutGrid className="size-5" />
-                        Multichoice ({ptsLabel(mcqStake)})
-                      </Button>
-                    </>
-                  )}
-                </div>
-              </form>
-            ) : (
-              <div className="mt-6">
-                <p className="mb-2 text-xs tracking-wide text-ink-soft">
-                  Pick one — right{" "}
-                  <span className="font-medium text-moss">{formatSignedPoints(mcqStake)}</span>
-                  {tierScore(question.difficulty).mcqWrong < 0 ? (
-                    <>
-                      , wrong{" "}
-                      <span className="font-medium text-claret">
-                        {formatSignedPoints(tierScore(question.difficulty).mcqWrong)}
-                      </span>
-                    </>
-                  ) : null}
-                </p>
-                <div className="grid gap-2 sm:grid-cols-2">
-                  {choiceOptions.map((option) => (
                     <Button
-                      key={option}
                       type="button"
                       variant="outline"
-                      disabled={revealed !== null}
-                      className="h-auto min-h-12 whitespace-normal px-4 py-3 text-left text-base"
-                      title={`${formatSignedPoints(mcqStake)} if this is right`}
-                      onClick={() => gradeChoice(option)}
+                      className="h-12 flex-1 gap-2 text-base sm:max-w-56"
+                      title={`Four answers · ${formatSignedPoints(tierScore(question.difficulty).mcqCorrect)} if you are right, ${formatSignedPoints(tierScore(question.difficulty).mcqWrong)} if not`}
+                      onClick={switchToChoices}
                     >
-                      <span className="flex w-full items-start justify-between gap-3">
-                        <span className="min-w-0 flex-1">{option}</span>
-                        <span
-                          className={`shrink-0 font-sans text-xs font-semibold tracking-wide ${stakePillClass(question.difficulty)} px-2 py-0.5`}
-                        >
-                          {formatSignedPoints(mcqStake)}
-                        </span>
-                      </span>
+                      <LayoutGrid className="size-5" />
+                      Multichoice ({ptsLabel(mcqStake)})
                     </Button>
-                  ))}
-                </div>
-                {revealed ? (
-                  <Button
-                    ref={nextRef}
-                    type="button"
-                    className="mt-3 h-12 w-full gap-2 text-base"
-                    onClick={advance}
-                  >
-                    {lastQuestion ? <Trophy className="size-5" /> : <ArrowRight className="size-5" />}
-                    {lastQuestion ? "See the scores" : "Next"}
-                  </Button>
-                ) : (
+                  </div>
+                </form>
+              ) : (
+                <div className="mt-6">
+                  <p className="mb-2 text-xs tracking-wide text-ink-soft">
+                    Pick one — right{" "}
+                    <span className="font-medium text-moss">{formatSignedPoints(mcqStake)}</span>
+                    {tierScore(question.difficulty).mcqWrong < 0 ? (
+                      <>
+                        , wrong{" "}
+                        <span className="font-medium text-claret">
+                          {formatSignedPoints(tierScore(question.difficulty).mcqWrong)}
+                        </span>
+                      </>
+                    ) : null}
+                  </p>
+                  <div className="grid gap-2 sm:grid-cols-2">
+                    {choiceOptions.map((option) => (
+                      <Button
+                        key={option}
+                        type="button"
+                        variant="outline"
+                        className="h-auto min-h-11 whitespace-normal px-3 py-2.5 text-left text-base"
+                        title={`${formatSignedPoints(mcqStake)} if this is right`}
+                        onClick={() => gradeChoice(option)}
+                      >
+                        <span className="flex w-full items-center justify-between gap-2">
+                          <span className="min-w-0 flex-1">{option}</span>
+                          <span className="shrink-0 font-sans text-xs font-semibold text-moss tabular-nums">
+                            {formatSignedPoints(mcqStake)}
+                          </span>
+                        </span>
+                      </Button>
+                    ))}
+                  </div>
                   <Button
                     type="button"
                     variant="outline"
@@ -699,10 +681,27 @@ export function Quiz() {
                     <SkipForward className="size-5" />
                     Pass ({ptsLabel(0)})
                   </Button>
-                )}
+                </div>
+              )
+            ) : (
+              <div className="mt-6">
+                <Reveal mark={revealed} />
+                <Button
+                  ref={nextRef}
+                  type="button"
+                  className="mt-4 h-12 w-full gap-2 text-base"
+                  onClick={advance}
+                >
+                  {lastQuestion ? <Trophy className="size-5" /> : <ArrowRight className="size-5" />}
+                  {lastQuestion ? "See the scores" : "Next"}
+                  {revealCountdown !== null ? (
+                    <span className="font-sans text-sm font-normal text-ink-soft">
+                      · {revealCountdown}s
+                    </span>
+                  ) : null}
+                </Button>
               </div>
             )}
-            {revealed ? <Reveal mark={revealed} /> : null}
           </div>
         </section>
         <MediaCredit text={question.imageCredit} />
@@ -1044,7 +1043,7 @@ function Reveal({ mark }: { mark: Mark }) {
   const answer = mark.question.answers[0] ?? "";
 
   return (
-    <div className="rise mt-6 border-t border-paper-edge pt-5" aria-live="polite">
+    <div className="rise border-t border-paper-edge pt-5" aria-live="polite">
       <p className={`font-display text-2xl ${tone(mark.status)}`}>{verdictCopy(mark)}</p>
       <p className="mt-2 text-lg text-ink">{answer}</p>
       {mark.input && mark.status !== "correct" ? (
