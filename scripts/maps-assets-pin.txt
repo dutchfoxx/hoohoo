@@ -1,5 +1,5 @@
 # Immutable maps archive (see tag maps-assets @ 6b2a532 on Origin).
-# Publish builds use HTTPS — no system git required.
+# Publish builds use HTTPS — no system git. If fetch fails during CI build, maps unpack on server start (see src/instrumentation.ts).
 sha256=7c53b317e5db6f24cfff2c39da6423a214a8fb5f8c01683df5a98012b2c54cd3
 size=17488499
 # Optional public HTTPS URL. Override at build time with MAPS_TAR_URL.

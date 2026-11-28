@@ -32,6 +32,7 @@ scripts/source/*.geojson
 .cache/
 # Unpacked from scripts/maps.tar.gz
 /public/maps/*.svg
+/public/maps/.unpack-pending
 
 # Built into src/data/questions.json — restore from tag bank-sources if you edit the bank.
 /scripts/bank/*.json

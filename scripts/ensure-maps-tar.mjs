@@ -8,6 +8,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const tarPath = join(root, "scripts", "maps.tar.gz");
 const pinPath = join(root, "scripts", "maps-assets-pin.txt");
 const DEFAULT_GIT = "https://origin.cursor.com/git/xavier-bertrandias/the-snug.git";
+const PENDING_MARKER = join(root, "public", "maps", ".unpack-pending");
 
 function parsePin(text) {
   const pin = {
@@ -31,6 +32,43 @@ function parsePin(text) {
   return pin;
 }
 
+function readToken() {
+  return (
+    process.env.MAPS_GIT_TOKEN?.trim() ||
+    process.env.ORIGIN_ACCESS_TOKEN?.trim() ||
+    process.env.MAPS_TAR_URL_AUTH?.trim() ||
+    process.env.GIT_TOKEN?.trim() ||
+    ""
+  );
+}
+
+function looksLikeArchiveUrl(url) {
+  try {
+    const { pathname } = new URL(url);
+    return /\.(?:tar(?:\.(?:gz|xz|zst))?|tgz)(?:\?|$)/i.test(pathname);
+  } catch {
+    return false;
+  }
+}
+
+function authHeadersFor(url) {
+  const headers = { "User-Agent": "the-snug-maps-fetch/1" };
+  const token = readToken();
+  if (!token) return headers;
+  let host = "";
+  try {
+    host = new URL(url).hostname;
+  } catch {
+    return headers;
+  }
+  if (host === "origin.cursor.com" || host.endsWith(".cursor.com")) {
+    headers.Authorization = `Basic ${Buffer.from(`x-access-token:${token}`).toString("base64")}`;
+  } else {
+    headers.Authorization = `Bearer ${token}`;
+  }
+  return headers;
+}
+
 function verifyAndWrite(buf, expectedSha, expectedSize) {
   const sha = createHash("sha256").update(buf).digest("hex");
   if (expectedSha && sha !== expectedSha) {
@@ -40,21 +78,11 @@ function verifyAndWrite(buf, expectedSha, expectedSize) {
     throw new Error(`maps.tar.gz size mismatch (got ${buf.length}, expected ${expectedSize})`);
   }
   writeFileSync(tarPath, buf);
-}
-
-function buildAuthHeaders() {
-  const headers = { "User-Agent": "the-snug-maps-fetch/1" };
-  const token =
-    process.env.MAPS_TAR_URL_AUTH?.trim() ||
-    process.env.ORIGIN_ACCESS_TOKEN?.trim() ||
-    process.env.MAPS_GIT_TOKEN?.trim() ||
-    "";
-  if (token) headers.Authorization = `Bearer ${token}`;
-  return headers;
+  if (existsSync(PENDING_MARKER)) rmSync(PENDING_MARKER);
 }
 
 async function downloadUrl(url, pin) {
-  const res = await fetch(url, { headers: buildAuthHeaders(), redirect: "follow" });
+  const res = await fetch(url, { headers: authHeadersFor(url), redirect: "follow" });
   if (!res.ok) {
     throw new Error(`maps tarball download failed (${res.status}): ${url}`);
   }
@@ -63,6 +91,10 @@ async function downloadUrl(url, pin) {
 }
 
 async function cloneViaIsomorphicGit(pin) {
+  const token = readToken();
+  if (!token) {
+    throw new Error("no git credentials for Origin (set ORIGIN_ACCESS_TOKEN)");
+  }
   const [{ default: git }, { default: http }] = await Promise.all([
     import("isomorphic-git"),
     import("isomorphic-git/http/node"),
@@ -71,10 +103,6 @@ async function cloneViaIsomorphicGit(pin) {
   const scratch = join(root, ".cache", "maps-tar-fetch");
   rmSync(scratch, { recursive: true, force: true });
   mkdirSync(scratch, { recursive: true });
-  const token =
-    process.env.MAPS_GIT_TOKEN?.trim() ||
-    process.env.ORIGIN_ACCESS_TOKEN?.trim() ||
-  "";
   try {
     await git.clone({
       fs,
@@ -84,7 +112,7 @@ async function cloneViaIsomorphicGit(pin) {
       ref: pin.ref,
       singleBranch: true,
       depth: 1,
-      onAuth: () => (token ? { username: "x-access-token", password: token } : undefined),
+      onAuth: () => ({ username: "x-access-token", password: token }),
     });
     const from = join(scratch, pin.path);
     if (!existsSync(from)) {
@@ -97,30 +125,81 @@ async function cloneViaIsomorphicGit(pin) {
   }
 }
 
-export async function ensureMapsTar() {
+async function fetchMapsTar(pin) {
   if (existsSync(tarPath)) return;
-  const pin = parsePin(readFileSync(pinPath, "utf8"));
-  const url = process.env.MAPS_TAR_URL?.trim() || pin.url.trim();
   const errors = [];
-  if (url) {
+  const token = readToken();
+  const mapUrl = process.env.MAPS_TAR_URL?.trim();
+  const pinUrl = pin.url.trim();
+
+  const attempts = [];
+  if (token) attempts.push(() => cloneViaIsomorphicGit(pin));
+  if (mapUrl && looksLikeArchiveUrl(mapUrl)) {
+    attempts.push(() => downloadUrl(mapUrl, pin));
+  } else if (mapUrl) {
+    errors.push(`download: MAPS_TAR_URL is not a direct .tar.gz / .tgz link (skipped)`);
+  }
+  if (pinUrl && looksLikeArchiveUrl(pinUrl)) {
+    attempts.push(() => downloadUrl(pinUrl, pin));
+  }
+
+  for (const attempt of attempts) {
     try {
-      await downloadUrl(url, pin);
+      await attempt();
       return;
     } catch (error) {
-      errors.push(`download: ${error instanceof Error ? error.message : error}`);
+      errors.push(`${error instanceof Error ? error.message : String(error)}`);
     }
   }
-  try {
-    await cloneViaIsomorphicGit(pin);
-    return;
-  } catch (error) {
-    errors.push(`git-http: ${error instanceof Error ? error.message : error}`);
-  }
+
   throw new Error(
     [
       "Could not fetch scripts/maps.tar.gz.",
-      "Set MAPS_TAR_URL to a direct HTTPS URL, or ORIGIN_ACCESS_TOKEN / MAPS_GIT_TOKEN for maps-assets on Origin.",
+      "Build: stub maps were used; production unpacks on server start when secrets are available.",
       ...errors.map((line) => `- ${line}`),
     ].join("\n"),
   );
+}
+
+export function mapsBuildMayStub() {
+  return (
+    process.env.NEXT_PHASE === "phase-production-build" ||
+    process.env.CI === "true" ||
+    process.env.CI === "1"
+  );
+}
+
+export function stubMapsForBuild() {
+  const out = join(root, "public", "maps");
+  mkdirSync(out, { recursive: true });
+  writeFileSync(PENDING_MARKER, "pending\n", "utf8");
+  if (!existsSync(join(out, "placeholder.svg"))) {
+    writeFileSync(
+      join(out, "placeholder.svg"),
+      '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1 1"/>',
+      "utf8",
+    );
+  }
+}
+
+export async function ensureMapsTar() {
+  try {
+    await fetchMapsTar(parsePin(readFileSync(pinPath, "utf8")));
+  } catch (error) {
+    if (mapsBuildMayStub()) {
+      stubMapsForBuild();
+      return;
+    }
+    throw error;
+  }
+}
+
+export async function ensureMapsUnpacked() {
+  const { execSync } = await import("node:child_process");
+  const out = join(root, "public", "maps");
+  await ensureMapsTar();
+  if (!existsSync(tarPath)) return;
+  mkdirSync(out, { recursive: true });
+  execSync(`tar -xzf "${tarPath}" -C "${out}"`, { stdio: "inherit" });
+  if (existsSync(PENDING_MARKER)) rmSync(PENDING_MARKER);
 }
