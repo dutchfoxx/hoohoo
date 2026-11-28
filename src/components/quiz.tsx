@@ -1,12 +1,12 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent } from "react";
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent, type ReactNode } from "react";
 import {
   ArrowRight,
   Brain,
   Image as ImageIcon,
   LayoutGrid,
-  Map,
+  Map as MapIcon,
   SendHorizontal,
   Play,
   SkipForward,
@@ -20,6 +20,7 @@ import { FunFact } from "@/components/fun-fact";
 import { LanguageMenu } from "@/components/language-menu";
 import { MapFigure, MediaCredit, preloadPicture } from "@/components/map-figure";
 import { PinMap, preloadPinMap } from "@/components/pin-map";
+import { PubTable } from "@/components/pub-table";
 import { SubjectChip } from "@/components/subject-chip";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -62,6 +63,9 @@ import {
   type Question,
 } from "@/lib/types";
 import { CATEGORY_ICONS, IMAGE_TOPIC_ICONS, MAP_TOPIC_ICONS } from "@/lib/subject-icons";
+import { fetchAnswers, listenRoom, openTable, postRoom, type Table } from "@/lib/multiplayer/client";
+import { gradeLockedAnswer, standingsFromResults, toPlayerResults } from "@/lib/multiplayer/grade";
+import type { ClientQuestion, PlayerResult, PublicPlayer, WireMessage } from "@/lib/multiplayer/protocol";
 
 const QUESTIONS = bank as Question[];
 const STORAGE_KEY = "whos-the-hoohoo-v1";
@@ -319,11 +323,33 @@ function StakePill({ points, className = "" }: { points: number; className?: str
   return <span className={`${stakePillClass(points)} tabular-nums ${className}`}>{label}</span>;
 }
 
+function toClientQuestion(
+  question: Question,
+  index: number,
+  total: number,
+  timerSeconds: number,
+): ClientQuestion {
+  return {
+    index: index + 1,
+    total,
+    category: question.category,
+    topic: question.topic,
+    difficulty: question.difficulty,
+    stake: stakePoints(question.difficulty, "type"),
+    penalty: tierScore(question.difficulty).mcqWrong,
+    prompt: question.prompt,
+    image: question.image,
+    imageAlt: question.imageAlt,
+    choicesShuffled: buildFourChoices(question),
+    timerEndsAt: timerSeconds > 0 ? Date.now() + timerSeconds * 1000 : null,
+  };
+}
+
 function subjectIcon(question: Question): LucideIcon {
   if (question.category === "Maps") {
     return question.topic && question.topic in MAP_TOPIC_ICONS
       ? MAP_TOPIC_ICONS[question.topic as MapTopic]
-      : Map;
+      : MapIcon;
   }
   if (question.category === "Images") {
     return question.topic && question.topic in IMAGE_TOPIC_ICONS
@@ -422,11 +448,107 @@ export function Quiz() {
   const inputRef = useRef<HTMLInputElement>(null);
   const nextRef = useRef<HTMLButtonElement>(null);
   const answerModeRef = useRef(answerMode);
+  const [table, setTable] = useState<Table | null>(null);
+  const [roomPlayers, setRoomPlayers] = useState<PublicPlayer[]>([]);
+  const [hostPlays, setHostPlays] = useState(false);
+  const [hostPlayerId, setHostPlayerId] = useState<string | null>(null);
+  const [tableBusy, setTableBusy] = useState(false);
+  const [tableError, setTableError] = useState<string | null>(null);
+  const [playerResults, setPlayerResults] = useState<PlayerResult[] | null>(null);
+  const revealKeyRef = useRef<string | null>(null);
+  const tableRef = useRef<Table | null>(null);
   const question = round[index];
+  const multi = (settings.playMode ?? "single") === "multi";
 
   useEffect(() => {
     answerModeRef.current = answerMode;
   }, [answerMode]);
+
+  useEffect(() => {
+    tableRef.current = table;
+  }, [table]);
+
+  useEffect(() => {
+    if (multi) return;
+    setTable(null);
+    setHostPlayerId(null);
+    setTableError(null);
+  }, [multi]);
+
+  useEffect(() => {
+    if (!table) {
+      setRoomPlayers([]);
+      return;
+    }
+    return listenRoom(table.code, (message: WireMessage) => {
+      if (message.type === "STATE_SYNC") {
+        setRoomPlayers(message.players);
+        setHostPlays(message.hostPlays);
+        if (message.reveal) setPlayerResults(message.reveal.results);
+      }
+    });
+  }, [table]);
+
+  useEffect(() => {
+    if (!table || !revealed || !question || screen !== "play") return;
+    const key = `${question.id}:${index}`;
+    if (revealKeyRef.current === key) return;
+    revealKeyRef.current = key;
+    const open = table;
+    const hostId = hostPlayerId;
+    const plays = hostPlays;
+    const mark = revealed;
+    const card = question;
+    void (async () => {
+      try {
+        if (plays && hostId) {
+          await postRoom(open.code, {
+            type: "SUBMIT_ANSWER",
+            playerId: hostId,
+            input: mark.input,
+            mode: mark.mode,
+          });
+        }
+        const payload = await fetchAnswers(open.code, open.hostSecret);
+        if (payload.phase === "reveal" && payload.results?.length) {
+          setPlayerResults(payload.results);
+          setTableError(null);
+          return;
+        }
+        const answers = payload.answers ?? [];
+        const grades = new Map(
+          answers.map((answer) => [answer.id, gradeLockedAnswer(card, answer.input, answer.mode)]),
+        );
+        const standings = standingsFromResults(
+          answers.map((answer) => ({
+            id: answer.id,
+            name: answer.name,
+            score: answer.score,
+            streak: answer.streak,
+            typedPoints: answer.typedPoints,
+          })),
+          answers.map((answer) => {
+            const grade = grades.get(answer.id) ?? { status: "passed" as const, delta: 0 };
+            return { id: answer.id, status: grade.status, delta: grade.delta, mode: answer.mode };
+          }),
+        );
+        const results = toPlayerResults(answers, grades, standings);
+        await postRoom(open.code, {
+          type: "QUESTION_REVEAL",
+          hostSecret: open.hostSecret,
+          answer: card.answers[0] ?? "",
+          note: card.note,
+          results,
+          standings,
+        });
+        setPlayerResults(results);
+        setTableError(null);
+      } catch (error) {
+        revealKeyRef.current = null;
+        setTableError(error instanceof Error ? error.message : "Could not score the table.");
+      }
+    })();
+  }, [table, revealed, question, screen, index, hostPlayerId, hostPlays]);
 
   useEffect(() => {
     if (screen !== "play" || round.length === 0) return;
@@ -457,15 +579,45 @@ export function Quiz() {
       setMarks(nextMarks);
       setScreen("results");
       setRevealed(null);
+      setPlayerResults(null);
+      const open = tableRef.current;
+      if (open) {
+        void postRoom(open.code, {
+          type: "ROUND_OVER",
+          hostSecret: open.hostSecret,
+          standings: (playerResults ?? []).map((result) => ({
+            id: result.id,
+            name: result.name,
+            score: result.score,
+            rank: result.rank,
+            streak: 0,
+            typedPoints: 0,
+          })),
+        }).catch(() => {
+          /* host can still see local scores */
+        });
+      }
       return;
     }
     setMarks(nextMarks);
     setIndex(index + 1);
     setDraft("");
     setRevealed(null);
+    setPlayerResults(null);
+    revealKeyRef.current = null;
     const next = round[index + 1];
     setAnswerMode(next && isPinPlay(next) ? "pin" : "type");
     setChoiceOptions([]);
+    const open = tableRef.current;
+    if (open && next) {
+      void postRoom(open.code, {
+        type: "QUESTION_START",
+        hostSecret: open.hostSecret,
+        question: toClientQuestion(next, index + 1, round.length, settings.timerSeconds ?? 0),
+      }).catch(() => {
+        setTableError("Could not deal the next question.");
+      });
+    }
   }
 
   const advanceRef = useRef(advance);
@@ -488,6 +640,10 @@ export function Quiz() {
       setRevealCountdown(null);
       return;
     }
+    if (table && playerResults === null) {
+      setRevealCountdown(null);
+      return;
+    }
     const end = Date.now() + REVEAL_AUTO_ADVANCE_SECONDS * 1000;
     setRevealCountdown(REVEAL_AUTO_ADVANCE_SECONDS);
     const tick = window.setInterval(() => {
@@ -499,7 +655,7 @@ export function Quiz() {
       }
     }, 200);
     return () => window.clearInterval(tick);
-  }, [screen, revealed, index]);
+  }, [screen, revealed, index, table, playerResults]);
 
   useEffect(() => {
     const limit = settings.timerSeconds ?? 0;
@@ -578,18 +734,56 @@ export function Quiz() {
     });
   }
 
-  function begin() {
+  async function begin() {
     const dealt = dealRound(QUESTIONS, settings);
     if (dealt.length === 0) return;
+    const open = tableRef.current;
+    if (open) {
+      try {
+        await postRoom(open.code, { type: "RESET_LOBBY", hostSecret: open.hostSecret });
+      } catch {
+        setTableError("Could not reset the table.");
+      }
+    }
     setRound(dealt);
     setIndex(0);
     setMarks([]);
     setDraft("");
     setRevealed(null);
+    setPlayerResults(null);
+    revealKeyRef.current = null;
     setAnswerMode(dealt[0] && isPinPlay(dealt[0]) ? "pin" : "type");
     setChoiceOptions([]);
     setMissedOnly(false);
     setScreen("play");
+    if (open && dealt[0]) {
+      try {
+        await postRoom(open.code, {
+          type: "QUESTION_START",
+          hostSecret: open.hostSecret,
+          question: toClientQuestion(dealt[0], 0, dealt.length, settings.timerSeconds ?? 0),
+        });
+      } catch {
+        setTableError("Could not deal the first question.");
+      }
+    }
+  }
+
+  async function openOrBegin() {
+    if (multi && !table) {
+      setTableBusy(true);
+      setTableError(null);
+      try {
+        const created = await openTable();
+        setTable(created);
+      } catch (error) {
+        setTableError(error instanceof Error ? error.message : "Could not open a table.");
+      } finally {
+        setTableBusy(false);
+      }
+      return;
+    }
+    await begin();
   }
 
   function gradePin(code: string, name: string) {
@@ -659,6 +853,36 @@ export function Quiz() {
     else grade(!draft.trim());
   }
 
+  function revealTable() {
+    if (!question || revealed) return;
+    if (hostPlays) {
+      if (isPinPlay(question)) grade(true);
+      else grade(!draft.trim());
+      return;
+    }
+    setRevealed({ question, input: "", status: "passed", mode: "type" });
+  }
+
+  async function changeHostPlays(on: boolean) {
+    if (!table) return;
+    try {
+      await postRoom(table.code, { type: "HOST_PLAYS", hostSecret: table.hostSecret, on });
+      if (on) {
+        const joined = await postRoom(table.code, {
+          type: "JOIN",
+          playerName: "Host",
+          playerId: hostPlayerId ?? undefined,
+        });
+        if (joined.playerId) setHostPlayerId(joined.playerId);
+      } else if (hostPlayerId) {
+        await postRoom(table.code, { type: "KICK", hostSecret: table.hostSecret, playerId: hostPlayerId });
+        setHostPlayerId(null);
+      }
+    } catch {
+      setTableError("Could not update the host stool.");
+    }
+  }
+
   function goHome() {
     setScreen("start");
     window.scrollTo({ top: 0 });
@@ -669,7 +893,7 @@ export function Quiz() {
     : 0;
   const mcqStake = question ? stakePoints(question.difficulty, "choice") : 0;
   const lastQuestion = index + 1 >= round.length;
-  const SubjectIcon = question ? subjectIcon(question) : Map;
+  const SubjectIcon = question ? subjectIcon(question) : MapIcon;
 
   return (
     <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col px-4 py-5 sm:px-6 sm:py-8">
@@ -689,11 +913,32 @@ export function Quiz() {
         <Start
           settings={settings}
           pool={pool.length}
+          hasTable={Boolean(table)}
+          startBusy={tableBusy}
+          tableError={tableError}
+          table={
+            table ? (
+              <PubTable
+                code={table.code}
+                joinUrl={table.joinUrl}
+                players={roomPlayers}
+                hostPlays={hostPlays}
+                onHostPlays={(on) => void changeHostPlays(on)}
+                onKick={(playerId) => {
+                  void postRoom(table.code, {
+                    type: "KICK",
+                    hostSecret: table.hostSecret,
+                    playerId,
+                  }).catch(() => setTableError("Could not kick that regular."));
+                }}
+              />
+            ) : null
+          }
           onToggle={toggleCategory}
           onToggleImage={toggleImageTopic}
           onToggleTopic={toggleMapTopic}
           onSettings={updateSettings}
-          onStart={begin}
+          onStart={() => void openOrBegin()}
         />
       ) : null}
 
@@ -738,12 +983,41 @@ export function Quiz() {
             <h2 className="font-display mt-3 text-[1.375rem] leading-snug text-ink sm:mt-4 sm:text-[1.5rem]">
               {question.prompt}
             </h2>
+            {table && (playerResults?.length || roomPlayers.length > 0) ? (
+              <ul className="mt-3 flex flex-wrap gap-1.5">
+                {(playerResults && playerResults.length > 0
+                  ? playerResults.map((result) => ({
+                      id: result.id,
+                      name: result.name,
+                      locked: true,
+                      label: `${formatSignedPoints(result.delta)} pts`,
+                    }))
+                  : roomPlayers.map((player) => ({
+                      id: player.id,
+                      name: player.name,
+                      locked: player.locked,
+                      label: player.locked ? "in" : "…",
+                    }))
+                ).map((player) => (
+                  <li
+                    key={player.id}
+                    className={`rounded-full border px-2.5 py-1 text-xs ${
+                      player.locked
+                        ? "border-moss bg-moss/10 text-moss"
+                        : "border-paper-edge bg-white/40 text-ink-soft"
+                    }`}
+                  >
+                    {player.name} · {player.label}
+                  </li>
+                ))}
+              </ul>
+            ) : null}
             {isPinPlay(question) && question.image ? (
               <PinMap
                 src={question.image}
                 target={question.pinTarget ?? ""}
                 pickedCode={revealed?.matched}
-                disabled={Boolean(revealed)}
+                disabled={Boolean(revealed) || Boolean(table && !hostPlays)}
                 mode={isCapitalPin(question) ? "capital" : "country"}
                 guess={revealed?.pinGuess}
                 points={revealed?.pinPoints}
@@ -753,7 +1027,14 @@ export function Quiz() {
             ) : question.image ? (
               <MapFigure src={question.image} badge={question.topic === "Brands"} />
             ) : null}
-            {!revealed && isPinPlay(question) ? (
+            {!revealed && table && !hostPlays ? (
+              <div className="mt-5">
+                <p className="mb-2 text-sm text-ink-soft">Phones answer. Tap reveal when the table is in.</p>
+                <Button type="button" className="h-11 w-full" onClick={revealTable}>
+                  Reveal the table
+                </Button>
+              </div>
+            ) : !revealed && isPinPlay(question) ? (
               <div className="mt-4">
                 <p className="sr-only">
                   A correct tap scores {typedStake} points.
@@ -860,7 +1141,38 @@ export function Quiz() {
               )
             ) : (
               <div className="mt-5">
-                <Reveal mark={revealed} />
+                {table && !hostPlays ? (
+                  <div className="rise border-t border-paper-edge pt-4" aria-live="polite">
+                    <p className="font-display text-lg text-ink sm:text-xl">{revealed.question.answers[0]}</p>
+                    <FunFact text={revealed.question.note} />
+                  </div>
+                ) : (
+                  <Reveal mark={revealed} />
+                )}
+                {table && playerResults === null ? (
+                  <p className="mt-3 text-sm text-ink-soft">
+                    {tableError ?? "Scoring the table…"}
+                  </p>
+                ) : null}
+                {tableError && playerResults ? (
+                  <p className="mt-3 text-sm text-claret">{tableError}</p>
+                ) : null}
+                {playerResults && playerResults.length > 0 ? (
+                  <ol className="mt-3 space-y-1.5">
+                    {playerResults
+                      .slice()
+                      .sort((a, b) => a.rank - b.rank)
+                      .map((result) => (
+                        <li key={result.id} className="flex items-center justify-between text-sm text-ink">
+                          <span>
+                            {result.rank}. {result.name}
+                            {result.input ? ` · “${result.input}”` : " · passed"}
+                          </span>
+                          <span className="font-display">{formatSignedPoints(result.delta)}</span>
+                        </li>
+                      ))}
+                  </ol>
+                ) : null}
                 <div className="relative mt-4 w-full overflow-hidden rounded-lg">
                   <Button
                     ref={nextRef}
@@ -932,6 +1244,7 @@ export function Quiz() {
         <Results
           marks={marks}
           missedOnly={missedOnly}
+          tableStandings={table ? roomPlayers : null}
           onMissedOnly={setMissedOnly}
           onAgain={begin}
           onSetup={() => setScreen("start")}
@@ -1046,6 +1359,10 @@ const SECTION_TITLE = "font-display text-lg text-ink sm:text-xl";
 function Start({
   settings,
   pool,
+  hasTable = false,
+  startBusy = false,
+  tableError,
+  table,
   onToggle,
   onToggleImage,
   onToggleTopic,
@@ -1054,6 +1371,10 @@ function Start({
 }: {
   settings: RoundSettings;
   pool: number;
+  hasTable?: boolean;
+  startBusy?: boolean;
+  tableError?: string | null;
+  table?: ReactNode;
   onToggle: (category: Category) => void;
   onToggleImage: (topic: ImageTopic) => void;
   onToggleTopic: (topic: MapTopic) => void;
@@ -1237,15 +1558,23 @@ function Start({
         <Button
           type="button"
           className="mt-6 h-11 w-full gap-2 text-sm sm:text-base"
-          disabled={pool === 0}
+          disabled={pool === 0 || startBusy}
           onClick={onStart}
         >
           {pool > 0 ? <Play className="size-4 sm:size-5" aria-hidden /> : null}
           {pool === 0
             ? "Choose at least one subject"
-            : `Start ${deal} question${deal === 1 ? "" : "s"}`}
+            : (settings.playMode ?? "single") === "multi" && !hasTable
+              ? startBusy
+                ? "Opening a table…"
+                : "Open a table"
+              : (settings.playMode ?? "single") === "multi"
+                ? `Deal ${deal} question${deal === 1 ? "" : "s"}`
+                : `Start ${deal} question${deal === 1 ? "" : "s"}`}
         </Button>
+        {tableError ? <p className="mt-2 text-sm text-claret">{tableError}</p> : null}
       </section>
+      {table}
       <p
         className="picture-credit mt-2 text-right text-[0.6875rem] leading-snug tracking-wide text-ink-soft"
         aria-live="polite"
@@ -1281,12 +1610,14 @@ function Reveal({ mark }: { mark: Mark }) {
 function Results({
   marks,
   missedOnly,
+  tableStandings,
   onMissedOnly,
   onAgain,
   onSetup,
 }: {
   marks: Mark[];
   missedOnly: boolean;
+  tableStandings?: PublicPlayer[] | null;
   onMissedOnly: (value: boolean) => void;
   onAgain: () => void;
   onSetup: () => void;
@@ -1294,9 +1625,27 @@ function Results({
   const earned = marks.reduce((sum, mark) => sum + pointsOf(mark), 0);
   const available = marks.reduce((sum, mark) => sum + cardMaxPoints(mark.question), 0);
   const visible = missedOnly ? marks.filter((mark) => mark.status !== "correct") : marks;
+  const standings = (tableStandings ?? [])
+    .slice()
+    .sort((a, b) => a.rank - b.rank || b.score - a.score || a.name.localeCompare(b.name));
 
   return (
     <div className="flex flex-col gap-4">
+      {standings.length > 0 ? (
+        <section className="paper rounded-2xl p-4 sm:p-6">
+          <p className="text-[0.6875rem] tracking-[0.22em] text-brass-deep uppercase">The table</p>
+          <ol className="mt-3 space-y-1.5">
+            {standings.map((player) => (
+              <li key={player.id} className="flex items-center justify-between text-sm text-ink">
+                <span>
+                  {player.rank}. {player.name}
+                </span>
+                <span className="font-display">{player.score}</span>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ) : null}
       <section className="board rounded-sm px-4 py-6 text-center sm:px-7 sm:py-7">
         <p className="text-[0.6875rem] tracking-[0.22em] text-brass uppercase">The scores</p>
         <p className="font-display mt-1.5 text-5xl text-chalk sm:text-6xl">
