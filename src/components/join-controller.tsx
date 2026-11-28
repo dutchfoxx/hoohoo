@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useEffect, useMemo, useState, type ReactNode } from "react";
+import Link from "next/link";
 import { Brain } from "lucide-react";
 import { listenRoom, postRoom } from "@/lib/multiplayer/client";
 import { normalizeRoomCode, type ClientQuestion, type Standing, type WireMessage } from "@/lib/multiplayer/protocol";
@@ -208,11 +209,11 @@ export function JoinController({ code: rawCode }: { code: string }) {
 function JoinShell({ children }: { children: ReactNode }) {
   return (
     <main className="mx-auto flex min-h-full w-full max-w-md flex-1 flex-col px-4 py-8">
-      <a href="/" className="brand-mark self-start" aria-label="Home">
+      <Link href="/" className="brand-mark self-start" aria-label="Home">
         <span className="brand-icon">
           <Brain className="size-5" strokeWidth={1.9} />
         </span>
-      </a>
+      </Link>
       <section className="paper mt-6 rounded-2xl p-5">{children}</section>
     </main>
   );

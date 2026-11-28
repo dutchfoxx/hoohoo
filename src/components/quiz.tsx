@@ -141,7 +141,7 @@ function parseSettings(raw: string): RoundSettings | null {
     let mapTopics = [
       ...new Set(
         (value.mapTopics ?? []).map((topic) =>
-          topic === "Rivers" || topic === "Lakes" ? "Rivers & Lakes" : topic,
+          String(topic) === "Rivers" || String(topic) === "Lakes" ? "Rivers & Lakes" : topic,
         ),
       ),
     ].filter((topic): topic is MapTopic => (MAP_TOPICS as readonly string[]).includes(topic));
@@ -153,12 +153,9 @@ function parseSettings(raw: string): RoundSettings | null {
     const count = Number(value.count);
     const minDifficulty = Number(value.minDifficulty);
     const maxDifficulty = Number(value.maxDifficulty);
+    const rawTimer = Number(value.timerSeconds);
     const timerSeconds: TimerSeconds =
-      value.timerSeconds === 10 || value.timerSeconds === 15 || value.timerSeconds === 20
-        ? value.timerSeconds
-        : value.timerSeconds === 5
-          ? 10
-          : 0;
+      rawTimer === 10 || rawTimer === 15 || rawTimer === 20 ? rawTimer : rawTimer === 5 ? 10 : 0;
     const playMode: PlayMode = value.playMode === "multi" ? "multi" : "single";
     const roundCount = snapRoundCount(count);
     if (
@@ -264,8 +261,8 @@ function VerdictPoints({ value }: { value: number }) {
   useEffect(() => {
     const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (reduced || value === 0) {
-      setShown(value);
-      return;
+      const id = window.setTimeout(() => setShown(value), 0);
+      return () => window.clearTimeout(id);
     }
     let frame = 0;
     const started = performance.now();
@@ -473,15 +470,18 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
 
   useEffect(() => {
     if (multi) return;
-    setTable(null);
-    setHostPlayerId(null);
-    setTableError(null);
+    const id = window.setTimeout(() => {
+      setTable(null);
+      setHostPlayerId(null);
+      setTableError(null);
+    }, 0);
+    return () => window.clearTimeout(id);
   }, [multi]);
 
   useEffect(() => {
     if (!table) {
-      setRoomPlayers([]);
-      return;
+      const id = window.setTimeout(() => setRoomPlayers([]), 0);
+      return () => window.clearTimeout(id);
     }
     return listenRoom(table.code, (message: WireMessage) => {
       if (message.type === "STATE_SYNC") {
@@ -626,7 +626,9 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
   }
 
   const advanceRef = useRef(advance);
-  advanceRef.current = advance;
+  useEffect(() => {
+    advanceRef.current = advance;
+  });
 
   useEffect(() => {
     if (screen !== "play" || !revealed) return;
@@ -1279,12 +1281,6 @@ function streakOf(marks: Mark[]): number {
     count += 1;
   }
   return count;
-}
-
-function chipClass(on: boolean): string {
-  return `min-h-9 rounded-full border px-2.5 text-xs sm:text-sm ${
-    on ? "border-ink bg-ink text-paper" : "border-paper-edge text-ink-soft"
-  }`;
 }
 
 function SegmentedSelector<T extends string | number>({

@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useState } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { Brain } from "lucide-react";
 import { normalizeRoomCode } from "@/lib/multiplayer/protocol";
@@ -17,11 +18,11 @@ export default function JoinIndexPage() {
 
   return (
     <main className="mx-auto flex min-h-full w-full max-w-md flex-1 flex-col px-4 py-8">
-      <a href="/" className="brand-mark self-start" aria-label="Home">
+      <Link href="/" className="brand-mark self-start" aria-label="Home">
         <span className="brand-icon">
           <Brain className="size-5" strokeWidth={1.9} />
         </span>
-      </a>
+      </Link>
       <p className="mt-6 text-[0.65rem] font-semibold tracking-[0.28em] text-brass uppercase">Who’s the hoohoo?</p>
       <h1 className="font-display mt-2 text-4xl text-chalk">Pull up a stool</h1>
       <form onSubmit={onSubmit} className="paper mt-6 rounded-2xl p-5">
