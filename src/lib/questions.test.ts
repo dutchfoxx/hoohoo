@@ -4,7 +4,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { matchAnswer } from "./match.ts";
-import { bucketKey, dealRound, poolFor } from "./quiz.ts";
+import { bucketKey, dealRound, poolFor, sectionKey } from "./quiz.ts";
 import {
   CATEGORIES,
   GENERAL_CATEGORIES,
@@ -410,7 +410,113 @@ describe("question bank", () => {
     );
     assert.equal(thin.length, 6);
   });
+
+  it("mixes sections, subjects, and difficulty instead of clustering the fat banks", () => {
+    const fullMix = {
+      categories: [...GENERAL_CATEGORIES],
+      imageTopics: [...IMAGE_TOPICS],
+      mapTopics: [...MAP_TOPICS],
+      count: 10,
+      minDifficulty: 1,
+      maxDifficulty: MAX_DIFFICULTY,
+    };
+    const defaultBand = {
+      ...fullMix,
+      minDifficulty: 2,
+      maxDifficulty: 3,
+    };
+
+    for (let seed = 1; seed <= 40; seed++) {
+      const round = dealRound(questions, fullMix, rng(seed));
+      assert.equal(round.length, 10);
+
+      const sectionCounts = countBy(round, (question) => sectionKey(question));
+      assert.equal(sectionCounts.size, 3, `seed ${seed} missed a section`);
+      assert.ok(
+        Math.max(...sectionCounts.values()) - Math.min(...sectionCounts.values()) <= 1,
+        `seed ${seed} section split ${[...sectionCounts]}`,
+      );
+
+      const difficultyCounts = countBy(round, (question) => String(question.difficulty));
+      assert.equal(difficultyCounts.size, 5, `seed ${seed} used ${difficultyCounts.size} levels`);
+      assert.ok(
+        Math.max(...difficultyCounts.values()) - Math.min(...difficultyCounts.values()) <= 1,
+        `seed ${seed} difficulty split ${[...difficultyCounts]}`,
+      );
+
+      const uniqueBuckets = new Set(round.map((question) => bucketKey(question)));
+      assert.ok(uniqueBuckets.size >= 8, `seed ${seed} only ${uniqueBuckets.size} subjects`);
+
+      for (let index = 1; index < round.length; index++) {
+        assert.notEqual(
+          sectionKey(round[index]!),
+          sectionKey(round[index - 1]!),
+          `seed ${seed} repeated section at ${index}`,
+        );
+        assert.notEqual(
+          round[index]!.difficulty,
+          round[index - 1]!.difficulty,
+          `seed ${seed} repeated level at ${index}`,
+        );
+      }
+    }
+
+    for (let seed = 1; seed <= 40; seed++) {
+      const round = dealRound(questions, defaultBand, rng(seed));
+      const sectionCounts = countBy(round, (question) => sectionKey(question));
+      const difficultyCounts = countBy(round, (question) => String(question.difficulty));
+      assert.equal(sectionCounts.size, 3, `band seed ${seed} missed a section`);
+      assert.equal(difficultyCounts.size, 2, `band seed ${seed} missed a level`);
+      assert.ok(
+        Math.max(...sectionCounts.values()) - Math.min(...sectionCounts.values()) <= 1,
+      );
+      assert.ok(
+        Math.max(...difficultyCounts.values()) - Math.min(...difficultyCounts.values()) <= 1,
+      );
+    }
+
+    const generalOnly = {
+      categories: [...GENERAL_CATEGORIES],
+      imageTopics: [] as (typeof IMAGE_TOPICS)[number][],
+      mapTopics: [] as (typeof MAP_TOPICS)[number][],
+      count: 10,
+      minDifficulty: 1,
+      maxDifficulty: MAX_DIFFICULTY,
+    };
+    for (let seed = 1; seed <= 20; seed++) {
+      const round = dealRound(questions, generalOnly, rng(seed));
+      const uniqueBuckets = new Set(round.map((question) => bucketKey(question)));
+      const difficultyCounts = countBy(round, (question) => String(question.difficulty));
+      assert.ok(uniqueBuckets.size >= 8, `general seed ${seed} only ${uniqueBuckets.size} subjects`);
+      assert.equal(difficultyCounts.size, 5);
+    }
+
+    const tiny = [card("a"), card("b"), card("c")];
+    const wrapped = dealRound(
+      tiny,
+      {
+        categories: ["Miscellaneous"],
+        imageTopics: [],
+        mapTopics: [],
+        count: 5,
+        minDifficulty: 1,
+        maxDifficulty: MAX_DIFFICULTY,
+      },
+      rng(3),
+    );
+    assert.equal(new Set(wrapped.slice(0, 3).map((question) => question.id)).size, 3);
+    assert.equal(wrapped.length, 5);
+  });
 });
+
+function countBy<T>(items: readonly T[], key: (item: T) => string): Map<string, number> {
+  const counts = new Map<string, number>();
+  for (const item of items) {
+    const name = key(item);
+    counts.set(name, (counts.get(name) ?? 0) + 1);
+  }
+  return counts;
+}
 
 function card(id: string, subtype?: string): Question {
   return {

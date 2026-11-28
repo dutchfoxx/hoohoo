@@ -29,6 +29,26 @@ export function bucketKey(question: Question): string {
   return question.category;
 }
 
+/** Play section: typed General vs picture Images vs picture Maps. */
+export function sectionKey(question: Pick<Question, "category">): "Maps" | "Images" | "General" {
+  if (question.category === "Maps") return "Maps";
+  if (question.category === "Images") return "Images";
+  return "General";
+}
+
+function rankBetter(left: readonly number[], right: readonly number[]): boolean {
+  for (let index = 0; index < left.length; index++) {
+    const a = left[index] ?? 0;
+    const b = right[index] ?? 0;
+    if (a !== b) return a < b;
+  }
+  return false;
+}
+
+function rankFresh(rank: readonly number[]): boolean {
+  return rank.every((value) => value === 0);
+}
+
 export type PoolCard = Pick<Question, "category" | "difficulty"> & { topic?: string };
 
 export function poolFor<T extends PoolCard>(questions: readonly T[], settings: RoundSettings): T[] {
@@ -50,8 +70,10 @@ export function poolFor<T extends PoolCard>(questions: readonly T[], settings: R
 }
 
 /**
- * Draw a round. Prefer a question shape not yet used, then a fact not yet used,
- * then a subject (or Maps topic) not yet used so mixed rounds feel balanced.
+ * Draw a round. Spend each question at most once until the pool is exhausted,
+ * then prefer a fresh shape and fact, then rotate General / Images / Maps,
+ * then difficulty inside the chosen band, then subject (or picture topic).
+ * Ties avoid repeating the last section, subject, or level back-to-back.
  */
 export function dealRound(
   questions: Question[],
@@ -62,39 +84,53 @@ export function dealRound(
   if (pool.length === 0) return [];
   let remaining = shuffle(pool, random);
   const picked: Question[] = [];
+  const seenIds = new Set<string>();
   const families = new Map<string, number>();
   const subtypes = new Map<string, number>();
+  const sections = new Map<string, number>();
+  const difficulties = new Map<number, number>();
   const buckets = new Map<string, number>();
 
   while (picked.length < settings.count) {
     if (remaining.length === 0) {
-      remaining = shuffle(pool, random);
+      const unused = pool.filter((question) => !seenIds.has(question.id));
+      remaining = shuffle(unused.length > 0 ? unused : pool, random);
     }
+    const last = picked[picked.length - 1];
+    const lastSection = last ? sectionKey(last) : null;
+    const lastBucket = last ? bucketKey(last) : null;
+    const lastDifficulty = last?.difficulty;
     let best = 0;
-    let bestRank: [number, number, number] | null = null;
+    let bestRank: number[] | null = null;
     for (let index = 0; index < remaining.length; index++) {
       const question = remaining[index];
-      const rank: [number, number, number] = [
+      const section = sectionKey(question);
+      const bucket = bucketKey(question);
+      const rank = [
         question.subtype ? (subtypes.get(question.subtype) ?? 0) : 0,
         question.family ? (families.get(question.family) ?? 0) : 0,
-        buckets.get(bucketKey(question)) ?? 0,
+        sections.get(section) ?? 0,
+        difficulties.get(question.difficulty) ?? 0,
+        buckets.get(bucket) ?? 0,
+        lastSection && section === lastSection ? 1 : 0,
+        lastBucket && bucket === lastBucket ? 1 : 0,
+        lastDifficulty === question.difficulty ? 1 : 0,
       ];
-      if (
-        bestRank === null ||
-        rank[0] < bestRank[0] ||
-        (rank[0] === bestRank[0] && rank[1] < bestRank[1]) ||
-        (rank[0] === bestRank[0] && rank[1] === bestRank[1] && rank[2] < bestRank[2])
-      ) {
+      if (bestRank === null || rankBetter(rank, bestRank)) {
         best = index;
         bestRank = rank;
-        if (rank[0] === 0 && rank[1] === 0 && rank[2] === 0) break;
+        if (rankFresh(rank)) break;
       }
     }
     const question = remaining.splice(best, 1)[0];
     if (question.subtype) subtypes.set(question.subtype, (subtypes.get(question.subtype) ?? 0) + 1);
     if (question.family) families.set(question.family, (families.get(question.family) ?? 0) + 1);
+    const section = sectionKey(question);
+    sections.set(section, (sections.get(section) ?? 0) + 1);
+    difficulties.set(question.difficulty, (difficulties.get(question.difficulty) ?? 0) + 1);
     const bucket = bucketKey(question);
     buckets.set(bucket, (buckets.get(bucket) ?? 0) + 1);
+    seenIds.add(question.id);
     picked.push(question);
   }
   return picked;
