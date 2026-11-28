@@ -33,7 +33,7 @@
     "kind": "place",
     "note": "An East German official accidentally announced border crossings were open 'immediately' during a live press conference.",
     "family": "hist:berlin-wall",
-    "choices": ["Berlin Wall", "Peace Walls", "Green Line", "Hadrian's Wall"]
+    "choices": ["Berlin Wall", "Peace Walls", "Green Line", "Inner German Border"]
   },
   {
     "difficulty": 2,
@@ -80,7 +80,7 @@
     "surname": false,
     "note": "She was burned at the stake in Rouen at age 19 and canonised as a saint nearly 500 years later.",
     "family": "hist:joan-of-arc",
-    "choices": ["Joan of Arc", "Eleanor of Aquitaine", "Margaret of Anjou", "Isabella of France"]
+    "choices": ["Joan of Arc", "Yolande of Aragon", "Margaret of Anjou", "Isabella of France"]
   },
   {
     "difficulty": 3,
@@ -89,7 +89,7 @@
     "kind": "text",
     "note": "It carries the same royal decree in three scripts: hieroglyphs, Demotic, and Ancient Greek.",
     "family": "hist:rosetta-stone",
-    "choices": ["Rosetta Stone", "Palermo Stone", "Narmer Palette", "Behistun Inscription"]
+    "choices": ["Rosetta Stone", "Palermo Stone", "Narmer Palette", "Merneptah Stele"]
   },
   {
     "difficulty": 3,
@@ -116,7 +116,7 @@
     "kind": "place",
     "note": "After escaping his first exile on Elba, the British sent him 1,900 kilometres off the coast of Africa to be sure.",
     "family": "hist:saint-helena",
-    "choices": ["Saint Helena", "Isle of Elba", "Devil's Island", "Norfolk Island"]
+    "choices": ["Saint Helena", "Ascension Island", "Tristan da Cunha", "Falkland Islands"]
   },
   {
     "difficulty": 4,
@@ -125,7 +125,7 @@
     "kind": "name",
     "note": "She was also a pioneering statistician who invented the polar area diagram to argue for hospital hygiene.",
     "family": "hist:nightingale",
-    "choices": ["Florence Nightingale", "Mary Seacole", "Edith Cavell", "Clara Barton"]
+    "choices": ["Florence Nightingale", "Mary Seacole", "Betsy Cadwaladr", "Mary Stanley"]
   },
   {
     "difficulty": 4,
@@ -143,7 +143,7 @@
     "kind": "name",
     "note": "Movable type had already been invented in China centuries earlier, but Gutenberg's alloy and screw press sparked a publishing explosion.",
     "family": "hist:gutenberg",
-    "choices": ["Johannes Gutenberg", "Laurens Coster", "William Caxton", "Aldus Manutius"]
+    "choices": ["Johannes Gutenberg", "Peter Schöffer", "Johannes Fust", "Johann Mentelin"]
   },
   {
     "difficulty": 5,
@@ -153,7 +153,7 @@
     "surname": false,
     "note": "Most of the 37 elephants died in the snows, but his daring crossing stunned Rome at the Battle of Cannae.",
     "family": "hist:hannibal",
-    "choices": ["Hannibal", "Mago", "Hamilcar", "Pyrrhus"]
+    "choices": ["Hannibal", "Mago", "Hamilcar", "Hasdrubal"]
   },
   {
     "difficulty": 5,
@@ -162,7 +162,7 @@
     "kind": "place",
     "note": "Around three-quarters of Bletchley Park's wartime workforce were women, operating machines and decoding traffic.",
     "family": "hist:bletchley-park",
-    "choices": ["Bletchley Park", "Beaumanor Hall", "Whaddon Hall", "Arlington Hall"]
+    "choices": ["Bletchley Park", "Beaumanor Hall", "Whaddon Hall", "Chicksands Priory"]
   },
   {
     "difficulty": 5,
@@ -171,7 +171,7 @@
     "kind": "text",
     "note": "In the Great Emu War, the birds proved too fast and dispersed; bounties eventually replaced the army.",
     "family": "hist:emu-war",
-    "choices": ["Emu", "Cassowary", "Penguin", "Kiwi"]
+    "choices": ["Emu", "Cassowary", "Penguin", "Malleefowl"]
   },
   {
     "difficulty": 5,
@@ -180,7 +180,7 @@
     "kind": "text",
     "note": "Its dry-stone walls fit together so tightly that a knife blade cannot slip between the blocks.",
     "family": "hist:inca",
-    "choices": ["Inca Empire", "Aztec Empire", "Maya Empire", "Chimú Empire"]
+    "choices": ["Inca Empire", "Chimú Empire", "Wari Empire", "Tiwanaku Empire"]
   },
   {
     "difficulty": 6,
@@ -198,7 +198,7 @@
     "kind": "text",
     "note": "The rarest striped 'Semper Augustus' bulbs owed their striking petals to a plant virus.",
     "family": "hist:tulip-mania",
-    "choices": ["Tulip Mania", "Mississippi Bubble", "Railway Mania", "Canal Mania"]
+    "choices": ["Tulip Mania", "Hyacinth Mania", "Orchid Mania", "Fern Craze"]
   },
   {
     "difficulty": 6,
@@ -207,7 +207,7 @@
     "kind": "place",
     "note": "Suffragist Kate Sheppard led a petition signed by nearly a quarter of the country's adult women.",
     "family": "hist:nz-suffrage",
-    "choices": ["New Zealand", "Australia", "Finland", "Norway"]
+    "choices": ["New Zealand", "Australia", "Denmark", "Norway"]
   },
   {
     "difficulty": 6,
@@ -235,7 +235,7 @@
     "surname": false,
     "note": "His entourage reportedly gave away so much gold in Cairo that it depressed the metal's value for years.",
     "family": "hist:mansa-musa",
-    "choices": ["Mansa Musa", "Sundiata Keita", "Askia Muhammad", "Sunni Ali"]
+    "choices": ["Mansa Musa", "Sundiata Keita", "Mansa Suleyman", "Abu Bakr II"]
   },
   {
     "difficulty": 7,
@@ -244,7 +244,7 @@
     "kind": "text",
     "note": "British intelligence intercepted and decoded it, revealing Germany's offer to help Mexico reclaim Texas, New Mexico, and Arizona.",
     "family": "hist:zimmermann",
-    "choices": ["Zimmermann Telegram", "Ems Dispatch", "Krüger Telegram", "Sussex Pledge"]
+    "choices": ["Zimmermann Telegram", "Willy-Nicky Telegrams", "Sussex Pledge", "Blank Cheque"]
   },
   {
     "difficulty": 8,
@@ -262,7 +262,7 @@
     "kind": "text",
     "note": "News travelled so slowly across the Atlantic that the Battle of New Orleans was fought two weeks after peace was signed.",
     "family": "hist:ghent",
-    "choices": ["Treaty of Ghent", "Treaty of Paris", "Treaty of Amiens", "Treaty of Vienna"]
+    "choices": ["Treaty of Ghent", "Treaty of Brussels", "Treaty of Antwerp", "Treaty of Bruges"]
   },
   {
     "difficulty": 8,
@@ -281,7 +281,7 @@
     "surname": false,
     "note": "She rose from a junior concubine to found her own Zhou dynasty, ruling from 690 to 705.",
     "family": "hist:wu-zetian",
-    "choices": ["Wu Zetian", "Lü Zhi", "Wei Zifu", "Yang Guifei"]
+    "choices": ["Wu Zetian", "Empress Wei", "Princess Taiping", "Yang Guifei"]
   },
   {
     "difficulty": 9,
@@ -291,7 +291,7 @@
     "surname": false,
     "note": "His journeys lasted 29 years and covered roughly three times the distance Marco Polo travelled.",
     "family": "hist:ibn-battuta",
-    "choices": ["Ibn Battuta", "Ibn Jubayr", "Marco Polo", "Zheng He"]
+    "choices": ["Ibn Battuta", "Ibn Khaldun", "Muhammad al-Idrisi", "Leo Africanus"]
   },
   {
     "difficulty": 10,
@@ -300,7 +300,7 @@
     "kind": "text",
     "note": "Captain Robert Jenkins reportedly presented his pickled ear in a jar before a shocked House of Commons committee.",
     "family": "hist:jenkins-ear",
-    "choices": ["War of Jenkins' Ear", "War of the Austrian Succession", "War of the Spanish Succession", "War of the Quadruple Alliance"]
+    "choices": ["War of Jenkins' Ear", "War of the Hats", "Potato War", "War of the Polish Succession"]
   },
   {
     "difficulty": 10,

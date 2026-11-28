@@ -6,7 +6,7 @@
     "kind": "text",
     "note": "Despite eating bamboo all day, pandas still have the short digestive tract of a carnivore—so they have to eat up to 12 hours a day.",
     "family": "nat:panda",
-    "choices": ["Giant panda", "Red panda", "Spectacled bear", "Sun bear"]
+    "choices": ["Giant panda", "Asiatic black bear", "Sloth bear", "Sun bear"]
   },
   {
     "difficulty": 1,
@@ -60,7 +60,7 @@
     "kind": "text",
     "note": "The pink comes from carotenoid pigments—the same family of pigments that makes carrots orange.",
     "family": "nat:flamingo",
-    "choices": ["Flamingo", "Roseate spoonbill", "Scarlet ibis", "Sacred ibis"]
+    "choices": ["Flamingo", "Roseate spoonbill", "Scarlet ibis", "Glossy ibis"]
   },
   {
     "difficulty": 3,
@@ -141,7 +141,7 @@
     "kind": "text",
     "note": "Growing up to three metres long, they pack both serrated teeth and venom glands in their lower jaw.",
     "family": "nat:komodo",
-    "choices": ["Komodo dragon", "Nile monitor", "Water monitor", "Perentie"]
+    "choices": ["Komodo dragon", "Water monitor", "Timor monitor", "Earless monitor"]
   },
   {
     "difficulty": 5,
@@ -150,7 +150,7 @@
     "kind": "text",
     "note": "Medieval traders used to sell narwhal tusks across Europe as genuine unicorn horns for astronomical sums.",
     "family": "nat:narwhal",
-    "choices": ["Narwhal", "Beluga", "Bowhead whale", "Orca"]
+    "choices": ["Narwhal", "Beluga", "Bowhead whale", "Right whale"]
   },
   {
     "difficulty": 5,
@@ -186,7 +186,7 @@
     "kind": "text",
     "note": "Wild axolotls survive only in the remnants of Lake Xochimilco near Mexico City, though millions live in labs and aquariums.",
     "family": "nat:axolotl",
-    "choices": ["Axolotl", "Olm", "Mudpuppy", "Hellbender"]
+    "choices": ["Axolotl", "Olm", "Mudpuppy", "Greater siren"]
   },
   {
     "difficulty": 6,
@@ -195,7 +195,7 @@
     "kind": "text",
     "note": "Over a 30-year lifetime, a single Arctic tern flies roughly the equivalent of three round trips to the Moon.",
     "family": "nat:arctic-tern",
-    "choices": ["Arctic tern", "Antarctic tern", "Bar-tailed godwit", "Sooty shearwater"]
+    "choices": ["Arctic tern", "Antarctic tern", "Arctic skua", "South Polar skua"]
   },
   {
     "difficulty": 6,
@@ -213,7 +213,7 @@
     "kind": "text",
     "note": "Both Titan arum (tallest unbranched bloom) and Rafflesia arnoldii (largest single flower) earn the corpse-flower nickname in Sumatra.",
     "family": "nat:corpse-flower",
-    "choices": ["Corpse flower", "Skunk cabbage", "Voodoo lily", "Dragon arum"]
+    "choices": ["Corpse flower", "Starfish flower", "Stink lily", "Dead-horse arum"]
   },
   {
     "difficulty": 7,
@@ -249,7 +249,7 @@
     "kind": "text",
     "note": "Radiocarbon dating of eye-lens proteins revealed they may not even reach sexual maturity until age 150.",
     "family": "nat:greenland-shark",
-    "choices": ["Greenland shark", "Pacific sleeper shark", "Whale shark", "Basking shark"]
+    "choices": ["Greenland shark", "Pacific sleeper shark", "Goblin shark", "Frilled shark"]
   },
   {
     "difficulty": 8,
@@ -285,7 +285,7 @@
     "kind": "text",
     "note": "When injured or starved, it hits reset on its entire life cycle—though predators can still eat it.",
     "family": "nat:immortal-jellyfish",
-    "choices": ["Turritopsis dohrnii", "Pelagia noctiluca", "Aurelia aurita", "Aequorea victoria"]
+    "choices": ["Turritopsis dohrnii", "Pelagia noctiluca", "Aurelia aurita", "Cotylorhiza tuberculata"]
   },
   {
     "difficulty": 10,

@@ -42,7 +42,7 @@
     "kind": "name",
     "note": "His mother Thetis dipped him into the River Styx for invulnerability, holding him tightly by that one dry heel.",
     "family": "myth:achilles",
-    "choices": ["Achilles", "Hector", "Ajax", "Diomedes"]
+    "choices": ["Achilles", "Ajax", "Diomedes", "Odysseus"]
   },
   {
     "difficulty": 2,
@@ -96,7 +96,7 @@
     "kind": "name",
     "note": "Orpheus famously lulled him to sleep with his lyre, while Heracles simply wrestled him into submission for his twelfth labour.",
     "family": "myth:cerberus",
-    "choices": ["Cerberus", "Orthrus", "Hydra", "Chimera"]
+    "choices": ["Cerberus", "Orthrus", "Laelaps", "Argos"]
   },
   {
     "difficulty": 4,
@@ -105,7 +105,7 @@
     "kind": "place",
     "note": "Every day they fight each other to the death in the courtyard, wake up unharmed, and drink endless mead at night.",
     "family": "myth:valhalla",
-    "choices": ["Valhalla", "Folkvangr", "Gladsheim", "Sessrumnir"]
+    "choices": ["Valhalla", "Gladsheim", "Sessrumnir", "Bilskirnir"]
   },
   {
     "difficulty": 4,
@@ -186,7 +186,7 @@
     "kind": "text",
     "note": "Its branches stretch across the heavens while its three mighty roots reach into Asgard, Jotunheim, and Niflheim.",
     "family": "myth:yggdrasil",
-    "choices": ["Yggdrasil", "Mimameidr", "Laeradr", "Glasir"]
+    "choices": ["Yggdrasil", "Glasir", "Barnstokkr", "Hoddmimis holt"]
   },
   {
     "difficulty": 6,
@@ -195,7 +195,7 @@
     "kind": "name",
     "note": "Her grieving mother Demeter's annual sorrow when Persephone descends explains the arrival of autumn and winter.",
     "family": "myth:persephone",
-    "choices": ["Persephone", "Hecate", "Demeter", "Hestia"]
+    "choices": ["Persephone", "Hecate", "Nyx", "Melinoe"]
   },
   {
     "difficulty": 6,
@@ -214,7 +214,7 @@
     "surname": false,
     "note": "Rather than a broomstick, she steers with a pestle and sweeps away her tracks behind her with a silver birch broom.",
     "family": "myth:baba-yaga",
-    "choices": ["Baba Yaga", "Koschei", "Kikimora", "Likho"]
+    "choices": ["Baba Yaga", "Kikimora", "Rusalka", "Baba Roga"]
   },
   {
     "difficulty": 7,
@@ -259,7 +259,7 @@
     "kind": "text",
     "note": "Two towering 30-metre steel horse-head sculptures called The Kelpies now stand near Falkirk in honour of Scotland's working horses and myth.",
     "family": "myth:kelpie",
-    "choices": ["Kelpie", "Each-uisge", "Ceffyl Dŵr", "Nuggle"]
+    "choices": ["Kelpie", "Each-uisge", "Nuggle", "Shoopiltee"]
   },
   {
     "difficulty": 9,
@@ -295,6 +295,6 @@
     "kind": "name",
     "note": "His name roughly translates as 'drill-tooth' or 'bore-tooth', and his sole cosmic job is stirring up gossip between the two beasts.",
     "family": "myth:ratatoskr",
-    "choices": ["Ratatoskr", "Nidhogg", "Vedrfolnir", "Eikthyrnir"]
+    "choices": ["Ratatoskr", "Eikthyrnir", "Heidrun", "Duneyrr"]
   }
 ]

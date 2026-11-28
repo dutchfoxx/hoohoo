@@ -33,7 +33,7 @@
     "kind": "text",
     "note": "By sheer volume of tiny rubber wheels produced each year, LEGO is technically the world's largest tyre manufacturer.",
     "family": "gk:lego",
-    "choices": ["LEGO", "Brio", "Playmobil", "Meccano"]
+    "choices": ["LEGO", "Maileg", "Plus-Plus", "Dantoy"]
   },
   {
     "difficulty": 2,
@@ -96,7 +96,7 @@
     "kind": "place",
     "note": "Its internal iron skeleton was engineered by Gustave Eiffel—the same man who built Paris's famous tower three years later.",
     "family": "gk:statue-of-liberty",
-    "choices": ["Statue of Liberty", "Lincoln Memorial", "Washington Monument", "Jefferson Memorial"]
+    "choices": ["Statue of Liberty", "Empire State Building", "Chrysler Building", "Brooklyn Bridge"]
   },
   {
     "difficulty": 4,
@@ -114,7 +114,7 @@
     "kind": "text",
     "note": "Founder Karl Elsener named his company 'Victorinox' by blending his mother's name, Victoria, with 'inox' for stainless steel.",
     "family": "gk:swiss-army-knife",
-    "choices": ["Swiss Army knife", "Leatherman Wave", "Gerber Suspension", "SOG PowerLock"]
+    "choices": ["Swiss Army knife", "Swiss Soldier knife", "Swiss Officer's knife", "Swiss Pioneer knife"]
   },
   {
     "difficulty": 4,
@@ -141,7 +141,7 @@
     "kind": "text",
     "note": "His colleague Art Fry cracked the use case when paper bookmarks kept falling out of his church choir hymnal—and canary yellow was simply scrap paper from the lab next door.",
     "family": "gk:post-it",
-    "choices": ["Post-it Note", "Scotch Tape", "Blu-Tack", "Pritt Stick"]
+    "choices": ["Post-it Note", "Highland Note", "Hopax Stick'n", "Redi-Tag"]
   },
   {
     "difficulty": 5,
@@ -213,7 +213,7 @@
     "kind": "text",
     "note": "Physicist Andre Geim won an Ig Nobel in 2000 for magnetically levitating a live frog—and a real Nobel Prize in Physics ten years later for graphene.",
     "family": "gk:ig-nobel",
-    "choices": ["Ig Nobel Prize", "Darwin Awards", "Golden Raspberry", "Stella Awards"]
+    "choices": ["Ig Nobel Prize", "Alternative Nobel Prize", "Green Nobel Prize", "Nobel Memorial Prize"]
   },
   {
     "difficulty": 7,
@@ -231,7 +231,7 @@
     "kind": "text",
     "note": "Radiocarbon dating placed its calfskin vellum between 1404 and 1438, and even WWII codebreakers failed to crack a single word.",
     "family": "gk:voynich",
-    "choices": ["Voynich manuscript", "Rohonc Codex", "Codex Seraphinianus", "Book of Soyga"]
+    "choices": ["Voynich manuscript", "Copiale manuscript", "Rohonc manuscript", "Soyga manuscript"]
   },
   {
     "difficulty": 7,
@@ -303,6 +303,6 @@
     "kind": "short",
     "note": "Originally ornate silver or brass holders for handleless Turkish coffee cups, patent lawyers revived the word for modern paper sleeves.",
     "family": "gk:zarf",
-    "choices": ["Zarf", "Ewer", "Olpe", "Cruse"]
+    "choices": ["Zarf", "Souk", "Hajj", "Wadi"]
   }
 ]

@@ -47,17 +47,34 @@ describe("buildFourChoices", () => {
     assert.equal(isChoiceCorrect(alt, multi), true);
   });
 
-  it("keeps NATO W among other NATO code words", () => {
+  it("keeps NATO W among other W-words, not other letters' code words", () => {
     const nato = QUESTIONS.find((q) => /phonetic alphabet/i.test(q.prompt));
     assert.ok(nato);
     const options = buildFourChoices(nato, QUESTIONS, seed(7));
-    const allowed = new Set(
-      "Alpha Bravo Charlie Delta Echo Foxtrot Golf Hotel India Juliett Kilo Lima Mike November Oscar Papa Quebec Romeo Sierra Tango Uniform Victor Whiskey X-ray Yankee Zulu"
-        .split(" ")
-        .map(fold),
-    );
+    assert.ok(options.includes("Whiskey"));
     for (const option of options) {
-      assert.ok(allowed.has(fold(option)), `${option} is not a NATO word`);
+      assert.equal(option[0]?.toUpperCase(), "W", `${option} does not start with W`);
+    }
+    assert.ok(!options.includes("Victor"));
+    assert.ok(!options.includes("Yankee"));
+  });
+
+  it("matches letter-count and two-word constraints on every option", () => {
+    for (const question of QUESTIONS) {
+      const six = question.prompt.match(/\bsix-letter\b/i);
+      const four = question.prompt.match(/\bfour-letter\b/i);
+      const three = question.prompt.match(/\bthree-letter\b/i);
+      const two = question.prompt.match(/\btwo-word\b/i);
+      const needed = six ? 6 : four ? 4 : three ? 3 : null;
+      for (const option of question.choices) {
+        if (needed) {
+          const letters = option.replace(/[^A-Za-z]/g, "");
+          assert.equal(letters.length, needed, `${question.prompt} :: ${option}`);
+        }
+        if (two) {
+          assert.equal(option.trim().split(/\s+/).length, 2, `${question.prompt} :: ${option}`);
+        }
+      }
     }
   });
 

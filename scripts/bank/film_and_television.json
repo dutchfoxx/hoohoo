@@ -6,7 +6,7 @@
     "kind": "name",
     "note": "His full canonical name is Woody Pride, named after western actor Woody Strode.",
     "family": "film:woody",
-    "choices": ["Woody", "Jessie", "Lucky Luke", "Yosemite Sam"]
+    "choices": ["Woody", "Jessie", "Stinky Pete", "Bullseye"]
   },
   {
     "difficulty": 1,
@@ -15,7 +15,7 @@
     "kind": "name",
     "note": "Jeremy Irons voiced him—and blew out his voice mid-way through recording 'Be Prepared', so Jim Cummings sang the final lines.",
     "family": "film:scar",
-    "choices": ["Scar", "Jafar", "Gaston", "Hades"]
+    "choices": ["Scar", "Mufasa", "Zira", "Banzai"]
   },
   {
     "difficulty": 1,
@@ -24,7 +24,7 @@
     "kind": "name",
     "note": "Ian Fleming pinched the name from the author of a real field guide titled 'Birds of the West Indies'.",
     "family": "film:bond",
-    "choices": ["James Bond", "Jason Bourne", "Ethan Hunt", "Jack Ryan"]
+    "choices": ["James Bond", "George Smiley", "Harry Palmer", "John Steed"]
   },
   {
     "difficulty": 2,
@@ -33,7 +33,7 @@
     "kind": "text",
     "note": "In an early draft of the script, the time machine was a refrigerator hauled to a nuclear test site.",
     "family": "film:delorean",
-    "choices": ["DeLorean", "Ferrari", "Porsche", "Lamborghini"]
+    "choices": ["DeLorean", "Toyota SR5", "Chevrolet Bel Air", "Ford Super De Luxe"]
   },
   {
     "difficulty": 2,
@@ -69,7 +69,7 @@
     "kind": "text",
     "note": "It stands for Time and Relative Dimension in Space—and it is stuck as a 1960s police box because its chameleon circuit broke.",
     "family": "tv:tardis",
-    "choices": ["TARDIS", "DeLorean", "Time-Turner", "Phone Booth"]
+    "choices": ["TARDIS", "Vortex manipulator", "Time ring", "SIDRAT"]
   },
   {
     "difficulty": 3,
@@ -78,7 +78,7 @@
     "kind": "text",
     "note": "The falling green code in the Matrix was designed by scanning symbols from a Japanese sushi cookbook.",
     "family": "film:matrix-pill",
-    "choices": ["Red", "Blue", "Green", "Yellow"]
+    "choices": ["Red", "Blue", "Green", "White"]
   },
   {
     "difficulty": 3,
@@ -105,7 +105,7 @@
     "kind": "name",
     "note": "He borrows the surname of German quantum physicist Werner Heisenberg, famed for the uncertainty principle.",
     "family": "tv:breaking-bad",
-    "choices": ["Heisenberg", "Schrödinger", "Oppenheimer", "Einstein"]
+    "choices": ["Heisenberg", "Saul Goodman", "Cap'n Cook", "Chicken Man"]
   },
   {
     "difficulty": 4,
@@ -114,7 +114,7 @@
     "kind": "place",
     "note": "Their giant orange couch was found in the basement of the Warner Bros. prop studio.",
     "family": "tv:central-perk",
-    "choices": ["Central Perk", "Monk's Café", "Luke's Diner", "Café Nervosa"]
+    "choices": ["Central Perk", "Moondance Diner", "Allesandro's", "Iridium"]
   },
   {
     "difficulty": 4,
@@ -141,7 +141,7 @@
     "kind": "place",
     "note": "Stephen King was inspired after staying as the sole guest at the real Stanley Hotel right before it closed for winter.",
     "family": "film:overlook",
-    "choices": ["Overlook Hotel", "Stanley Hotel", "The Great Northern", "Hotel Cortez"]
+    "choices": ["Overlook Hotel", "Stanley Hotel", "Timberline Lodge", "Ahwahnee Hotel"]
   },
   {
     "difficulty": 5,
@@ -150,7 +150,7 @@
     "kind": "text",
     "note": "Director Francis Ford Coppola used a real horse's head from a dog-food factory without telling actor John Marley—so his scream was genuine.",
     "family": "film:godfather-horse",
-    "choices": ["A horse's head", "A dead fish", "A severed ear", "A bloody hand"]
+    "choices": ["A horse's head", "A dead fish", "A bullet in the eye", "A garrote"]
   },
   {
     "difficulty": 5,
@@ -240,7 +240,7 @@
     "kind": "text",
     "note": "It ran only about 14 minutes and was hand-tinted frame by frame for luxury screenings.",
     "family": "film:trip-to-moon",
-    "choices": ["A Trip to the Moon", "The Impossible Voyage", "The Astronomer's Dream", "A Trip to Mars"]
+    "choices": ["A Trip to the Moon", "The Impossible Voyage", "The Astronomer's Dream", "The Kingdom of the Fairies"]
   },
   {
     "difficulty": 8,
@@ -277,7 +277,7 @@
     "kind": "text",
     "note": "Lev Kuleshov cut the same deadpan close-up against a bowl of soup, a child in a coffin, and a woman on a couch—audiences praised the actor's subtle hunger, grief, and desire.",
     "family": "film:kuleshov",
-    "choices": ["Kuleshov effect", "Rashomon effect", "McGurk effect", "Mozart effect"]
+    "choices": ["Kuleshov effect", "Intellectual montage", "Creative geography", "Metric montage"]
   },
   {
     "difficulty": 9,
@@ -305,6 +305,6 @@
     "surname": false,
     "note": "She experimented with colour tinting, synced sound, and special effects years before Hollywood even existed.",
     "family": "film:alice-guy",
-    "choices": ["Alice Guy-Blaché", "Lois Weber", "Dorothy Arzner", "Germaine Dulac"]
+    "choices": ["Alice Guy-Blaché", "Germaine Dulac", "Agnès Varda", "Jacqueline Audry"]
   }
 ]

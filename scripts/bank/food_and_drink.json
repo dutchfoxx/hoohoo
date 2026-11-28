@@ -33,7 +33,7 @@
     "kind": "text",
     "note": "Early English winemakers actually helped perfect the fizz because their coal-fired furnaces made thicker glass bottles that didn't explode.",
     "family": "food:champagne",
-    "choices": ["Champagne", "Prosecco", "Cava", "Crémant"]
+    "choices": ["Champagne", "Crémant", "Blanquette de Limoux", "Clairette de Die"]
   },
   {
     "difficulty": 2,
@@ -96,7 +96,7 @@
     "kind": "text",
     "note": "It began in Burton upon Trent, putting spare yeast from the Bass brewery to work instead of throwing it away.",
     "family": "food:marmite",
-    "choices": ["Marmite", "Vegemite", "Promite", "Cenovis"]
+    "choices": ["Marmite", "Bovril", "Gentleman's Relish", "Branston Pickle"]
   },
   {
     "difficulty": 4,
@@ -123,7 +123,7 @@
     "kind": "text",
     "note": "Born in rural Quebec diners in the late 1950s, fresh curds should squeak against your teeth when you bite them.",
     "family": "food:poutine",
-    "choices": ["Poutine", "Disco fries", "Salchipapas", "Chili cheese fries"]
+    "choices": ["Poutine", "Tourtière", "Bannock", "Butter tart"]
   },
   {
     "difficulty": 4,
@@ -141,7 +141,7 @@
     "kind": "text",
     "note": "Legend says their first experimental batch tasted so awful they left it to rot in a cellar—only to discover months later that fermentation had turned it delicious.",
     "family": "food:worcestershire",
-    "choices": ["Worcestershire sauce", "HP Sauce", "Henderson's Relish", "A1 Sauce"]
+    "choices": ["Worcestershire sauce", "HP Sauce", "Henderson's Relish", "Daddies Sauce"]
   },
   {
     "difficulty": 5,
@@ -168,7 +168,7 @@
     "kind": "text",
     "note": "Chemist Kikunae Ikeda identified it in 1908 after wondering what gave his wife's kombu kelp broth such mouth-filling richness.",
     "family": "food:umami",
-    "choices": ["Umami", "Kokumi", "Piquancy", "Astringency"]
+    "choices": ["Umami", "Kokumi", "Shibumi", "Karami"]
   },
   {
     "difficulty": 6,
@@ -195,7 +195,7 @@
     "kind": "text",
     "note": "Count Camillo Negroni asked bartender Fosco Scarselli to swap the soda water for gin and trade the lemon twist for orange peel.",
     "family": "food:negroni",
-    "choices": ["Negroni", "Americano", "Boulevardier", "Negroni Sbagliato"]
+    "choices": ["Negroni", "Americano", "Negroni Sbagliato", "Bellini"]
   },
   {
     "difficulty": 6,
@@ -231,7 +231,7 @@
     "kind": "text",
     "note": "Digestive enzymes reportedly smooth out the bean's bitterness, though animal-welfare concerns have led many chefs to boycott caged production.",
     "family": "food:kopi-luwak",
-    "choices": ["Kopi luwak", "Black Ivory", "Jacu coffee", "Kopi Gayo"]
+    "choices": ["Kopi luwak", "Kopi Gayo", "Kopi Toraja", "Kopi Mandailing"]
   },
   {
     "difficulty": 8,
@@ -240,7 +240,7 @@
     "kind": "text",
     "note": "Its name literally means 'rotten cheese', and diners are advised to shield their eyes because disturbed maggots can leap 15 centimetres.",
     "family": "food:casu-marzu",
-    "choices": ["Casu marzu", "Milbenkäse", "Tuma persa", "Fiore Sardo"]
+    "choices": ["Casu marzu", "Fiore Sardo", "Pecorino Sardo", "Casu axedu"]
   },
   {
     "difficulty": 8,
@@ -249,7 +249,7 @@
     "kind": "text",
     "note": "Diners tear off strips of injera with their right hand to scoop up spicy stews called wots.",
     "family": "food:injera",
-    "choices": ["Injera", "Kisra", "Lahoh", "Ambasha"]
+    "choices": ["Injera", "Ambasha", "Kitcha", "Dabo"]
   },
   {
     "difficulty": 8,
@@ -258,7 +258,7 @@
     "kind": "text",
     "note": "Named after the 18th-century Duke of Lévis-Mirepoix whose chef popularised it, Louisiana's Cajun 'holy trinity' swaps carrot for green bell pepper.",
     "family": "food:mirepoix",
-    "choices": ["Mirepoix", "Sofrito", "Soffritto", "Matignon"]
+    "choices": ["Mirepoix", "Matignon", "Duxelles", "Bouquet garni"]
   },
   {
     "difficulty": 9,
@@ -285,7 +285,7 @@
     "kind": "text",
     "note": "Several major European airlines have banned tins of surströmming from luggage over fears the pressurised cans could burst mid-flight.",
     "family": "food:surstromming",
-    "choices": ["Surströmming", "Hákarl", "Rakfisk", "Lutefisk"]
+    "choices": ["Surströmming", "Gravlax", "Inlagd sill", "Lutfisk"]
   },
   {
     "difficulty": 10,
@@ -294,6 +294,6 @@
     "kind": "text",
     "note": "Cooks listen closely for a gentle crackling sound at the end of cooking—crossing the razor-thin line between golden socarrat and burnt rice.",
     "family": "food:socarrat",
-    "choices": ["Socarrat", "Tahdig", "Guoba", "Nurungji"]
+    "choices": ["Socarrat", "Sofrito", "Fideuà", "Allioli"]
   }
 ]

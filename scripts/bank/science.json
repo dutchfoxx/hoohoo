@@ -60,7 +60,7 @@
     "kind": "number",
     "note": "Up on the summit of Mount Everest, lower air pressure drops water's boiling point to around 68°C.",
     "family": "sci:boiling-point",
-    "choices": ["100", "212", "180", "120"]
+    "choices": ["100", "90", "110", "80"]
   },
   {
     "difficulty": 2,
@@ -96,7 +96,7 @@
     "kind": "name",
     "note": "He returned to find a stray speck of mould dissolving all the bacteria around it.",
     "family": "sci:penicillin",
-    "choices": ["Alexander Fleming", "Howard Florey", "Louis Pasteur", "Edward Jenner"]
+    "choices": ["Alexander Fleming", "Howard Florey", "Joseph Lister", "Edward Jenner"]
   },
   {
     "difficulty": 3,
@@ -152,7 +152,7 @@
     "kind": "number",
     "note": "That is cold enough to freeze liquid mercury solid (-38.8°C).",
     "family": "sci:minus-40",
-    "choices": ["-40", "-32", "0", "-273"]
+    "choices": ["-40", "-30", "-50", "-20"]
   },
   {
     "difficulty": 5,
@@ -170,7 +170,7 @@
     "kind": "text",
     "note": "Erwin Schrödinger actually devised it in 1935 to mock how absurd the Copenhagen interpretation sounded at everyday scales.",
     "family": "sci:schrodinger",
-    "choices": ["Schrödinger's cat", "Maxwell's demon", "Wigner's friend", "Laplace's demon"]
+    "choices": ["Schrödinger's cat", "Quantum Cheshire cat", "Wigner's friend", "Maxwell's demon"]
   },
   {
     "difficulty": 5,
@@ -179,7 +179,7 @@
     "kind": "text",
     "note": "Astronomers use the exact same effect on light—redshift—to measure how fast distant galaxies are receding.",
     "family": "sci:doppler",
-    "choices": ["Doppler effect", "Photoelectric effect", "Compton effect", "Cherenkov radiation"]
+    "choices": ["Doppler effect", "Photoelectric effect", "Compton effect", "Zeeman effect"]
   },
   {
     "difficulty": 6,
@@ -188,7 +188,7 @@
     "kind": "text",
     "note": "It has lakes and rivers of liquid methane and ethane, and the Huygens probe landed on it in 2005.",
     "family": "sci:titan",
-    "choices": ["Titan", "Ganymede", "Triton", "Callisto"]
+    "choices": ["Titan", "Rhea", "Iapetus", "Enceladus"]
   },
   {
     "difficulty": 6,
@@ -206,7 +206,7 @@
     "kind": "text",
     "note": "Pharmacist Wilbur Scoville invented it in 1912 by having human tasters sip increasingly diluted pepper-sugar water.",
     "family": "sci:scoville",
-    "choices": ["Scoville scale", "Richter scale", "Mohs scale", "Beaufort scale"]
+    "choices": ["Scoville scale", "ASTA scale", "Brix scale", "Bloom scale"]
   },
   {
     "difficulty": 6,
@@ -233,7 +233,7 @@
     "kind": "text",
     "note": "Named after its stirrup shape, it measures only about three millimetres long.",
     "family": "sci:stapes",
-    "choices": ["Stapes", "Malleus", "Incus", "Hyoid"]
+    "choices": ["Stapes", "Malleus", "Incus", "Lenticular"]
   },
   {
     "difficulty": 7,
@@ -269,7 +269,7 @@
     "kind": "text",
     "note": "Voyager 1 is now over 24 billion kilometres away and still sends back faint radio signals.",
     "family": "sci:heliopause",
-    "choices": ["Heliopause", "Magnetopause", "Heliosheath", "Termination shock"]
+    "choices": ["Heliopause", "Heliosheath", "Termination shock", "Bow shock"]
   },
   {
     "difficulty": 9,
@@ -278,7 +278,7 @@
     "kind": "text",
     "note": "Saturn's iconic rings all orbit inside the planet's Roche limit—likely the shredded remains of an ancient icy moon or comet.",
     "family": "sci:roche-limit",
-    "choices": ["Roche limit", "Chandrasekhar limit", "Eddington limit", "Hill sphere"]
+    "choices": ["Roche limit", "Lagrange point", "Laplace resonance", "Cassini division"]
   },
   {
     "difficulty": 9,
@@ -296,7 +296,7 @@
     "kind": "text",
     "note": "Erasto Mpemba noticed it while making ice cream at school; Aristotle had remarked on the same quirk over 2,000 years earlier.",
     "family": "sci:mpemba",
-    "choices": ["Mpemba effect", "Leidenfrost effect", "Marangoni effect", "Joule-Thomson effect"]
+    "choices": ["Mpemba effect", "Soret effect", "Dufour effect", "Kaye effect"]
   },
   {
     "difficulty": 10,
@@ -305,6 +305,6 @@
     "kind": "text",
     "note": "Spotted by Hawaii's Pan-STARRS telescope, the elongated reddish rock sped past the Sun and will never return.",
     "family": "sci:oumuamua",
-    "choices": ["'Oumuamua", "Haumea", "Makemake", "Hi'iaka"]
+    "choices": ["'Oumuamua", "Haumea", "Hi'iaka", "Namaka"]
   }
 ]

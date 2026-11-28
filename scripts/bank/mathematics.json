@@ -105,7 +105,7 @@
     "kind": "text",
     "note": "Try cutting one lengthwise down the middle—instead of two loops, you magically get one single loop twice as long.",
     "family": "math:mobius",
-    "choices": ["Möbius strip", "Klein bottle", "Cross-cap", "Boy's surface"]
+    "choices": ["Möbius strip", "Klein bottle", "Boy's surface", "Roman surface"]
   },
   {
     "difficulty": 4,
@@ -150,7 +150,7 @@
     "kind": "number",
     "note": "With 23 people there are 253 distinct pairs to compare—and by 70 people the probability passes 99.9%.",
     "family": "math:birthday-paradox",
-    "choices": ["23", "183", "50", "30"]
+    "choices": ["23", "47", "50", "30"]
   },
   {
     "difficulty": 5,
@@ -213,7 +213,7 @@
     "kind": "name",
     "note": "British mathematician Andrew Wiles finally proved Fermat's Last Theorem in 1994 after working on it in secrecy in his attic for seven years.",
     "family": "math:fermat",
-    "choices": ["Pierre de Fermat", "Blaise Pascal", "René Descartes", "Marin Mersenne"]
+    "choices": ["Pierre de Fermat", "Gilles de Roberval", "Pierre de Carcavi", "Jacques de Billy"]
   },
   {
     "difficulty": 7,
@@ -222,7 +222,7 @@
     "kind": "text",
     "note": "In true 4D space it wouldn't even need to intersect itself; its name came from a pun on German 'Fläche' (surface) turning into 'Flasche' (bottle).",
     "family": "math:klein-bottle",
-    "choices": ["Klein bottle", "Möbius strip", "Boy's surface", "Roman surface"]
+    "choices": ["Klein bottle", "Boy's surface", "Roman surface", "Dyck's surface"]
   },
   {
     "difficulty": 7,
@@ -240,7 +240,7 @@
     "kind": "name",
     "note": "His celebrated identity e^(iπ) + 1 = 0 links five of mathematics' most fundamental constants in one tiny equation.",
     "family": "math:euler",
-    "choices": ["Leonhard Euler", "Daniel Bernoulli", "Joseph-Louis Lagrange", "Pierre-Simon Laplace"]
+    "choices": ["Leonhard Euler", "Daniel Bernoulli", "Johann Bernoulli", "Gabriel Cramer"]
   },
   {
     "difficulty": 8,
@@ -249,7 +249,7 @@
     "kind": "text",
     "note": "Leonhard Euler proved it was impossible in 1736 because all four landmasses had an odd number of bridges attached to them.",
     "family": "math:konigsberg",
-    "choices": ["Seven Bridges of Königsberg", "Three Utilities Problem", "Chinese Postman Problem", "Icosian Game"]
+    "choices": ["Seven Bridges of Königsberg", "The Four Color Problem", "The Eight Queens Puzzle", "The Thirty-six Officers Problem"]
   },
   {
     "difficulty": 8,

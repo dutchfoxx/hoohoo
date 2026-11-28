@@ -79,7 +79,7 @@
     "kind": "place",
     "note": "At its narrowest point, Europe and Africa are only about 14 kilometres apart.",
     "family": "geo:gibraltar",
-    "choices": ["Strait of Gibraltar", "Strait of Messina", "Strait of Hormuz", "Strait of Dover"]
+    "choices": ["Strait of Gibraltar", "Strait of Messina", "Strait of Sicily", "Strait of Bonifacio"]
   },
   {
     "difficulty": 3,
@@ -106,7 +106,7 @@
     "kind": "place",
     "note": "Previously known as Byzantium and Constantinople, it is Turkey's largest city—though Ankara is the capital.",
     "family": "geo:istanbul",
-    "choices": ["Istanbul", "Ankara", "Athens", "Cairo"]
+    "choices": ["Istanbul", "Ankara", "Izmir", "Bursa"]
   },
   {
     "difficulty": 4,
@@ -151,7 +151,7 @@
     "kind": "place",
     "note": "Built by the Nabataeans, Petra's Treasury facade famously stood in for the Canyon of the Crescent Moon in Indiana Jones.",
     "family": "geo:petra",
-    "choices": ["Jordan", "Israel", "Saudi Arabia", "Egypt"]
+    "choices": ["Jordan", "Israel", "Saudi Arabia", "Syria"]
   },
   {
     "difficulty": 5,
@@ -224,7 +224,7 @@
     "kind": "place",
     "note": "Some weather stations there have gone decades without recording a single drop of rain.",
     "family": "geo:atacama",
-    "choices": ["Atacama Desert", "Namib Desert", "Sechura Desert", "Patagonian Desert"]
+    "choices": ["Atacama Desert", "Sechura Desert", "Patagonian Desert", "Monte Desert"]
   },
   {
     "difficulty": 7,
@@ -251,7 +251,7 @@
     "kind": "place",
     "note": "Named after Jules Verne's Captain Nemo, the nearest humans to it are often astronauts aboard the International Space Station.",
     "family": "geo:point-nemo",
-    "choices": ["Point Nemo", "Null Island", "Cape Horn", "Point Barrow"]
+    "choices": ["Point Nemo", "Easter Island", "Pitcairn Island", "Cape Horn"]
   },
   {
     "difficulty": 8,
@@ -278,7 +278,7 @@
     "kind": "place",
     "note": "Soviet geologists reportedly lit the collapsing gas pocket expecting it to burn out in weeks.",
     "family": "geo:turkmenistan-darvaza",
-    "choices": ["Turkmenistan", "Uzbekistan", "Kazakhstan", "Tajikistan"]
+    "choices": ["Turkmenistan", "Kyrgyzstan", "Kazakhstan", "Tajikistan"]
   },
   {
     "difficulty": 9,

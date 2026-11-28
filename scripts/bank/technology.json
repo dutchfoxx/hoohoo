@@ -6,7 +6,7 @@
     "kind": "text",
     "note": "Its very first logo in 1976 was a detailed woodcut drawing of Isaac Newton sitting beneath an apple tree.",
     "family": "tech:apple",
-    "choices": ["Apple", "Microsoft", "Google", "Samsung"]
+    "choices": ["Apple", "Microsoft", "Google", "Amazon"]
   },
   {
     "difficulty": 1,
@@ -87,7 +87,7 @@
     "kind": "name",
     "note": "During the 2012 London Olympics opening ceremony, he appeared live on stage and tweeted 'This is for everyone'.",
     "family": "tech:berners-lee",
-    "choices": ["Tim Berners-Lee", "Vint Cerf", "Ted Nelson", "Marc Andreessen"]
+    "choices": ["Tim Berners-Lee", "Donald Davies", "Peter Kirstein", "Sophie Wilson"]
   },
   {
     "difficulty": 3,
@@ -123,7 +123,7 @@
     "kind": "name",
     "note": "He originally wanted to call Linux 'Freax', until an FTP server administrator quietly renamed the folder 'Linux'.",
     "family": "tech:torvalds",
-    "choices": ["Linus Torvalds", "Richard Stallman", "Ken Thompson", "Andrew Tanenbaum"]
+    "choices": ["Linus Torvalds", "Tatu Ylönen", "Jarkko Oikarinen", "Mikko Hyppönen"]
   },
   {
     "difficulty": 4,
@@ -132,7 +132,7 @@
     "kind": "text",
     "note": "Masahiro Hara at Denso Wave took inspiration for the black-and-white grid from playing the board game Go on his lunch break.",
     "family": "tech:qr-code",
-    "choices": ["QR code", "Data Matrix", "PDF417", "Aztec Code"]
+    "choices": ["QR code", "Data Matrix", "Aztec Code", "Code One"]
   },
   {
     "difficulty": 5,
@@ -141,7 +141,7 @@
     "kind": "text",
     "note": "Deep Blue could evaluate roughly 200 million chess positions every second.",
     "family": "tech:deep-blue",
-    "choices": ["Deep Blue", "Deep Thought", "Watson", "AlphaGo"]
+    "choices": ["Deep Blue", "Deep Thought", "Cray Blitz", "HiTech"]
   },
   {
     "difficulty": 5,
@@ -150,7 +150,7 @@
     "kind": "name",
     "note": "She foresaw that Charles Babbage's Analytical Engine could one day compose music and manipulate symbols far beyond mere numbers.",
     "family": "tech:ada-lovelace",
-    "choices": ["Ada Lovelace", "Charles Babbage", "George Boole", "Mary Somerville"]
+    "choices": ["Ada Lovelace", "Mary Somerville", "Caroline Herschel", "Mary Anning"]
   },
   {
     "difficulty": 5,
@@ -213,7 +213,7 @@
     "kind": "name",
     "note": "He coined the name by combining the French words 'velours' (velvet) and 'crochet' (hook).",
     "family": "tech:velcro",
-    "choices": ["George de Mestral", "Whitcomb Judson", "Gideon Sundback", "Ladislas Biro"]
+    "choices": ["George de Mestral", "Auguste Piccard", "Othmar Ammann", "Hans Hilfiker"]
   },
   {
     "difficulty": 7,
@@ -231,7 +231,7 @@
     "kind": "text",
     "note": "Often called the world's oldest known analogue computer, it contained at least 30 precision interlocking bronze gears.",
     "family": "tech:antikythera",
-    "choices": ["Antikythera mechanism", "Astrolabe", "Armillary sphere", "Equatorium"]
+    "choices": ["Antikythera mechanism", "Archimedes mechanism", "Ctesibius mechanism", "Hero's mechanism"]
   },
   {
     "difficulty": 8,
@@ -249,7 +249,7 @@
     "kind": "text",
     "note": "Steve Jobs famously visited PARC in 1979 and walked out dazzled by the Xerox Alto's overlapping windows and mouse pointer.",
     "family": "tech:xerox-parc",
-    "choices": ["Xerox PARC", "Bell Labs", "IBM Research", "SRI International"]
+    "choices": ["Xerox PARC", "Xerox Webster", "Xerox EuroPARC", "Xerox XRCC"]
   },
   {
     "difficulty": 8,
@@ -276,7 +276,7 @@
     "kind": "text",
     "note": "To prove it impossible, Turing invented the theoretical tape-reading device we now call a Turing machine.",
     "family": "tech:halting-problem",
-    "choices": ["Halting problem", "Busy beaver problem", "Post correspondence problem", "Traveling salesman problem"]
+    "choices": ["Halting problem", "Busy beaver problem", "Post correspondence problem", "Hilbert's tenth problem"]
   },
   {
     "difficulty": 10,

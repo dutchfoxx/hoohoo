@@ -33,7 +33,7 @@
     "kind": "name",
     "note": "He clocked 9.58 seconds for the 100 metres in Berlin in 2009—peaking at nearly 45 km/h.",
     "family": "spo:usain-bolt",
-    "choices": ["Usain Bolt", "Asafa Powell", "Yohan Blake", "Justin Gatlin"]
+    "choices": ["Usain Bolt", "Asafa Powell", "Yohan Blake", "Nesta Carter"]
   },
   {
     "difficulty": 2,
@@ -42,7 +42,7 @@
     "kind": "text",
     "note": "Top tournament shuttlecocks are made from 16 left-wing goose feathers—and a pro smash can leave the racket at over 500 km/h.",
     "family": "spo:shuttlecock",
-    "choices": ["Shuttlecock", "Featherball", "Volant", "Cork"]
+    "choices": ["Shuttlecock", "Jianzi", "Peteca", "Indiaca"]
   },
   {
     "difficulty": 2,
@@ -78,7 +78,7 @@
     "kind": "name",
     "note": "He swept all eight events he entered at the 2008 Beijing Games, breaking Mark Spitz's 36-year-old record.",
     "family": "spo:phelps",
-    "choices": ["Michael Phelps", "Mark Spitz", "Ryan Lochte", "Ian Thorpe"]
+    "choices": ["Michael Phelps", "Mark Spitz", "Ryan Lochte", "Matt Biondi"]
   },
   {
     "difficulty": 3,
@@ -96,7 +96,7 @@
     "kind": "text",
     "note": "Introduced in 1919, it matched the distinctive yellow newsprint of 'L'Auto', the newspaper that founded the race.",
     "family": "spo:yellow-jersey",
-    "choices": ["Yellow", "Green", "White", "Pink"]
+    "choices": ["Yellow", "Green", "White", "Polka dot"]
   },
   {
     "difficulty": 4,
@@ -123,7 +123,7 @@
     "kind": "text",
     "note": "A printer's typo during their 1905 British tour—printing 'All Blacks' instead of 'all backs'—supposedly cemented the name.",
     "family": "spo:all-blacks",
-    "choices": ["All Blacks", "Springboks", "Wallabies", "Pumas"]
+    "choices": ["All Blacks", "Black Ferns", "Māori All Blacks", "Junior All Blacks"]
   },
   {
     "difficulty": 4,
@@ -141,7 +141,7 @@
     "kind": "text",
     "note": "Back in the late 19th century, bowling alleys near Thanksgiving literally awarded a live turkey to anyone who rolled three strikes in a row.",
     "family": "spo:bowling-turkey",
-    "choices": ["Turkey", "Eagle", "Albatross", "Goose"]
+    "choices": ["Turkey", "Goose", "Duck", "Buzzard"]
   },
   {
     "difficulty": 5,
@@ -186,7 +186,7 @@
     "kind": "text",
     "note": "After Australia's shock victory at The Oval in 1882, a mock obituary in 'The Sporting Times' declared English cricket dead and its body cremated.",
     "family": "spo:ashes",
-    "choices": ["The Ashes", "Wisden Trophy", "Pataudi Trophy", "Sheffield Shield"]
+    "choices": ["The Ashes", "Wisden Trophy", "Pataudi Trophy", "Border-Gavaskar Trophy"]
   },
   {
     "difficulty": 6,
@@ -204,7 +204,7 @@
     "kind": "name",
     "note": "At the rain-soaked 1993 European Grand Prix at Donington, he overtook four cars on the opening lap alone.",
     "family": "spo:senna",
-    "choices": ["Ayrton Senna", "Nelson Piquet", "Alain Prost", "Nigel Mansell"]
+    "choices": ["Ayrton Senna", "Nelson Piquet", "Emerson Fittipaldi", "Rubens Barrichello"]
   },
   {
     "difficulty": 7,
@@ -213,7 +213,7 @@
     "kind": "name",
     "note": "The 'Fosbury Flop' only became practical once deep foam landing mats replaced sand and sawdust pits.",
     "family": "spo:fosbury",
-    "choices": ["Dick Fosbury", "Valeriy Brumel", "Dwight Stones", "John Thomas"]
+    "choices": ["Dick Fosbury", "Dwight Stones", "John Thomas", "Ed Caruthers"]
   },
   {
     "difficulty": 7,
@@ -231,7 +231,7 @@
     "kind": "place",
     "note": "Uruguay stunned the hosts 2–1 in the 'Maracanazo', plunging Brazil into national mourning.",
     "family": "spo:maracana",
-    "choices": ["Maracanã", "Mineirão", "Pacaembu", "Centenario"]
+    "choices": ["Maracanã", "São Januário", "Nilton Santos", "Estádio da Gávea"]
   },
   {
     "difficulty": 8,
@@ -240,7 +240,7 @@
     "kind": "name",
     "note": "Omega's electronic scoreboard wasn't even programmed to show four digits, so it flashed '1.00' instead while the crowd roared.",
     "family": "spo:comaneci",
-    "choices": ["Nadia Comăneci", "Olga Korbut", "Nellie Kim", "Larisa Latynina"]
+    "choices": ["Nadia Comăneci", "Daniela Silivaș", "Ecaterina Szabo", "Simona Amânar"]
   },
   {
     "difficulty": 8,
@@ -259,7 +259,7 @@
     "surname": false,
     "note": "Wearing thick fogged-up glasses and borrowed boots, he became a beloved global folk hero despite landing far behind the field.",
     "family": "spo:eddie-eagle",
-    "choices": ["Eddie the Eagle", "Eric the Eel", "The Herminator", "The Flying Tomato"]
+    "choices": ["Eddie the Eagle", "The Herminator", "The Flying Tomato", "The Kaiser"]
   },
   {
     "difficulty": 9,
@@ -295,6 +295,6 @@
     "kind": "text",
     "note": "Coined in the 1930s and revealed by high-speed photography, an arrow actually snakes horizontally left and right as it leaves the bow.",
     "family": "spo:archers-paradox",
-    "choices": ["Archer's paradox", "Magnus effect", "Poisson effect", "Coanda effect"]
+    "choices": ["Archer's paradox", "Arrow paradox", "Twin paradox", "Olbers' paradox"]
   }
 ]

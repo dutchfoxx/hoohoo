@@ -6,7 +6,7 @@
     "kind": "name",
     "note": "Curiously, Arthur Conan Doyle never actually had him say the exact phrase 'Elementary, my dear Watson' in any book.",
     "family": "lit:sherlock",
-    "choices": ["Sherlock Holmes", "Hercule Poirot", "Auguste Dupin", "Father Brown"]
+    "choices": ["Sherlock Holmes", "Father Brown", "Lord Peter Wimsey", "Albert Campion"]
   },
   {
     "difficulty": 1,
@@ -60,7 +60,7 @@
     "kind": "name",
     "note": "The novel actually opens with the narrator's iconic line: 'Call me Ishmael.'",
     "family": "lit:moby-dick",
-    "choices": ["Captain Ahab", "Captain Nemo", "Captain Hook", "Captain Flint"]
+    "choices": ["Captain Ahab", "Captain Peleg", "Captain Bildad", "Captain Boomer"]
   },
   {
     "difficulty": 3,
@@ -69,7 +69,7 @@
     "kind": "name",
     "note": "Stoker never visited Transylvania in his life—he researched the region in London libraries.",
     "family": "lit:dracula",
-    "choices": ["Count Dracula", "Count Orlok", "Lord Ruthven", "Carmilla"]
+    "choices": ["Count Dracula", "Van Helsing", "Jonathan Harker", "Renfield"]
   },
   {
     "difficulty": 3,
@@ -106,7 +106,7 @@
     "kind": "name",
     "note": "When Christie killed him off in 'Curtain' in 1975, The New York Times ran a front-page obituary for him.",
     "family": "lit:poirot",
-    "choices": ["Hercule Poirot", "Miss Marple", "Jules Maigret", "Nero Wolfe"]
+    "choices": ["Hercule Poirot", "Jules Maigret", "C. Auguste Dupin", "Arsène Lupin"]
   },
   {
     "difficulty": 4,
@@ -124,7 +124,7 @@
     "kind": "text",
     "note": "It won the Pulitzer Prize in 1961 and remained her only published novel for more than half a century.",
     "family": "lit:mockingbird",
-    "choices": ["To Kill a Mockingbird", "Of Mice and Men", "The Catcher in the Rye", "The Grapes of Wrath"]
+    "choices": ["To Kill a Mockingbird", "Go Set a Watchman", "The Heart Is a Lonely Hunter", "The Sound and the Fury"]
   },
   {
     "difficulty": 4,
@@ -133,7 +133,7 @@
     "kind": "text",
     "note": "That single chapter gave English the idiom 'tilting at windmills' for fighting imaginary enemies.",
     "family": "lit:quixote",
-    "choices": ["Windmills", "Watchtowers", "Aqueducts", "Bell towers"]
+    "choices": ["Windmills", "Inns", "Fulling mills", "Castles"]
   },
   {
     "difficulty": 5,
@@ -187,7 +187,7 @@
     "kind": "name",
     "note": "To pay the postage for sending the finished manuscript to his publisher, he had to mail it in two halves—and sent the second half first by mistake.",
     "family": "lit:macondo",
-    "choices": ["Gabriel García Márquez", "Mario Vargas Llosa", "Julio Cortázar", "Carlos Fuentes"]
+    "choices": ["Gabriel García Márquez", "Álvaro Mutis", "José Eustasio Rivera", "Jorge Isaacs"]
   },
   {
     "difficulty": 6,
@@ -196,7 +196,7 @@
     "kind": "text",
     "note": "The giant star turtle is named Great A'Tuin, and the series ran to 41 novels.",
     "family": "lit:discworld",
-    "choices": ["Discworld", "Middle-earth", "Narnia", "Earthsea"]
+    "choices": ["Discworld", "Ringworld", "Flatland", "Mid-World"]
   },
   {
     "difficulty": 6,
@@ -205,7 +205,7 @@
     "kind": "name",
     "note": "Almost all of her poems fit common hymn metre—meaning you can sing them to the tune of 'Amazing Grace' or 'The Yellow Rose of Texas'.",
     "family": "lit:dickinson",
-    "choices": ["Emily Dickinson", "Walt Whitman", "Edgar Allan Poe", "Henry Wadsworth Longfellow"]
+    "choices": ["Emily Dickinson", "Henry Wadsworth Longfellow", "Ralph Waldo Emerson", "John Greenleaf Whittier"]
   },
   {
     "difficulty": 7,
@@ -224,7 +224,7 @@
     "kind": "text",
     "note": "Fans around the world celebrate 'Bloomsday' every 16 June—the date Joyce first went on a walk with his future wife, Nora Barnacle.",
     "family": "lit:ulysses",
-    "choices": ["Ulysses", "Finnegans Wake", "Mrs Dalloway", "To the Lighthouse"]
+    "choices": ["Ulysses", "Finnegans Wake", "A Portrait of the Artist as a Young Man", "Dubliners"]
   },
   {
     "difficulty": 7,
@@ -270,7 +270,7 @@
     "kind": "text",
     "note": "Even more astonishingly, Gilbert Adair translated it into English in 1994—still without a single letter 'E'.",
     "family": "lit:a-void",
-    "choices": ["A Void", "Gadsby", "Ella Minnow Pea", "Eunoia"]
+    "choices": ["A Void", "Life: A User's Manual", "W, or the Memory of Childhood", "Things: A Story of the Sixties"]
   },
   {
     "difficulty": 9,
@@ -279,7 +279,7 @@
     "kind": "name",
     "note": "He called the irony 'God's magnificent irony, giving me at once 800,000 books and darkness.'",
     "family": "lit:borges",
-    "choices": ["Jorge Luis Borges", "Julio Cortázar", "Adolfo Bioy Casares", "Juan Rulfo"]
+    "choices": ["Jorge Luis Borges", "Julio Cortázar", "Adolfo Bioy Casares", "Ernesto Sábato"]
   },
   {
     "difficulty": 10,
@@ -288,7 +288,7 @@
     "kind": "text",
     "note": "Wright reportedly tied down the 'E' key on his typewriter so his fingers couldn't slip.",
     "family": "lit:gadsby",
-    "choices": ["Gadsby", "A Void", "Ella Minnow Pea", "Eunoia"]
+    "choices": ["Gadsby", "Ella Minnow Pea", "Eunoia", "The Wonderful O"]
   },
   {
     "difficulty": 10,
@@ -297,6 +297,6 @@
     "kind": "name",
     "note": "Tristram's digressions are so relentless that he does not even manage to get himself born until Volume III.",
     "family": "lit:tristram-shandy",
-    "choices": ["Laurence Sterne", "Henry Fielding", "Tobias Smollett", "Oliver Goldsmith"]
+    "choices": ["Laurence Sterne", "Oliver Goldsmith", "Jonathan Swift", "Henry Brooke"]
   }
 ]

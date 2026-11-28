@@ -161,8 +161,8 @@
     "choices": [
       "Strait of Gibraltar",
       "Strait of Messina",
-      "Strait of Hormuz",
-      "Strait of Dover"
+      "Strait of Sicily",
+      "Strait of Bonifacio"
     ],
     "kind": "place",
     "note": "At its narrowest point, Europe and Africa are only about 14 kilometres apart.",
@@ -216,8 +216,8 @@
     "choices": [
       "Istanbul",
       "Ankara",
-      "Athens",
-      "Cairo"
+      "Izmir",
+      "Bursa"
     ],
     "kind": "place",
     "note": "Previously known as Byzantium and Constantinople, it is Turkey's largest city—though Ankara is the capital.",
@@ -311,7 +311,7 @@
       "Jordan",
       "Israel",
       "Saudi Arabia",
-      "Egypt"
+      "Syria"
     ],
     "kind": "place",
     "note": "Built by the Nabataeans, Petra's Treasury facade famously stood in for the Canyon of the Crescent Moon in Indiana Jones.",
@@ -462,9 +462,9 @@
     ],
     "choices": [
       "Atacama Desert",
-      "Namib Desert",
       "Sechura Desert",
-      "Patagonian Desert"
+      "Patagonian Desert",
+      "Monte Desert"
     ],
     "kind": "place",
     "note": "Some weather stations there have gone decades without recording a single drop of rain.",
@@ -516,9 +516,9 @@
     ],
     "choices": [
       "Point Nemo",
-      "Null Island",
-      "Cape Horn",
-      "Point Barrow"
+      "Easter Island",
+      "Pitcairn Island",
+      "Cape Horn"
     ],
     "kind": "place",
     "note": "Named after Jules Verne's Captain Nemo, the nearest humans to it are often astronauts aboard the International Space Station.",
@@ -575,7 +575,7 @@
     ],
     "choices": [
       "Turkmenistan",
-      "Uzbekistan",
+      "Kyrgyzstan",
       "Kazakhstan",
       "Tajikistan"
     ],
@@ -712,7 +712,7 @@
       "Berlin Wall",
       "Peace Walls",
       "Green Line",
-      "Hadrian's Wall"
+      "Inner German Border"
     ],
     "kind": "place",
     "note": "An East German official accidentally announced border crossings were open 'immediately' during a live press conference.",
@@ -806,7 +806,7 @@
     ],
     "choices": [
       "Joan of Arc",
-      "Eleanor of Aquitaine",
+      "Yolande of Aragon",
       "Margaret of Anjou",
       "Isabella of France"
     ],
@@ -829,7 +829,7 @@
       "Rosetta Stone",
       "Palermo Stone",
       "Narmer Palette",
-      "Behistun Inscription"
+      "Merneptah Stele"
     ],
     "kind": "text",
     "note": "It carries the same royal decree in three scripts: hieroglyphs, Demotic, and Ancient Greek.",
@@ -886,9 +886,9 @@
     ],
     "choices": [
       "Saint Helena",
-      "Isle of Elba",
-      "Devil's Island",
-      "Norfolk Island"
+      "Ascension Island",
+      "Tristan da Cunha",
+      "Falkland Islands"
     ],
     "kind": "place",
     "note": "After escaping his first exile on Elba, the British sent him 1,900 kilometres off the coast of Africa to be sure.",
@@ -905,8 +905,8 @@
     "choices": [
       "Florence Nightingale",
       "Mary Seacole",
-      "Edith Cavell",
-      "Clara Barton"
+      "Betsy Cadwaladr",
+      "Mary Stanley"
     ],
     "kind": "name",
     "note": "She was also a pioneering statistician who invented the polar area diagram to argue for hospital hygiene.",
@@ -942,9 +942,9 @@
     ],
     "choices": [
       "Johannes Gutenberg",
-      "Laurens Coster",
-      "William Caxton",
-      "Aldus Manutius"
+      "Peter Schöffer",
+      "Johannes Fust",
+      "Johann Mentelin"
     ],
     "kind": "name",
     "note": "Movable type had already been invented in China centuries earlier, but Gutenberg's alloy and screw press sparked a publishing explosion.",
@@ -964,7 +964,7 @@
       "Hannibal",
       "Mago",
       "Hamilcar",
-      "Pyrrhus"
+      "Hasdrubal"
     ],
     "kind": "name",
     "note": "Most of the 37 elephants died in the snows, but his daring crossing stunned Rome at the Battle of Cannae.",
@@ -983,7 +983,7 @@
       "Bletchley Park",
       "Beaumanor Hall",
       "Whaddon Hall",
-      "Arlington Hall"
+      "Chicksands Priory"
     ],
     "kind": "place",
     "note": "Around three-quarters of Bletchley Park's wartime workforce were women, operating machines and decoding traffic.",
@@ -1002,7 +1002,7 @@
       "Emu",
       "Cassowary",
       "Penguin",
-      "Kiwi"
+      "Malleefowl"
     ],
     "kind": "text",
     "note": "In the Great Emu War, the birds proved too fast and dispersed; bounties eventually replaced the army.",
@@ -1021,9 +1021,9 @@
     ],
     "choices": [
       "Inca Empire",
-      "Aztec Empire",
-      "Maya Empire",
-      "Chimú Empire"
+      "Chimú Empire",
+      "Wari Empire",
+      "Tiwanaku Empire"
     ],
     "kind": "text",
     "note": "Its dry-stone walls fit together so tightly that a knife blade cannot slip between the blocks.",
@@ -1058,9 +1058,9 @@
     ],
     "choices": [
       "Tulip Mania",
-      "Mississippi Bubble",
-      "Railway Mania",
-      "Canal Mania"
+      "Hyacinth Mania",
+      "Orchid Mania",
+      "Fern Craze"
     ],
     "kind": "text",
     "note": "The rarest striped 'Semper Augustus' bulbs owed their striking petals to a plant virus.",
@@ -1078,7 +1078,7 @@
     "choices": [
       "New Zealand",
       "Australia",
-      "Finland",
+      "Denmark",
       "Norway"
     ],
     "kind": "place",
@@ -1137,8 +1137,8 @@
     "choices": [
       "Mansa Musa",
       "Sundiata Keita",
-      "Askia Muhammad",
-      "Sunni Ali"
+      "Mansa Suleyman",
+      "Abu Bakr II"
     ],
     "kind": "name",
     "note": "His entourage reportedly gave away so much gold in Cairo that it depressed the metal's value for years.",
@@ -1157,9 +1157,9 @@
     ],
     "choices": [
       "Zimmermann Telegram",
-      "Ems Dispatch",
-      "Krüger Telegram",
-      "Sussex Pledge"
+      "Willy-Nicky Telegrams",
+      "Sussex Pledge",
+      "Blank Cheque"
     ],
     "kind": "text",
     "note": "British intelligence intercepted and decoded it, revealing Germany's offer to help Mexico reclaim Texas, New Mexico, and Arizona.",
@@ -1195,9 +1195,9 @@
     ],
     "choices": [
       "Treaty of Ghent",
-      "Treaty of Paris",
-      "Treaty of Amiens",
-      "Treaty of Vienna"
+      "Treaty of Brussels",
+      "Treaty of Antwerp",
+      "Treaty of Bruges"
     ],
     "kind": "text",
     "note": "News travelled so slowly across the Atlantic that the Battle of New Orleans was fought two weeks after peace was signed.",
@@ -1232,8 +1232,8 @@
     ],
     "choices": [
       "Wu Zetian",
-      "Lü Zhi",
-      "Wei Zifu",
+      "Empress Wei",
+      "Princess Taiping",
       "Yang Guifei"
     ],
     "kind": "name",
@@ -1251,9 +1251,9 @@
     ],
     "choices": [
       "Ibn Battuta",
-      "Ibn Jubayr",
-      "Marco Polo",
-      "Zheng He"
+      "Ibn Khaldun",
+      "Muhammad al-Idrisi",
+      "Leo Africanus"
     ],
     "kind": "name",
     "note": "His journeys lasted 29 years and covered roughly three times the distance Marco Polo travelled.",
@@ -1272,9 +1272,9 @@
     ],
     "choices": [
       "War of Jenkins' Ear",
-      "War of the Austrian Succession",
-      "War of the Spanish Succession",
-      "War of the Quadruple Alliance"
+      "War of the Hats",
+      "Potato War",
+      "War of the Polish Succession"
     ],
     "kind": "text",
     "note": "Captain Robert Jenkins reportedly presented his pickled ear in a jar before a shocked House of Commons committee.",
@@ -1418,9 +1418,9 @@
     ],
     "choices": [
       "100",
-      "212",
-      "180",
-      "120"
+      "90",
+      "110",
+      "80"
     ],
     "kind": "number",
     "note": "Up on the summit of Mount Everest, lower air pressure drops water's boiling point to around 68°C.",
@@ -1493,7 +1493,7 @@
     "choices": [
       "Alexander Fleming",
       "Howard Florey",
-      "Louis Pasteur",
+      "Joseph Lister",
       "Edward Jenner"
     ],
     "kind": "name",
@@ -1607,9 +1607,9 @@
     ],
     "choices": [
       "-40",
-      "-32",
-      "0",
-      "-273"
+      "-30",
+      "-50",
+      "-20"
     ],
     "kind": "number",
     "note": "That is cold enough to freeze liquid mercury solid (-38.8°C).",
@@ -1644,9 +1644,9 @@
     ],
     "choices": [
       "Schrödinger's cat",
-      "Maxwell's demon",
+      "Quantum Cheshire cat",
       "Wigner's friend",
-      "Laplace's demon"
+      "Maxwell's demon"
     ],
     "kind": "text",
     "note": "Erwin Schrödinger actually devised it in 1935 to mock how absurd the Copenhagen interpretation sounded at everyday scales.",
@@ -1667,7 +1667,7 @@
       "Doppler effect",
       "Photoelectric effect",
       "Compton effect",
-      "Cherenkov radiation"
+      "Zeeman effect"
     ],
     "kind": "text",
     "note": "Astronomers use the exact same effect on light—redshift—to measure how fast distant galaxies are receding.",
@@ -1683,9 +1683,9 @@
     ],
     "choices": [
       "Titan",
-      "Ganymede",
-      "Triton",
-      "Callisto"
+      "Rhea",
+      "Iapetus",
+      "Enceladus"
     ],
     "kind": "text",
     "note": "It has lakes and rivers of liquid methane and ethane, and the Huygens probe landed on it in 2005.",
@@ -1723,9 +1723,9 @@
     ],
     "choices": [
       "Scoville scale",
-      "Richter scale",
-      "Mohs scale",
-      "Beaufort scale"
+      "ASTA scale",
+      "Brix scale",
+      "Bloom scale"
     ],
     "kind": "text",
     "note": "Pharmacist Wilbur Scoville invented it in 1912 by having human tasters sip increasingly diluted pepper-sugar water.",
@@ -1783,7 +1783,7 @@
       "Stapes",
       "Malleus",
       "Incus",
-      "Hyoid"
+      "Lenticular"
     ],
     "kind": "text",
     "note": "Named after its stirrup shape, it measures only about three millimetres long.",
@@ -1856,9 +1856,9 @@
     ],
     "choices": [
       "Heliopause",
-      "Magnetopause",
       "Heliosheath",
-      "Termination shock"
+      "Termination shock",
+      "Bow shock"
     ],
     "kind": "text",
     "note": "Voyager 1 is now over 24 billion kilometres away and still sends back faint radio signals.",
@@ -1876,9 +1876,9 @@
     ],
     "choices": [
       "Roche limit",
-      "Chandrasekhar limit",
-      "Eddington limit",
-      "Hill sphere"
+      "Lagrange point",
+      "Laplace resonance",
+      "Cassini division"
     ],
     "kind": "text",
     "note": "Saturn's iconic rings all orbit inside the planet's Roche limit—likely the shredded remains of an ancient icy moon or comet.",
@@ -1915,9 +1915,9 @@
     ],
     "choices": [
       "Mpemba effect",
-      "Leidenfrost effect",
-      "Marangoni effect",
-      "Joule-Thomson effect"
+      "Soret effect",
+      "Dufour effect",
+      "Kaye effect"
     ],
     "kind": "text",
     "note": "Erasto Mpemba noticed it while making ice cream at school; Aristotle had remarked on the same quirk over 2,000 years earlier.",
@@ -1935,8 +1935,8 @@
     "choices": [
       "'Oumuamua",
       "Haumea",
-      "Makemake",
-      "Hi'iaka"
+      "Hi'iaka",
+      "Namaka"
     ],
     "kind": "text",
     "note": "Spotted by Hawaii's Pan-STARRS telescope, the elongated reddish rock sped past the Sun and will never return.",
@@ -1954,8 +1954,8 @@
     ],
     "choices": [
       "Giant panda",
-      "Red panda",
-      "Spectacled bear",
+      "Asiatic black bear",
+      "Sloth bear",
       "Sun bear"
     ],
     "kind": "text",
@@ -2066,7 +2066,7 @@
       "Flamingo",
       "Roseate spoonbill",
       "Scarlet ibis",
-      "Sacred ibis"
+      "Glossy ibis"
     ],
     "kind": "text",
     "note": "The pink comes from carotenoid pigments—the same family of pigments that makes carrots orange.",
@@ -2235,9 +2235,9 @@
     ],
     "choices": [
       "Komodo dragon",
-      "Nile monitor",
       "Water monitor",
-      "Perentie"
+      "Timor monitor",
+      "Earless monitor"
     ],
     "kind": "text",
     "note": "Growing up to three metres long, they pack both serrated teeth and venom glands in their lower jaw.",
@@ -2255,7 +2255,7 @@
       "Narwhal",
       "Beluga",
       "Bowhead whale",
-      "Orca"
+      "Right whale"
     ],
     "kind": "text",
     "note": "Medieval traders used to sell narwhal tusks across Europe as genuine unicorn horns for astronomical sums.",
@@ -2329,7 +2329,7 @@
       "Axolotl",
       "Olm",
       "Mudpuppy",
-      "Hellbender"
+      "Greater siren"
     ],
     "kind": "text",
     "note": "Wild axolotls survive only in the remnants of Lake Xochimilco near Mexico City, though millions live in labs and aquariums.",
@@ -2346,8 +2346,8 @@
     "choices": [
       "Arctic tern",
       "Antarctic tern",
-      "Bar-tailed godwit",
-      "Sooty shearwater"
+      "Arctic skua",
+      "South Polar skua"
     ],
     "kind": "text",
     "note": "Over a 30-year lifetime, a single Arctic tern flies roughly the equivalent of three round trips to the Moon.",
@@ -2384,9 +2384,9 @@
     ],
     "choices": [
       "Corpse flower",
-      "Skunk cabbage",
-      "Voodoo lily",
-      "Dragon arum"
+      "Starfish flower",
+      "Stink lily",
+      "Dead-horse arum"
     ],
     "kind": "text",
     "note": "Both Titan arum (tallest unbranched bloom) and Rafflesia arnoldii (largest single flower) earn the corpse-flower nickname in Sumatra.",
@@ -2459,8 +2459,8 @@
     "choices": [
       "Greenland shark",
       "Pacific sleeper shark",
-      "Whale shark",
-      "Basking shark"
+      "Goblin shark",
+      "Frilled shark"
     ],
     "kind": "text",
     "note": "Radiocarbon dating of eye-lens proteins revealed they may not even reach sexual maturity until age 150.",
@@ -2535,7 +2535,7 @@
       "Turritopsis dohrnii",
       "Pelagia noctiluca",
       "Aurelia aurita",
-      "Aequorea victoria"
+      "Cotylorhiza tuberculata"
     ],
     "kind": "text",
     "note": "When injured or starved, it hits reset on its entire life cycle—though predators can still eat it.",
@@ -2572,9 +2572,9 @@
     ],
     "choices": [
       "Sherlock Holmes",
-      "Hercule Poirot",
-      "Auguste Dupin",
-      "Father Brown"
+      "Father Brown",
+      "Lord Peter Wimsey",
+      "Albert Campion"
     ],
     "kind": "name",
     "note": "Curiously, Arthur Conan Doyle never actually had him say the exact phrase 'Elementary, my dear Watson' in any book.",
@@ -2689,9 +2689,9 @@
     ],
     "choices": [
       "Captain Ahab",
-      "Captain Nemo",
-      "Captain Hook",
-      "Captain Flint"
+      "Captain Peleg",
+      "Captain Bildad",
+      "Captain Boomer"
     ],
     "kind": "name",
     "note": "The novel actually opens with the narrator's iconic line: 'Call me Ishmael.'",
@@ -2708,9 +2708,9 @@
     ],
     "choices": [
       "Count Dracula",
-      "Count Orlok",
-      "Lord Ruthven",
-      "Carmilla"
+      "Van Helsing",
+      "Jonathan Harker",
+      "Renfield"
     ],
     "kind": "name",
     "note": "Stoker never visited Transylvania in his life—he researched the region in London libraries.",
@@ -2783,9 +2783,9 @@
     ],
     "choices": [
       "Hercule Poirot",
-      "Miss Marple",
       "Jules Maigret",
-      "Nero Wolfe"
+      "C. Auguste Dupin",
+      "Arsène Lupin"
     ],
     "kind": "name",
     "note": "When Christie killed him off in 'Curtain' in 1975, The New York Times ran a front-page obituary for him.",
@@ -2819,9 +2819,9 @@
     ],
     "choices": [
       "To Kill a Mockingbird",
-      "Of Mice and Men",
-      "The Catcher in the Rye",
-      "The Grapes of Wrath"
+      "Go Set a Watchman",
+      "The Heart Is a Lonely Hunter",
+      "The Sound and the Fury"
     ],
     "kind": "text",
     "note": "It won the Pulitzer Prize in 1961 and remained her only published novel for more than half a century.",
@@ -2838,9 +2838,9 @@
     ],
     "choices": [
       "Windmills",
-      "Watchtowers",
-      "Aqueducts",
-      "Bell towers"
+      "Inns",
+      "Fulling mills",
+      "Castles"
     ],
     "kind": "text",
     "note": "That single chapter gave English the idiom 'tilting at windmills' for fighting imaginary enemies.",
@@ -2950,9 +2950,9 @@
     ],
     "choices": [
       "Gabriel García Márquez",
-      "Mario Vargas Llosa",
-      "Julio Cortázar",
-      "Carlos Fuentes"
+      "Álvaro Mutis",
+      "José Eustasio Rivera",
+      "Jorge Isaacs"
     ],
     "kind": "name",
     "note": "To pay the postage for sending the finished manuscript to his publisher, he had to mail it in two halves—and sent the second half first by mistake.",
@@ -2969,9 +2969,9 @@
     ],
     "choices": [
       "Discworld",
-      "Middle-earth",
-      "Narnia",
-      "Earthsea"
+      "Ringworld",
+      "Flatland",
+      "Mid-World"
     ],
     "kind": "text",
     "note": "The giant star turtle is named Great A'Tuin, and the series ran to 41 novels.",
@@ -2987,9 +2987,9 @@
     ],
     "choices": [
       "Emily Dickinson",
-      "Walt Whitman",
-      "Edgar Allan Poe",
-      "Henry Wadsworth Longfellow"
+      "Henry Wadsworth Longfellow",
+      "Ralph Waldo Emerson",
+      "John Greenleaf Whittier"
     ],
     "kind": "name",
     "note": "Almost all of her poems fit common hymn metre—meaning you can sing them to the tune of 'Amazing Grace' or 'The Yellow Rose of Texas'.",
@@ -3026,8 +3026,8 @@
     "choices": [
       "Ulysses",
       "Finnegans Wake",
-      "Mrs Dalloway",
-      "To the Lighthouse"
+      "A Portrait of the Artist as a Young Man",
+      "Dubliners"
     ],
     "kind": "text",
     "note": "Fans around the world celebrate 'Bloomsday' every 16 June—the date Joyce first went on a walk with his future wife, Nora Barnacle.",
@@ -3123,9 +3123,9 @@
     ],
     "choices": [
       "A Void",
-      "Gadsby",
-      "Ella Minnow Pea",
-      "Eunoia"
+      "Life: A User's Manual",
+      "W, or the Memory of Childhood",
+      "Things: A Story of the Sixties"
     ],
     "kind": "text",
     "note": "Even more astonishingly, Gilbert Adair translated it into English in 1994—still without a single letter 'E'.",
@@ -3144,7 +3144,7 @@
       "Jorge Luis Borges",
       "Julio Cortázar",
       "Adolfo Bioy Casares",
-      "Juan Rulfo"
+      "Ernesto Sábato"
     ],
     "kind": "name",
     "note": "He called the irony 'God's magnificent irony, giving me at once 800,000 books and darkness.'",
@@ -3160,9 +3160,9 @@
     ],
     "choices": [
       "Gadsby",
-      "A Void",
       "Ella Minnow Pea",
-      "Eunoia"
+      "Eunoia",
+      "The Wonderful O"
     ],
     "kind": "text",
     "note": "Wright reportedly tied down the 'E' key on his typewriter so his fingers couldn't slip.",
@@ -3179,9 +3179,9 @@
     ],
     "choices": [
       "Laurence Sterne",
-      "Henry Fielding",
-      "Tobias Smollett",
-      "Oliver Goldsmith"
+      "Oliver Goldsmith",
+      "Jonathan Swift",
+      "Henry Brooke"
     ],
     "kind": "name",
     "note": "Tristram's digressions are so relentless that he does not even manage to get himself born until Volume III.",
@@ -3199,8 +3199,8 @@
     "choices": [
       "Woody",
       "Jessie",
-      "Lucky Luke",
-      "Yosemite Sam"
+      "Stinky Pete",
+      "Bullseye"
     ],
     "kind": "name",
     "note": "His full canonical name is Woody Pride, named after western actor Woody Strode.",
@@ -3216,9 +3216,9 @@
     ],
     "choices": [
       "Scar",
-      "Jafar",
-      "Gaston",
-      "Hades"
+      "Mufasa",
+      "Zira",
+      "Banzai"
     ],
     "kind": "name",
     "note": "Jeremy Irons voiced him—and blew out his voice mid-way through recording 'Be Prepared', so Jim Cummings sang the final lines.",
@@ -3235,9 +3235,9 @@
     ],
     "choices": [
       "James Bond",
-      "Jason Bourne",
-      "Ethan Hunt",
-      "Jack Ryan"
+      "George Smiley",
+      "Harry Palmer",
+      "John Steed"
     ],
     "kind": "name",
     "note": "Ian Fleming pinched the name from the author of a real field guide titled 'Birds of the West Indies'.",
@@ -3256,9 +3256,9 @@
     ],
     "choices": [
       "DeLorean",
-      "Ferrari",
-      "Porsche",
-      "Lamborghini"
+      "Toyota SR5",
+      "Chevrolet Bel Air",
+      "Ford Super De Luxe"
     ],
     "kind": "text",
     "note": "In an early draft of the script, the time machine was a refrigerator hauled to a nuclear test site.",
@@ -3331,9 +3331,9 @@
     ],
     "choices": [
       "TARDIS",
-      "DeLorean",
-      "Time-Turner",
-      "Phone Booth"
+      "Vortex manipulator",
+      "Time ring",
+      "SIDRAT"
     ],
     "kind": "text",
     "note": "It stands for Time and Relative Dimension in Space—and it is stuck as a 1960s police box because its chameleon circuit broke.",
@@ -3353,7 +3353,7 @@
       "Red",
       "Blue",
       "Green",
-      "Yellow"
+      "White"
     ],
     "kind": "text",
     "note": "The falling green code in the Matrix was designed by scanning symbols from a Japanese sushi cookbook.",
@@ -3406,9 +3406,9 @@
     ],
     "choices": [
       "Heisenberg",
-      "Schrödinger",
-      "Oppenheimer",
-      "Einstein"
+      "Saul Goodman",
+      "Cap'n Cook",
+      "Chicken Man"
     ],
     "kind": "name",
     "note": "He borrows the surname of German quantum physicist Werner Heisenberg, famed for the uncertainty principle.",
@@ -3424,9 +3424,9 @@
     ],
     "choices": [
       "Central Perk",
-      "Monk's Café",
-      "Luke's Diner",
-      "Café Nervosa"
+      "Moondance Diner",
+      "Allesandro's",
+      "Iridium"
     ],
     "kind": "place",
     "note": "Their giant orange couch was found in the basement of the Warner Bros. prop studio.",
@@ -3482,8 +3482,8 @@
     "choices": [
       "Overlook Hotel",
       "Stanley Hotel",
-      "The Great Northern",
-      "Hotel Cortez"
+      "Timberline Lodge",
+      "Ahwahnee Hotel"
     ],
     "kind": "place",
     "note": "Stephen King was inspired after staying as the sole guest at the real Stanley Hotel right before it closed for winter.",
@@ -3503,8 +3503,8 @@
     "choices": [
       "A horse's head",
       "A dead fish",
-      "A severed ear",
-      "A bloody hand"
+      "A bullet in the eye",
+      "A garrote"
     ],
     "kind": "text",
     "note": "Director Francis Ford Coppola used a real horse's head from a dog-food factory without telling actor John Marley—so his scream was genuine.",
@@ -3691,7 +3691,7 @@
       "A Trip to the Moon",
       "The Impossible Voyage",
       "The Astronomer's Dream",
-      "A Trip to Mars"
+      "The Kingdom of the Fairies"
     ],
     "kind": "text",
     "note": "It ran only about 14 minutes and was hand-tinted frame by frame for luxury screenings.",
@@ -3766,9 +3766,9 @@
     ],
     "choices": [
       "Kuleshov effect",
-      "Rashomon effect",
-      "McGurk effect",
-      "Mozart effect"
+      "Intellectual montage",
+      "Creative geography",
+      "Metric montage"
     ],
     "kind": "text",
     "note": "Lev Kuleshov cut the same deadpan close-up against a bowl of soup, a child in a coffin, and a woman on a couch—audiences praised the actor's subtle hunger, grief, and desire.",
@@ -3824,9 +3824,9 @@
     ],
     "choices": [
       "Alice Guy-Blaché",
-      "Lois Weber",
-      "Dorothy Arzner",
-      "Germaine Dulac"
+      "Germaine Dulac",
+      "Agnès Varda",
+      "Jacqueline Audry"
     ],
     "kind": "name",
     "note": "She experimented with colour tinting, synced sound, and special effects years before Hollywood even existed.",
@@ -3938,9 +3938,9 @@
     ],
     "choices": [
       "Ludwig van Beethoven",
-      "Wolfgang Amadeus Mozart",
-      "Johannes Brahms",
-      "Franz Schubert"
+      "Johann Sebastian Bach",
+      "Georg Philipp Telemann",
+      "Johann Christian Bach"
     ],
     "kind": "name",
     "note": "At the 1824 premiere in Vienna, a singer gently turned Beethoven around so he could see the audience cheering behind him.",
@@ -4036,7 +4036,7 @@
       "Woodstock",
       "Monterey Pop",
       "Altamont",
-      "Isle of Wight"
+      "Newport Folk"
     ],
     "kind": "text",
     "note": "Organisers expected roughly 50,000 attendees; more than 400,000 turned up and the fences were torn down.",
@@ -4055,7 +4055,7 @@
       "Daft Punk",
       "Justice",
       "Air",
-      "Kraftwerk"
+      "Cassius"
     ],
     "kind": "text",
     "note": "Their name came from a snooty Melody Maker review that dismissed their early rock band Darlin' as 'a daft punky thrash'.",
@@ -4111,9 +4111,9 @@
     ],
     "choices": [
       "Nevermind",
-      "In Utero",
       "Ten",
-      "Badmotorfinger"
+      "Badmotorfinger",
+      "Temple of the Dog"
     ],
     "kind": "text",
     "note": "Its lead single 'Smells Like Teen Spirit' took its title from a friend spray-painting 'Kurt smells like Teen Spirit'—a deodorant brand—on his wall.",
@@ -4167,9 +4167,9 @@
     ],
     "choices": [
       "Theremin",
-      "Ondes Martenot",
-      "Trautonium",
-      "Telharmonium"
+      "Emiriton",
+      "Variophone",
+      "ANS synthesizer"
     ],
     "kind": "text",
     "note": "Its eerie warble became a staple of 1950s sci-fi films, though The Beach Boys' 'Good Vibrations' actually used a cousin called an Electro-Theremin.",
@@ -4204,9 +4204,9 @@
     ],
     "choices": [
       "Video Killed the Radio Star",
-      "Ashes to Ashes",
-      "Money for Nothing",
-      "Hungry Like the Wolf"
+      "She Won't Dance With Me",
+      "You Better You Bet",
+      "Little Suzi's on the Up"
     ],
     "kind": "text",
     "note": "Performed by The Buggles, its video also featured a young Hans Zimmer playing keyboards in the background.",
@@ -4222,9 +4222,9 @@
     ],
     "choices": [
       "Bob Dylan",
-      "Leonard Cohen",
       "Paul Simon",
-      "Joni Mitchell"
+      "Bruce Springsteen",
+      "Woody Guthrie"
     ],
     "kind": "name",
     "note": "He didn't attend the Stockholm ceremony, sending Patti Smith to sing 'A Hard Rain's a-Gonna Fall' in his place.",
@@ -4283,8 +4283,8 @@
     "choices": [
       "The Rite of Spring",
       "The Firebird",
-      "Petrushka",
-      "The Nightingale"
+      "The Nightingale",
+      "The Fairy's Kiss"
     ],
     "kind": "text",
     "note": "Police were reportedly called to the Théâtre des Champs-Élysées as modernists and traditionalists traded insults during the performance.",
@@ -4303,9 +4303,9 @@
     ],
     "choices": [
       "4'33\"",
-      "0'00\"",
-      "27'10.554\"",
-      "59½\""
+      "4'32\"",
+      "3'33\"",
+      "5'33\""
     ],
     "kind": "text",
     "note": "The point isn't silence at all—it is the ambient coughs, wind, and rustling seats of the concert hall becoming the music.",
@@ -4323,8 +4323,8 @@
     "choices": [
       "Amen break",
       "Funky Drummer",
-      "Apache",
-      "Think Break"
+      "Think Break",
+      "Apache break"
     ],
     "kind": "text",
     "note": "Played by drummer Gregory Coleman, it powers everything from N.W.A's 'Straight Outta Compton' to the 'Futurama' theme tune.",
@@ -4420,7 +4420,7 @@
       "Diabolus in musica",
       "Musica ficta",
       "Musica reservata",
-      "Cantus firmus"
+      "Musica mundana"
     ],
     "kind": "text",
     "note": "Black Sabbath later built the chilling opening riff of their debut song directly around that exact interval.",
@@ -4456,8 +4456,8 @@
     "choices": [
       "Serpent",
       "Ophicleide",
-      "Dulcian",
-      "Rackett"
+      "Bass horn",
+      "Cimbasso"
     ],
     "kind": "text",
     "note": "Played with a brass-style cupped mouthpiece, it was eventually replaced by the ophicleide and then the modern tuba.",
@@ -4515,9 +4515,9 @@
     ],
     "choices": [
       "Vincent van Gogh",
-      "Paul Gauguin",
-      "Paul Cézanne",
-      "Henri de Toulouse-Lautrec"
+      "Piet Mondrian",
+      "Rembrandt",
+      "Johannes Vermeer"
     ],
     "kind": "name",
     "note": "Despite painting over 2,000 artworks in a single decade, he sold almost nothing during his lifetime.",
@@ -4554,9 +4554,9 @@
     ],
     "choices": [
       "Pablo Picasso",
-      "Georges Braque",
       "Juan Gris",
-      "Fernand Léger"
+      "Joan Miró",
+      "Francisco Goya"
     ],
     "kind": "name",
     "note": "His full baptismal name ran to 23 words, including Pablo Diego José Francisco de Paula Juan Nepomuceno.",
@@ -4572,9 +4572,9 @@
     ],
     "choices": [
       "Banksy",
-      "Invader",
-      "Shepard Fairey",
-      "JR"
+      "Inkie",
+      "Nick Walker",
+      "Robert Del Naja"
     ],
     "kind": "name",
     "note": "After shredding itself at Sotheby's in 2018, the renamed piece 'Love is in the Bin' later resold for over £18 million.",
@@ -4593,9 +4593,9 @@
     ],
     "choices": [
       "Great Sphinx",
-      "Colossus of Ramesses",
-      "Colossi of Memnon",
-      "Sphinx of Hatshepsut"
+      "Sphinx of Hatshepsut",
+      "Alabaster Sphinx",
+      "Sphinx of Taharqo"
     ],
     "kind": "place",
     "note": "Despite the popular legend, Napoleon's troops did not shoot off its nose—sketches show it was already missing decades earlier.",
@@ -4612,9 +4612,9 @@
     ],
     "choices": [
       "Edvard Munch",
-      "Gustav Klimt",
-      "Egon Schiele",
-      "James Ensor"
+      "Theodor Kittelsen",
+      "Christian Krohg",
+      "Harriet Backer"
     ],
     "kind": "name",
     "note": "He actually made four versions of it—and the figure isn't screaming so much as clapping its hands over its ears to block out a scream from nature.",
@@ -4653,8 +4653,8 @@
     "choices": [
       "Claude Monet",
       "Pierre-Auguste Renoir",
-      "Camille Pissarro",
-      "Alfred Sisley"
+      "Edgar Degas",
+      "Berthe Morisot"
     ],
     "kind": "name",
     "note": "He painted around 250 water-lily canvases, continuing even as cataracts altered how he perceived blues and yellows.",
@@ -4693,8 +4693,8 @@
     "choices": [
       "Frida Kahlo",
       "Diego Rivera",
-      "Remedios Varo",
-      "Leonora Carrington"
+      "David Alfaro Siqueiros",
+      "José Clemente Orozco"
     ],
     "kind": "name",
     "note": "She began painting in earnest while immobilised in a full-body cast after a horrific bus accident at age 18.",
@@ -4775,7 +4775,7 @@
       "Gustav Klimt",
       "Egon Schiele",
       "Koloman Moser",
-      "Alphonse Mucha"
+      "Oskar Kokoschka"
     ],
     "kind": "name",
     "note": "Klimt's father was a gold engraver, which directly inspired his opulent 'Golden Phase' paintings.",
@@ -4814,9 +4814,9 @@
     ],
     "choices": [
       "René Magritte",
-      "Salvador Dalí",
-      "Max Ernst",
-      "Paul Delvaux"
+      "Paul Delvaux",
+      "James Ensor",
+      "Fernand Khnopff"
     ],
     "kind": "name",
     "note": "He also painted a realistic pipe captioned 'Ceci n'est pas une pipe'—'This is not a pipe', because it is only a painting of one.",
@@ -4853,9 +4853,9 @@
     ],
     "choices": [
       "Jackson Pollock",
-      "Willem de Kooning",
-      "Mark Rothko",
-      "Franz Kline"
+      "Franz Kline",
+      "Barnett Newman",
+      "Clyfford Still"
     ],
     "kind": "name",
     "note": "He worked in a converted barn on Long Island, using sticks, trowels, and hardened brushes instead of touching canvas directly.",
@@ -4895,8 +4895,8 @@
     "choices": [
       "M.C. Escher",
       "Piet Mondrian",
-      "Victor Vasarely",
-      "Bridget Riley"
+      "Karel Appel",
+      "Theo van Doesburg"
     ],
     "kind": "name",
     "note": "Though mathematicians adore his work, Escher had no formal maths training—he was inspired by the geometric tilework of Spain's Alhambra.",
@@ -4916,7 +4916,7 @@
       "Yayoi Kusama",
       "Takashi Murakami",
       "Yoko Ono",
-      "Nam June Paik"
+      "Yoshitomo Nara"
     ],
     "kind": "name",
     "note": "She has voluntarily lived in a psychiatric hospital in Tokyo since 1977, walking daily to her studio across the street.",
@@ -4953,9 +4953,9 @@
     ],
     "choices": [
       "Bauhaus",
-      "De Stijl",
-      "Vkhutemas",
-      "Deutscher Werkbund"
+      "Deutscher Werkbund",
+      "Die Brücke",
+      "Der Blaue Reiter"
     ],
     "kind": "text",
     "note": "Its instructors included Wassily Kandinsky, Paul Klee, and Mies van der Rohe, shaping modern furniture, architecture, and typography.",
@@ -4972,9 +4972,9 @@
     ],
     "choices": [
       "Hieronymus Bosch",
-      "Pieter Bruegel the Elder",
-      "Jan van Eyck",
-      "Rogier van der Weyden"
+      "Geertgen tot Sint Jans",
+      "Dieric Bouts",
+      "Albert van Ouwater"
     ],
     "kind": "name",
     "note": "Look closely at the Hell panel and you'll even find musical notation painted across a sinner's backside—which modern musicians have recorded.",
@@ -4993,9 +4993,9 @@
     ],
     "choices": [
       "Trompe-l'oeil",
-      "Chiaroscuro",
-      "Sfumato",
-      "Impasto"
+      "Grisaille",
+      "Frottage",
+      "Papier collé"
     ],
     "kind": "text",
     "note": "Ancient Greek painter Zeuxis supposedly painted grapes so realistic that real birds flew down to peck at the canvas.",
@@ -5055,7 +5055,7 @@
       "Yves Klein",
       "Pierre Soulages",
       "Jean Dubuffet",
-      "Lucio Fontana"
+      "Arman"
     ],
     "kind": "name",
     "note": "He called the pigment International Klein Blue (IKB), suspending raw ultramarine powder in a matte resin binder so it kept its electric glow.",
@@ -5187,7 +5187,7 @@
       "Usain Bolt",
       "Asafa Powell",
       "Yohan Blake",
-      "Justin Gatlin"
+      "Nesta Carter"
     ],
     "kind": "name",
     "note": "He clocked 9.58 seconds for the 100 metres in Berlin in 2009—peaking at nearly 45 km/h.",
@@ -5205,9 +5205,9 @@
     ],
     "choices": [
       "Shuttlecock",
-      "Featherball",
-      "Volant",
-      "Cork"
+      "Jianzi",
+      "Peteca",
+      "Indiaca"
     ],
     "kind": "text",
     "note": "Top tournament shuttlecocks are made from 16 left-wing goose feathers—and a pro smash can leave the racket at over 500 km/h.",
@@ -5280,7 +5280,7 @@
       "Michael Phelps",
       "Mark Spitz",
       "Ryan Lochte",
-      "Ian Thorpe"
+      "Matt Biondi"
     ],
     "kind": "name",
     "note": "He swept all eight events he entered at the 2008 Beijing Games, breaking Mark Spitz's 36-year-old record.",
@@ -5320,7 +5320,7 @@
       "Yellow",
       "Green",
       "White",
-      "Pink"
+      "Polka dot"
     ],
     "kind": "text",
     "note": "Introduced in 1919, it matched the distinctive yellow newsprint of 'L'Auto', the newspaper that founded the race.",
@@ -5373,9 +5373,9 @@
     ],
     "choices": [
       "All Blacks",
-      "Springboks",
-      "Wallabies",
-      "Pumas"
+      "Black Ferns",
+      "Māori All Blacks",
+      "Junior All Blacks"
     ],
     "kind": "text",
     "note": "A printer's typo during their 1905 British tour—printing 'All Blacks' instead of 'all backs'—supposedly cemented the name.",
@@ -5413,9 +5413,9 @@
     ],
     "choices": [
       "Turkey",
-      "Eagle",
-      "Albatross",
-      "Goose"
+      "Goose",
+      "Duck",
+      "Buzzard"
     ],
     "kind": "text",
     "note": "Back in the late 19th century, bowling alleys near Thanksgiving literally awarded a live turkey to anyone who rolled three strikes in a row.",
@@ -5507,7 +5507,7 @@
       "The Ashes",
       "Wisden Trophy",
       "Pataudi Trophy",
-      "Sheffield Shield"
+      "Border-Gavaskar Trophy"
     ],
     "kind": "text",
     "note": "After Australia's shock victory at The Oval in 1882, a mock obituary in 'The Sporting Times' declared English cricket dead and its body cremated.",
@@ -5544,8 +5544,8 @@
     "choices": [
       "Ayrton Senna",
       "Nelson Piquet",
-      "Alain Prost",
-      "Nigel Mansell"
+      "Emerson Fittipaldi",
+      "Rubens Barrichello"
     ],
     "kind": "name",
     "note": "At the rain-soaked 1993 European Grand Prix at Donington, he overtook four cars on the opening lap alone.",
@@ -5564,9 +5564,9 @@
     ],
     "choices": [
       "Dick Fosbury",
-      "Valeriy Brumel",
       "Dwight Stones",
-      "John Thomas"
+      "John Thomas",
+      "Ed Caruthers"
     ],
     "kind": "name",
     "note": "The 'Fosbury Flop' only became practical once deep foam landing mats replaced sand and sawdust pits.",
@@ -5605,9 +5605,9 @@
     ],
     "choices": [
       "Maracanã",
-      "Mineirão",
-      "Pacaembu",
-      "Centenario"
+      "São Januário",
+      "Nilton Santos",
+      "Estádio da Gávea"
     ],
     "kind": "place",
     "note": "Uruguay stunned the hosts 2–1 in the 'Maracanazo', plunging Brazil into national mourning.",
@@ -5627,9 +5627,9 @@
     ],
     "choices": [
       "Nadia Comăneci",
-      "Olga Korbut",
-      "Nellie Kim",
-      "Larisa Latynina"
+      "Daniela Silivaș",
+      "Ecaterina Szabo",
+      "Simona Amânar"
     ],
     "kind": "name",
     "note": "Omega's electronic scoreboard wasn't even programmed to show four digits, so it flashed '1.00' instead while the crowd roared.",
@@ -5666,9 +5666,9 @@
     ],
     "choices": [
       "Eddie the Eagle",
-      "Eric the Eel",
       "The Herminator",
-      "The Flying Tomato"
+      "The Flying Tomato",
+      "The Kaiser"
     ],
     "kind": "name",
     "note": "Wearing thick fogged-up glasses and borrowed boots, he became a beloved global folk hero despite landing far behind the field.",
@@ -5745,9 +5745,9 @@
     ],
     "choices": [
       "Archer's paradox",
-      "Magnus effect",
-      "Poisson effect",
-      "Coanda effect"
+      "Arrow paradox",
+      "Twin paradox",
+      "Olbers' paradox"
     ],
     "kind": "text",
     "note": "Coined in the 1930s and revealed by high-speed photography, an arrow actually snakes horizontally left and right as it leaves the bow.",
@@ -5822,9 +5822,9 @@
     ],
     "choices": [
       "Champagne",
-      "Prosecco",
-      "Cava",
-      "Crémant"
+      "Crémant",
+      "Blanquette de Limoux",
+      "Clairette de Die"
     ],
     "kind": "text",
     "note": "Early English winemakers actually helped perfect the fizz because their coal-fired furnaces made thicker glass bottles that didn't explode.",
@@ -5954,9 +5954,9 @@
     ],
     "choices": [
       "Marmite",
-      "Vegemite",
-      "Promite",
-      "Cenovis"
+      "Bovril",
+      "Gentleman's Relish",
+      "Branston Pickle"
     ],
     "kind": "text",
     "note": "It began in Burton upon Trent, putting spare yeast from the Bass brewery to work instead of throwing it away.",
@@ -6010,9 +6010,9 @@
     ],
     "choices": [
       "Poutine",
-      "Disco fries",
-      "Salchipapas",
-      "Chili cheese fries"
+      "Tourtière",
+      "Bannock",
+      "Butter tart"
     ],
     "kind": "text",
     "note": "Born in rural Quebec diners in the late 1950s, fresh curds should squeak against your teeth when you bite them.",
@@ -6050,7 +6050,7 @@
       "Worcestershire sauce",
       "HP Sauce",
       "Henderson's Relish",
-      "A1 Sauce"
+      "Daddies Sauce"
     ],
     "kind": "text",
     "note": "Legend says their first experimental batch tasted so awful they left it to rot in a cellar—only to discover months later that fermentation had turned it delicious.",
@@ -6103,8 +6103,8 @@
     "choices": [
       "Umami",
       "Kokumi",
-      "Piquancy",
-      "Astringency"
+      "Shibumi",
+      "Karami"
     ],
     "kind": "text",
     "note": "Chemist Kikunae Ikeda identified it in 1908 after wondering what gave his wife's kombu kelp broth such mouth-filling richness.",
@@ -6160,8 +6160,8 @@
     "choices": [
       "Negroni",
       "Americano",
-      "Boulevardier",
-      "Negroni Sbagliato"
+      "Negroni Sbagliato",
+      "Bellini"
     ],
     "kind": "text",
     "note": "Count Camillo Negroni asked bartender Fosco Scarselli to swap the soda water for gin and trade the lemon twist for orange peel.",
@@ -6234,9 +6234,9 @@
     ],
     "choices": [
       "Kopi luwak",
-      "Black Ivory",
-      "Jacu coffee",
-      "Kopi Gayo"
+      "Kopi Gayo",
+      "Kopi Toraja",
+      "Kopi Mandailing"
     ],
     "kind": "text",
     "note": "Digestive enzymes reportedly smooth out the bean's bitterness, though animal-welfare concerns have led many chefs to boycott caged production.",
@@ -6253,9 +6253,9 @@
     ],
     "choices": [
       "Casu marzu",
-      "Milbenkäse",
-      "Tuma persa",
-      "Fiore Sardo"
+      "Fiore Sardo",
+      "Pecorino Sardo",
+      "Casu axedu"
     ],
     "kind": "text",
     "note": "Its name literally means 'rotten cheese', and diners are advised to shield their eyes because disturbed maggots can leap 15 centimetres.",
@@ -6271,9 +6271,9 @@
     ],
     "choices": [
       "Injera",
-      "Kisra",
-      "Lahoh",
-      "Ambasha"
+      "Ambasha",
+      "Kitcha",
+      "Dabo"
     ],
     "kind": "text",
     "note": "Diners tear off strips of injera with their right hand to scoop up spicy stews called wots.",
@@ -6289,9 +6289,9 @@
     ],
     "choices": [
       "Mirepoix",
-      "Sofrito",
-      "Soffritto",
-      "Matignon"
+      "Matignon",
+      "Duxelles",
+      "Bouquet garni"
     ],
     "kind": "text",
     "note": "Named after the 18th-century Duke of Lévis-Mirepoix whose chef popularised it, Louisiana's Cajun 'holy trinity' swaps carrot for green bell pepper.",
@@ -6348,9 +6348,9 @@
     ],
     "choices": [
       "Surströmming",
-      "Hákarl",
-      "Rakfisk",
-      "Lutefisk"
+      "Gravlax",
+      "Inlagd sill",
+      "Lutfisk"
     ],
     "kind": "text",
     "note": "Several major European airlines have banned tins of surströmming from luggage over fears the pressurised cans could burst mid-flight.",
@@ -6366,9 +6366,9 @@
     ],
     "choices": [
       "Socarrat",
-      "Tahdig",
-      "Guoba",
-      "Nurungji"
+      "Sofrito",
+      "Fideuà",
+      "Allioli"
     ],
     "kind": "text",
     "note": "Cooks listen closely for a gentle crackling sound at the end of cooking—crossing the razor-thin line between golden socarrat and burnt rice.",
@@ -6535,9 +6535,9 @@
     ],
     "choices": [
       "Whiskey",
-      "Victor",
-      "Uniform",
-      "Yankee"
+      "Wendy",
+      "Washington",
+      "William"
     ],
     "kind": "text",
     "note": "The alphabet was carefully tested across accents so no two code words sound alike over a crackly radio.",
@@ -6554,9 +6554,9 @@
     ],
     "choices": [
       "Haiku",
-      "Tanka",
       "Senryu",
-      "Renga"
+      "Hokku",
+      "Kyoka"
     ],
     "kind": "text",
     "note": "Traditional Japanese haiku also include a 'kigo'—a subtle seasonal word like cherry blossoms or autumn frogs.",
@@ -6803,8 +6803,8 @@
     "choices": [
       "Hangul",
       "Hanja",
-      "Hiragana",
-      "Bopomofo"
+      "Idu",
+      "Hyangchal"
     ],
     "kind": "text",
     "note": "Its consonant shapes were ingeniously designed to mirror the actual shape of the mouth and tongue when pronouncing each sound.",
@@ -6840,9 +6840,9 @@
     ],
     "choices": [
       "Tittle",
-      "Jot",
-      "Serif",
-      "Apex"
+      "Macron",
+      "Umlaut",
+      "Obelus"
     ],
     "kind": "text",
     "note": "That is why the biblical phrase 'every jot and tittle' means down to the very smallest detail.",
@@ -7088,9 +7088,9 @@
     ],
     "choices": [
       "Achilles",
-      "Hector",
       "Ajax",
-      "Diomedes"
+      "Diomedes",
+      "Odysseus"
     ],
     "kind": "name",
     "note": "His mother Thetis dipped him into the River Styx for invulnerability, holding him tightly by that one dry heel.",
@@ -7199,8 +7199,8 @@
     "choices": [
       "Cerberus",
       "Orthrus",
-      "Hydra",
-      "Chimera"
+      "Laelaps",
+      "Argos"
     ],
     "kind": "name",
     "note": "Orpheus famously lulled him to sleep with his lyre, while Heracles simply wrestled him into submission for his twelfth labour.",
@@ -7216,9 +7216,9 @@
     ],
     "choices": [
       "Valhalla",
-      "Folkvangr",
       "Gladsheim",
-      "Sessrumnir"
+      "Sessrumnir",
+      "Bilskirnir"
     ],
     "kind": "place",
     "note": "Every day they fight each other to the death in the courtyard, wake up unharmed, and drink endless mead at night.",
@@ -7386,9 +7386,9 @@
     ],
     "choices": [
       "Yggdrasil",
-      "Mimameidr",
-      "Laeradr",
-      "Glasir"
+      "Glasir",
+      "Barnstokkr",
+      "Hoddmimis holt"
     ],
     "kind": "text",
     "note": "Its branches stretch across the heavens while its three mighty roots reach into Asgard, Jotunheim, and Niflheim.",
@@ -7406,8 +7406,8 @@
     "choices": [
       "Persephone",
       "Hecate",
-      "Demeter",
-      "Hestia"
+      "Nyx",
+      "Melinoe"
     ],
     "kind": "name",
     "note": "Her grieving mother Demeter's annual sorrow when Persephone descends explains the arrival of autumn and winter.",
@@ -7442,9 +7442,9 @@
     ],
     "choices": [
       "Baba Yaga",
-      "Koschei",
       "Kikimora",
-      "Likho"
+      "Rusalka",
+      "Baba Roga"
     ],
     "kind": "name",
     "note": "Rather than a broomstick, she steers with a pestle and sweeps away her tracks behind her with a silver birch broom.",
@@ -7537,8 +7537,8 @@
     "choices": [
       "Kelpie",
       "Each-uisge",
-      "Ceffyl Dŵr",
-      "Nuggle"
+      "Nuggle",
+      "Shoopiltee"
     ],
     "kind": "text",
     "note": "Two towering 30-metre steel horse-head sculptures called The Kelpies now stand near Falkirk in honour of Scotland's working horses and myth.",
@@ -7615,9 +7615,9 @@
     ],
     "choices": [
       "Ratatoskr",
-      "Nidhogg",
-      "Vedrfolnir",
-      "Eikthyrnir"
+      "Eikthyrnir",
+      "Heidrun",
+      "Duneyrr"
     ],
     "kind": "name",
     "note": "His name roughly translates as 'drill-tooth' or 'bore-tooth', and his sole cosmic job is stirring up gossip between the two beasts.",
@@ -7637,7 +7637,7 @@
       "Apple",
       "Microsoft",
       "Google",
-      "Samsung"
+      "Amazon"
     ],
     "kind": "text",
     "note": "Its very first logo in 1976 was a detailed woodcut drawing of Isaac Newton sitting beneath an apple tree.",
@@ -7802,9 +7802,9 @@
     ],
     "choices": [
       "Tim Berners-Lee",
-      "Vint Cerf",
-      "Ted Nelson",
-      "Marc Andreessen"
+      "Donald Davies",
+      "Peter Kirstein",
+      "Sophie Wilson"
     ],
     "kind": "name",
     "note": "During the 2012 London Olympics opening ceremony, he appeared live on stage and tweeted 'This is for everyone'.",
@@ -7877,9 +7877,9 @@
     ],
     "choices": [
       "Linus Torvalds",
-      "Richard Stallman",
-      "Ken Thompson",
-      "Andrew Tanenbaum"
+      "Tatu Ylönen",
+      "Jarkko Oikarinen",
+      "Mikko Hyppönen"
     ],
     "kind": "name",
     "note": "He originally wanted to call Linux 'Freax', until an FTP server administrator quietly renamed the folder 'Linux'.",
@@ -7898,8 +7898,8 @@
     "choices": [
       "QR code",
       "Data Matrix",
-      "PDF417",
-      "Aztec Code"
+      "Aztec Code",
+      "Code One"
     ],
     "kind": "text",
     "note": "Masahiro Hara at Denso Wave took inspiration for the black-and-white grid from playing the board game Go on his lunch break.",
@@ -7916,8 +7916,8 @@
     "choices": [
       "Deep Blue",
       "Deep Thought",
-      "Watson",
-      "AlphaGo"
+      "Cray Blitz",
+      "HiTech"
     ],
     "kind": "text",
     "note": "Deep Blue could evaluate roughly 200 million chess positions every second.",
@@ -7935,9 +7935,9 @@
     ],
     "choices": [
       "Ada Lovelace",
-      "Charles Babbage",
-      "George Boole",
-      "Mary Somerville"
+      "Mary Somerville",
+      "Caroline Herschel",
+      "Mary Anning"
     ],
     "kind": "name",
     "note": "She foresaw that Charles Babbage's Analytical Engine could one day compose music and manipulate symbols far beyond mere numbers.",
@@ -8071,9 +8071,9 @@
     ],
     "choices": [
       "George de Mestral",
-      "Whitcomb Judson",
-      "Gideon Sundback",
-      "Ladislas Biro"
+      "Auguste Piccard",
+      "Othmar Ammann",
+      "Hans Hilfiker"
     ],
     "kind": "name",
     "note": "He coined the name by combining the French words 'velours' (velvet) and 'crochet' (hook).",
@@ -8110,9 +8110,9 @@
     ],
     "choices": [
       "Antikythera mechanism",
-      "Astrolabe",
-      "Armillary sphere",
-      "Equatorium"
+      "Archimedes mechanism",
+      "Ctesibius mechanism",
+      "Hero's mechanism"
     ],
     "kind": "text",
     "note": "Often called the world's oldest known analogue computer, it contained at least 30 precision interlocking bronze gears.",
@@ -8151,9 +8151,9 @@
     ],
     "choices": [
       "Xerox PARC",
-      "Bell Labs",
-      "IBM Research",
-      "SRI International"
+      "Xerox Webster",
+      "Xerox EuroPARC",
+      "Xerox XRCC"
     ],
     "kind": "text",
     "note": "Steve Jobs famously visited PARC in 1979 and walked out dazzled by the Xerox Alto's overlapping windows and mouse pointer.",
@@ -8212,7 +8212,7 @@
       "Halting problem",
       "Busy beaver problem",
       "Post correspondence problem",
-      "Traveling salesman problem"
+      "Hilbert's tenth problem"
     ],
     "kind": "text",
     "note": "To prove it impossible, Turing invented the theoretical tape-reading device we now call a Turing machine.",
@@ -8474,8 +8474,8 @@
     "choices": [
       "Möbius strip",
       "Klein bottle",
-      "Cross-cap",
-      "Boy's surface"
+      "Boy's surface",
+      "Roman surface"
     ],
     "kind": "text",
     "note": "Try cutting one lengthwise down the middle—instead of two loops, you magically get one single loop twice as long.",
@@ -8569,7 +8569,7 @@
     ],
     "choices": [
       "23",
-      "183",
+      "47",
       "50",
       "30"
     ],
@@ -8701,9 +8701,9 @@
     ],
     "choices": [
       "Pierre de Fermat",
-      "Blaise Pascal",
-      "René Descartes",
-      "Marin Mersenne"
+      "Gilles de Roberval",
+      "Pierre de Carcavi",
+      "Jacques de Billy"
     ],
     "kind": "name",
     "note": "British mathematician Andrew Wiles finally proved Fermat's Last Theorem in 1994 after working on it in secrecy in his attic for seven years.",
@@ -8720,9 +8720,9 @@
     ],
     "choices": [
       "Klein bottle",
-      "Möbius strip",
       "Boy's surface",
-      "Roman surface"
+      "Roman surface",
+      "Dyck's surface"
     ],
     "kind": "text",
     "note": "In true 4D space it wouldn't even need to intersect itself; its name came from a pun on German 'Fläche' (surface) turning into 'Flasche' (bottle).",
@@ -8759,8 +8759,8 @@
     "choices": [
       "Leonhard Euler",
       "Daniel Bernoulli",
-      "Joseph-Louis Lagrange",
-      "Pierre-Simon Laplace"
+      "Johann Bernoulli",
+      "Gabriel Cramer"
     ],
     "kind": "name",
     "note": "His celebrated identity e^(iπ) + 1 = 0 links five of mathematics' most fundamental constants in one tiny equation.",
@@ -8779,9 +8779,9 @@
     ],
     "choices": [
       "Seven Bridges of Königsberg",
-      "Three Utilities Problem",
-      "Chinese Postman Problem",
-      "Icosian Game"
+      "The Four Color Problem",
+      "The Eight Queens Puzzle",
+      "The Thirty-six Officers Problem"
     ],
     "kind": "text",
     "note": "Leonhard Euler proved it was impossible in 1736 because all four landmasses had an odd number of bridges attached to them.",
@@ -8952,9 +8952,9 @@
     ],
     "choices": [
       "LEGO",
-      "Brio",
-      "Playmobil",
-      "Meccano"
+      "Maileg",
+      "Plus-Plus",
+      "Dantoy"
     ],
     "kind": "text",
     "note": "By sheer volume of tiny rubber wheels produced each year, LEGO is technically the world's largest tyre manufacturer.",
@@ -9083,9 +9083,9 @@
     ],
     "choices": [
       "Statue of Liberty",
-      "Lincoln Memorial",
-      "Washington Monument",
-      "Jefferson Memorial"
+      "Empire State Building",
+      "Chrysler Building",
+      "Brooklyn Bridge"
     ],
     "kind": "place",
     "note": "Its internal iron skeleton was engineered by Gustave Eiffel—the same man who built Paris's famous tower three years later.",
@@ -9123,9 +9123,9 @@
     ],
     "choices": [
       "Swiss Army knife",
-      "Leatherman Wave",
-      "Gerber Suspension",
-      "SOG PowerLock"
+      "Swiss Soldier knife",
+      "Swiss Officer's knife",
+      "Swiss Pioneer knife"
     ],
     "kind": "text",
     "note": "Founder Karl Elsener named his company 'Victorinox' by blending his mother's name, Victoria, with 'inox' for stainless steel.",
@@ -9184,9 +9184,9 @@
     ],
     "choices": [
       "Post-it Note",
-      "Scotch Tape",
-      "Blu-Tack",
-      "Pritt Stick"
+      "Highland Note",
+      "Hopax Stick'n",
+      "Redi-Tag"
     ],
     "kind": "text",
     "note": "His colleague Art Fry cracked the use case when paper bookmarks kept falling out of his church choir hymnal—and canary yellow was simply scrap paper from the lab next door.",
@@ -9337,9 +9337,9 @@
     ],
     "choices": [
       "Ig Nobel Prize",
-      "Darwin Awards",
-      "Golden Raspberry",
-      "Stella Awards"
+      "Alternative Nobel Prize",
+      "Green Nobel Prize",
+      "Nobel Memorial Prize"
     ],
     "kind": "text",
     "note": "Physicist Andre Geim won an Ig Nobel in 2000 for magnetically levitating a live frog—and a real Nobel Prize in Physics ten years later for graphene.",
@@ -9377,9 +9377,9 @@
     ],
     "choices": [
       "Voynich manuscript",
-      "Rohonc Codex",
-      "Codex Seraphinianus",
-      "Book of Soyga"
+      "Copiale manuscript",
+      "Rohonc manuscript",
+      "Soyga manuscript"
     ],
     "kind": "text",
     "note": "Radiocarbon dating placed its calfskin vellum between 1404 and 1438, and even WWII codebreakers failed to crack a single word.",
@@ -9532,9 +9532,9 @@
     ],
     "choices": [
       "Zarf",
-      "Ewer",
-      "Olpe",
-      "Cruse"
+      "Souk",
+      "Hajj",
+      "Wadi"
     ],
     "kind": "short",
     "note": "Originally ornate silver or brass holders for handleless Turkish coffee cups, patent lawyers revived the word for modern paper sleeves.",

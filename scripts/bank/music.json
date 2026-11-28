@@ -52,7 +52,7 @@
     "kind": "name",
     "note": "At the 1824 premiere in Vienna, a singer gently turned Beethoven around so he could see the audience cheering behind him.",
     "family": "mus:beethoven",
-    "choices": ["Ludwig van Beethoven", "Wolfgang Amadeus Mozart", "Johannes Brahms", "Franz Schubert"]
+    "choices": ["Ludwig van Beethoven", "Johann Sebastian Bach", "Georg Philipp Telemann", "Johann Christian Bach"]
   },
   {
     "difficulty": 2,
@@ -97,7 +97,7 @@
     "kind": "text",
     "note": "Organisers expected roughly 50,000 attendees; more than 400,000 turned up and the fences were torn down.",
     "family": "mus:woodstock",
-    "choices": ["Woodstock", "Monterey Pop", "Altamont", "Isle of Wight"]
+    "choices": ["Woodstock", "Monterey Pop", "Altamont", "Newport Folk"]
   },
   {
     "difficulty": 4,
@@ -106,7 +106,7 @@
     "kind": "text",
     "note": "Their name came from a snooty Melody Maker review that dismissed their early rock band Darlin' as 'a daft punky thrash'.",
     "family": "mus:daft-punk",
-    "choices": ["Daft Punk", "Justice", "Air", "Kraftwerk"]
+    "choices": ["Daft Punk", "Justice", "Air", "Cassius"]
   },
   {
     "difficulty": 4,
@@ -134,7 +134,7 @@
     "kind": "text",
     "note": "Its lead single 'Smells Like Teen Spirit' took its title from a friend spray-painting 'Kurt smells like Teen Spirit'—a deodorant brand—on his wall.",
     "family": "mus:nevermind",
-    "choices": ["Nevermind", "In Utero", "Ten", "Badmotorfinger"]
+    "choices": ["Nevermind", "Ten", "Badmotorfinger", "Temple of the Dog"]
   },
   {
     "difficulty": 5,
@@ -162,7 +162,7 @@
     "kind": "text",
     "note": "Its eerie warble became a staple of 1950s sci-fi films, though The Beach Boys' 'Good Vibrations' actually used a cousin called an Electro-Theremin.",
     "family": "mus:theremin",
-    "choices": ["Theremin", "Ondes Martenot", "Trautonium", "Telharmonium"]
+    "choices": ["Theremin", "Emiriton", "Variophone", "ANS synthesizer"]
   },
   {
     "difficulty": 5,
@@ -180,7 +180,7 @@
     "kind": "text",
     "note": "Performed by The Buggles, its video also featured a young Hans Zimmer playing keyboards in the background.",
     "family": "mus:mtv-first",
-    "choices": ["Video Killed the Radio Star", "Ashes to Ashes", "Money for Nothing", "Hungry Like the Wolf"]
+    "choices": ["Video Killed the Radio Star", "She Won't Dance With Me", "You Better You Bet", "Little Suzi's on the Up"]
   },
   {
     "difficulty": 6,
@@ -189,7 +189,7 @@
     "kind": "name",
     "note": "He didn't attend the Stockholm ceremony, sending Patti Smith to sing 'A Hard Rain's a-Gonna Fall' in his place.",
     "family": "mus:bob-dylan",
-    "choices": ["Bob Dylan", "Leonard Cohen", "Paul Simon", "Joni Mitchell"]
+    "choices": ["Bob Dylan", "Paul Simon", "Bruce Springsteen", "Woody Guthrie"]
   },
   {
     "difficulty": 6,
@@ -216,7 +216,7 @@
     "kind": "text",
     "note": "Police were reportedly called to the Théâtre des Champs-Élysées as modernists and traditionalists traded insults during the performance.",
     "family": "mus:rite-of-spring",
-    "choices": ["The Rite of Spring", "The Firebird", "Petrushka", "The Nightingale"]
+    "choices": ["The Rite of Spring", "The Firebird", "The Nightingale", "The Fairy's Kiss"]
   },
   {
     "difficulty": 7,
@@ -225,7 +225,7 @@
     "kind": "text",
     "note": "The point isn't silence at all—it is the ambient coughs, wind, and rustling seats of the concert hall becoming the music.",
     "family": "mus:433",
-    "choices": ["4'33\"", "0'00\"", "27'10.554\"", "59½\""]
+    "choices": ["4'33\"", "4'32\"", "3'33\"", "5'33\""]
   },
   {
     "difficulty": 7,
@@ -234,7 +234,7 @@
     "kind": "text",
     "note": "Played by drummer Gregory Coleman, it powers everything from N.W.A's 'Straight Outta Compton' to the 'Futurama' theme tune.",
     "family": "mus:amen-break",
-    "choices": ["Amen break", "Funky Drummer", "Apache", "Think Break"]
+    "choices": ["Amen break", "Funky Drummer", "Think Break", "Apache break"]
   },
   {
     "difficulty": 8,
@@ -279,7 +279,7 @@
     "kind": "text",
     "note": "Black Sabbath later built the chilling opening riff of their debut song directly around that exact interval.",
     "family": "mus:tritone",
-    "choices": ["Diabolus in musica", "Musica ficta", "Musica reservata", "Cantus firmus"]
+    "choices": ["Diabolus in musica", "Musica ficta", "Musica reservata", "Musica mundana"]
   },
   {
     "difficulty": 10,
@@ -297,6 +297,6 @@
     "kind": "text",
     "note": "Played with a brass-style cupped mouthpiece, it was eventually replaced by the ophicleide and then the modern tuba.",
     "family": "mus:serpent",
-    "choices": ["Serpent", "Ophicleide", "Dulcian", "Rackett"]
+    "choices": ["Serpent", "Ophicleide", "Bass horn", "Cimbasso"]
   }
 ]

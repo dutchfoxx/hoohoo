@@ -24,7 +24,7 @@
     "kind": "name",
     "note": "Despite painting over 2,000 artworks in a single decade, he sold almost nothing during his lifetime.",
     "family": "art:van-gogh",
-    "choices": ["Vincent van Gogh", "Paul Gauguin", "Paul Cézanne", "Henri de Toulouse-Lautrec"]
+    "choices": ["Vincent van Gogh", "Piet Mondrian", "Rembrandt", "Johannes Vermeer"]
   },
   {
     "difficulty": 2,
@@ -42,7 +42,7 @@
     "kind": "name",
     "note": "His full baptismal name ran to 23 words, including Pablo Diego José Francisco de Paula Juan Nepomuceno.",
     "family": "art:picasso",
-    "choices": ["Pablo Picasso", "Georges Braque", "Juan Gris", "Fernand Léger"]
+    "choices": ["Pablo Picasso", "Juan Gris", "Joan Miró", "Francisco Goya"]
   },
   {
     "difficulty": 2,
@@ -51,7 +51,7 @@
     "kind": "name",
     "note": "After shredding itself at Sotheby's in 2018, the renamed piece 'Love is in the Bin' later resold for over £18 million.",
     "family": "art:banksy",
-    "choices": ["Banksy", "Invader", "Shepard Fairey", "JR"]
+    "choices": ["Banksy", "Inkie", "Nick Walker", "Robert Del Naja"]
   },
   {
     "difficulty": 2,
@@ -60,7 +60,7 @@
     "kind": "place",
     "note": "Despite the popular legend, Napoleon's troops did not shoot off its nose—sketches show it was already missing decades earlier.",
     "family": "art:sphinx",
-    "choices": ["Great Sphinx", "Colossus of Ramesses", "Colossi of Memnon", "Sphinx of Hatshepsut"]
+    "choices": ["Great Sphinx", "Sphinx of Hatshepsut", "Alabaster Sphinx", "Sphinx of Taharqo"]
   },
   {
     "difficulty": 3,
@@ -69,7 +69,7 @@
     "kind": "name",
     "note": "He actually made four versions of it—and the figure isn't screaming so much as clapping its hands over its ears to block out a scream from nature.",
     "family": "art:the-scream",
-    "choices": ["Edvard Munch", "Gustav Klimt", "Egon Schiele", "James Ensor"]
+    "choices": ["Edvard Munch", "Theodor Kittelsen", "Christian Krohg", "Harriet Backer"]
   },
   {
     "difficulty": 3,
@@ -87,7 +87,7 @@
     "kind": "name",
     "note": "He painted around 250 water-lily canvases, continuing even as cataracts altered how he perceived blues and yellows.",
     "family": "art:monet",
-    "choices": ["Claude Monet", "Pierre-Auguste Renoir", "Camille Pissarro", "Alfred Sisley"]
+    "choices": ["Claude Monet", "Pierre-Auguste Renoir", "Edgar Degas", "Berthe Morisot"]
   },
   {
     "difficulty": 3,
@@ -105,7 +105,7 @@
     "kind": "name",
     "note": "She began painting in earnest while immobilised in a full-body cast after a horrific bus accident at age 18.",
     "family": "art:kahlo",
-    "choices": ["Frida Kahlo", "Diego Rivera", "Remedios Varo", "Leonora Carrington"]
+    "choices": ["Frida Kahlo", "Diego Rivera", "David Alfaro Siqueiros", "José Clemente Orozco"]
   },
   {
     "difficulty": 4,
@@ -141,7 +141,7 @@
     "kind": "name",
     "note": "Klimt's father was a gold engraver, which directly inspired his opulent 'Golden Phase' paintings.",
     "family": "art:klimt",
-    "choices": ["Gustav Klimt", "Egon Schiele", "Koloman Moser", "Alphonse Mucha"]
+    "choices": ["Gustav Klimt", "Egon Schiele", "Koloman Moser", "Oskar Kokoschka"]
   },
   {
     "difficulty": 5,
@@ -159,7 +159,7 @@
     "kind": "name",
     "note": "He also painted a realistic pipe captioned 'Ceci n'est pas une pipe'—'This is not a pipe', because it is only a painting of one.",
     "family": "art:magritte",
-    "choices": ["René Magritte", "Salvador Dalí", "Max Ernst", "Paul Delvaux"]
+    "choices": ["René Magritte", "Paul Delvaux", "James Ensor", "Fernand Khnopff"]
   },
   {
     "difficulty": 5,
@@ -177,7 +177,7 @@
     "kind": "name",
     "note": "He worked in a converted barn on Long Island, using sticks, trowels, and hardened brushes instead of touching canvas directly.",
     "family": "art:pollock",
-    "choices": ["Jackson Pollock", "Willem de Kooning", "Mark Rothko", "Franz Kline"]
+    "choices": ["Jackson Pollock", "Franz Kline", "Barnett Newman", "Clyfford Still"]
   },
   {
     "difficulty": 6,
@@ -195,7 +195,7 @@
     "kind": "name",
     "note": "Though mathematicians adore his work, Escher had no formal maths training—he was inspired by the geometric tilework of Spain's Alhambra.",
     "family": "art:escher",
-    "choices": ["M.C. Escher", "Piet Mondrian", "Victor Vasarely", "Bridget Riley"]
+    "choices": ["M.C. Escher", "Piet Mondrian", "Karel Appel", "Theo van Doesburg"]
   },
   {
     "difficulty": 6,
@@ -204,7 +204,7 @@
     "kind": "name",
     "note": "She has voluntarily lived in a psychiatric hospital in Tokyo since 1977, walking daily to her studio across the street.",
     "family": "art:kusama",
-    "choices": ["Yayoi Kusama", "Takashi Murakami", "Yoko Ono", "Nam June Paik"]
+    "choices": ["Yayoi Kusama", "Takashi Murakami", "Yoko Ono", "Yoshitomo Nara"]
   },
   {
     "difficulty": 7,
@@ -222,7 +222,7 @@
     "kind": "text",
     "note": "Its instructors included Wassily Kandinsky, Paul Klee, and Mies van der Rohe, shaping modern furniture, architecture, and typography.",
     "family": "art:bauhaus",
-    "choices": ["Bauhaus", "De Stijl", "Vkhutemas", "Deutscher Werkbund"]
+    "choices": ["Bauhaus", "Deutscher Werkbund", "Die Brücke", "Der Blaue Reiter"]
   },
   {
     "difficulty": 7,
@@ -231,7 +231,7 @@
     "kind": "name",
     "note": "Look closely at the Hell panel and you'll even find musical notation painted across a sinner's backside—which modern musicians have recorded.",
     "family": "art:bosch",
-    "choices": ["Hieronymus Bosch", "Pieter Bruegel the Elder", "Jan van Eyck", "Rogier van der Weyden"]
+    "choices": ["Hieronymus Bosch", "Geertgen tot Sint Jans", "Dieric Bouts", "Albert van Ouwater"]
   },
   {
     "difficulty": 8,
@@ -240,7 +240,7 @@
     "kind": "text",
     "note": "Ancient Greek painter Zeuxis supposedly painted grapes so realistic that real birds flew down to peck at the canvas.",
     "family": "art:trompe-loeil",
-    "choices": ["Trompe-l'oeil", "Chiaroscuro", "Sfumato", "Impasto"]
+    "choices": ["Trompe-l'oeil", "Grisaille", "Frottage", "Papier collé"]
   },
   {
     "difficulty": 8,
@@ -267,7 +267,7 @@
     "kind": "name",
     "note": "He called the pigment International Klein Blue (IKB), suspending raw ultramarine powder in a matte resin binder so it kept its electric glow.",
     "family": "art:klein-blue",
-    "choices": ["Yves Klein", "Pierre Soulages", "Jean Dubuffet", "Lucio Fontana"]
+    "choices": ["Yves Klein", "Pierre Soulages", "Jean Dubuffet", "Arman"]
   },
   {
     "difficulty": 9,

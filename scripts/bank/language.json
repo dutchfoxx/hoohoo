@@ -78,7 +78,7 @@
     "kind": "text",
     "note": "The alphabet was carefully tested across accents so no two code words sound alike over a crackly radio.",
     "family": "lang:nato-whiskey",
-    "choices": ["Whiskey", "Victor", "Uniform", "Yankee"]
+    "choices": ["Whiskey", "Wendy", "Washington", "William"]
   },
   {
     "difficulty": 3,
@@ -87,7 +87,7 @@
     "kind": "text",
     "note": "Traditional Japanese haiku also include a 'kigo'—a subtle seasonal word like cherry blossoms or autumn frogs.",
     "family": "lang:haiku",
-    "choices": ["Haiku", "Tanka", "Senryu", "Renga"]
+    "choices": ["Haiku", "Senryu", "Hokku", "Kyoka"]
   },
   {
     "difficulty": 3,
@@ -204,7 +204,7 @@
     "kind": "text",
     "note": "Its consonant shapes were ingeniously designed to mirror the actual shape of the mouth and tongue when pronouncing each sound.",
     "family": "lang:hangul",
-    "choices": ["Hangul", "Hanja", "Hiragana", "Bopomofo"]
+    "choices": ["Hangul", "Hanja", "Idu", "Hyangchal"]
   },
   {
     "difficulty": 7,
@@ -222,7 +222,7 @@
     "kind": "text",
     "note": "That is why the biblical phrase 'every jot and tittle' means down to the very smallest detail.",
     "family": "lang:tittle",
-    "choices": ["Tittle", "Jot", "Serif", "Apex"]
+    "choices": ["Tittle", "Macron", "Umlaut", "Obelus"]
   },
   {
     "difficulty": 7,
