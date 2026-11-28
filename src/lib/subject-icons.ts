@@ -6,6 +6,7 @@ import {
   Cpu,
   Droplets,
   Earth,
+  Flag,
   FlaskConical,
   Globe,
   Handshake,
@@ -18,11 +19,19 @@ import {
   ScrollText,
   Sparkles,
   Trophy,
+  UserRound,
   UtensilsCrossed,
   WavesHorizontal,
   type LucideIcon,
 } from "lucide-react";
-import type { GeneralCategory, MapTopic } from "./types.ts";
+import type { GeneralCategory, ImageTopic, MapTopic } from "./types.ts";
+
+export const IMAGE_TOPIC_ICONS: Record<ImageTopic, LucideIcon> = {
+  People: UserRound,
+  Landmarks: Landmark,
+  Flags: Flag,
+  Art: Palette,
+};
 
 export const MAP_TOPIC_ICONS: Record<MapTopic, LucideIcon> = {
   Countries: Globe,

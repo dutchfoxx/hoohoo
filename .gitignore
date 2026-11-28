@@ -26,6 +26,8 @@
 __pycache__/
 *.pyc
 scripts/source/*.geojson
+# Unpacked from scripts/maps.tar.gz
+/public/maps/*.svg
 
 # debug
 npm-debug.log*

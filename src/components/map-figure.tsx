@@ -1,10 +1,12 @@
 export function MapFigure({
   src,
   alt,
+  credit,
   compact = false,
 }: {
   src: string;
   alt?: string;
+  credit?: string;
   compact?: boolean;
 }) {
   return (
@@ -16,12 +18,12 @@ export function MapFigure({
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
         src={src}
-        alt={alt || "Unlabelled map for this question"}
+        alt={alt || "Picture for this question"}
         className={`mx-auto h-auto w-full ${compact ? "max-h-40" : "max-h-80"} object-contain`}
       />
-      <figcaption className="px-3 py-2 text-center text-xs text-ink-soft">
-        Natural Earth, public domain
-      </figcaption>
+      {credit ? (
+        <figcaption className="px-3 py-2 text-center text-xs text-ink-soft">{credit}</figcaption>
+      ) : null}
     </figure>
   );
 }

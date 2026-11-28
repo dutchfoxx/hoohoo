@@ -5,7 +5,14 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { matchAnswer } from "./match.ts";
 import { bucketKey, dealRound, poolFor } from "./quiz.ts";
-import { CATEGORIES, GENERAL_CATEGORIES, MAP_TOPICS, MAX_DIFFICULTY, type Question } from "./types.ts";
+import {
+  CATEGORIES,
+  GENERAL_CATEGORIES,
+  IMAGE_TOPICS,
+  MAP_TOPICS,
+  MAX_DIFFICULTY,
+  type Question,
+} from "./types.ts";
 
 const questions = JSON.parse(
   readFileSync(new URL("../data/questions.json", import.meta.url), "utf8"),
@@ -13,11 +20,15 @@ const questions = JSON.parse(
 const publicRoot = join(dirname(fileURLToPath(import.meta.url)), "../../public");
 
 describe("question bank", () => {
-  it("has at least 500 general questions and a large Maps bank, ranked 1 to 5", () => {
-    const general = questions.filter((question) => question.category !== "Maps");
+  it("has at least 500 general questions and large Images and Maps banks, ranked 1 to 5", () => {
+    const general = questions.filter(
+      (question) => question.category !== "Maps" && question.category !== "Images",
+    );
     const maps = questions.filter((question) => question.category === "Maps");
+    const images = questions.filter((question) => question.category === "Images");
     assert.ok(general.length >= 500, `general bank has only ${general.length}`);
     assert.ok(maps.length >= 400, `Maps has only ${maps.length} questions`);
+    assert.ok(images.length >= 32, `Images has only ${images.length} questions`);
     const ids = new Set(questions.map((question) => question.id));
     assert.equal(ids.size, questions.length);
     const prompts = new Set(general.map((question) => question.prompt.toLowerCase()));
@@ -33,12 +44,23 @@ describe("question bank", () => {
       assert.ok(question.note && question.note.trim().length >= 40, `thin note: ${question.prompt}`);
       assert.ok(!/natural earth/i.test(question.note ?? ""), `boilerplate note: ${question.family}`);
       if (question.category === "Maps") {
-        assert.ok(question.topic && MAP_TOPICS.includes(question.topic), question.prompt);
+        assert.ok(
+          question.topic && (MAP_TOPICS as readonly string[]).includes(question.topic),
+          question.prompt,
+        );
         assert.ok(question.image, `Maps card missing image: ${question.prompt}`);
         assert.ok(
           existsSync(join(publicRoot, question.image.replace(/^\//, ""))),
           `missing file for ${question.image}`,
         );
+      }
+      if (question.category === "Images") {
+        assert.ok(
+          question.topic && (IMAGE_TOPICS as readonly string[]).includes(question.topic),
+          question.prompt,
+        );
+        assert.ok(question.image, `Images card missing image: ${question.prompt}`);
+        assert.ok(/^https?:\/\//.test(question.image), `Images card needs a URL: ${question.prompt}`);
       }
     }
 
@@ -57,6 +79,14 @@ describe("question bank", () => {
       }
     }
 
+    for (const topic of IMAGE_TOPICS) {
+      const inTopic = images.filter((question) => question.topic === topic);
+      assert.ok(inTopic.length >= 8, `Images ${topic} has only ${inTopic.length} questions`);
+    }
+    for (const level of [1, 2, 3, 4, 5]) {
+      const atLevel = images.filter((question) => question.difficulty === level);
+      assert.ok(atLevel.length >= 2, `Images has only ${atLevel.length} questions at difficulty ${level}`);
+    }
     for (const topic of MAP_TOPICS) {
       const inTopic = maps.filter((question) => question.topic === topic);
       assert.ok(inTopic.length >= 8, `Maps ${topic} has only ${inTopic.length} questions`);
@@ -141,6 +171,7 @@ describe("question bank", () => {
   it("deals a round inside the chosen band and spreads across subjects and map topics", () => {
     const settings = {
       categories: [...GENERAL_CATEGORIES],
+      imageTopics: [] as (typeof IMAGE_TOPICS)[number][],
       mapTopics: [...MAP_TOPICS],
       count: 10,
       minDifficulty: 2,
@@ -172,6 +203,7 @@ describe("question bank", () => {
   it("spends each question shape and fact once before repeating it", () => {
     const rounds = (settings: {
       categories: (typeof CATEGORIES)[number][];
+      imageTopics?: (typeof IMAGE_TOPICS)[number][];
       mapTopics?: (typeof MAP_TOPICS)[number][];
       count: number;
       minDifficulty: number;
@@ -216,6 +248,7 @@ describe("question bank", () => {
 
     const mixed = {
       categories: ["Miscellaneous" as const],
+      imageTopics: [] as (typeof IMAGE_TOPICS)[number][],
       mapTopics: [] as (typeof MAP_TOPICS)[number][],
       count: 10,
       minDifficulty: 1,

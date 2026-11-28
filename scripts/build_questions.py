@@ -32,14 +32,17 @@ CATEGORY_FILES: list[tuple[str, str]] = [
     ("Technology", "technology.json"),
     ("Mathematics", "mathematics.json"),
     ("Miscellaneous", "miscellaneous.json"),
+    ("Images", "images.json"),
     ("Maps", "maps.json"),
 ]
 
 KINDS = {"text", "name", "place", "year", "number", "formula", "short"}
+IMAGE_TOPICS = {"People", "Landmarks", "Flags", "Art"}
 MAP_TOPICS = {"Countries", "Outlines", "Capitals", "Rivers", "Lakes"}
 MAX_DIFFICULTY = 5
 GENERAL_MINIMUM = 500
 CATEGORY_MINIMUM = 33
+IMAGES_MINIMUM = 32
 MAPS_MINIMUM = 400
 
 
@@ -142,24 +145,37 @@ def validate_entry(category: str, index: int, entry: dict) -> dict:
     if subtype:
         item["subtype"] = subtype
     topic = str(entry.get("topic", "")).strip()
-    if topic:
+    if category == "Maps":
         if topic not in MAP_TOPICS:
             raise SystemExit(f"{category}[{index}]: bad map topic {topic!r}")
         item["topic"] = topic
-    elif category == "Maps":
-        raise SystemExit(f"{category}[{index}]: Maps questions need a topic")
+    elif category == "Images":
+        if topic not in IMAGE_TOPICS:
+            raise SystemExit(f"{category}[{index}]: bad image topic {topic!r}")
+        item["topic"] = topic
+    elif topic:
+        raise SystemExit(f"{category}[{index}]: unexpected topic {topic!r}")
     if kind == "name" and entry.get("surname") is False:
         item["surname"] = False
     image = str(entry.get("image", "")).strip()
-    if image:
+    if image.startswith("http://") or image.startswith("https://"):
+        item["image"] = image
+        alt = " ".join(str(entry.get("imageAlt", "")).split())
+        item["imageAlt"] = alt or "Picture for this question"
+        credit = " ".join(str(entry.get("imageCredit", "")).split())
+        if credit:
+            item["imageCredit"] = credit
+    elif image:
         public = ROOT / "public" / image.lstrip("/")
         if not public.is_file():
-            raise SystemExit(f"{category}[{index}]: missing map file {public} for {prompt!r}")
+            raise SystemExit(f"{category}[{index}]: missing image file {public} for {prompt!r}")
         item["image"] = image
         alt = " ".join(str(entry.get("imageAlt", "")).split())
         item["imageAlt"] = alt or "Unlabelled map for this question"
-    elif category == "Maps":
-        raise SystemExit(f"{category}[{index}]: Maps questions need an image for {prompt!r}")
+        credit = " ".join(str(entry.get("imageCredit", "")).split())
+        item["imageCredit"] = credit or "Natural Earth, public domain"
+    elif category in {"Maps", "Images"}:
+        raise SystemExit(f"{category}[{index}]: {category} questions need an image for {prompt!r}")
     return item
 
 
@@ -181,7 +197,7 @@ def main() -> None:
         for index, entry in enumerate(raw_items):
             item = validate_entry(category, index, entry)
             norm = item["prompt"].casefold()
-            if category != "Maps":
+            if category not in {"Maps", "Images"}:
                 if norm in seen_prompts:
                     raise SystemExit(f"Duplicate prompt: {item['prompt']!r}")
                 seen_prompts.add(norm)
@@ -202,13 +218,20 @@ def main() -> None:
             for topic in MAP_TOPICS:
                 if topics[topic] < 8:
                     raise SystemExit(f"Maps topic {topic} has only {topics[topic]} questions")
+        elif category == "Images":
+            if len(raw_items) < IMAGES_MINIMUM:
+                raise SystemExit(f"Images has {len(raw_items)} questions; expected at least {IMAGES_MINIMUM}")
+            topics = Counter(item.get("topic") for item in questions if item["category"] == "Images")
+            for topic in IMAGE_TOPICS:
+                if topics[topic] < 8:
+                    raise SystemExit(f"Images topic {topic} has only {topics[topic]} questions")
         elif len(raw_items) < CATEGORY_MINIMUM:
             raise SystemExit(f"{category} has {len(raw_items)} questions; expected at least {CATEGORY_MINIMUM}")
         for level in range(1, MAX_DIFFICULTY + 1):
             if cat_diffs[level] < 2:
                 raise SystemExit(f"{category} has only {cat_diffs[level]} questions at difficulty {level}")
 
-    general = sum(1 for question in questions if question["category"] != "Maps")
+    general = sum(1 for question in questions if question["category"] not in {"Maps", "Images"})
     if general < GENERAL_MINIMUM:
         raise SystemExit(f"Expected at least {GENERAL_MINIMUM} general questions, got {general}")
 

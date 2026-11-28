@@ -580,6 +580,12 @@ def main() -> None:
         if leftover.name not in wanted:
             leftover.unlink()
     print(f"Wrote {written} maps to {OUT}")
+    import sys
+
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from unpack_maps import pack
+
+    pack()
 
 
 if __name__ == "__main__":

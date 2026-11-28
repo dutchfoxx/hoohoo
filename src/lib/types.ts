@@ -17,13 +17,17 @@ export const GENERAL_CATEGORIES = [
   "Miscellaneous",
 ] as const;
 
+export const IMAGE_TOPICS = ["People", "Landmarks", "Flags", "Art"] as const;
+
 export const MAP_TOPICS = ["Countries", "Outlines", "Capitals", "Rivers", "Lakes"] as const;
 
-export const CATEGORIES = [...GENERAL_CATEGORIES, "Maps"] as const;
+export const CATEGORIES = [...GENERAL_CATEGORIES, "Images", "Maps"] as const;
 
 export type GeneralCategory = (typeof GENERAL_CATEGORIES)[number];
+export type ImageTopic = (typeof IMAGE_TOPICS)[number];
 export type MapTopic = (typeof MAP_TOPICS)[number];
 export type Category = (typeof CATEGORIES)[number];
+export type PictureTopic = ImageTopic | MapTopic;
 
 export const MAX_DIFFICULTY = 5;
 
@@ -49,13 +53,14 @@ export type Question = {
   family?: string;
   /** Question shape, such as an ISO code or an atomic number. A round spends each shape once before repeating it. */
   subtype?: string;
-  /** Maps subsection: countries, outlines, capitals, rivers, or lakes. */
-  topic?: MapTopic;
+  /** Images or Maps subsection. */
+  topic?: PictureTopic;
   /** When false, a bare surname does not pass. Default true for names. */
   surname?: boolean;
-  /** Public path to an illustration, used by the Maps category. */
+  /** Public path or remote URL for a picture clue. */
   image?: string;
   imageAlt?: string;
+  imageCredit?: string;
 };
 
 export type MatchVia =

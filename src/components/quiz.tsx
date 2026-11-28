@@ -5,6 +5,7 @@ import { Popover } from "@base-ui/react/popover";
 import {
   ArrowRight,
   Ellipsis,
+  Image as ImageIcon,
   LayoutGrid,
   Map,
   SendHorizontal,
@@ -16,6 +17,8 @@ import {
 } from "lucide-react";
 import bank from "@/data/questions.json";
 import { FunFact } from "@/components/fun-fact";
+import { HomeButton } from "@/components/home-button";
+import { LanguageMenu } from "@/components/language-menu";
 import { MapFigure } from "@/components/map-figure";
 import { SubjectChip } from "@/components/subject-chip";
 import { Button } from "@/components/ui/button";
@@ -45,17 +48,19 @@ import {
 } from "@/lib/scoring";
 import {
   GENERAL_CATEGORIES,
+  IMAGE_TOPICS,
   MAP_TOPICS,
   MAX_DIFFICULTY,
   type Category,
+  type ImageTopic,
   type MapTopic,
   type MatchVia,
   type Question,
 } from "@/lib/types";
-import { CATEGORY_ICONS, MAP_TOPIC_ICONS } from "@/lib/subject-icons";
+import { CATEGORY_ICONS, IMAGE_TOPIC_ICONS, MAP_TOPIC_ICONS } from "@/lib/subject-icons";
 
 const QUESTIONS = bank as Question[];
-const STORAGE_KEY = "the-snug-v4";
+const STORAGE_KEY = "the-snug-v5";
 
 const COUNTS = [5, 10, 15, 20, 30];
 const TIMERS: { seconds: TimerSeconds; label: string }[] = [
@@ -77,6 +82,7 @@ type Mark = {
 
 const DEFAULTS: RoundSettings = {
   categories: [...GENERAL_CATEGORIES],
+  imageTopics: [...IMAGE_TOPICS],
   mapTopics: [...MAP_TOPICS],
   count: 10,
   minDifficulty: 2,
@@ -90,6 +96,9 @@ function parseSettings(raw: string): RoundSettings | null {
     const value = JSON.parse(raw) as Partial<RoundSettings>;
     const categories = (value.categories ?? []).filter((category): category is Category =>
       (GENERAL_CATEGORIES as readonly string[]).includes(category),
+    );
+    const imageTopics = (value.imageTopics ?? []).filter((topic): topic is ImageTopic =>
+      (IMAGE_TOPICS as readonly string[]).includes(topic),
     );
     const mapTopics = (value.mapTopics ?? []).filter((topic): topic is MapTopic =>
       (MAP_TOPICS as readonly string[]).includes(topic),
@@ -111,7 +120,16 @@ function parseSettings(raw: string): RoundSettings | null {
     ) {
       return null;
     }
-    return { categories, mapTopics, count, minDifficulty, maxDifficulty, timerSeconds, playMode };
+    return {
+      categories,
+      imageTopics,
+      mapTopics,
+      count,
+      minDifficulty,
+      maxDifficulty,
+      timerSeconds,
+      playMode,
+    };
   } catch {
     return null;
   }
@@ -204,12 +222,19 @@ function stakePillClass(level: number): string {
 
 function subjectIcon(question: Question): LucideIcon {
   if (question.category === "Maps") {
-    return question.topic ? MAP_TOPIC_ICONS[question.topic] : Map;
+    return question.topic && question.topic in MAP_TOPIC_ICONS
+      ? MAP_TOPIC_ICONS[question.topic as MapTopic]
+      : Map;
+  }
+  if (question.category === "Images") {
+    return question.topic && question.topic in IMAGE_TOPIC_ICONS
+      ? IMAGE_TOPIC_ICONS[question.topic as ImageTopic]
+      : ImageIcon;
   }
   return CATEGORY_ICONS[question.category];
 }
 
-function ScoreHud({ score }: { score: number }) {
+function ScoreHud({ score, onCard = false }: { score: number; onCard?: boolean }) {
   const [shown, setShown] = useState(score);
   const [flash, setFlash] = useState<"up" | "down" | null>(null);
   const [pop, setPop] = useState<number | null>(null);
@@ -258,13 +283,14 @@ function ScoreHud({ score }: { score: number }) {
     return () => window.clearTimeout(idle);
   }, [score]);
 
-  const color = flash === "up" ? "text-moss" : flash === "down" ? "text-claret" : "text-chalk";
+  const idle = flash === "up" ? "text-moss" : flash === "down" ? "text-claret" : onCard ? "text-ink" : "text-chalk";
+  const pts = onCard ? "text-ink-soft" : "text-chalk/55";
 
   return (
-    <div className="relative min-w-24 text-right" aria-live="polite">
-      <p className={`font-display text-4xl leading-none tabular-nums transition-colors duration-300 ${color}`}>
+    <div className="relative min-w-20 text-right" aria-live="polite">
+      <p className={`font-display text-3xl leading-none tabular-nums transition-colors duration-300 sm:text-4xl ${idle}`}>
         {formatPoints(shown)}
-        <span className="ml-1.5 align-middle font-sans text-sm tracking-normal text-chalk/55">pts</span>
+        <span className={`ml-1.5 align-middle font-sans text-sm tracking-normal ${pts}`}>pts</span>
       </p>
       {pop !== null && pop !== 0 ? (
         <p
@@ -385,6 +411,16 @@ export function Quiz() {
     });
   }
 
+  function toggleImageTopic(topic: ImageTopic) {
+    updateSettings((current) => {
+      const has = current.imageTopics.includes(topic);
+      const imageTopics = has
+        ? current.imageTopics.filter((item) => item !== topic)
+        : [...current.imageTopics, topic];
+      return { ...current, imageTopics };
+    });
+  }
+
   function toggleMapTopic(topic: MapTopic) {
     updateSettings((current) => {
       const has = current.mapTopics.includes(topic);
@@ -473,8 +509,6 @@ export function Quiz() {
     window.scrollTo({ top: 0 });
   }
 
-  const hudScore =
-    screen === "results" ? marks.reduce((sum, mark) => sum + pointsOf(mark), 0) : scoreSoFar;
   const typedStake = question ? stakePoints(question.difficulty, "type") : 0;
   const mcqStake = question ? stakePoints(question.difficulty, "choice") : 0;
   const lastQuestion = index + 1 >= round.length;
@@ -482,21 +516,12 @@ export function Quiz() {
 
   return (
     <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col px-4 py-6 sm:px-6 sm:py-10">
-      <header className="mb-6 flex flex-wrap items-center justify-between gap-x-4 gap-y-3">
-        {screen === "start" ? (
-          <h1 className="font-display text-4xl leading-none text-chalk sm:text-5xl">The Snug</h1>
-        ) : (
-          <button
-            type="button"
-            onClick={goHome}
-            className="font-display text-left text-4xl leading-none text-chalk sm:text-5xl"
-          >
-            The Snug
-          </button>
-        )}
-        {screen === "play" || screen === "results" ? (
-          <ScoreHud key={round[0]?.id ?? "score"} score={hudScore} />
-        ) : null}
+      <header className="mb-6 flex items-center justify-between gap-3">
+        <h1 className="font-display text-4xl leading-none text-chalk sm:text-5xl">The Snug</h1>
+        <div className="flex items-center gap-2">
+          <HomeButton onClick={goHome} />
+          <LanguageMenu />
+        </div>
       </header>
 
       {screen === "start" ? (
@@ -504,6 +529,7 @@ export function Quiz() {
           settings={settings}
           pool={pool.length}
           onToggle={toggleCategory}
+          onToggleImage={toggleImageTopic}
           onToggleTopic={toggleMapTopic}
           onSettings={updateSettings}
           onStart={begin}
@@ -519,37 +545,44 @@ export function Quiz() {
             />
           </div>
           <div className="p-5 sm:p-8">
-            <div className="flex flex-wrap items-center gap-x-2 gap-y-2 text-xs tracking-[0.16em] text-brass-deep uppercase">
-              <span>Q{index + 1}</span>
-              <span aria-hidden>-</span>
-              <span className="inline-flex items-center gap-1.5">
-                <SubjectIcon aria-hidden className="size-4 shrink-0" strokeWidth={1.85} />
-                {subjectLine(question)}
-              </span>
-              <span aria-hidden>-</span>
-              <span>{difficultyLabel(question.difficulty)}</span>
-              <span aria-hidden>-</span>
-              <span className={stakePillClass(question.difficulty)}>
-                For <span className="font-bold">{stake}</span> points
-              </span>
-              {remainingSeconds !== null ? (
-                <span
-                  className={`ml-auto font-sans tracking-normal ${
-                    remainingSeconds <= 3 ? "text-claret" : "text-ink-soft"
-                  }`}
-                >
-                  {remainingSeconds}s
+            <div className="flex items-start justify-between gap-3">
+              <div className="flex min-w-0 flex-wrap items-center gap-x-2 gap-y-2 text-xs tracking-[0.16em] text-brass-deep uppercase">
+                <span>Q{index + 1}</span>
+                <span aria-hidden>-</span>
+                <span className="inline-flex items-center gap-1.5">
+                  <SubjectIcon aria-hidden className="size-4 shrink-0" strokeWidth={1.85} />
+                  {subjectLine(question)}
                 </span>
-              ) : streak >= 2 ? (
-                <span className="ml-auto font-sans tracking-normal text-moss">
-                  {streak} in a row
+                <span aria-hidden>-</span>
+                <span>{difficultyLabel(question.difficulty)}</span>
+                <span aria-hidden>-</span>
+                <span className={stakePillClass(question.difficulty)}>
+                  For <span className="font-bold">{stake}</span> points
                 </span>
-              ) : null}
+                {remainingSeconds !== null ? (
+                  <span
+                    className={`font-sans tracking-normal ${
+                      remainingSeconds <= 3 ? "text-claret" : "text-ink-soft"
+                    }`}
+                  >
+                    {remainingSeconds}s
+                  </span>
+                ) : streak >= 2 ? (
+                  <span className="font-sans tracking-normal text-moss">{streak} in a row</span>
+                ) : null}
+              </div>
+              <ScoreHud key={round[0]?.id ?? "score"} score={scoreSoFar} onCard />
             </div>
             <h2 className="font-display mt-3 text-3xl leading-tight text-ink sm:text-4xl">
               {question.prompt}
             </h2>
-            {question.image ? <MapFigure src={question.image} alt={question.imageAlt} /> : null}
+            {question.image ? (
+              <MapFigure
+                src={question.image}
+                alt={question.imageAlt}
+                credit={question.imageCredit}
+              />
+            ) : null}
             {answerMode === "type" ? (
               <form onSubmit={onSubmit} className="mt-6">
                 <Label htmlFor="answer" className="sr-only">
@@ -749,6 +782,7 @@ function Start({
   settings,
   pool,
   onToggle,
+  onToggleImage,
   onToggleTopic,
   onSettings,
   onStart,
@@ -756,6 +790,7 @@ function Start({
   settings: RoundSettings;
   pool: number;
   onToggle: (category: Category) => void;
+  onToggleImage: (topic: ImageTopic) => void;
   onToggleTopic: (topic: MapTopic) => void;
   onSettings: (next: RoundSettings | ((current: RoundSettings) => RoundSettings)) => void;
   onStart: () => void;
@@ -781,37 +816,6 @@ function Start({
             pressed={settings.playMode === "multi"}
             onClick={() => onSettings((current) => ({ ...current, playMode: "multi" }))}
           />
-        </div>
-
-        <div className="mt-8 flex items-baseline justify-between gap-3">
-          <h2 className="font-display text-2xl text-ink">Maps</h2>
-          <div className="flex gap-3 text-sm">
-            <button
-              type="button"
-              className="text-ink-soft underline-offset-4 hover:underline"
-              onClick={() => onSettings((current) => ({ ...current, mapTopics: [...MAP_TOPICS] }))}
-            >
-              All
-            </button>
-            <button
-              type="button"
-              className="text-ink-soft underline-offset-4 hover:underline"
-              onClick={() => onSettings((current) => ({ ...current, mapTopics: [] }))}
-            >
-              None
-            </button>
-          </div>
-        </div>
-        <div className="mt-4 flex flex-wrap gap-2">
-          {MAP_TOPICS.map((topic) => (
-            <SubjectChip
-              key={topic}
-              icon={MAP_TOPIC_ICONS[topic]}
-              label={topic}
-              pressed={settings.mapTopics.includes(topic)}
-              onClick={() => onToggleTopic(topic)}
-            />
-          ))}
         </div>
 
         <div className="mt-8 flex items-baseline justify-between gap-3">
@@ -843,6 +847,74 @@ function Start({
               label={category}
               pressed={settings.categories.includes(category)}
               onClick={() => onToggle(category)}
+            />
+          ))}
+        </div>
+
+        <div className="mt-8 flex items-baseline justify-between gap-3">
+          <h2 className="font-display text-2xl text-ink">Images</h2>
+          <div className="flex gap-3 text-sm">
+            <button
+              type="button"
+              className="text-ink-soft underline-offset-4 hover:underline"
+              onClick={() => onSettings((current) => ({ ...current, imageTopics: [...IMAGE_TOPICS] }))}
+            >
+              All
+            </button>
+            <button
+              type="button"
+              className="text-ink-soft underline-offset-4 hover:underline"
+              onClick={() => onSettings((current) => ({ ...current, imageTopics: [] }))}
+            >
+              None
+            </button>
+          </div>
+        </div>
+        <p className="mt-2 text-sm text-ink-soft">
+          Who is this, what landmark, which flag, which painting.
+        </p>
+        <div className="mt-4 flex flex-wrap gap-2">
+          {IMAGE_TOPICS.map((topic) => (
+            <SubjectChip
+              key={topic}
+              icon={IMAGE_TOPIC_ICONS[topic]}
+              label={topic}
+              pressed={(settings.imageTopics ?? []).includes(topic)}
+              onClick={() => onToggleImage(topic)}
+            />
+          ))}
+        </div>
+
+        <div className="mt-8 flex items-baseline justify-between gap-3">
+          <h2 className="font-display text-2xl text-ink">Maps</h2>
+          <div className="flex gap-3 text-sm">
+            <button
+              type="button"
+              className="text-ink-soft underline-offset-4 hover:underline"
+              onClick={() => onSettings((current) => ({ ...current, mapTopics: [...MAP_TOPICS] }))}
+            >
+              All
+            </button>
+            <button
+              type="button"
+              className="text-ink-soft underline-offset-4 hover:underline"
+              onClick={() => onSettings((current) => ({ ...current, mapTopics: [] }))}
+            >
+              None
+            </button>
+          </div>
+        </div>
+        <p className="mt-2 text-sm text-ink-soft">
+          Unlabelled maps. Name the country, outline, capital, river, or lake.
+        </p>
+        <div className="mt-4 flex flex-wrap gap-2">
+          {MAP_TOPICS.map((topic) => (
+            <SubjectChip
+              key={topic}
+              icon={MAP_TOPIC_ICONS[topic]}
+              label={topic}
+              pressed={settings.mapTopics.includes(topic)}
+              onClick={() => onToggleTopic(topic)}
             />
           ))}
         </div>
@@ -975,7 +1047,12 @@ function Results({
                 </p>
                 <p className="mt-1 text-ink">{mark.question.prompt}</p>
                 {mark.question.image ? (
-                  <MapFigure src={mark.question.image} alt={mark.question.imageAlt} compact />
+                  <MapFigure
+                    src={mark.question.image}
+                    alt={mark.question.imageAlt}
+                    credit={mark.question.imageCredit}
+                    compact
+                  />
                 ) : null}
                 <p className={`mt-1 text-sm ${tone(mark.status)}`}>
                   {mark.status === "passed"

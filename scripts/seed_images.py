@@ -1,0 +1,372 @@
+#!/usr/bin/env python3
+"""Write the Images bank: People, Landmarks, Flags, and Art picture cards."""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+from urllib.parse import quote
+
+BANK = Path(__file__).resolve().parent / "bank" / "images.json"
+WIKI = "Wikimedia Commons"
+FLAG_CREDIT = "Flags via Flagcdn"
+
+
+def commons(filename: str) -> str:
+    return f"https://commons.wikimedia.org/wiki/Special:FilePath/{quote(filename)}?width=800"
+
+
+def flag_url(iso: str) -> str:
+    return f"https://flagcdn.com/w320/{iso.lower()}.png"
+
+
+def card(
+    difficulty: int,
+    topic: str,
+    prompt: str,
+    answers: list[str],
+    kind: str,
+    note: str,
+    family: str,
+    choices: list[str],
+    image: str,
+    image_alt: str,
+    credit: str,
+    subtype: str,
+) -> dict:
+    return {
+        "difficulty": difficulty,
+        "prompt": prompt,
+        "answers": answers,
+        "kind": kind,
+        "note": note,
+        "family": family,
+        "subtype": subtype,
+        "topic": topic,
+        "choices": choices,
+        "image": image,
+        "imageAlt": image_alt,
+        "imageCredit": credit,
+    }
+
+
+def people() -> list[dict]:
+    rows = [
+        (1, "Albert Einstein", ["Albert Einstein", "Einstein"], ["Albert Einstein", "Niels Bohr", "Max Planck", "Erwin Schrödinger"], "Albert Einstein Head.jpg", "His 1905 papers remade physics; the wild hair became shorthand for genius."),
+        (1, "Abraham Lincoln", ["Abraham Lincoln", "Lincoln"], ["Abraham Lincoln", "Ulysses S. Grant", "Andrew Johnson", "James A. Garfield"], "Abraham Lincoln O-77 matte collodion print.jpg", "The 16th US president issued the Emancipation Proclamation and was shot at Ford's Theatre."),
+        (1, "Charlie Chaplin", ["Charlie Chaplin", "Chaplin", "Charles Chaplin"], ["Charlie Chaplin", "Buster Keaton", "Harold Lloyd", "Stan Laurel"], "Charlie Chaplin.jpg", "The London-born silent-film clown built the Little Tramp into early Hollywood's most famous face."),
+        (1, "Marilyn Monroe", ["Marilyn Monroe", "Monroe", "Norma Jeane"], ["Marilyn Monroe", "Audrey Hepburn", "Grace Kelly", "Rita Hayworth"], "Marilyn Monroe, The Prince and the Showgirl 02.jpg", "Born Norma Jeane, she became Hollywood's blonde icon in Gentlemen Prefer Blondes and Some Like It Hot."),
+        (1, "Elvis Presley", ["Elvis Presley", "Elvis"], ["Elvis Presley", "Buddy Holly", "Chuck Berry", "Little Richard"], "Elvis Presley promoting Jailhouse Rock.jpg", "The Mississippi-born singer mixed blues and country into rock and roll and was nicknamed the King."),
+        (1, "Nelson Mandela", ["Nelson Mandela", "Mandela", "Madiba"], ["Nelson Mandela", "Desmond Tutu", "Thabo Mbeki", "Oliver Tambo"], "Nelson Mandela 1994.jpg", "After 27 years in prison he became South Africa's first Black president and a symbol of reconciliation."),
+        (1, "Elizabeth II", ["Elizabeth II", "Queen Elizabeth II", "Queen Elizabeth"], ["Elizabeth II", "Victoria", "Mary of Teck", "Alexandra of Denmark"], "Queen Elizabeth II official portrait for 1959 tour.jpg", "She reigned over the United Kingdom for seventy years, the longest of any British monarch."),
+        (1, "Muhammad Ali", ["Muhammad Ali", "Ali", "Cassius Clay"], ["Muhammad Ali", "Joe Frazier", "George Foreman", "Sonny Liston"], "Muhammad Ali NYWTS.jpg", "Born Cassius Clay, he won Olympic gold and three world heavyweight titles, and talked as fast as he punched."),
+        (2, "Winston Churchill", ["Winston Churchill", "Churchill"], ["Winston Churchill", "Clement Attlee", "Neville Chamberlain", "Anthony Eden"], "Sir Winston Churchill - 19086236948.jpg", "Britain's wartime prime minister, famous for cigars, V-signs, and speeches that held the country in 1940."),
+        (2, "Mahatma Gandhi", ["Mahatma Gandhi", "Gandhi", "Mohandas Gandhi"], ["Mahatma Gandhi", "Jawaharlal Nehru", "Sardar Patel", "Subhas Chandra Bose"], "Mahatma-Gandhi, studio, 1931.jpg", "He led India to independence through non-violent civil disobedience and the Salt March."),
+        (2, "Martin Luther King Jr.", ["Martin Luther King Jr.", "Martin Luther King", "MLK"], ["Martin Luther King Jr.", "Malcolm X", "Jesse Jackson", "John Lewis"], "Martin Luther King, Jr..jpg", "The Baptist minister's I Have a Dream speech defined the US civil rights movement."),
+        (2, "Frida Kahlo", ["Frida Kahlo", "Kahlo"], ["Frida Kahlo", "Diego Rivera", "Georgia O'Keeffe", "Tamara de Lempicka"], "Frida Kahlo, by Guillermo Kahlo.jpg", "The Mexican painter's self-portraits, unibrow and all, made her one of the most recognisable artists of the century."),
+        (2, "Charles Darwin", ["Charles Darwin", "Darwin"], ["Charles Darwin", "Alfred Russel Wallace", "Thomas Huxley", "Joseph Hooker"], "Charles Darwin seated crop.jpg", "On the Origin of Species set out evolution by natural selection after the Beagle voyage."),
+        (2, "Marie Curie", ["Marie Curie", "Curie", "Maria Skłodowska-Curie"], ["Marie Curie", "Lise Meitner", "Rosalind Franklin", "Dorothy Hodgkin"], "Marie Curie c. 1920s.jpg", "She discovered polonium and radium and remains the only person with Nobel Prizes in both physics and chemistry."),
+        (2, "Neil Armstrong", ["Neil Armstrong", "Armstrong"], ["Neil Armstrong", "Buzz Aldrin", "Michael Collins", "John Glenn"], "Neil Armstrong pose.jpg", "The Apollo 11 commander was the first human to step onto the Moon, in July 1969."),
+        (2, "Audrey Hepburn", ["Audrey Hepburn", "Hepburn"], ["Audrey Hepburn", "Grace Kelly", "Ingrid Bergman", "Katharine Hepburn"], "Audrey Hepburn 1956.jpg", "The Breakfast at Tiffany's star later devoted herself to UNICEF; the little black dress became her silhouette."),
+        (3, "Nikola Tesla", ["Nikola Tesla", "Tesla"], ["Nikola Tesla", "Thomas Edison", "George Westinghouse", "Guglielmo Marconi"], "Tesla circa 1890.jpeg", "The Serbian-American inventor championed alternating current and dreamed of wireless power in Colorado Springs."),
+        (3, "Rosa Parks", ["Rosa Parks", "Parks"], ["Rosa Parks", "Harriet Tubman", "Sojourner Truth", "Ida B. Wells"], "Rosaparks.jpg", "Her 1955 refusal to give up a Montgomery bus seat helped launch the boycott that made King a national figure."),
+        (3, "John Lennon", ["John Lennon", "Lennon"], ["John Lennon", "Paul McCartney", "George Harrison", "Ringo Starr"], "John Lennon, 1974 (border cropped).jpg", "A Beatle who wrote Imagine, he was shot outside the Dakota in New York in 1980."),
+        (3, "Che Guevara", ["Che Guevara", "Che", "Ernesto Guevara"], ["Che Guevara", "Fidel Castro", "Camilo Cienfuegos", "Raúl Castro"], "CheHigh.jpg", "The Argentine Marxist became the face of revolution after Korda's photograph at a Havana memorial."),
+        (3, "Ada Lovelace", ["Ada Lovelace", "Lovelace"], ["Ada Lovelace", "Charles Babbage", "Grace Hopper", "Mary Somerville"], "Ada Lovelace portrait.jpg", "Byron's daughter wrote notes on Babbage's Analytical Engine that are often called the first computer program."),
+        (3, "Ernest Hemingway", ["Ernest Hemingway", "Hemingway"], ["Ernest Hemingway", "F. Scott Fitzgerald", "John Steinbeck", "William Faulkner"], "Ernest Hemingway 1950.jpg", "The spare-prose novelist of The Old Man and the Sea won the Nobel Prize and made Key West and Havana his haunts."),
+        (3, "Malala Yousafzai", ["Malala Yousafzai", "Malala"], ["Malala Yousafzai", "Greta Thunberg", "Aung San Suu Kyi", "Nadiya Hussain"], "Malala Yousafzai at Girl Summit 2014.jpg", "Shot by the Taliban for going to school, she became the youngest Nobel Peace Prize laureate."),
+        (3, "Stephen Hawking", ["Stephen Hawking", "Hawking"], ["Stephen Hawking", "Roger Penrose", "Carl Sagan", "Richard Feynman"], "Stephen Hawking.StarChild.jpg", "The Cambridge cosmologist wrote A Brief History of Time and kept working after motor neurone disease took his speech."),
+        (4, "Alan Turing", ["Alan Turing", "Turing"], ["Alan Turing", "John von Neumann", "Alonzo Church", "Claude Shannon"], "Alan Turing Aged 16.jpg", "He broke Enigma codes at Bletchley Park and set out the mathematical idea of a universal computing machine."),
+        (4, "Simone de Beauvoir", ["Simone de Beauvoir", "de Beauvoir", "Beauvoir"], ["Simone de Beauvoir", "Jean-Paul Sartre", "Hannah Arendt", "Simone Weil"], "Simone de Beauvoir.jpg", "The Second Sex argued one is not born a woman but becomes one, a founding text of modern feminism."),
+        (4, "Haile Selassie", ["Haile Selassie", "Selassie", "Ras Tafari"], ["Haile Selassie", "Menelik II", "Jomo Kenyatta", "Kwame Nkrumah"], "Haile Selassie in full dress.jpg", "Ethiopia's emperor addressed the League of Nations after the Italian invasion and is revered in Rastafari."),
+        (4, "Ibn Sina", ["Ibn Sina", "Avicenna"], ["Ibn Sina", "Al-Farabi", "Averroes", "Al-Kindi"], "Portrait of Avicenna on a silver vase.jpg", "Known in Latin as Avicenna, the Persian polymath's Canon of Medicine was a European textbook for centuries."),
+        (4, "Hedy Lamarr", ["Hedy Lamarr", "Lamarr"], ["Hedy Lamarr", "Ingrid Bergman", "Greta Garbo", "Marlene Dietrich"], "Hedy Lamarr Publicity Photo for The Heavenly Body 1944.jpg", "The Hollywood star co-patented frequency-hopping spread spectrum, a cousin of the idea behind Wi-Fi."),
+        (4, "James Baldwin", ["James Baldwin", "Baldwin"], ["James Baldwin", "Richard Wright", "Langston Hughes", "Ralph Ellison"], "James Baldwin 37 Allan Warren.jpg", "The Harlem essayist of The Fire Next Time wrote about race and sexuality from Paris as much as New York."),
+        (4, "Emmy Noether", ["Emmy Noether", "Noether"], ["Emmy Noether", "Sophie Germain", "Sofia Kovalevskaya", "Amalie Emmy"], "Emmy Noether (1882-1935).jpg", "Her theorem linking symmetries to conservation laws is a pillar of modern physics; Göttingen long refused her a proper post."),
+        (4, "Frederick Douglass", ["Frederick Douglass", "Douglass"], ["Frederick Douglass", "Booker T. Washington", "W. E. B. Du Bois", "Sojourner Truth"], "Frederick Douglass (circa 1879).jpg", "The escaped slave became the 19th century's most photographed American and a fierce abolitionist orator."),
+        (5, "Søren Kierkegaard", ["Søren Kierkegaard", "Kierkegaard"], ["Søren Kierkegaard", "Friedrich Nietzsche", "Arthur Schopenhauer", "G. W. F. Hegel"], "Kierkegaard.jpg", "The Danish thinker of Either/Or and Fear and Trembling is often called the first existentialist."),
+        (5, "Sei Shōnagon", ["Sei Shōnagon", "Shōnagon", "Sei Shonagon"], ["Sei Shōnagon", "Murasaki Shikibu", "Izumi Shikibu", "Ono no Komachi"], "Sei Shonagon.jpg", "A Heian court lady, she wrote The Pillow Book, a miscellany of lists, gossip, and razor observation."),
+        (5, "Toussaint Louverture", ["Toussaint Louverture", "Toussaint L'Ouverture", "Louverture"], ["Toussaint Louverture", "Jean-Jacques Dessalines", "Henri Christophe", "Alexandre Pétion"], "General Toussaint Louverture.jpg", "He led the Haitian Revolution that defeated Napoleon's army and made Haiti the first Black republic."),
+        (5, "Mary Anning", ["Mary Anning", "Anning"], ["Mary Anning", "Georges Cuvier", "Richard Owen", "Gideon Mantell"], "Mary Anning.jpg", "The Lyme Regis fossil hunter found ichthyosaurs and plesiosaurs that forced Victorian science to rethink deep time."),
+        (5, "Patrice Lumumba", ["Patrice Lumumba", "Lumumba"], ["Patrice Lumumba", "Mobutu Sese Seko", "Joseph Kasa-Vubu", "Moïse Tshombe"], "Patrice Lumumba, 1960.jpg", "Congo's first prime minister was deposed and murdered in 1961; he remains an icon of African independence."),
+        (5, "Hannah Arendt", ["Hannah Arendt", "Arendt"], ["Hannah Arendt", "Theodor Adorno", "Walter Benjamin", "Karl Jaspers"], "Hannah Arendt 1975.jpg", "The German-American political theorist coined 'the banality of evil' covering the Eichmann trial."),
+        (5, "Zheng He", ["Zheng He", "Cheng Ho"], ["Zheng He", "Kublai Khan", "Yongle Emperor", "Marco Polo"], "ZhengHe.jpg", "The Ming admiral's treasure fleets reached East Africa decades before Vasco da Gama rounded the Cape."),
+        (5, "Hypatia", ["Hypatia"], ["Hypatia", "Cleopatra", "Aspasia", "Sappho"], "Hypatia portrait.jpg", "The Alexandrian mathematician and philosopher was murdered by a Christian mob in 415, a cautionary tale of late antiquity."),
+    ]
+    out = []
+    for difficulty, name, answers, choices, filename, note in rows:
+        slug = "".join(ch.lower() if ch.isalnum() else "-" for ch in name).strip("-")
+        out.append(
+            card(
+                difficulty,
+                "People",
+                "Who is this?",
+                answers,
+                "name",
+                note,
+                f"img:person:{slug}",
+                choices,
+                commons(filename),
+                f"Portrait of {answers[0]}",
+                WIKI,
+                "image-person",
+            )
+        )
+    return out
+
+
+def landmarks() -> list[dict]:
+    rows = [
+        (1, "Eiffel Tower", ["Eiffel Tower", "the Eiffel Tower", "Tour Eiffel"], ["Eiffel Tower", "Arc de Triomphe", "Notre-Dame", "Sacré-Cœur"], "Tour Eiffel Wikimedia Commons.jpg", "Gustave Eiffel's 1889 iron lattice was meant to be temporary; Parisians now treat it as the city's signature."),
+        (1, "Statue of Liberty", ["Statue of Liberty", "Liberty Enlightening the World"], ["Statue of Liberty", "Christ the Redeemer", "Colossus of Rhodes", "Motherland Calls"], "Statue of Liberty 7.jpg", "France's gift to the United States, she has stood in New York Harbour since 1886 with a broken chain at her feet."),
+        (1, "Taj Mahal", ["Taj Mahal"], ["Taj Mahal", "Red Fort", "Humayun's Tomb", "Jama Masjid"], "Taj Mahal (Edited).jpeg", "Shah Jahan built this white-marble mausoleum at Agra for Mumtaz Mahal; it took some twenty thousand workers."),
+        (1, "Colosseum", ["Colosseum", "the Colosseum", "Coliseum", "Flavian Amphitheatre"], ["Colosseum", "Pantheon", "Circus Maximus", "Roman Forum"], "Colosseum in Rome, Italy - April 2007.jpg", "Rome's Flavian amphitheatre held fifty thousand spectators for gladiator fights and staged sea battles."),
+        (1, "Big Ben", ["Big Ben", "Elizabeth Tower", "the Elizabeth Tower"], ["Big Ben", "Tower Bridge", "Nelson’s Column", "The Monument"], "Clock Tower - Palace of Westminster, London - May 2007.jpg", "Strictly the great bell, the name stuck to the clock tower of the Palace of Westminster, now Elizabeth Tower."),
+        (1, "Sydney Opera House", ["Sydney Opera House"], ["Sydney Opera House", "Guggenheim Bilbao", "Walt Disney Concert Hall", "Harbour Bridge"], "Sydney Opera House - Dec 2008.jpg", "Jørn Utzon's shell roofs on Bennelong Point took fourteen years and a political storm to finish."),
+        (1, "Great Wall of China", ["Great Wall of China", "the Great Wall", "Great Wall"], ["Great Wall of China", "Hadrian's Wall", "Berlin Wall", "Maginot Line"], "The Great Wall of China at Jinshanling-edit.jpg", "Ming-era brick walls snake across northern China; contrary to the myth, they are not visible from the Moon."),
+        (1, "Pyramids of Giza", ["Pyramids of Giza", "Great Pyramid", "Giza pyramids", "Pyramids of Egypt"], ["Pyramids of Giza", "Ziggurat of Ur", "Chichén Itzá", "Teotihuacan"], "All Gizah Pyramids.jpg", "Khufu's Great Pyramid was the world's tallest building for nearly four thousand years."),
+        (2, "Christ the Redeemer", ["Christ the Redeemer", "Cristo Redentor"], ["Christ the Redeemer", "Statue of Liberty", "Christ of the Ozarks", "Cristo de la Concordia"], "Cristo Redentor Rio de Janeiro 4.jpg", "The Art Deco Christ with open arms has stood on Rio's Corcovado since 1931, watching over Guanabara Bay."),
+        (2, "Machu Picchu", ["Machu Picchu"], ["Machu Picchu", "Cusco", "Choquequirao", "Ollantaytambo"], "Machu Picchu, Peru.jpg", "Hiram Bingham brought the Inca citadel above the Urubamba to world notice in 1911; it was never really lost to locals."),
+        (2, "Golden Gate Bridge", ["Golden Gate Bridge"], ["Golden Gate Bridge", "Brooklyn Bridge", "Tower Bridge", "Ponte Vecchio"], "GoldenGateBridge-001.jpg", "San Francisco's International Orange span opened in 1937 and was, for a time, the longest suspension bridge on Earth."),
+        (2, "Stonehenge", ["Stonehenge"], ["Stonehenge", "Avebury", "Carnac", "Newgrange"], "Stonehenge2007 07 30.jpg", "The Wiltshire sarsen circle was raised in stages from about 3000 BCE; bluestones came all the way from Wales."),
+        (2, "Mount Fuji", ["Mount Fuji", "Fuji", "Fujisan"], ["Mount Fuji", "Mount Kilimanjaro", "Mount Etna", "Mount Rainier"], "Mount Fuji from Lake Kawaguchi.jpg", "Japan's sacred stratovolcano last erupted in 1707 and has been a pilgrimage and woodblock-print subject for centuries."),
+        (2, "Acropolis of Athens", ["Acropolis", "the Acropolis", "Acropolis of Athens", "Parthenon"], ["Acropolis", "Delphi", "Olympia", "Knossos"], "The Parthenon in Athens.jpg", "The marble Parthenon on the Athenian rock was a temple to Athena and is now a shorthand for classical Greece."),
+        (2, "Petra", ["Petra"], ["Petra", "Palmyra", "Jerash", "Madain Saleh"], "Al Khazneh Petra Front.jpg", "The Nabataean treasury façade is cut from rose-red sandstone in a Siq that Indiana Jones made famous."),
+        (2, "Sagrada Família", ["Sagrada Família", "Sagrada Familia"], ["Sagrada Família", "Notre-Dame", "Duomo di Milano", "St Peter's Basilica"], "Sagrada Familia 01.jpg", "Gaudí's still-unfinished Barcelona basilica has been a building site since 1882, paid for by visitors."),
+        (3, "Angkor Wat", ["Angkor Wat"], ["Angkor Wat", "Bagan", "Borobudur", "Ayutthaya"], "Angkor Wat.jpg", "The 12th-century Khmer temple city in Cambodia began as Hindu and became Buddhist; it is on the national flag."),
+        (3, "Neuschwanstein Castle", ["Neuschwanstein", "Neuschwanstein Castle"], ["Neuschwanstein", "Hohenzollern Castle", "Versailles", "Windsor Castle"], "Neuschwanstein Castle LOC print.jpg", "Ludwig II's fairy-tale pile in Bavaria later inspired Disney's Sleeping Beauty Castle."),
+        (3, "Uluru", ["Uluru", "Ayers Rock"], ["Uluru", "Kata Tjuta", "Wave Rock", "Twelve Apostles"], "Uluru (Ayers Rock), Northern Territory, Australia.jpg", "The sandstone monolith in the Northern Territory is sacred to the Anangu; climbing it is now banned."),
+        (3, "Hagia Sophia", ["Hagia Sophia"], ["Hagia Sophia", "Blue Mosque", "Topkapi Palace", "Süleymaniye Mosque"], "Hagia Sophia 1.jpg", "Justinian's great church in Constantinople later served as a mosque, a museum, and a mosque again."),
+        (3, "Moai of Rapa Nui", ["Moai", "Easter Island statues", "Rapa Nui moai"], ["Moai", "Olmec heads", "Terracotta Army", "Sphinx"], "Moai Rano raraku.jpg", "The ancestral figures of Rapa Nui, Easter Island, were carved from tuff and walked into place with ropes."),
+        (3, "Alhambra", ["Alhambra", "the Alhambra"], ["Alhambra", "Mezquita of Córdoba", "Alcázar of Seville", "Generalife"], "Alhambra Granada Spain.jpg", "The Nasrid palace in Granada is a last masterpiece of al-Andalus, all stucco, water, and inscribed verse."),
+        (3, "Chichén Itzá", ["Chichén Itzá", "Chichen Itza", "El Castillo"], ["Chichén Itzá", "Tikal", "Palenque", "Teotihuacan"], "Chichen Itza 3.jpg", "The Maya-Toltec pyramid of Kukulcán throws a serpent of shadow down its stair at the equinox."),
+        (3, "St Basil's Cathedral", ["St Basil's Cathedral", "Saint Basil's Cathedral", "Pokrovsky Cathedral"], ["St Basil's Cathedral", "St Isaac's Cathedral", "Church of the Savior on Spilled Blood", "Assumption Cathedral"], "Saint Basil's Cathedral in Moscow.jpg", "Ivan the Terrible's carnival of onion domes sits on Red Square; the architect was later said, wrongly, to have been blinded."),
+        (4, "Great Zimbabwe", ["Great Zimbabwe"], ["Great Zimbabwe", "Timbuktu", "Lalibela", "Kilwa"], "Great Zimbabwe 1.jpg", "The dry-stone city that gave Zimbabwe its name flourished on gold and cattle from the 11th century."),
+        (4, "Lalibela", ["Lalibela", "Rock churches of Lalibela"], ["Lalibela", "Axum", "Gondar", "Debre Damo"], "Bet Giyorgis 02.jpg", "A 13th-century Ethiopian king had eleven churches hewn down into the rock, including the cruciform Bet Giyorgis."),
+        (4, "Sigiriya", ["Sigiriya"], ["Sigiriya", "Anuradhapura", "Polonnaruwa", "Dambulla"], "Sigiriya.jpg", "Kashyapa I's 5th-century rock fortress in Sri Lanka is famous for frescoes of cloud maidens and a lion-gate stair."),
+        (4, "Potala Palace", ["Potala Palace", "the Potala"], ["Potala Palace", "Jokhang", "Norbulingka", "Tashilhunpo"], "Potala Palace.jpg", "The Dalai Lamas' winter palace in Lhasa climbs thirteen storeys up Red Hill, a statement in white and ochre."),
+        (4, "Newgrange", ["Newgrange"], ["Newgrange", "Stonehenge", "Knowth", "Maeshowe"], "Newgrange.jpg", "This Irish passage tomb is older than the pyramids; the roof-box lights the chamber at the winter solstice."),
+        (4, "Borobudur", ["Borobudur"], ["Borobudur", "Prambanan", "Angkor Wat", "Bayon"], "Borobudur 2011.jpg", "The world's largest Buddhist temple is a stone mandala of stupas on a Java hill, buried under ash until the 19th century."),
+        (4, "Meteora", ["Meteora"], ["Meteora", "Mount Athos", "Mystras", "Delphi"], "Meteora monasteries.jpg", "Greek Orthodox monasteries perch on sandstone pillars in Thessaly, once reached only by nets and ladders."),
+        (4, "Sacsayhuamán", ["Sacsayhuamán", "Sacsayhuaman"], ["Sacsayhuamán", "Machu Picchu", "Qorikancha", "Pisac"], "Sacsayhuaman, Cusco, Perú.jpg", "Inca masons fitted cyclopean limestone above Cusco so tightly a knife blade still will not go between the stones."),
+        (5, "Göbekli Tepe", ["Göbekli Tepe", "Gobekli Tepe"], ["Göbekli Tepe", "Çatalhöyük", "Jericho", "Stonehenge"], "Gobekli Tepe.jpg", "These T-shaped pillars in southeast Turkey are about 11,000 years old, a temple before farming had even settled."),
+        (5, "Ellora Caves", ["Ellora", "Ellora Caves", "Kailasa temple"], ["Ellora", "Ajanta", "Elephanta", "Mahabalipuram"], "Kailasa temple, Ellora 02.jpg", "The Kailasa temple at Ellora was carved downward from a basalt cliff, a Hindu, Buddhist, and Jain complex in one hillside."),
+        (5, "Nan Madol", ["Nan Madol"], ["Nan Madol", "Easter Island", "Rapa Nui", "Moai platforms"], "Nan Madol.jpg", "A ruined city of basalt islets off Pohnpei in Micronesia, built on a lagoon and sometimes called the Venice of the Pacific."),
+        (5, "Derinkuyu", ["Derinkuyu", "Derinkuyu underground city"], ["Derinkuyu", "Cappadocia caves", "Petra", "Kaymakli"], "Derinkuyu Underground City.jpg", "This Cappadocian underground city could hold thousands, complete with stables, churches, and millstones for doors."),
+        (5, "Rapa Nui Orongo", ["Orongo", "Orongo village"], ["Orongo", "Anakena", "Ahu Tongariki", "Rano Raraku"], "Orongo Easter Island.jpg", "The ceremonial village on Rapa Nui's crater rim was the seat of the birdman cult that succeeded the moai era."),
+        (5, "Great Mosque of Djenné", ["Great Mosque of Djenné", "Djenné Mosque"], ["Great Mosque of Djenné", "Sankore Mosque", "Kairouan", "Hassan II Mosque"], "Great Mosque of Djenné 3.jpg", "The world's largest mud-brick building is replastered by the whole town of Djenné every year after the rains."),
+        (5, "Moai ahu Tongariki", ["Ahu Tongariki", "Tongariki"], ["Ahu Tongariki", "Ahu Akivi", "Anakena", "Rano Raraku"], "Ahu Tongariki.jpg", "Fifteen restored moai stand in a line on Rapa Nui's largest ahu, toppled by a tsunami and raised again in the 1990s."),
+        (5, "Skara Brae", ["Skara Brae"], ["Skara Brae", "Maeshowe", "Jarlshof", "Callanish"], "Skara Brae.jpg", "A Neolithic village in Orkney, complete with stone dressers, was revealed when a storm stripped the dunes in 1850."),
+    ]
+    out = []
+    for difficulty, name, answers, choices, filename, note in rows:
+        slug = "".join(ch.lower() if ch.isalnum() else "-" for ch in name).strip("-")
+        out.append(
+            card(
+                difficulty,
+                "Landmarks",
+                "What is this landmark?",
+                answers,
+                "place",
+                note,
+                f"img:landmark:{slug}",
+                choices,
+                commons(filename),
+                f"Photograph of {answers[0]}",
+                WIKI,
+                "image-landmark",
+            )
+        )
+    return out
+
+
+def flags() -> list[dict]:
+    rows = [
+        (1, "us", "United States", ["United States", "USA", "US", "America", "United States of America"], ["United States", "Canada", "Australia", "New Zealand"]),
+        (1, "gb", "United Kingdom", ["United Kingdom", "UK", "Britain", "Great Britain"], ["United Kingdom", "Australia", "New Zealand", "Fiji"]),
+        (1, "fr", "France", ["France"], ["France", "Netherlands", "Russia", "Luxembourg"]),
+        (1, "de", "Germany", ["Germany"], ["Germany", "Belgium", "Armenia", "Lithuania"]),
+        (1, "jp", "Japan", ["Japan"], ["Japan", "Bangladesh", "Palau", "Greenland"]),
+        (1, "it", "Italy", ["Italy"], ["Italy", "Mexico", "Hungary", "Ireland"]),
+        (1, "ca", "Canada", ["Canada"], ["Canada", "Peru", "Lebanon", "Switzerland"]),
+        (1, "au", "Australia", ["Australia"], ["Australia", "New Zealand", "United Kingdom", "Tuvalu"]),
+        (2, "br", "Brazil", ["Brazil"], ["Brazil", "Senegal", "Cameroon", "Jamaica"]),
+        (2, "in", "India", ["India"], ["India", "Niger", "Ireland", "Côte d'Ivoire"]),
+        (2, "cn", "China", ["China", "People's Republic of China"], ["China", "Vietnam", "North Korea", "Kyrgyzstan"]),
+        (2, "es", "Spain", ["Spain"], ["Spain", "Andorra", "Venezuela", "Bolivia"]),
+        (2, "mx", "Mexico", ["Mexico"], ["Mexico", "Italy", "Iran", "Tajikistan"]),
+        (2, "ie", "Ireland", ["Ireland", "Republic of Ireland"], ["Ireland", "Italy", "Côte d'Ivoire", "India"]),
+        (2, "se", "Sweden", ["Sweden"], ["Sweden", "Denmark", "Finland", "Norway"]),
+        (2, "za", "South Africa", ["South Africa"], ["South Africa", "Seychelles", "Namibia", "Central African Republic"]),
+        (3, "gr", "Greece", ["Greece"], ["Greece", "Uruguay", "Israel", "Cuba"]),
+        (3, "tr", "Turkey", ["Turkey", "Türkiye"], ["Turkey", "Tunisia", "Algeria", "Pakistan"]),
+        (3, "ar", "Argentina", ["Argentina"], ["Argentina", "Uruguay", "Honduras", "El Salvador"]),
+        (3, "eg", "Egypt", ["Egypt"], ["Egypt", "Iraq", "Syria", "Yemen"]),
+        (3, "kr", "South Korea", ["South Korea", "Republic of Korea"], ["South Korea", "North Korea", "Japan", "Taiwan"]),
+        (3, "no", "Norway", ["Norway"], ["Norway", "Iceland", "Denmark", "Faroe Islands"]),
+        (3, "pt", "Portugal", ["Portugal"], ["Portugal", "Spain", "Morocco", "Ghana"]),
+        (3, "pl", "Poland", ["Poland"], ["Poland", "Indonesia", "Monaco", "Malta"]),
+        (4, "ua", "Ukraine", ["Ukraine"], ["Ukraine", "Sweden", "Gabon", "Rwanda"]),
+        (4, "ch", "Switzerland", ["Switzerland"], ["Switzerland", "Denmark", "Tonga", "Georgia"]),
+        (4, "th", "Thailand", ["Thailand"], ["Thailand", "Costa Rica", "Netherlands", "Paraguay"]),
+        (4, "ke", "Kenya", ["Kenya"], ["Kenya", "South Sudan", "Malawi", "Eswatini"]),
+        (4, "nz", "New Zealand", ["New Zealand"], ["New Zealand", "Australia", "Cook Islands", "Tuvalu"]),
+        (4, "ng", "Nigeria", ["Nigeria"], ["Nigeria", "Ireland", "India", "Côte d'Ivoire"]),
+        (4, "cl", "Chile", ["Chile"], ["Chile", "Texas", "Puerto Rico", "Cuba"]),
+        (4, "fi", "Finland", ["Finland"], ["Finland", "Sweden", "Norway", "Iceland"]),
+        (5, "bt", "Bhutan", ["Bhutan"], ["Bhutan", "Tibet", "Sikkim", "Nepal"]),
+        (5, "np", "Nepal", ["Nepal"], ["Nepal", "Switzerland", "Bhutan", "Tonga"]),
+        (5, "jm", "Jamaica", ["Jamaica"], ["Jamaica", "Tanzania", "Saint Kitts and Nevis", "Mozambique"]),
+        (5, "is", "Iceland", ["Iceland"], ["Iceland", "Norway", "Faroe Islands", "Shetland"]),
+        (5, "hr", "Croatia", ["Croatia"], ["Croatia", "Slovakia", "Serbia", "Slovenia"]),
+        (5, "ee", "Estonia", ["Estonia"], ["Estonia", "Lithuania", "Finland", "Sierra Leone"]),
+        (5, "bb", "Barbados", ["Barbados"], ["Barbados", "Saint Lucia", "Trinidad and Tobago", "Bahamas"]),
+        (5, "va", "Vatican City", ["Vatican City", "Vatican", "Holy See"], ["Vatican City", "Switzerland", "Monaco", "San Marino"]),
+    ]
+    notes = {
+        "us": "Fifty stars for the states and thirteen stripes for the original colonies, adopted in its current star count in 1960.",
+        "gb": "The Union Flag overlays the crosses of St George, St Andrew, and St Patrick; Wales is not separately represented.",
+        "fr": "The tricolour of blue, white, and red dates from the Revolution and is read as liberty, equality, fraternity.",
+        "de": "Black, red, and gold go back to the 19th-century liberal movement and the 1848 revolutions.",
+        "jp": "The Hinomaru, a red disc on white, is the rising sun; a simple banner with a long history.",
+        "it": "Green, white, and red were worn by Napoleon's Cisalpine Republic and later became the Italian tricolore.",
+        "ca": "The maple leaf flag of 1965 replaced the Red Ensign after a bitter debate in Parliament.",
+        "au": "The Union Flag, the Commonwealth Star, and the Southern Cross mark Australia's British and southern-sky identity.",
+        "br": "A yellow rhombus on green, with a starry blue globe and the motto Ordem e Progresso.",
+        "in": "Saffron, white, and green with Ashoka's 24-spoke dharma wheel at the centre.",
+        "cn": "A large star and four smaller ones on red, the large star standing for the Communist Party.",
+        "es": "Red-gold-red with the coat of arms; the gold band is twice the height of each red.",
+        "mx": "Green, white, and red with an eagle on a cactus eating a snake, an image from the founding of Tenochtitlan.",
+        "ie": "Green for Catholics, orange for Protestants, white for the peace hoped between them.",
+        "se": "A gold Nordic cross on blue, a design Scandinavia has been borrowing from itself since the Middle Ages.",
+        "za": "The 1994 'rainbow' flag combined ANC colours with the old red, white, and blue in a Y of convergence.",
+        "gr": "Nine stripes, said to stand for syllables of 'freedom or death', and a white cross in the canton.",
+        "tr": "A white crescent and star on red, a design with Ottoman roots still instantly readable.",
+        "ar": "Two pale-blue bands and the Sun of May, a face in a sunburst from the 1810 revolution.",
+        "eg": "Red, white, and black with Saladin's gold eagle, the Arab Liberation flag with a local charge.",
+        "kr": "Taegeuk red-and-blue at the centre, four trigrams at the corners, a cosmology in cloth.",
+        "no": "A blue Nordic cross fimbriated in white on red, designed in 1821 as a Swedish-Norwegian compromise.",
+        "pt": "Green and red with an armillary sphere, a reminder of the Age of Discoveries.",
+        "pl": "A plain white-over-red bicolour; in heraldry the white is the eagle of the Piasts.",
+        "ua": "Blue over gold, sky over wheat fields, banned in Soviet years and restored in 1992.",
+        "ch": "A white cross on a square red field, a rare square national flag, born of the Old Swiss Confederacy.",
+        "th": "Red, white, blue, white, red: the blue centre was added in 1917 for the Allies of the First World War.",
+        "ke": "Black, red, and green with a Maasai shield and crossed spears, from the independence movement.",
+        "nz": "Like Australia's, but with four red-outlined stars of the Southern Cross and no Commonwealth Star.",
+        "ng": "A simple green-white-green vertical tricolour, green for agriculture, white for peace.",
+        "cl": "A white star in a blue canton over a white-and-red field, sometimes nicknamed the Lone Star.",
+        "fi": "A blue Nordic cross on white, the blue for lakes and the white for snow.",
+        "bt": "A dragon, the Druk, across a diagonally divided yellow and orange field.",
+        "np": "The world's only non-rectangular national flag, two stacked pennants with a sun and a moon.",
+        "jm": "A gold saltire dividing green and black; it is the only national flag without red, white, or blue.",
+        "is": "A red Nordic cross fimbriated in white on blue, the colours of fire, ice, and the North Atlantic.",
+        "hr": "Red-white-blue with a chequerboard shield, the šahovnica, that Croats have used for centuries.",
+        "ee": "Blue, black, and white, the colours of a 19th-century students' association that became a nation.",
+        "bb": "Ultramarine bands and a black broken trident, Neptune's staff snapped to mark a break with the colonial past.",
+        "va": "Yellow and white with the papal tiara and crossed keys, the flag of the world's smallest state.",
+    }
+    out = []
+    for difficulty, iso, name, answers, choices in rows:
+        out.append(
+            card(
+                difficulty,
+                "Flags",
+                "Which country is this flag?",
+                answers,
+                "place",
+                notes[iso],
+                f"img:flag:{iso}",
+                choices,
+                flag_url(iso),
+                f"Flag of {name}",
+                FLAG_CREDIT,
+                "image-flag",
+            )
+        )
+    return out
+
+
+def art() -> list[dict]:
+    rows = [
+        (1, "Mona Lisa", ["Mona Lisa", "La Gioconda", "La Joconde"], ["Mona Lisa", "Girl with a Pearl Earring", "The Lady of Shalott", "Whistler's Mother"], "Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg", "Leonardo's portrait of Lisa Gherardini hangs behind glass in the Louvre and is the most visited painting on Earth."),
+        (1, "The Starry Night", ["The Starry Night", "Starry Night"], ["The Starry Night", "Wheatfield with Crows", "The Scream", "Impression, Sunrise"], "Van Gogh - Starry Night - Google Art Project.jpg", "Van Gogh painted the swirling sky in 1889 from the asylum at Saint-Rémy; the village is invented."),
+        (1, "The Scream", ["The Scream"], ["The Scream", "The Starry Night", "The Kiss", "Composition VIII"], "The Scream.jpg", "Munch wrote of feeling a 'great infinite scream' through nature; the most famous version is in Oslo's National Gallery."),
+        (1, "Girl with a Pearl Earring", ["Girl with a Pearl Earring"], ["Girl with a Pearl Earring", "Mona Lisa", "The Milkmaid", "Las Meninas"], "Girl with a Pearl Earring.jpg", "Vermeer's tronie of a girl in a turban is often called the Dutch Mona Lisa; the pearl may be glass."),
+        (1, "The Birth of Venus", ["The Birth of Venus"], ["The Birth of Venus", "Primavera", "Venus of Urbino", "Olympia"], "Sandro Botticelli - La nascita di Venere - Google Art Project - edited.jpg", "Botticelli's Venus arrives on a scallop shell, a Medici-era hymn to classical myth painted in Florence."),
+        (1, "American Gothic", ["American Gothic"], ["American Gothic", "Nighthawks", "Christina's World", "Campbell's Soup Cans"], "Grant Wood - American Gothic - Google Art Project.jpg", "Grant Wood used his sister and his dentist as the pitchfork pair in front of a Carpenter Gothic house in Iowa."),
+        (1, "The Persistence of Memory", ["The Persistence of Memory"], ["The Persistence of Memory", "The Elephants", "Swans Reflecting Elephants", "The Lovers"], "The Persistence of Memory.jpg", "Dalí's melting watches on a Catalan shore became the postcard of Surrealism."),
+        (1, "The Night Watch", ["The Night Watch"], ["The Night Watch", "The Anatomy Lesson", "Las Meninas", "The Ambassadors"], "The Night Watch - HD.jpg", "Rembrandt's huge militia portrait is not actually a night scene; varnish made it look that way for centuries."),
+        (2, "The Great Wave off Kanagawa", ["The Great Wave off Kanagawa", "The Great Wave", "Under the Wave off Kanagawa"], ["The Great Wave off Kanagawa", "Red Fuji", "Sudden Shower over Shin-Ōhashi", "Ejiri in Suruga Province"], "Tsunami by hokusai 19th century.jpg", "Hokusai's woodblock of a clawing wave with Mount Fuji beyond is the most famous image in Japanese art."),
+        (2, "Guernica", ["Guernica"], ["Guernica", "Les Demoiselles d'Avignon", "The Weeping Woman", "Massacre in Korea"], "PicassoGuernica.jpg", "Picasso painted the bombing of a Basque town in black, white, and grey for the 1937 Paris Exposition."),
+        (2, "The Kiss", ["The Kiss"], ["The Kiss", "Judith and the Head of Holofernes", "Portrait of Adele Bloch-Bauer I", "Danaë"], "The Kiss - Gustav Klimt - Google Cultural Institute.jpg", "Klimt's gold-leaf couple is the jewel of Viennese Jugendstil, two figures dissolving into pattern."),
+        (2, "Water Lilies", ["Water Lilies", "Nymphéas"], ["Water Lilies", "Impression, Sunrise", "Woman with a Parasol", "Haystacks"], "Claude Monet - Water Lilies - 1906, Ryerson.jpg", "Monet spent his last decades painting the pond at Giverny until the lilies filled entire walls."),
+        (2, "Las Meninas", ["Las Meninas"], ["Las Meninas", "The Night Watch", "Arnolfini Portrait", "The Ambassadors"], "Las Meninas, by Diego Velázquez, from Prado in Google Earth.jpg", "Velázquez paints himself painting the Infanta, with the king and queen only visible in a mirror."),
+        (2, "The Creation of Adam", ["The Creation of Adam"], ["The Creation of Adam", "The Last Judgement", "School of Athens", "The Expulsion"], "Michelangelo - Creation of Adam (cropped).jpg", "The nearly touching fingers of God and Adam are the most quoted detail of the Sistine Chapel ceiling."),
+        (2, "Nighthawks", ["Nighthawks"], ["Nighthawks", "American Gothic", "Early Sunday Morning", "Automat"], "Nighthawks by Edward Hopper 1942.jpg", "Hopper's all-night diner, all glass and loneliness, has no visible door; the street is empty."),
+        (2, "Impression, Sunrise", ["Impression, Sunrise"], ["Impression, Sunrise", "Water Lilies", "The Houses of Parliament", "Woman with a Parasol"], "Claude Monet, Impression, soleil levant.jpg", "A hazy Le Havre dawn that gave Impressionism its name after a critic used the title as an insult."),
+        (3, "The Arnolfini Portrait", ["Arnolfini Portrait", "The Arnolfini Portrait", "Arnolfini Wedding"], ["Arnolfini Portrait", "The Ambassadors", "Las Meninas", "Giovanni Arnolfini"], "Van Eyck - Arnolfini Portrait.jpg", "Van Eyck's 1434 couple, a convex mirror, and a signature that says he 'was here' — still argued over as wedding or contract."),
+        (3, "The School of Athens", ["The School of Athens"], ["The School of Athens", "The Disputation of the Sacrament", "Parnassus", "The Fire in the Borgo"], "Sanzio 01.jpg", "Raphael put Plato and Aristotle at the centre of a Vatican fresco packed with ancient philosophers in Renaissance dress."),
+        (3, "Liberty Leading the People", ["Liberty Leading the People"], ["Liberty Leading the People", "The Raft of the Medusa", "The Death of Marat", "The Third of May 1808"], "Eugène Delacroix - Liberty Leading the People (28th July 1830) - WGA6177.jpg", "Delacroix's bare-breasted Liberty on the barricades commemorates the July Revolution of 1830, not 1789."),
+        (3, "A Sunday Afternoon on the Island of La Grande Jatte", ["A Sunday Afternoon on the Island of La Grande Jatte", "La Grande Jatte"], ["A Sunday Afternoon on the Island of La Grande Jatte", "Bathers at Asnières", "Luncheon of the Boating Party", "Le Déjeuner sur l'herbe"], "Georges Seurat - A Sunday on La Grande Jatte -- 1884 - Google Art Project.jpg", "Seurat's pointillist park scene took two years of tiny dots and froze a Paris Sunday into geometry."),
+        (3, "The Ambassadors", ["The Ambassadors"], ["The Ambassadors", "Arnolfini Portrait", "Las Meninas", "The Night Watch"], "Hans Holbein the Younger - The Ambassadors - Google Art Project.jpg", "Holbein's two Frenchmen hide a distorted skull that only resolves when you stand to the side."),
+        (3, "The Raft of the Medusa", ["The Raft of the Medusa"], ["The Raft of the Medusa", "Liberty Leading the People", "The Death of Sardanapalus", "Scene of the Deluge"], "JEAN LOUIS THÉODORE GÉRICAULT - La Balsa de la Medusa (Museo del Louvre, 1818-19).jpg", "Géricault turned a real French shipwreck and cannibalism scandal into a vast Romantic history painting."),
+        (3, "Composition with Red, Blue and Yellow", ["Composition with Red, Blue and Yellow"], ["Composition with Red, Blue and Yellow", "Broadway Boogie Woogie", "Black Square", "Who's Afraid of Red, Yellow and Blue"], "Piet Mondriaan, 1930 - Mondrian Composition II in Red, Blue, and Yellow.jpg", "Mondrian's grid and primary colours are De Stijl in a nutshell, painted in 1930."),
+        (3, "The Son of Man", ["The Son of Man"], ["The Son of Man", "The Treachery of Images", "Golconda", "The Human Condition"], "The Son of Man.jpg", "Magritte's bowler-hatted man with a hovering green apple hiding the face is a self-portrait of concealment."),
+        (4, "The Garden of Earthly Delights", ["The Garden of Earthly Delights"], ["The Garden of Earthly Delights", "The Haywain Triptych", "The Last Judgement", "The Temptation of St Anthony"], "The Garden of Earthly Delights by Bosch High Resolution.jpg", "Bosch's triptych of Paradise, a surreal orgy, and Hell still refuses a single agreed meaning."),
+        (4, "Les Demoiselles d'Avignon", ["Les Demoiselles d'Avignon"], ["Les Demoiselles d'Avignon", "Guernica", "Les Demoiselles de la Seine", "Woman with Pears"], "Les Demoiselles d'Avignon.jpg", "Picasso's 1907 brothel scene, with Iberian and African mask faces, is treated as Cubism's big bang."),
+        (4, "Whistler's Mother", ["Whistler's Mother", "Arrangement in Grey and Black No. 1"], ["Whistler's Mother", "American Gothic", "Portrait of Madame X", "Arrangement in Grey and Black No. 2"], "Whistlers Mother high res.jpg", "Whistler insisted it was an arrangement in grey and black; the world insisted on calling it his mother."),
+        (4, "The Death of Marat", ["The Death of Marat"], ["The Death of Marat", "The Death of Socrates", "The Oath of the Horatii", "Napoleon Crossing the Alps"], "Jacques-Louis David - The Death of Marat - Google Cultural Institute 2.jpg", "David painted the murdered revolutionary in his bath as a Jacobin Pietà, the letter from Charlotte Corday still in his hand."),
+        (4, "Christina's World", ["Christina's World"], ["Christina's World", "Nighthawks", "American Gothic", "Early Sunday Morning"], "Christina's World.jpg", "Wyeth's neighbour Anna Christina Olson crawls through a Maine field toward a grey house; she had a degenerative disease."),
+        (4, "The Arnolfini? skip", ["The Tower of Babel"], ["The Tower of Babel", "The Hunters in the Snow", "Netherlandish Proverbs", "The Census at Bethlehem"], "Pieter Bruegel the Elder - The Tower of Babel (Vienna) - Google Art Project - edited.jpg", "Bruegel's unfinished ziggurat is Rome's Colosseum recast as Genesis pride, busy with tiny labourers."),
+        (4, "Olympia", ["Olympia"], ["Olympia", "Venus of Urbino", "The Birth of Venus", "Grande Odalisque"], "Edouard Manet - Olympia - Google Art Project.jpg", "Manet's 1863 nude stares back; the black cat and orchid made a Titian pose into a Paris scandal."),
+        (4, "The Fighting Temeraire", ["The Fighting Temeraire"], ["The Fighting Temeraire", "Rain, Steam and Speed", "The Slave Ship", "Snow Storm"], "The Fighting Temeraire.jpg", "Turner towed the veteran of Trafalgar to the breaker's yard in a blaze of sunset, sail giving way to steam."),
+        (5, "The Ghent Altarpiece", ["Ghent Altarpiece", "The Adoration of the Mystic Lamb", "Het Lam Gods"], ["Ghent Altarpiece", "Isenheim Altarpiece", "Portinari Altarpiece", "Beaune Altarpiece"], "Lamgods open.jpg", "Van Eyck's polyptych has been stolen, split, and copied more than almost any work; the Just Judges panel is still missing."),
+        (5, "Las Hilanderas", ["Las Hilanderas", "The Fable of Arachne", "The Spinners"], ["Las Hilanderas", "Las Meninas", "The Surrender of Breda", "Vulcan's Forge"], "Las Hilanderas, by Diego Velázquez, from Prado in Google Earth.jpg", "Velázquez stages Arachne's contest with Minerva as a tapestry workshop, a painting about painting."),
+        (5, "The Isenheim Altarpiece", ["Isenheim Altarpiece"], ["Isenheim Altarpiece", "Ghent Altarpiece", "Beaune Altarpiece", "Portinari Altarpiece"], "Grunewald Isenheim1.jpg", "Grünewald's crucified Christ, pitted with plague sores, was made for a hospital chapel at Isenheim."),
+        (5, "Black Square", ["Black Square"], ["Black Square", "White on White", "Composition with Red, Blue and Yellow", "Who's Afraid of Red, Yellow and Blue"], "Kazimir Malevich, 1915, Black Suprematic Square, oil on linen canvas, 79.5 x 79.5 cm, Tretyakov Gallery, Moscow.jpg", "Malevich hung this black-on-white square in the icon corner of a 1915 Petrograd show and called it the zero of painting."),
+        (5, "The Hay Wain", ["The Hay Wain"], ["The Hay Wain", "Salisbury Cathedral from the Meadows", "Flatford Mill", "The Cornfield"], "John Constable The Hay Wain.jpg", "Constable's Dedham Vale cart crossing the Stour looked radical in 1821 for being a working landscape, not a history scene."),
+        (5, "Where Do We Come From? What Are We? Where Are We Going?", ["Where Do We Come From? What Are We? Where Are We Going?"], ["Where Do We Come From? What Are We? Where Are We Going?", "Spirit of the Dead Watching", "The Yellow Christ", "Vision After the Sermon"], "Paul Gauguin-D'ou venons-nous.jpg", "Gauguin painted this huge Tahitian allegory in 1897 and said he intended it as a last testament."),
+        (5, "The Sleeping Gypsy", ["The Sleeping Gypsy"], ["The Sleeping Gypsy", "The Dream", "The Snake Charmer", "Tiger in a Tropical Storm"], "The Sleeping Gypsy.jpg", "Rousseau's lion sniffing a sleeping lute-player in the desert is naïve, moonlit, and oddly tender."),
+        (5, "Campbell's Soup Cans", ["Campbell's Soup Cans", "32 Campbell's Soup Cans"], ["Campbell's Soup Cans", "Marilyn Diptych", "Brillo Boxes", "Whaam!"], "Campbells Soup Cans 2.jpg", "Warhol's 32 canvases of soup flavours, one per variety, made the supermarket shelf into a museum wall."),
+    ]
+    out = []
+    for difficulty, name, answers, choices, filename, note in rows:
+        slug = "".join(ch.lower() if ch.isalnum() else "-" for ch in answers[0]).strip("-")
+        out.append(
+            card(
+                difficulty,
+                "Art",
+                "Which painting is this?",
+                answers,
+                "text",
+                note,
+                f"img:art:{slug}",
+                choices,
+                commons(filename),
+                f"Painting: {answers[0]}",
+                WIKI,
+                "image-art",
+            )
+        )
+    return out
+
+
+def main() -> None:
+    items = people() + landmarks() + flags() + art()
+    BANK.write_text(json.dumps(items, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    from collections import Counter
+
+    topics = Counter(item["topic"] for item in items)
+    diffs = Counter((item["topic"], item["difficulty"]) for item in items)
+    print(f"Wrote {len(items)} image cards to {BANK}")
+    print("Topics:", dict(topics))
+    print("By topic and level:", dict(sorted(diffs.items())))
+    for item in items:
+        if len(item["note"]) < 40:
+            raise SystemExit(f"thin note: {item['family']}")
+        if item["choices"][0] != item["answers"][0]:
+            raise SystemExit(f"choices[0] mismatch {item['family']}")
+
+
+if __name__ == "__main__":
+    main()

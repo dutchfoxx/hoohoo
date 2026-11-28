@@ -1,0 +1,3481 @@
+[
+  {
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Albert Einstein",
+      "Einstein"
+    ],
+    "kind": "name",
+    "note": "His 1905 papers remade physics; the wild hair became shorthand for genius.",
+    "family": "img:person:albert-einstein",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Albert Einstein",
+      "Niels Bohr",
+      "Max Planck",
+      "Erwin Schrödinger"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Albert%20Einstein%20Head.jpg?width=800",
+    "imageAlt": "Portrait of Albert Einstein",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Abraham Lincoln",
+      "Lincoln"
+    ],
+    "kind": "name",
+    "note": "The 16th US president issued the Emancipation Proclamation and was shot at Ford's Theatre.",
+    "family": "img:person:abraham-lincoln",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Abraham Lincoln",
+      "Ulysses S. Grant",
+      "Andrew Johnson",
+      "James A. Garfield"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Abraham%20Lincoln%20O-77%20matte%20collodion%20print.jpg?width=800",
+    "imageAlt": "Portrait of Abraham Lincoln",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Charlie Chaplin",
+      "Chaplin",
+      "Charles Chaplin"
+    ],
+    "kind": "name",
+    "note": "The London-born silent-film clown built the Little Tramp into early Hollywood's most famous face.",
+    "family": "img:person:charlie-chaplin",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Charlie Chaplin",
+      "Buster Keaton",
+      "Harold Lloyd",
+      "Stan Laurel"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Charlie%20Chaplin.jpg?width=800",
+    "imageAlt": "Portrait of Charlie Chaplin",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Marilyn Monroe",
+      "Monroe",
+      "Norma Jeane"
+    ],
+    "kind": "name",
+    "note": "Born Norma Jeane, she became Hollywood's blonde icon in Gentlemen Prefer Blondes and Some Like It Hot.",
+    "family": "img:person:marilyn-monroe",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Marilyn Monroe",
+      "Audrey Hepburn",
+      "Grace Kelly",
+      "Rita Hayworth"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Marilyn%20Monroe%2C%20The%20Prince%20and%20the%20Showgirl%2002.jpg?width=800",
+    "imageAlt": "Portrait of Marilyn Monroe",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Elvis Presley",
+      "Elvis"
+    ],
+    "kind": "name",
+    "note": "The Mississippi-born singer mixed blues and country into rock and roll and was nicknamed the King.",
+    "family": "img:person:elvis-presley",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Elvis Presley",
+      "Buddy Holly",
+      "Chuck Berry",
+      "Little Richard"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Elvis%20Presley%20promoting%20Jailhouse%20Rock.jpg?width=800",
+    "imageAlt": "Portrait of Elvis Presley",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Nelson Mandela",
+      "Mandela",
+      "Madiba"
+    ],
+    "kind": "name",
+    "note": "After 27 years in prison he became South Africa's first Black president and a symbol of reconciliation.",
+    "family": "img:person:nelson-mandela",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Nelson Mandela",
+      "Desmond Tutu",
+      "Thabo Mbeki",
+      "Oliver Tambo"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nelson%20Mandela%201994.jpg?width=800",
+    "imageAlt": "Portrait of Nelson Mandela",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Elizabeth II",
+      "Queen Elizabeth II",
+      "Queen Elizabeth"
+    ],
+    "kind": "name",
+    "note": "She reigned over the United Kingdom for seventy years, the longest of any British monarch.",
+    "family": "img:person:elizabeth-ii",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Elizabeth II",
+      "Victoria",
+      "Mary of Teck",
+      "Alexandra of Denmark"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Queen%20Elizabeth%20II%20official%20portrait%20for%201959%20tour.jpg?width=800",
+    "imageAlt": "Portrait of Elizabeth II",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Muhammad Ali",
+      "Ali",
+      "Cassius Clay"
+    ],
+    "kind": "name",
+    "note": "Born Cassius Clay, he won Olympic gold and three world heavyweight titles, and talked as fast as he punched.",
+    "family": "img:person:muhammad-ali",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Muhammad Ali",
+      "Joe Frazier",
+      "George Foreman",
+      "Sonny Liston"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Muhammad%20Ali%20NYWTS.jpg?width=800",
+    "imageAlt": "Portrait of Muhammad Ali",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Winston Churchill",
+      "Churchill"
+    ],
+    "kind": "name",
+    "note": "Britain's wartime prime minister, famous for cigars, V-signs, and speeches that held the country in 1940.",
+    "family": "img:person:winston-churchill",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Winston Churchill",
+      "Clement Attlee",
+      "Neville Chamberlain",
+      "Anthony Eden"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sir%20Winston%20Churchill%20-%2019086236948.jpg?width=800",
+    "imageAlt": "Portrait of Winston Churchill",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Mahatma Gandhi",
+      "Gandhi",
+      "Mohandas Gandhi"
+    ],
+    "kind": "name",
+    "note": "He led India to independence through non-violent civil disobedience and the Salt March.",
+    "family": "img:person:mahatma-gandhi",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Mahatma Gandhi",
+      "Jawaharlal Nehru",
+      "Sardar Patel",
+      "Subhas Chandra Bose"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mahatma-Gandhi%2C%20studio%2C%201931.jpg?width=800",
+    "imageAlt": "Portrait of Mahatma Gandhi",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Martin Luther King Jr.",
+      "Martin Luther King",
+      "MLK"
+    ],
+    "kind": "name",
+    "note": "The Baptist minister's I Have a Dream speech defined the US civil rights movement.",
+    "family": "img:person:martin-luther-king-jr",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Martin Luther King Jr.",
+      "Malcolm X",
+      "Jesse Jackson",
+      "John Lewis"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Martin%20Luther%20King%2C%20Jr..jpg?width=800",
+    "imageAlt": "Portrait of Martin Luther King Jr.",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Frida Kahlo",
+      "Kahlo"
+    ],
+    "kind": "name",
+    "note": "The Mexican painter's self-portraits, unibrow and all, made her one of the most recognisable artists of the century.",
+    "family": "img:person:frida-kahlo",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Frida Kahlo",
+      "Diego Rivera",
+      "Georgia O'Keeffe",
+      "Tamara de Lempicka"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Frida%20Kahlo%2C%20by%20Guillermo%20Kahlo.jpg?width=800",
+    "imageAlt": "Portrait of Frida Kahlo",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Charles Darwin",
+      "Darwin"
+    ],
+    "kind": "name",
+    "note": "On the Origin of Species set out evolution by natural selection after the Beagle voyage.",
+    "family": "img:person:charles-darwin",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Charles Darwin",
+      "Alfred Russel Wallace",
+      "Thomas Huxley",
+      "Joseph Hooker"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Charles%20Darwin%20seated%20crop.jpg?width=800",
+    "imageAlt": "Portrait of Charles Darwin",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Marie Curie",
+      "Curie",
+      "Maria Skłodowska-Curie"
+    ],
+    "kind": "name",
+    "note": "She discovered polonium and radium and remains the only person with Nobel Prizes in both physics and chemistry.",
+    "family": "img:person:marie-curie",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Marie Curie",
+      "Lise Meitner",
+      "Rosalind Franklin",
+      "Dorothy Hodgkin"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Marie%20Curie%20c.%201920s.jpg?width=800",
+    "imageAlt": "Portrait of Marie Curie",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Neil Armstrong",
+      "Armstrong"
+    ],
+    "kind": "name",
+    "note": "The Apollo 11 commander was the first human to step onto the Moon, in July 1969.",
+    "family": "img:person:neil-armstrong",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Neil Armstrong",
+      "Buzz Aldrin",
+      "Michael Collins",
+      "John Glenn"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Neil%20Armstrong%20pose.jpg?width=800",
+    "imageAlt": "Portrait of Neil Armstrong",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Audrey Hepburn",
+      "Hepburn"
+    ],
+    "kind": "name",
+    "note": "The Breakfast at Tiffany's star later devoted herself to UNICEF; the little black dress became her silhouette.",
+    "family": "img:person:audrey-hepburn",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Audrey Hepburn",
+      "Grace Kelly",
+      "Ingrid Bergman",
+      "Katharine Hepburn"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Audrey%20Hepburn%201956.jpg?width=800",
+    "imageAlt": "Portrait of Audrey Hepburn",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Nikola Tesla",
+      "Tesla"
+    ],
+    "kind": "name",
+    "note": "The Serbian-American inventor championed alternating current and dreamed of wireless power in Colorado Springs.",
+    "family": "img:person:nikola-tesla",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Nikola Tesla",
+      "Thomas Edison",
+      "George Westinghouse",
+      "Guglielmo Marconi"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tesla%20circa%201890.jpeg?width=800",
+    "imageAlt": "Portrait of Nikola Tesla",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Rosa Parks",
+      "Parks"
+    ],
+    "kind": "name",
+    "note": "Her 1955 refusal to give up a Montgomery bus seat helped launch the boycott that made King a national figure.",
+    "family": "img:person:rosa-parks",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Rosa Parks",
+      "Harriet Tubman",
+      "Sojourner Truth",
+      "Ida B. Wells"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosaparks.jpg?width=800",
+    "imageAlt": "Portrait of Rosa Parks",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "John Lennon",
+      "Lennon"
+    ],
+    "kind": "name",
+    "note": "A Beatle who wrote Imagine, he was shot outside the Dakota in New York in 1980.",
+    "family": "img:person:john-lennon",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "John Lennon",
+      "Paul McCartney",
+      "George Harrison",
+      "Ringo Starr"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Lennon%2C%201974%20%28border%20cropped%29.jpg?width=800",
+    "imageAlt": "Portrait of John Lennon",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Che Guevara",
+      "Che",
+      "Ernesto Guevara"
+    ],
+    "kind": "name",
+    "note": "The Argentine Marxist became the face of revolution after Korda's photograph at a Havana memorial.",
+    "family": "img:person:che-guevara",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Che Guevara",
+      "Fidel Castro",
+      "Camilo Cienfuegos",
+      "Raúl Castro"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/CheHigh.jpg?width=800",
+    "imageAlt": "Portrait of Che Guevara",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Ada Lovelace",
+      "Lovelace"
+    ],
+    "kind": "name",
+    "note": "Byron's daughter wrote notes on Babbage's Analytical Engine that are often called the first computer program.",
+    "family": "img:person:ada-lovelace",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Ada Lovelace",
+      "Charles Babbage",
+      "Grace Hopper",
+      "Mary Somerville"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ada%20Lovelace%20portrait.jpg?width=800",
+    "imageAlt": "Portrait of Ada Lovelace",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Ernest Hemingway",
+      "Hemingway"
+    ],
+    "kind": "name",
+    "note": "The spare-prose novelist of The Old Man and the Sea won the Nobel Prize and made Key West and Havana his haunts.",
+    "family": "img:person:ernest-hemingway",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Ernest Hemingway",
+      "F. Scott Fitzgerald",
+      "John Steinbeck",
+      "William Faulkner"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ernest%20Hemingway%201950.jpg?width=800",
+    "imageAlt": "Portrait of Ernest Hemingway",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Malala Yousafzai",
+      "Malala"
+    ],
+    "kind": "name",
+    "note": "Shot by the Taliban for going to school, she became the youngest Nobel Peace Prize laureate.",
+    "family": "img:person:malala-yousafzai",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Malala Yousafzai",
+      "Greta Thunberg",
+      "Aung San Suu Kyi",
+      "Nadiya Hussain"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Malala%20Yousafzai%20at%20Girl%20Summit%202014.jpg?width=800",
+    "imageAlt": "Portrait of Malala Yousafzai",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Stephen Hawking",
+      "Hawking"
+    ],
+    "kind": "name",
+    "note": "The Cambridge cosmologist wrote A Brief History of Time and kept working after motor neurone disease took his speech.",
+    "family": "img:person:stephen-hawking",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Stephen Hawking",
+      "Roger Penrose",
+      "Carl Sagan",
+      "Richard Feynman"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stephen%20Hawking.StarChild.jpg?width=800",
+    "imageAlt": "Portrait of Stephen Hawking",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "Alan Turing",
+      "Turing"
+    ],
+    "kind": "name",
+    "note": "He broke Enigma codes at Bletchley Park and set out the mathematical idea of a universal computing machine.",
+    "family": "img:person:alan-turing",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Alan Turing",
+      "John von Neumann",
+      "Alonzo Church",
+      "Claude Shannon"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alan%20Turing%20Aged%2016.jpg?width=800",
+    "imageAlt": "Portrait of Alan Turing",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "Simone de Beauvoir",
+      "de Beauvoir",
+      "Beauvoir"
+    ],
+    "kind": "name",
+    "note": "The Second Sex argued one is not born a woman but becomes one, a founding text of modern feminism.",
+    "family": "img:person:simone-de-beauvoir",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Simone de Beauvoir",
+      "Jean-Paul Sartre",
+      "Hannah Arendt",
+      "Simone Weil"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Simone%20de%20Beauvoir.jpg?width=800",
+    "imageAlt": "Portrait of Simone de Beauvoir",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "Haile Selassie",
+      "Selassie",
+      "Ras Tafari"
+    ],
+    "kind": "name",
+    "note": "Ethiopia's emperor addressed the League of Nations after the Italian invasion and is revered in Rastafari.",
+    "family": "img:person:haile-selassie",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Haile Selassie",
+      "Menelik II",
+      "Jomo Kenyatta",
+      "Kwame Nkrumah"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Haile%20Selassie%20in%20full%20dress.jpg?width=800",
+    "imageAlt": "Portrait of Haile Selassie",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "Ibn Sina",
+      "Avicenna"
+    ],
+    "kind": "name",
+    "note": "Known in Latin as Avicenna, the Persian polymath's Canon of Medicine was a European textbook for centuries.",
+    "family": "img:person:ibn-sina",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Ibn Sina",
+      "Al-Farabi",
+      "Averroes",
+      "Al-Kindi"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Avicenna%20on%20a%20silver%20vase.jpg?width=800",
+    "imageAlt": "Portrait of Ibn Sina",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "Hedy Lamarr",
+      "Lamarr"
+    ],
+    "kind": "name",
+    "note": "The Hollywood star co-patented frequency-hopping spread spectrum, a cousin of the idea behind Wi-Fi.",
+    "family": "img:person:hedy-lamarr",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Hedy Lamarr",
+      "Ingrid Bergman",
+      "Greta Garbo",
+      "Marlene Dietrich"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hedy%20Lamarr%20Publicity%20Photo%20for%20The%20Heavenly%20Body%201944.jpg?width=800",
+    "imageAlt": "Portrait of Hedy Lamarr",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "James Baldwin",
+      "Baldwin"
+    ],
+    "kind": "name",
+    "note": "The Harlem essayist of The Fire Next Time wrote about race and sexuality from Paris as much as New York.",
+    "family": "img:person:james-baldwin",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "James Baldwin",
+      "Richard Wright",
+      "Langston Hughes",
+      "Ralph Ellison"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/James%20Baldwin%2037%20Allan%20Warren.jpg?width=800",
+    "imageAlt": "Portrait of James Baldwin",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "Emmy Noether",
+      "Noether"
+    ],
+    "kind": "name",
+    "note": "Her theorem linking symmetries to conservation laws is a pillar of modern physics; Göttingen long refused her a proper post.",
+    "family": "img:person:emmy-noether",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Emmy Noether",
+      "Sophie Germain",
+      "Sofia Kovalevskaya",
+      "Amalie Emmy"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Emmy%20Noether%20%281882-1935%29.jpg?width=800",
+    "imageAlt": "Portrait of Emmy Noether",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "Frederick Douglass",
+      "Douglass"
+    ],
+    "kind": "name",
+    "note": "The escaped slave became the 19th century's most photographed American and a fierce abolitionist orator.",
+    "family": "img:person:frederick-douglass",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Frederick Douglass",
+      "Booker T. Washington",
+      "W. E. B. Du Bois",
+      "Sojourner Truth"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Frederick%20Douglass%20%28circa%201879%29.jpg?width=800",
+    "imageAlt": "Portrait of Frederick Douglass",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Who is this?",
+    "answers": [
+      "Søren Kierkegaard",
+      "Kierkegaard"
+    ],
+    "kind": "name",
+    "note": "The Danish thinker of Either/Or and Fear and Trembling is often called the first existentialist.",
+    "family": "img:person:søren-kierkegaard",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Søren Kierkegaard",
+      "Friedrich Nietzsche",
+      "Arthur Schopenhauer",
+      "G. W. F. Hegel"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kierkegaard.jpg?width=800",
+    "imageAlt": "Portrait of Søren Kierkegaard",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Who is this?",
+    "answers": [
+      "Sei Shōnagon",
+      "Shōnagon",
+      "Sei Shonagon"
+    ],
+    "kind": "name",
+    "note": "A Heian court lady, she wrote The Pillow Book, a miscellany of lists, gossip, and razor observation.",
+    "family": "img:person:sei-shōnagon",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Sei Shōnagon",
+      "Murasaki Shikibu",
+      "Izumi Shikibu",
+      "Ono no Komachi"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sei%20Shonagon.jpg?width=800",
+    "imageAlt": "Portrait of Sei Shōnagon",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Who is this?",
+    "answers": [
+      "Toussaint Louverture",
+      "Toussaint L'Ouverture",
+      "Louverture"
+    ],
+    "kind": "name",
+    "note": "He led the Haitian Revolution that defeated Napoleon's army and made Haiti the first Black republic.",
+    "family": "img:person:toussaint-louverture",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Toussaint Louverture",
+      "Jean-Jacques Dessalines",
+      "Henri Christophe",
+      "Alexandre Pétion"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/General%20Toussaint%20Louverture.jpg?width=800",
+    "imageAlt": "Portrait of Toussaint Louverture",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Who is this?",
+    "answers": [
+      "Mary Anning",
+      "Anning"
+    ],
+    "kind": "name",
+    "note": "The Lyme Regis fossil hunter found ichthyosaurs and plesiosaurs that forced Victorian science to rethink deep time.",
+    "family": "img:person:mary-anning",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Mary Anning",
+      "Georges Cuvier",
+      "Richard Owen",
+      "Gideon Mantell"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mary%20Anning.jpg?width=800",
+    "imageAlt": "Portrait of Mary Anning",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Who is this?",
+    "answers": [
+      "Patrice Lumumba",
+      "Lumumba"
+    ],
+    "kind": "name",
+    "note": "Congo's first prime minister was deposed and murdered in 1961; he remains an icon of African independence.",
+    "family": "img:person:patrice-lumumba",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Patrice Lumumba",
+      "Mobutu Sese Seko",
+      "Joseph Kasa-Vubu",
+      "Moïse Tshombe"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Patrice%20Lumumba%2C%201960.jpg?width=800",
+    "imageAlt": "Portrait of Patrice Lumumba",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Who is this?",
+    "answers": [
+      "Hannah Arendt",
+      "Arendt"
+    ],
+    "kind": "name",
+    "note": "The German-American political theorist coined 'the banality of evil' covering the Eichmann trial.",
+    "family": "img:person:hannah-arendt",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Hannah Arendt",
+      "Theodor Adorno",
+      "Walter Benjamin",
+      "Karl Jaspers"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hannah%20Arendt%201975.jpg?width=800",
+    "imageAlt": "Portrait of Hannah Arendt",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Who is this?",
+    "answers": [
+      "Zheng He",
+      "Cheng Ho"
+    ],
+    "kind": "name",
+    "note": "The Ming admiral's treasure fleets reached East Africa decades before Vasco da Gama rounded the Cape.",
+    "family": "img:person:zheng-he",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Zheng He",
+      "Kublai Khan",
+      "Yongle Emperor",
+      "Marco Polo"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ZhengHe.jpg?width=800",
+    "imageAlt": "Portrait of Zheng He",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Who is this?",
+    "answers": [
+      "Hypatia"
+    ],
+    "kind": "name",
+    "note": "The Alexandrian mathematician and philosopher was murdered by a Christian mob in 415, a cautionary tale of late antiquity.",
+    "family": "img:person:hypatia",
+    "subtype": "image-person",
+    "topic": "People",
+    "choices": [
+      "Hypatia",
+      "Cleopatra",
+      "Aspasia",
+      "Sappho"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hypatia%20portrait.jpg?width=800",
+    "imageAlt": "Portrait of Hypatia",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Eiffel Tower",
+      "the Eiffel Tower",
+      "Tour Eiffel"
+    ],
+    "kind": "place",
+    "note": "Gustave Eiffel's 1889 iron lattice was meant to be temporary; Parisians now treat it as the city's signature.",
+    "family": "img:landmark:eiffel-tower",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Eiffel Tower",
+      "Arc de Triomphe",
+      "Notre-Dame",
+      "Sacré-Cœur"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tour%20Eiffel%20Wikimedia%20Commons.jpg?width=800",
+    "imageAlt": "Photograph of Eiffel Tower",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Statue of Liberty",
+      "Liberty Enlightening the World"
+    ],
+    "kind": "place",
+    "note": "France's gift to the United States, she has stood in New York Harbour since 1886 with a broken chain at her feet.",
+    "family": "img:landmark:statue-of-liberty",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Statue of Liberty",
+      "Christ the Redeemer",
+      "Colossus of Rhodes",
+      "Motherland Calls"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Statue%20of%20Liberty%207.jpg?width=800",
+    "imageAlt": "Photograph of Statue of Liberty",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Taj Mahal"
+    ],
+    "kind": "place",
+    "note": "Shah Jahan built this white-marble mausoleum at Agra for Mumtaz Mahal; it took some twenty thousand workers.",
+    "family": "img:landmark:taj-mahal",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Taj Mahal",
+      "Red Fort",
+      "Humayun's Tomb",
+      "Jama Masjid"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Taj%20Mahal%20%28Edited%29.jpeg?width=800",
+    "imageAlt": "Photograph of Taj Mahal",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Colosseum",
+      "the Colosseum",
+      "Coliseum",
+      "Flavian Amphitheatre"
+    ],
+    "kind": "place",
+    "note": "Rome's Flavian amphitheatre held fifty thousand spectators for gladiator fights and staged sea battles.",
+    "family": "img:landmark:colosseum",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Colosseum",
+      "Pantheon",
+      "Circus Maximus",
+      "Roman Forum"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Colosseum%20in%20Rome%2C%20Italy%20-%20April%202007.jpg?width=800",
+    "imageAlt": "Photograph of Colosseum",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Big Ben",
+      "Elizabeth Tower",
+      "the Elizabeth Tower"
+    ],
+    "kind": "place",
+    "note": "Strictly the great bell, the name stuck to the clock tower of the Palace of Westminster, now Elizabeth Tower.",
+    "family": "img:landmark:big-ben",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Big Ben",
+      "Tower Bridge",
+      "Nelson’s Column",
+      "The Monument"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Clock%20Tower%20-%20Palace%20of%20Westminster%2C%20London%20-%20May%202007.jpg?width=800",
+    "imageAlt": "Photograph of Big Ben",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Sydney Opera House"
+    ],
+    "kind": "place",
+    "note": "Jørn Utzon's shell roofs on Bennelong Point took fourteen years and a political storm to finish.",
+    "family": "img:landmark:sydney-opera-house",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Sydney Opera House",
+      "Guggenheim Bilbao",
+      "Walt Disney Concert Hall",
+      "Harbour Bridge"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney%20Opera%20House%20-%20Dec%202008.jpg?width=800",
+    "imageAlt": "Photograph of Sydney Opera House",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Great Wall of China",
+      "the Great Wall",
+      "Great Wall"
+    ],
+    "kind": "place",
+    "note": "Ming-era brick walls snake across northern China; contrary to the myth, they are not visible from the Moon.",
+    "family": "img:landmark:great-wall-of-china",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Great Wall of China",
+      "Hadrian's Wall",
+      "Berlin Wall",
+      "Maginot Line"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Great%20Wall%20of%20China%20at%20Jinshanling-edit.jpg?width=800",
+    "imageAlt": "Photograph of Great Wall of China",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Pyramids of Giza",
+      "Great Pyramid",
+      "Giza pyramids",
+      "Pyramids of Egypt"
+    ],
+    "kind": "place",
+    "note": "Khufu's Great Pyramid was the world's tallest building for nearly four thousand years.",
+    "family": "img:landmark:pyramids-of-giza",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Pyramids of Giza",
+      "Ziggurat of Ur",
+      "Chichén Itzá",
+      "Teotihuacan"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/All%20Gizah%20Pyramids.jpg?width=800",
+    "imageAlt": "Photograph of Pyramids of Giza",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Christ the Redeemer",
+      "Cristo Redentor"
+    ],
+    "kind": "place",
+    "note": "The Art Deco Christ with open arms has stood on Rio's Corcovado since 1931, watching over Guanabara Bay.",
+    "family": "img:landmark:christ-the-redeemer",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Christ the Redeemer",
+      "Statue of Liberty",
+      "Christ of the Ozarks",
+      "Cristo de la Concordia"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cristo%20Redentor%20Rio%20de%20Janeiro%204.jpg?width=800",
+    "imageAlt": "Photograph of Christ the Redeemer",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Machu Picchu"
+    ],
+    "kind": "place",
+    "note": "Hiram Bingham brought the Inca citadel above the Urubamba to world notice in 1911; it was never really lost to locals.",
+    "family": "img:landmark:machu-picchu",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Machu Picchu",
+      "Cusco",
+      "Choquequirao",
+      "Ollantaytambo"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Machu%20Picchu%2C%20Peru.jpg?width=800",
+    "imageAlt": "Photograph of Machu Picchu",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Golden Gate Bridge"
+    ],
+    "kind": "place",
+    "note": "San Francisco's International Orange span opened in 1937 and was, for a time, the longest suspension bridge on Earth.",
+    "family": "img:landmark:golden-gate-bridge",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Golden Gate Bridge",
+      "Brooklyn Bridge",
+      "Tower Bridge",
+      "Ponte Vecchio"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/GoldenGateBridge-001.jpg?width=800",
+    "imageAlt": "Photograph of Golden Gate Bridge",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Stonehenge"
+    ],
+    "kind": "place",
+    "note": "The Wiltshire sarsen circle was raised in stages from about 3000 BCE; bluestones came all the way from Wales.",
+    "family": "img:landmark:stonehenge",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Stonehenge",
+      "Avebury",
+      "Carnac",
+      "Newgrange"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Stonehenge2007%2007%2030.jpg?width=800",
+    "imageAlt": "Photograph of Stonehenge",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Mount Fuji",
+      "Fuji",
+      "Fujisan"
+    ],
+    "kind": "place",
+    "note": "Japan's sacred stratovolcano last erupted in 1707 and has been a pilgrimage and woodblock-print subject for centuries.",
+    "family": "img:landmark:mount-fuji",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Mount Fuji",
+      "Mount Kilimanjaro",
+      "Mount Etna",
+      "Mount Rainier"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mount%20Fuji%20from%20Lake%20Kawaguchi.jpg?width=800",
+    "imageAlt": "Photograph of Mount Fuji",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Acropolis",
+      "the Acropolis",
+      "Acropolis of Athens",
+      "Parthenon"
+    ],
+    "kind": "place",
+    "note": "The marble Parthenon on the Athenian rock was a temple to Athena and is now a shorthand for classical Greece.",
+    "family": "img:landmark:acropolis-of-athens",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Acropolis",
+      "Delphi",
+      "Olympia",
+      "Knossos"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Parthenon%20in%20Athens.jpg?width=800",
+    "imageAlt": "Photograph of Acropolis",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Petra"
+    ],
+    "kind": "place",
+    "note": "The Nabataean treasury façade is cut from rose-red sandstone in a Siq that Indiana Jones made famous.",
+    "family": "img:landmark:petra",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Petra",
+      "Palmyra",
+      "Jerash",
+      "Madain Saleh"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Khazneh%20Petra%20Front.jpg?width=800",
+    "imageAlt": "Photograph of Petra",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Sagrada Família",
+      "Sagrada Familia"
+    ],
+    "kind": "place",
+    "note": "Gaudí's still-unfinished Barcelona basilica has been a building site since 1882, paid for by visitors.",
+    "family": "img:landmark:sagrada-família",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Sagrada Família",
+      "Notre-Dame",
+      "Duomo di Milano",
+      "St Peter's Basilica"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sagrada%20Familia%2001.jpg?width=800",
+    "imageAlt": "Photograph of Sagrada Família",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Angkor Wat"
+    ],
+    "kind": "place",
+    "note": "The 12th-century Khmer temple city in Cambodia began as Hindu and became Buddhist; it is on the national flag.",
+    "family": "img:landmark:angkor-wat",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Angkor Wat",
+      "Bagan",
+      "Borobudur",
+      "Ayutthaya"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Angkor%20Wat.jpg?width=800",
+    "imageAlt": "Photograph of Angkor Wat",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Neuschwanstein",
+      "Neuschwanstein Castle"
+    ],
+    "kind": "place",
+    "note": "Ludwig II's fairy-tale pile in Bavaria later inspired Disney's Sleeping Beauty Castle.",
+    "family": "img:landmark:neuschwanstein-castle",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Neuschwanstein",
+      "Hohenzollern Castle",
+      "Versailles",
+      "Windsor Castle"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Neuschwanstein%20Castle%20LOC%20print.jpg?width=800",
+    "imageAlt": "Photograph of Neuschwanstein",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Uluru",
+      "Ayers Rock"
+    ],
+    "kind": "place",
+    "note": "The sandstone monolith in the Northern Territory is sacred to the Anangu; climbing it is now banned.",
+    "family": "img:landmark:uluru",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Uluru",
+      "Kata Tjuta",
+      "Wave Rock",
+      "Twelve Apostles"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Uluru%20%28Ayers%20Rock%29%2C%20Northern%20Territory%2C%20Australia.jpg?width=800",
+    "imageAlt": "Photograph of Uluru",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Hagia Sophia"
+    ],
+    "kind": "place",
+    "note": "Justinian's great church in Constantinople later served as a mosque, a museum, and a mosque again.",
+    "family": "img:landmark:hagia-sophia",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Hagia Sophia",
+      "Blue Mosque",
+      "Topkapi Palace",
+      "Süleymaniye Mosque"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hagia%20Sophia%201.jpg?width=800",
+    "imageAlt": "Photograph of Hagia Sophia",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Moai",
+      "Easter Island statues",
+      "Rapa Nui moai"
+    ],
+    "kind": "place",
+    "note": "The ancestral figures of Rapa Nui, Easter Island, were carved from tuff and walked into place with ropes.",
+    "family": "img:landmark:moai-of-rapa-nui",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Moai",
+      "Olmec heads",
+      "Terracotta Army",
+      "Sphinx"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Moai%20Rano%20raraku.jpg?width=800",
+    "imageAlt": "Photograph of Moai",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Alhambra",
+      "the Alhambra"
+    ],
+    "kind": "place",
+    "note": "The Nasrid palace in Granada is a last masterpiece of al-Andalus, all stucco, water, and inscribed verse.",
+    "family": "img:landmark:alhambra",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Alhambra",
+      "Mezquita of Córdoba",
+      "Alcázar of Seville",
+      "Generalife"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Alhambra%20Granada%20Spain.jpg?width=800",
+    "imageAlt": "Photograph of Alhambra",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Chichén Itzá",
+      "Chichen Itza",
+      "El Castillo"
+    ],
+    "kind": "place",
+    "note": "The Maya-Toltec pyramid of Kukulcán throws a serpent of shadow down its stair at the equinox.",
+    "family": "img:landmark:chichén-itzá",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Chichén Itzá",
+      "Tikal",
+      "Palenque",
+      "Teotihuacan"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Chichen%20Itza%203.jpg?width=800",
+    "imageAlt": "Photograph of Chichén Itzá",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "St Basil's Cathedral",
+      "Saint Basil's Cathedral",
+      "Pokrovsky Cathedral"
+    ],
+    "kind": "place",
+    "note": "Ivan the Terrible's carnival of onion domes sits on Red Square; the architect was later said, wrongly, to have been blinded.",
+    "family": "img:landmark:st-basil-s-cathedral",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "St Basil's Cathedral",
+      "St Isaac's Cathedral",
+      "Church of the Savior on Spilled Blood",
+      "Assumption Cathedral"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Saint%20Basil%27s%20Cathedral%20in%20Moscow.jpg?width=800",
+    "imageAlt": "Photograph of St Basil's Cathedral",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Great Zimbabwe"
+    ],
+    "kind": "place",
+    "note": "The dry-stone city that gave Zimbabwe its name flourished on gold and cattle from the 11th century.",
+    "family": "img:landmark:great-zimbabwe",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Great Zimbabwe",
+      "Timbuktu",
+      "Lalibela",
+      "Kilwa"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Zimbabwe%201.jpg?width=800",
+    "imageAlt": "Photograph of Great Zimbabwe",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Lalibela",
+      "Rock churches of Lalibela"
+    ],
+    "kind": "place",
+    "note": "A 13th-century Ethiopian king had eleven churches hewn down into the rock, including the cruciform Bet Giyorgis.",
+    "family": "img:landmark:lalibela",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Lalibela",
+      "Axum",
+      "Gondar",
+      "Debre Damo"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bet%20Giyorgis%2002.jpg?width=800",
+    "imageAlt": "Photograph of Lalibela",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Sigiriya"
+    ],
+    "kind": "place",
+    "note": "Kashyapa I's 5th-century rock fortress in Sri Lanka is famous for frescoes of cloud maidens and a lion-gate stair.",
+    "family": "img:landmark:sigiriya",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Sigiriya",
+      "Anuradhapura",
+      "Polonnaruwa",
+      "Dambulla"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sigiriya.jpg?width=800",
+    "imageAlt": "Photograph of Sigiriya",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Potala Palace",
+      "the Potala"
+    ],
+    "kind": "place",
+    "note": "The Dalai Lamas' winter palace in Lhasa climbs thirteen storeys up Red Hill, a statement in white and ochre.",
+    "family": "img:landmark:potala-palace",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Potala Palace",
+      "Jokhang",
+      "Norbulingka",
+      "Tashilhunpo"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Potala%20Palace.jpg?width=800",
+    "imageAlt": "Photograph of Potala Palace",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Newgrange"
+    ],
+    "kind": "place",
+    "note": "This Irish passage tomb is older than the pyramids; the roof-box lights the chamber at the winter solstice.",
+    "family": "img:landmark:newgrange",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Newgrange",
+      "Stonehenge",
+      "Knowth",
+      "Maeshowe"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Newgrange.jpg?width=800",
+    "imageAlt": "Photograph of Newgrange",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Borobudur"
+    ],
+    "kind": "place",
+    "note": "The world's largest Buddhist temple is a stone mandala of stupas on a Java hill, buried under ash until the 19th century.",
+    "family": "img:landmark:borobudur",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Borobudur",
+      "Prambanan",
+      "Angkor Wat",
+      "Bayon"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Borobudur%202011.jpg?width=800",
+    "imageAlt": "Photograph of Borobudur",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Meteora"
+    ],
+    "kind": "place",
+    "note": "Greek Orthodox monasteries perch on sandstone pillars in Thessaly, once reached only by nets and ladders.",
+    "family": "img:landmark:meteora",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Meteora",
+      "Mount Athos",
+      "Mystras",
+      "Delphi"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Meteora%20monasteries.jpg?width=800",
+    "imageAlt": "Photograph of Meteora",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Sacsayhuamán",
+      "Sacsayhuaman"
+    ],
+    "kind": "place",
+    "note": "Inca masons fitted cyclopean limestone above Cusco so tightly a knife blade still will not go between the stones.",
+    "family": "img:landmark:sacsayhuamán",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Sacsayhuamán",
+      "Machu Picchu",
+      "Qorikancha",
+      "Pisac"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sacsayhuaman%2C%20Cusco%2C%20Per%C3%BA.jpg?width=800",
+    "imageAlt": "Photograph of Sacsayhuamán",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Göbekli Tepe",
+      "Gobekli Tepe"
+    ],
+    "kind": "place",
+    "note": "These T-shaped pillars in southeast Turkey are about 11,000 years old, a temple before farming had even settled.",
+    "family": "img:landmark:göbekli-tepe",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Göbekli Tepe",
+      "Çatalhöyük",
+      "Jericho",
+      "Stonehenge"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gobekli%20Tepe.jpg?width=800",
+    "imageAlt": "Photograph of Göbekli Tepe",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Ellora",
+      "Ellora Caves",
+      "Kailasa temple"
+    ],
+    "kind": "place",
+    "note": "The Kailasa temple at Ellora was carved downward from a basalt cliff, a Hindu, Buddhist, and Jain complex in one hillside.",
+    "family": "img:landmark:ellora-caves",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Ellora",
+      "Ajanta",
+      "Elephanta",
+      "Mahabalipuram"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kailasa%20temple%2C%20Ellora%2002.jpg?width=800",
+    "imageAlt": "Photograph of Ellora",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Nan Madol"
+    ],
+    "kind": "place",
+    "note": "A ruined city of basalt islets off Pohnpei in Micronesia, built on a lagoon and sometimes called the Venice of the Pacific.",
+    "family": "img:landmark:nan-madol",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Nan Madol",
+      "Easter Island",
+      "Rapa Nui",
+      "Moai platforms"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nan%20Madol.jpg?width=800",
+    "imageAlt": "Photograph of Nan Madol",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Derinkuyu",
+      "Derinkuyu underground city"
+    ],
+    "kind": "place",
+    "note": "This Cappadocian underground city could hold thousands, complete with stables, churches, and millstones for doors.",
+    "family": "img:landmark:derinkuyu",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Derinkuyu",
+      "Cappadocia caves",
+      "Petra",
+      "Kaymakli"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Derinkuyu%20Underground%20City.jpg?width=800",
+    "imageAlt": "Photograph of Derinkuyu",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Orongo",
+      "Orongo village"
+    ],
+    "kind": "place",
+    "note": "The ceremonial village on Rapa Nui's crater rim was the seat of the birdman cult that succeeded the moai era.",
+    "family": "img:landmark:rapa-nui-orongo",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Orongo",
+      "Anakena",
+      "Ahu Tongariki",
+      "Rano Raraku"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Orongo%20Easter%20Island.jpg?width=800",
+    "imageAlt": "Photograph of Orongo",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Great Mosque of Djenné",
+      "Djenné Mosque"
+    ],
+    "kind": "place",
+    "note": "The world's largest mud-brick building is replastered by the whole town of Djenné every year after the rains.",
+    "family": "img:landmark:great-mosque-of-djenné",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Great Mosque of Djenné",
+      "Sankore Mosque",
+      "Kairouan",
+      "Hassan II Mosque"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Mosque%20of%20Djenn%C3%A9%203.jpg?width=800",
+    "imageAlt": "Photograph of Great Mosque of Djenné",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Ahu Tongariki",
+      "Tongariki"
+    ],
+    "kind": "place",
+    "note": "Fifteen restored moai stand in a line on Rapa Nui's largest ahu, toppled by a tsunami and raised again in the 1990s.",
+    "family": "img:landmark:moai-ahu-tongariki",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Ahu Tongariki",
+      "Ahu Akivi",
+      "Anakena",
+      "Rano Raraku"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ahu%20Tongariki.jpg?width=800",
+    "imageAlt": "Photograph of Ahu Tongariki",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Skara Brae"
+    ],
+    "kind": "place",
+    "note": "A Neolithic village in Orkney, complete with stone dressers, was revealed when a storm stripped the dunes in 1850.",
+    "family": "img:landmark:skara-brae",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "choices": [
+      "Skara Brae",
+      "Maeshowe",
+      "Jarlshof",
+      "Callanish"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Skara%20Brae.jpg?width=800",
+    "imageAlt": "Photograph of Skara Brae",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "United States",
+      "USA",
+      "US",
+      "America",
+      "United States of America"
+    ],
+    "kind": "place",
+    "note": "Fifty stars for the states and thirteen stripes for the original colonies, adopted in its current star count in 1960.",
+    "family": "img:flag:us",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "United States",
+      "Canada",
+      "Australia",
+      "New Zealand"
+    ],
+    "image": "https://flagcdn.com/w320/us.png",
+    "imageAlt": "Flag of United States",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "United Kingdom",
+      "UK",
+      "Britain",
+      "Great Britain"
+    ],
+    "kind": "place",
+    "note": "The Union Flag overlays the crosses of St George, St Andrew, and St Patrick; Wales is not separately represented.",
+    "family": "img:flag:gb",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "United Kingdom",
+      "Australia",
+      "New Zealand",
+      "Fiji"
+    ],
+    "image": "https://flagcdn.com/w320/gb.png",
+    "imageAlt": "Flag of United Kingdom",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "France"
+    ],
+    "kind": "place",
+    "note": "The tricolour of blue, white, and red dates from the Revolution and is read as liberty, equality, fraternity.",
+    "family": "img:flag:fr",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "France",
+      "Netherlands",
+      "Russia",
+      "Luxembourg"
+    ],
+    "image": "https://flagcdn.com/w320/fr.png",
+    "imageAlt": "Flag of France",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Germany"
+    ],
+    "kind": "place",
+    "note": "Black, red, and gold go back to the 19th-century liberal movement and the 1848 revolutions.",
+    "family": "img:flag:de",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Germany",
+      "Belgium",
+      "Armenia",
+      "Lithuania"
+    ],
+    "image": "https://flagcdn.com/w320/de.png",
+    "imageAlt": "Flag of Germany",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Japan"
+    ],
+    "kind": "place",
+    "note": "The Hinomaru, a red disc on white, is the rising sun; a simple banner with a long history.",
+    "family": "img:flag:jp",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Japan",
+      "Bangladesh",
+      "Palau",
+      "Greenland"
+    ],
+    "image": "https://flagcdn.com/w320/jp.png",
+    "imageAlt": "Flag of Japan",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Italy"
+    ],
+    "kind": "place",
+    "note": "Green, white, and red were worn by Napoleon's Cisalpine Republic and later became the Italian tricolore.",
+    "family": "img:flag:it",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Italy",
+      "Mexico",
+      "Hungary",
+      "Ireland"
+    ],
+    "image": "https://flagcdn.com/w320/it.png",
+    "imageAlt": "Flag of Italy",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Canada"
+    ],
+    "kind": "place",
+    "note": "The maple leaf flag of 1965 replaced the Red Ensign after a bitter debate in Parliament.",
+    "family": "img:flag:ca",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Canada",
+      "Peru",
+      "Lebanon",
+      "Switzerland"
+    ],
+    "image": "https://flagcdn.com/w320/ca.png",
+    "imageAlt": "Flag of Canada",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Australia"
+    ],
+    "kind": "place",
+    "note": "The Union Flag, the Commonwealth Star, and the Southern Cross mark Australia's British and southern-sky identity.",
+    "family": "img:flag:au",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Australia",
+      "New Zealand",
+      "United Kingdom",
+      "Tuvalu"
+    ],
+    "image": "https://flagcdn.com/w320/au.png",
+    "imageAlt": "Flag of Australia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Brazil"
+    ],
+    "kind": "place",
+    "note": "A yellow rhombus on green, with a starry blue globe and the motto Ordem e Progresso.",
+    "family": "img:flag:br",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Brazil",
+      "Senegal",
+      "Cameroon",
+      "Jamaica"
+    ],
+    "image": "https://flagcdn.com/w320/br.png",
+    "imageAlt": "Flag of Brazil",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "India"
+    ],
+    "kind": "place",
+    "note": "Saffron, white, and green with Ashoka's 24-spoke dharma wheel at the centre.",
+    "family": "img:flag:in",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "India",
+      "Niger",
+      "Ireland",
+      "Côte d'Ivoire"
+    ],
+    "image": "https://flagcdn.com/w320/in.png",
+    "imageAlt": "Flag of India",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "China",
+      "People's Republic of China"
+    ],
+    "kind": "place",
+    "note": "A large star and four smaller ones on red, the large star standing for the Communist Party.",
+    "family": "img:flag:cn",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "China",
+      "Vietnam",
+      "North Korea",
+      "Kyrgyzstan"
+    ],
+    "image": "https://flagcdn.com/w320/cn.png",
+    "imageAlt": "Flag of China",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Spain"
+    ],
+    "kind": "place",
+    "note": "Red-gold-red with the coat of arms; the gold band is twice the height of each red.",
+    "family": "img:flag:es",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Spain",
+      "Andorra",
+      "Venezuela",
+      "Bolivia"
+    ],
+    "image": "https://flagcdn.com/w320/es.png",
+    "imageAlt": "Flag of Spain",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Mexico"
+    ],
+    "kind": "place",
+    "note": "Green, white, and red with an eagle on a cactus eating a snake, an image from the founding of Tenochtitlan.",
+    "family": "img:flag:mx",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Mexico",
+      "Italy",
+      "Iran",
+      "Tajikistan"
+    ],
+    "image": "https://flagcdn.com/w320/mx.png",
+    "imageAlt": "Flag of Mexico",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Ireland",
+      "Republic of Ireland"
+    ],
+    "kind": "place",
+    "note": "Green for Catholics, orange for Protestants, white for the peace hoped between them.",
+    "family": "img:flag:ie",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Ireland",
+      "Italy",
+      "Côte d'Ivoire",
+      "India"
+    ],
+    "image": "https://flagcdn.com/w320/ie.png",
+    "imageAlt": "Flag of Ireland",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Sweden"
+    ],
+    "kind": "place",
+    "note": "A gold Nordic cross on blue, a design Scandinavia has been borrowing from itself since the Middle Ages.",
+    "family": "img:flag:se",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Sweden",
+      "Denmark",
+      "Finland",
+      "Norway"
+    ],
+    "image": "https://flagcdn.com/w320/se.png",
+    "imageAlt": "Flag of Sweden",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "South Africa"
+    ],
+    "kind": "place",
+    "note": "The 1994 'rainbow' flag combined ANC colours with the old red, white, and blue in a Y of convergence.",
+    "family": "img:flag:za",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "South Africa",
+      "Seychelles",
+      "Namibia",
+      "Central African Republic"
+    ],
+    "image": "https://flagcdn.com/w320/za.png",
+    "imageAlt": "Flag of South Africa",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Greece"
+    ],
+    "kind": "place",
+    "note": "Nine stripes, said to stand for syllables of 'freedom or death', and a white cross in the canton.",
+    "family": "img:flag:gr",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Greece",
+      "Uruguay",
+      "Israel",
+      "Cuba"
+    ],
+    "image": "https://flagcdn.com/w320/gr.png",
+    "imageAlt": "Flag of Greece",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Turkey",
+      "Türkiye"
+    ],
+    "kind": "place",
+    "note": "A white crescent and star on red, a design with Ottoman roots still instantly readable.",
+    "family": "img:flag:tr",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Turkey",
+      "Tunisia",
+      "Algeria",
+      "Pakistan"
+    ],
+    "image": "https://flagcdn.com/w320/tr.png",
+    "imageAlt": "Flag of Turkey",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Argentina"
+    ],
+    "kind": "place",
+    "note": "Two pale-blue bands and the Sun of May, a face in a sunburst from the 1810 revolution.",
+    "family": "img:flag:ar",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Argentina",
+      "Uruguay",
+      "Honduras",
+      "El Salvador"
+    ],
+    "image": "https://flagcdn.com/w320/ar.png",
+    "imageAlt": "Flag of Argentina",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Egypt"
+    ],
+    "kind": "place",
+    "note": "Red, white, and black with Saladin's gold eagle, the Arab Liberation flag with a local charge.",
+    "family": "img:flag:eg",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Egypt",
+      "Iraq",
+      "Syria",
+      "Yemen"
+    ],
+    "image": "https://flagcdn.com/w320/eg.png",
+    "imageAlt": "Flag of Egypt",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "South Korea",
+      "Republic of Korea"
+    ],
+    "kind": "place",
+    "note": "Taegeuk red-and-blue at the centre, four trigrams at the corners, a cosmology in cloth.",
+    "family": "img:flag:kr",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "South Korea",
+      "North Korea",
+      "Japan",
+      "Taiwan"
+    ],
+    "image": "https://flagcdn.com/w320/kr.png",
+    "imageAlt": "Flag of South Korea",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Norway"
+    ],
+    "kind": "place",
+    "note": "A blue Nordic cross fimbriated in white on red, designed in 1821 as a Swedish-Norwegian compromise.",
+    "family": "img:flag:no",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Norway",
+      "Iceland",
+      "Denmark",
+      "Faroe Islands"
+    ],
+    "image": "https://flagcdn.com/w320/no.png",
+    "imageAlt": "Flag of Norway",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Portugal"
+    ],
+    "kind": "place",
+    "note": "Green and red with an armillary sphere, a reminder of the Age of Discoveries.",
+    "family": "img:flag:pt",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Portugal",
+      "Spain",
+      "Morocco",
+      "Ghana"
+    ],
+    "image": "https://flagcdn.com/w320/pt.png",
+    "imageAlt": "Flag of Portugal",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Poland"
+    ],
+    "kind": "place",
+    "note": "A plain white-over-red bicolour; in heraldry the white is the eagle of the Piasts.",
+    "family": "img:flag:pl",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Poland",
+      "Indonesia",
+      "Monaco",
+      "Malta"
+    ],
+    "image": "https://flagcdn.com/w320/pl.png",
+    "imageAlt": "Flag of Poland",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Ukraine"
+    ],
+    "kind": "place",
+    "note": "Blue over gold, sky over wheat fields, banned in Soviet years and restored in 1992.",
+    "family": "img:flag:ua",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Ukraine",
+      "Sweden",
+      "Gabon",
+      "Rwanda"
+    ],
+    "image": "https://flagcdn.com/w320/ua.png",
+    "imageAlt": "Flag of Ukraine",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Switzerland"
+    ],
+    "kind": "place",
+    "note": "A white cross on a square red field, a rare square national flag, born of the Old Swiss Confederacy.",
+    "family": "img:flag:ch",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Switzerland",
+      "Denmark",
+      "Tonga",
+      "Georgia"
+    ],
+    "image": "https://flagcdn.com/w320/ch.png",
+    "imageAlt": "Flag of Switzerland",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Thailand"
+    ],
+    "kind": "place",
+    "note": "Red, white, blue, white, red: the blue centre was added in 1917 for the Allies of the First World War.",
+    "family": "img:flag:th",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Thailand",
+      "Costa Rica",
+      "Netherlands",
+      "Paraguay"
+    ],
+    "image": "https://flagcdn.com/w320/th.png",
+    "imageAlt": "Flag of Thailand",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Kenya"
+    ],
+    "kind": "place",
+    "note": "Black, red, and green with a Maasai shield and crossed spears, from the independence movement.",
+    "family": "img:flag:ke",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Kenya",
+      "South Sudan",
+      "Malawi",
+      "Eswatini"
+    ],
+    "image": "https://flagcdn.com/w320/ke.png",
+    "imageAlt": "Flag of Kenya",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "New Zealand"
+    ],
+    "kind": "place",
+    "note": "Like Australia's, but with four red-outlined stars of the Southern Cross and no Commonwealth Star.",
+    "family": "img:flag:nz",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "New Zealand",
+      "Australia",
+      "Cook Islands",
+      "Tuvalu"
+    ],
+    "image": "https://flagcdn.com/w320/nz.png",
+    "imageAlt": "Flag of New Zealand",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Nigeria"
+    ],
+    "kind": "place",
+    "note": "A simple green-white-green vertical tricolour, green for agriculture, white for peace.",
+    "family": "img:flag:ng",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Nigeria",
+      "Ireland",
+      "India",
+      "Côte d'Ivoire"
+    ],
+    "image": "https://flagcdn.com/w320/ng.png",
+    "imageAlt": "Flag of Nigeria",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Chile"
+    ],
+    "kind": "place",
+    "note": "A white star in a blue canton over a white-and-red field, sometimes nicknamed the Lone Star.",
+    "family": "img:flag:cl",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Chile",
+      "Texas",
+      "Puerto Rico",
+      "Cuba"
+    ],
+    "image": "https://flagcdn.com/w320/cl.png",
+    "imageAlt": "Flag of Chile",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Finland"
+    ],
+    "kind": "place",
+    "note": "A blue Nordic cross on white, the blue for lakes and the white for snow.",
+    "family": "img:flag:fi",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Finland",
+      "Sweden",
+      "Norway",
+      "Iceland"
+    ],
+    "image": "https://flagcdn.com/w320/fi.png",
+    "imageAlt": "Flag of Finland",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Bhutan"
+    ],
+    "kind": "place",
+    "note": "A dragon, the Druk, across a diagonally divided yellow and orange field.",
+    "family": "img:flag:bt",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Bhutan",
+      "Tibet",
+      "Sikkim",
+      "Nepal"
+    ],
+    "image": "https://flagcdn.com/w320/bt.png",
+    "imageAlt": "Flag of Bhutan",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Nepal"
+    ],
+    "kind": "place",
+    "note": "The world's only non-rectangular national flag, two stacked pennants with a sun and a moon.",
+    "family": "img:flag:np",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Nepal",
+      "Switzerland",
+      "Bhutan",
+      "Tonga"
+    ],
+    "image": "https://flagcdn.com/w320/np.png",
+    "imageAlt": "Flag of Nepal",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Jamaica"
+    ],
+    "kind": "place",
+    "note": "A gold saltire dividing green and black; it is the only national flag without red, white, or blue.",
+    "family": "img:flag:jm",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Jamaica",
+      "Tanzania",
+      "Saint Kitts and Nevis",
+      "Mozambique"
+    ],
+    "image": "https://flagcdn.com/w320/jm.png",
+    "imageAlt": "Flag of Jamaica",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Iceland"
+    ],
+    "kind": "place",
+    "note": "A red Nordic cross fimbriated in white on blue, the colours of fire, ice, and the North Atlantic.",
+    "family": "img:flag:is",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Iceland",
+      "Norway",
+      "Faroe Islands",
+      "Shetland"
+    ],
+    "image": "https://flagcdn.com/w320/is.png",
+    "imageAlt": "Flag of Iceland",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Croatia"
+    ],
+    "kind": "place",
+    "note": "Red-white-blue with a chequerboard shield, the šahovnica, that Croats have used for centuries.",
+    "family": "img:flag:hr",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Croatia",
+      "Slovakia",
+      "Serbia",
+      "Slovenia"
+    ],
+    "image": "https://flagcdn.com/w320/hr.png",
+    "imageAlt": "Flag of Croatia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Estonia"
+    ],
+    "kind": "place",
+    "note": "Blue, black, and white, the colours of a 19th-century students' association that became a nation.",
+    "family": "img:flag:ee",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Estonia",
+      "Lithuania",
+      "Finland",
+      "Sierra Leone"
+    ],
+    "image": "https://flagcdn.com/w320/ee.png",
+    "imageAlt": "Flag of Estonia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Barbados"
+    ],
+    "kind": "place",
+    "note": "Ultramarine bands and a black broken trident, Neptune's staff snapped to mark a break with the colonial past.",
+    "family": "img:flag:bb",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Barbados",
+      "Saint Lucia",
+      "Trinidad and Tobago",
+      "Bahamas"
+    ],
+    "image": "https://flagcdn.com/w320/bb.png",
+    "imageAlt": "Flag of Barbados",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Vatican City",
+      "Vatican",
+      "Holy See"
+    ],
+    "kind": "place",
+    "note": "Yellow and white with the papal tiara and crossed keys, the flag of the world's smallest state.",
+    "family": "img:flag:va",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Vatican City",
+      "Switzerland",
+      "Monaco",
+      "San Marino"
+    ],
+    "image": "https://flagcdn.com/w320/va.png",
+    "imageAlt": "Flag of Vatican City",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Mona Lisa",
+      "La Gioconda",
+      "La Joconde"
+    ],
+    "kind": "text",
+    "note": "Leonardo's portrait of Lisa Gherardini hangs behind glass in the Louvre and is the most visited painting on Earth.",
+    "family": "img:art:mona-lisa",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "Mona Lisa",
+      "Girl with a Pearl Earring",
+      "The Lady of Shalott",
+      "Whistler's Mother"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mona%20Lisa%2C%20by%20Leonardo%20da%20Vinci%2C%20from%20C2RMF%20retouched.jpg?width=800",
+    "imageAlt": "Painting: Mona Lisa",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Starry Night",
+      "Starry Night"
+    ],
+    "kind": "text",
+    "note": "Van Gogh painted the swirling sky in 1889 from the asylum at Saint-Rémy; the village is invented.",
+    "family": "img:art:the-starry-night",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "The Starry Night",
+      "Wheatfield with Crows",
+      "The Scream",
+      "Impression, Sunrise"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Gogh%20-%20Starry%20Night%20-%20Google%20Art%20Project.jpg?width=800",
+    "imageAlt": "Painting: The Starry Night",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Scream"
+    ],
+    "kind": "text",
+    "note": "Munch wrote of feeling a 'great infinite scream' through nature; the most famous version is in Oslo's National Gallery.",
+    "family": "img:art:the-scream",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "The Scream",
+      "The Starry Night",
+      "The Kiss",
+      "Composition VIII"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Scream.jpg?width=800",
+    "imageAlt": "Painting: The Scream",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Girl with a Pearl Earring"
+    ],
+    "kind": "text",
+    "note": "Vermeer's tronie of a girl in a turban is often called the Dutch Mona Lisa; the pearl may be glass.",
+    "family": "img:art:girl-with-a-pearl-earring",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "Girl with a Pearl Earring",
+      "Mona Lisa",
+      "The Milkmaid",
+      "Las Meninas"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Girl%20with%20a%20Pearl%20Earring.jpg?width=800",
+    "imageAlt": "Painting: Girl with a Pearl Earring",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Birth of Venus"
+    ],
+    "kind": "text",
+    "note": "Botticelli's Venus arrives on a scallop shell, a Medici-era hymn to classical myth painted in Florence.",
+    "family": "img:art:the-birth-of-venus",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "The Birth of Venus",
+      "Primavera",
+      "Venus of Urbino",
+      "Olympia"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sandro%20Botticelli%20-%20La%20nascita%20di%20Venere%20-%20Google%20Art%20Project%20-%20edited.jpg?width=800",
+    "imageAlt": "Painting: The Birth of Venus",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "American Gothic"
+    ],
+    "kind": "text",
+    "note": "Grant Wood used his sister and his dentist as the pitchfork pair in front of a Carpenter Gothic house in Iowa.",
+    "family": "img:art:american-gothic",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "American Gothic",
+      "Nighthawks",
+      "Christina's World",
+      "Campbell's Soup Cans"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Grant%20Wood%20-%20American%20Gothic%20-%20Google%20Art%20Project.jpg?width=800",
+    "imageAlt": "Painting: American Gothic",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Persistence of Memory"
+    ],
+    "kind": "text",
+    "note": "Dalí's melting watches on a Catalan shore became the postcard of Surrealism.",
+    "family": "img:art:the-persistence-of-memory",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "The Persistence of Memory",
+      "The Elephants",
+      "Swans Reflecting Elephants",
+      "The Lovers"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Persistence%20of%20Memory.jpg?width=800",
+    "imageAlt": "Painting: The Persistence of Memory",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Night Watch"
+    ],
+    "kind": "text",
+    "note": "Rembrandt's huge militia portrait is not actually a night scene; varnish made it look that way for centuries.",
+    "family": "img:art:the-night-watch",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "The Night Watch",
+      "The Anatomy Lesson",
+      "Las Meninas",
+      "The Ambassadors"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Night%20Watch%20-%20HD.jpg?width=800",
+    "imageAlt": "Painting: The Night Watch",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Great Wave off Kanagawa",
+      "The Great Wave",
+      "Under the Wave off Kanagawa"
+    ],
+    "kind": "text",
+    "note": "Hokusai's woodblock of a clawing wave with Mount Fuji beyond is the most famous image in Japanese art.",
+    "family": "img:art:the-great-wave-off-kanagawa",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "The Great Wave off Kanagawa",
+      "Red Fuji",
+      "Sudden Shower over Shin-Ōhashi",
+      "Ejiri in Suruga Province"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tsunami%20by%20hokusai%2019th%20century.jpg?width=800",
+    "imageAlt": "Painting: The Great Wave off Kanagawa",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Guernica"
+    ],
+    "kind": "text",
+    "note": "Picasso painted the bombing of a Basque town in black, white, and grey for the 1937 Paris Exposition.",
+    "family": "img:art:guernica",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "Guernica",
+      "Les Demoiselles d'Avignon",
+      "The Weeping Woman",
+      "Massacre in Korea"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/PicassoGuernica.jpg?width=800",
+    "imageAlt": "Painting: Guernica",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Kiss"
+    ],
+    "kind": "text",
+    "note": "Klimt's gold-leaf couple is the jewel of Viennese Jugendstil, two figures dissolving into pattern.",
+    "family": "img:art:the-kiss",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "The Kiss",
+      "Judith and the Head of Holofernes",
+      "Portrait of Adele Bloch-Bauer I",
+      "Danaë"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Kiss%20-%20Gustav%20Klimt%20-%20Google%20Cultural%20Institute.jpg?width=800",
+    "imageAlt": "Painting: The Kiss",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Water Lilies",
+      "Nymphéas"
+    ],
+    "kind": "text",
+    "note": "Monet spent his last decades painting the pond at Giverny until the lilies filled entire walls.",
+    "family": "img:art:water-lilies",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "Water Lilies",
+      "Impression, Sunrise",
+      "Woman with a Parasol",
+      "Haystacks"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%20-%20Water%20Lilies%20-%201906%2C%20Ryerson.jpg?width=800",
+    "imageAlt": "Painting: Water Lilies",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Las Meninas"
+    ],
+    "kind": "text",
+    "note": "Velázquez paints himself painting the Infanta, with the king and queen only visible in a mirror.",
+    "family": "img:art:las-meninas",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "Las Meninas",
+      "The Night Watch",
+      "Arnolfini Portrait",
+      "The Ambassadors"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Las%20Meninas%2C%20by%20Diego%20Vel%C3%A1zquez%2C%20from%20Prado%20in%20Google%20Earth.jpg?width=800",
+    "imageAlt": "Painting: Las Meninas",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Creation of Adam"
+    ],
+    "kind": "text",
+    "note": "The nearly touching fingers of God and Adam are the most quoted detail of the Sistine Chapel ceiling.",
+    "family": "img:art:the-creation-of-adam",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "The Creation of Adam",
+      "The Last Judgement",
+      "School of Athens",
+      "The Expulsion"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Michelangelo%20-%20Creation%20of%20Adam%20%28cropped%29.jpg?width=800",
+    "imageAlt": "Painting: The Creation of Adam",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Nighthawks"
+    ],
+    "kind": "text",
+    "note": "Hopper's all-night diner, all glass and loneliness, has no visible door; the street is empty.",
+    "family": "img:art:nighthawks",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "Nighthawks",
+      "American Gothic",
+      "Early Sunday Morning",
+      "Automat"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nighthawks%20by%20Edward%20Hopper%201942.jpg?width=800",
+    "imageAlt": "Painting: Nighthawks",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Impression, Sunrise"
+    ],
+    "kind": "text",
+    "note": "A hazy Le Havre dawn that gave Impressionism its name after a critic used the title as an insult.",
+    "family": "img:art:impression--sunrise",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "Impression, Sunrise",
+      "Water Lilies",
+      "The Houses of Parliament",
+      "Woman with a Parasol"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Claude%20Monet%2C%20Impression%2C%20soleil%20levant.jpg?width=800",
+    "imageAlt": "Painting: Impression, Sunrise",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Arnolfini Portrait",
+      "The Arnolfini Portrait",
+      "Arnolfini Wedding"
+    ],
+    "kind": "text",
+    "note": "Van Eyck's 1434 couple, a convex mirror, and a signature that says he 'was here' — still argued over as wedding or contract.",
+    "family": "img:art:arnolfini-portrait",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "Arnolfini Portrait",
+      "The Ambassadors",
+      "Las Meninas",
+      "Giovanni Arnolfini"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Van%20Eyck%20-%20Arnolfini%20Portrait.jpg?width=800",
+    "imageAlt": "Painting: Arnolfini Portrait",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The School of Athens"
+    ],
+    "kind": "text",
+    "note": "Raphael put Plato and Aristotle at the centre of a Vatican fresco packed with ancient philosophers in Renaissance dress.",
+    "family": "img:art:the-school-of-athens",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "The School of Athens",
+      "The Disputation of the Sacrament",
+      "Parnassus",
+      "The Fire in the Borgo"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sanzio%2001.jpg?width=800",
+    "imageAlt": "Painting: The School of Athens",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Liberty Leading the People"
+    ],
+    "kind": "text",
+    "note": "Delacroix's bare-breasted Liberty on the barricades commemorates the July Revolution of 1830, not 1789.",
+    "family": "img:art:liberty-leading-the-people",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "Liberty Leading the People",
+      "The Raft of the Medusa",
+      "The Death of Marat",
+      "The Third of May 1808"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Eug%C3%A8ne%20Delacroix%20-%20Liberty%20Leading%20the%20People%20%2828th%20July%201830%29%20-%20WGA6177.jpg?width=800",
+    "imageAlt": "Painting: Liberty Leading the People",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "A Sunday Afternoon on the Island of La Grande Jatte",
+      "La Grande Jatte"
+    ],
+    "kind": "text",
+    "note": "Seurat's pointillist park scene took two years of tiny dots and froze a Paris Sunday into geometry.",
+    "family": "img:art:a-sunday-afternoon-on-the-island-of-la-grande-jatte",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "A Sunday Afternoon on the Island of La Grande Jatte",
+      "Bathers at Asnières",
+      "Luncheon of the Boating Party",
+      "Le Déjeuner sur l'herbe"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Georges%20Seurat%20-%20A%20Sunday%20on%20La%20Grande%20Jatte%20--%201884%20-%20Google%20Art%20Project.jpg?width=800",
+    "imageAlt": "Painting: A Sunday Afternoon on the Island of La Grande Jatte",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Ambassadors"
+    ],
+    "kind": "text",
+    "note": "Holbein's two Frenchmen hide a distorted skull that only resolves when you stand to the side.",
+    "family": "img:art:the-ambassadors",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "The Ambassadors",
+      "Arnolfini Portrait",
+      "Las Meninas",
+      "The Night Watch"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hans%20Holbein%20the%20Younger%20-%20The%20Ambassadors%20-%20Google%20Art%20Project.jpg?width=800",
+    "imageAlt": "Painting: The Ambassadors",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Raft of the Medusa"
+    ],
+    "kind": "text",
+    "note": "Géricault turned a real French shipwreck and cannibalism scandal into a vast Romantic history painting.",
+    "family": "img:art:the-raft-of-the-medusa",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "The Raft of the Medusa",
+      "Liberty Leading the People",
+      "The Death of Sardanapalus",
+      "Scene of the Deluge"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/JEAN%20LOUIS%20TH%C3%89ODORE%20G%C3%89RICAULT%20-%20La%20Balsa%20de%20la%20Medusa%20%28Museo%20del%20Louvre%2C%201818-19%29.jpg?width=800",
+    "imageAlt": "Painting: The Raft of the Medusa",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Composition with Red, Blue and Yellow"
+    ],
+    "kind": "text",
+    "note": "Mondrian's grid and primary colours are De Stijl in a nutshell, painted in 1930.",
+    "family": "img:art:composition-with-red--blue-and-yellow",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "Composition with Red, Blue and Yellow",
+      "Broadway Boogie Woogie",
+      "Black Square",
+      "Who's Afraid of Red, Yellow and Blue"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Piet%20Mondriaan%2C%201930%20-%20Mondrian%20Composition%20II%20in%20Red%2C%20Blue%2C%20and%20Yellow.jpg?width=800",
+    "imageAlt": "Painting: Composition with Red, Blue and Yellow",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Son of Man"
+    ],
+    "kind": "text",
+    "note": "Magritte's bowler-hatted man with a hovering green apple hiding the face is a self-portrait of concealment.",
+    "family": "img:art:the-son-of-man",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "The Son of Man",
+      "The Treachery of Images",
+      "Golconda",
+      "The Human Condition"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Son%20of%20Man.jpg?width=800",
+    "imageAlt": "Painting: The Son of Man",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Garden of Earthly Delights"
+    ],
+    "kind": "text",
+    "note": "Bosch's triptych of Paradise, a surreal orgy, and Hell still refuses a single agreed meaning.",
+    "family": "img:art:the-garden-of-earthly-delights",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "The Garden of Earthly Delights",
+      "The Haywain Triptych",
+      "The Last Judgement",
+      "The Temptation of St Anthony"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Garden%20of%20Earthly%20Delights%20by%20Bosch%20High%20Resolution.jpg?width=800",
+    "imageAlt": "Painting: The Garden of Earthly Delights",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Les Demoiselles d'Avignon"
+    ],
+    "kind": "text",
+    "note": "Picasso's 1907 brothel scene, with Iberian and African mask faces, is treated as Cubism's big bang.",
+    "family": "img:art:les-demoiselles-d-avignon",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "Les Demoiselles d'Avignon",
+      "Guernica",
+      "Les Demoiselles de la Seine",
+      "Woman with Pears"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Les%20Demoiselles%20d%27Avignon.jpg?width=800",
+    "imageAlt": "Painting: Les Demoiselles d'Avignon",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Whistler's Mother",
+      "Arrangement in Grey and Black No. 1"
+    ],
+    "kind": "text",
+    "note": "Whistler insisted it was an arrangement in grey and black; the world insisted on calling it his mother.",
+    "family": "img:art:whistler-s-mother",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "Whistler's Mother",
+      "American Gothic",
+      "Portrait of Madame X",
+      "Arrangement in Grey and Black No. 2"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Whistlers%20Mother%20high%20res.jpg?width=800",
+    "imageAlt": "Painting: Whistler's Mother",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Death of Marat"
+    ],
+    "kind": "text",
+    "note": "David painted the murdered revolutionary in his bath as a Jacobin Pietà, the letter from Charlotte Corday still in his hand.",
+    "family": "img:art:the-death-of-marat",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "The Death of Marat",
+      "The Death of Socrates",
+      "The Oath of the Horatii",
+      "Napoleon Crossing the Alps"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques-Louis%20David%20-%20The%20Death%20of%20Marat%20-%20Google%20Cultural%20Institute%202.jpg?width=800",
+    "imageAlt": "Painting: The Death of Marat",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Christina's World"
+    ],
+    "kind": "text",
+    "note": "Wyeth's neighbour Anna Christina Olson crawls through a Maine field toward a grey house; she had a degenerative disease.",
+    "family": "img:art:christina-s-world",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "Christina's World",
+      "Nighthawks",
+      "American Gothic",
+      "Early Sunday Morning"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Christina%27s%20World.jpg?width=800",
+    "imageAlt": "Painting: Christina's World",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Tower of Babel"
+    ],
+    "kind": "text",
+    "note": "Bruegel's unfinished ziggurat is Rome's Colosseum recast as Genesis pride, busy with tiny labourers.",
+    "family": "img:art:the-tower-of-babel",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "The Tower of Babel",
+      "The Hunters in the Snow",
+      "Netherlandish Proverbs",
+      "The Census at Bethlehem"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Pieter%20Bruegel%20the%20Elder%20-%20The%20Tower%20of%20Babel%20%28Vienna%29%20-%20Google%20Art%20Project%20-%20edited.jpg?width=800",
+    "imageAlt": "Painting: The Tower of Babel",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Olympia"
+    ],
+    "kind": "text",
+    "note": "Manet's 1863 nude stares back; the black cat and orchid made a Titian pose into a Paris scandal.",
+    "family": "img:art:olympia",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "Olympia",
+      "Venus of Urbino",
+      "The Birth of Venus",
+      "Grande Odalisque"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Edouard%20Manet%20-%20Olympia%20-%20Google%20Art%20Project.jpg?width=800",
+    "imageAlt": "Painting: Olympia",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Fighting Temeraire"
+    ],
+    "kind": "text",
+    "note": "Turner towed the veteran of Trafalgar to the breaker's yard in a blaze of sunset, sail giving way to steam.",
+    "family": "img:art:the-fighting-temeraire",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "The Fighting Temeraire",
+      "Rain, Steam and Speed",
+      "The Slave Ship",
+      "Snow Storm"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Fighting%20Temeraire.jpg?width=800",
+    "imageAlt": "Painting: The Fighting Temeraire",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Ghent Altarpiece",
+      "The Adoration of the Mystic Lamb",
+      "Het Lam Gods"
+    ],
+    "kind": "text",
+    "note": "Van Eyck's polyptych has been stolen, split, and copied more than almost any work; the Just Judges panel is still missing.",
+    "family": "img:art:ghent-altarpiece",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "Ghent Altarpiece",
+      "Isenheim Altarpiece",
+      "Portinari Altarpiece",
+      "Beaune Altarpiece"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Lamgods%20open.jpg?width=800",
+    "imageAlt": "Painting: Ghent Altarpiece",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Las Hilanderas",
+      "The Fable of Arachne",
+      "The Spinners"
+    ],
+    "kind": "text",
+    "note": "Velázquez stages Arachne's contest with Minerva as a tapestry workshop, a painting about painting.",
+    "family": "img:art:las-hilanderas",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "Las Hilanderas",
+      "Las Meninas",
+      "The Surrender of Breda",
+      "Vulcan's Forge"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Las%20Hilanderas%2C%20by%20Diego%20Vel%C3%A1zquez%2C%20from%20Prado%20in%20Google%20Earth.jpg?width=800",
+    "imageAlt": "Painting: Las Hilanderas",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Isenheim Altarpiece"
+    ],
+    "kind": "text",
+    "note": "Grünewald's crucified Christ, pitted with plague sores, was made for a hospital chapel at Isenheim.",
+    "family": "img:art:isenheim-altarpiece",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "Isenheim Altarpiece",
+      "Ghent Altarpiece",
+      "Beaune Altarpiece",
+      "Portinari Altarpiece"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Grunewald%20Isenheim1.jpg?width=800",
+    "imageAlt": "Painting: Isenheim Altarpiece",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Black Square"
+    ],
+    "kind": "text",
+    "note": "Malevich hung this black-on-white square in the icon corner of a 1915 Petrograd show and called it the zero of painting.",
+    "family": "img:art:black-square",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "Black Square",
+      "White on White",
+      "Composition with Red, Blue and Yellow",
+      "Who's Afraid of Red, Yellow and Blue"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kazimir%20Malevich%2C%201915%2C%20Black%20Suprematic%20Square%2C%20oil%20on%20linen%20canvas%2C%2079.5%20x%2079.5%20cm%2C%20Tretyakov%20Gallery%2C%20Moscow.jpg?width=800",
+    "imageAlt": "Painting: Black Square",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Hay Wain"
+    ],
+    "kind": "text",
+    "note": "Constable's Dedham Vale cart crossing the Stour looked radical in 1821 for being a working landscape, not a history scene.",
+    "family": "img:art:the-hay-wain",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "The Hay Wain",
+      "Salisbury Cathedral from the Meadows",
+      "Flatford Mill",
+      "The Cornfield"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Constable%20The%20Hay%20Wain.jpg?width=800",
+    "imageAlt": "Painting: The Hay Wain",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Where Do We Come From? What Are We? Where Are We Going?"
+    ],
+    "kind": "text",
+    "note": "Gauguin painted this huge Tahitian allegory in 1897 and said he intended it as a last testament.",
+    "family": "img:art:where-do-we-come-from--what-are-we--where-are-we-going",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "Where Do We Come From? What Are We? Where Are We Going?",
+      "Spirit of the Dead Watching",
+      "The Yellow Christ",
+      "Vision After the Sermon"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Gauguin-D%27ou%20venons-nous.jpg?width=800",
+    "imageAlt": "Painting: Where Do We Come From? What Are We? Where Are We Going?",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Sleeping Gypsy"
+    ],
+    "kind": "text",
+    "note": "Rousseau's lion sniffing a sleeping lute-player in the desert is naïve, moonlit, and oddly tender.",
+    "family": "img:art:the-sleeping-gypsy",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "The Sleeping Gypsy",
+      "The Dream",
+      "The Snake Charmer",
+      "Tiger in a Tropical Storm"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Sleeping%20Gypsy.jpg?width=800",
+    "imageAlt": "Painting: The Sleeping Gypsy",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Campbell's Soup Cans",
+      "32 Campbell's Soup Cans"
+    ],
+    "kind": "text",
+    "note": "Warhol's 32 canvases of soup flavours, one per variety, made the supermarket shelf into a museum wall.",
+    "family": "img:art:campbell-s-soup-cans",
+    "subtype": "image-art",
+    "topic": "Art",
+    "choices": [
+      "Campbell's Soup Cans",
+      "Marilyn Diptych",
+      "Brillo Boxes",
+      "Whaam!"
+    ],
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Campbells%20Soup%20Cans%202.jpg?width=800",
+    "imageAlt": "Painting: Campbell's Soup Cans",
+    "imageCredit": "Wikimedia Commons"
+  }
+]

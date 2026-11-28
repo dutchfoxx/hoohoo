@@ -1,6 +1,7 @@
 import {
   MAX_DIFFICULTY,
   type Category,
+  type ImageTopic,
   type MapTopic,
   type Question,
 } from "./types.ts";
@@ -11,6 +12,7 @@ export type PlayMode = "single" | "multi";
 
 export type RoundSettings = {
   categories: Category[];
+  imageTopics: ImageTopic[];
   mapTopics: MapTopic[];
   count: number;
   minDifficulty: number;
@@ -23,17 +25,24 @@ export type RoundSettings = {
 
 export function bucketKey(question: Question): string {
   if (question.category === "Maps") return `Maps:${question.topic ?? question.subtype ?? "maps"}`;
+  if (question.category === "Images") return `Images:${question.topic ?? question.subtype ?? "images"}`;
   return question.category;
 }
 
 export function poolFor(questions: Question[], settings: RoundSettings): Question[] {
   const selected = new Set(settings.categories);
+  const imageTopics = new Set(settings.imageTopics ?? []);
   const topics = new Set(settings.mapTopics);
   const low = Math.min(settings.minDifficulty, settings.maxDifficulty);
   const high = Math.max(settings.minDifficulty, settings.maxDifficulty);
   return questions.filter((question) => {
     if (question.difficulty < low || question.difficulty > high) return false;
-    if (question.category === "Maps") return Boolean(question.topic && topics.has(question.topic));
+    if (question.category === "Maps") {
+      return Boolean(question.topic && topics.has(question.topic as MapTopic));
+    }
+    if (question.category === "Images") {
+      return Boolean(question.topic && imageTopics.has(question.topic as ImageTopic));
+    }
     return selected.has(question.category);
   });
 }
@@ -111,8 +120,8 @@ export function difficultyLabel(level: number): string {
 }
 
 export function subjectLine(question: Question): string {
-  if (question.category === "Maps" && question.topic) {
-    return `Maps · ${question.topic}`;
+  if ((question.category === "Maps" || question.category === "Images") && question.topic) {
+    return `${question.category} · ${question.topic}`;
   }
   return question.category;
 }

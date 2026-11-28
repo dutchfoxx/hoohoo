@@ -147,6 +147,30 @@
   }
 }
 
+.chrome-circle {
+  display: inline-flex;
+  height: 2.75rem;
+  width: 2.75rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  border: 1px solid rgba(244, 236, 223, 0.28);
+  background: rgba(16, 28, 22, 0.55);
+  color: #f4ecdf;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.chrome-circle:hover,
+.chrome-circle[data-open],
+.chrome-circle[data-popup-open],
+.chrome-circle[aria-expanded="true"] {
+  border-color: rgba(226, 196, 138, 0.7);
+  background: rgba(226, 196, 138, 0.16);
+}
+
 .paper {
   background:
     linear-gradient(180deg, rgba(255, 255, 255, 0.45), transparent 30%),
