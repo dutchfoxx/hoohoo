@@ -1398,9 +1398,27 @@ function Start({
   const high = Math.max(settings.minDifficulty, settings.maxDifficulty);
   const deal = pool > 0 ? settings.count : 0;
   const timer = settings.timerSeconds ?? 0;
+  const multi = (settings.playMode ?? "single") === "multi";
+  const startLabel =
+    pool === 0
+      ? "Choose at least one subject"
+      : multi
+        ? startBusy && !hasTable
+          ? "Preparing join QR…"
+          : `Start ${deal} question${deal === 1 ? "" : "s"}`
+        : `Start ${deal} question${deal === 1 ? "" : "s"}`;
 
   return (
     <div className="flex flex-col gap-4">
+      {multi && (table || startBusy) ? (
+        <div className="order-first">
+          {table ?? (
+            <div className="rounded-2xl border border-paper-edge bg-paper p-6 text-sm text-ink-soft">
+              Preparing join QR…
+            </div>
+          )}
+        </div>
+      ) : null}
       <section className="paper rounded-2xl p-4 sm:p-6">
         <div className={SETTINGS_GRID}>
           <Label className={SETTING_LABEL}>Mode</Label>
@@ -1573,22 +1591,17 @@ function Start({
 
         <Button
           type="button"
-          className="mt-6 h-11 w-full gap-2 text-sm sm:text-base"
-          disabled={pool === 0 || (startBusy && !hasTable) || ((settings.playMode ?? "single") === "multi" && !hasTable)}
+          className="mt-6 h-11 w-full gap-2 border-moss bg-moss text-sm text-chalk hover:bg-moss/90 sm:text-base disabled:border-paper-edge disabled:bg-paper-edge disabled:text-ink-soft"
+          disabled={
+            pool === 0 || (startBusy && !hasTable) || (multi && !hasTable)
+          }
           onClick={onStart}
         >
           {pool > 0 ? <Play className="size-4 sm:size-5" aria-hidden /> : null}
-          {pool === 0
-            ? "Choose at least one subject"
-            : (settings.playMode ?? "single") === "multi"
-              ? startBusy && !hasTable
-                ? "Preparing join QR…"
-                : `Start multiplayer with ${deal} question${deal === 1 ? "" : "s"}`
-              : `Start ${deal} question${deal === 1 ? "" : "s"}`}
+          {startLabel}
         </Button>
         {tableError ? <p className="mt-2 text-sm text-claret">{tableError}</p> : null}
       </section>
-      {table}
       <p
         className="picture-credit mt-2 text-right text-[0.6875rem] leading-snug tracking-wide text-ink-soft"
         aria-live="polite"
