@@ -447,6 +447,14 @@ def country_aliases(feature: dict, canonical: str) -> list[str]:
     return out
 
 
+# Same-continent hash picks can leave a hard capital next to famous names.
+# Play feedback: Thimphu was deductible because Nicosia / Islamabad / Beirut
+# are too well known; African level-5 capitals keep all four options obscure.
+CAPITAL_FOIL_OVERRIDES: dict[str, list[str]] = {
+    "BTN": ["Maseru", "Mbabane", "Lilongwe"],
+}
+
+
 def foils(answer_key: str, continent: str, pool: list[tuple[str, str, str]], n: int = 3) -> list[str]:
     rest = [item for item in pool if item[0] != answer_key]
     rest.sort(key=lambda item: hashlib.sha1(f"{answer_key}:{item[0]}".encode()).hexdigest())
@@ -721,7 +729,7 @@ def main() -> None:
             )
 
     for code, name, aliases, difficulty, continent, also in capital_rows:
-        extra = foils(code, continent, capital_pool)
+        extra = CAPITAL_FOIL_OVERRIDES.get(code) or foils(code, continent, capital_pool)
         spec: dict = {"type": "city", "country": code}
         if also:
             spec["also"] = also

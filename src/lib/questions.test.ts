@@ -160,6 +160,15 @@ describe("question bank", () => {
       const atLevel = brands.filter((question) => question.difficulty === level).length;
       assert.ok(atLevel >= 10, `Brands level ${level} has only ${atLevel}`);
     }
+    const thimphu = maps.find((question) => question.family === "maps:capital:btn");
+    assert.ok(thimphu, "Thimphu capital map missing");
+    assert.deepEqual(
+      [...thimphu.choices.slice(1)].sort(),
+      ["Lilongwe", "Maseru", "Mbabane"],
+    );
+    for (const easy of ["Nicosia", "Islamabad", "Beirut"]) {
+      assert.ok(!thimphu.choices.includes(easy), `Thimphu foil still too easy: ${easy}`);
+    }
     const chile = images.find((question) => question.family === "img:flag:cl");
     assert.ok(chile, "Chile flag missing");
     assert.ok(!chile.choices.includes("Texas"), "Chile foil is still a US state");
@@ -240,6 +249,7 @@ describe("question bank", () => {
     atLeast("myth:ratatoskr", 5);
     atLeast("gk:zarf", 5);
     atLeast("treaty:picquigny", 5);
+    atLeast("lit:waste-land", 5);
     atLeast("maps:country:btn", 4);
     atLeast("maps:country:lso", 4);
     atLeast("maps:outline:btn", 4);

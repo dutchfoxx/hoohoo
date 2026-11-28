@@ -11961,7 +11961,7 @@
   {
     "id": "bafabe9c28cb",
     "category": "Literature",
-    "difficulty": 4,
+    "difficulty": 5,
     "prompt": "Which T. S. Eliot poem of 1922 begins 'April is the cruellest month' and ends with 'Shantih shantih shantih'?",
     "answers": [
       "The Waste Land"
@@ -65446,9 +65446,9 @@
     ],
     "choices": [
       "Thimphu",
-      "Nicosia",
-      "Islamabad",
-      "Beirut"
+      "Maseru",
+      "Mbabane",
+      "Lilongwe"
     ],
     "kind": "place",
     "note": "Thimphu is one of the few capitals without a traffic light; a white-gloved officer still directs cars at the main junction.",
