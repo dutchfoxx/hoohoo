@@ -174,8 +174,7 @@
 }
 
 .stake-pill {
-  display: inline-flex;
-  align-items: center;
+  display: inline-block;
   border-radius: 9999px;
   border: 1px solid;
   padding: 0.18rem 0.7rem;
@@ -185,6 +184,7 @@
   letter-spacing: 0.04em;
   line-height: 1.2;
   text-transform: none;
+  white-space: nowrap;
 }
 
 .stake-pill-1 {
