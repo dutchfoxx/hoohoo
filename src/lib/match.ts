@@ -298,10 +298,44 @@ function coreUser(userNorm: string, answerNorm: string, questionNorm: string): s
   return kept.join(" ");
 }
 
-const NUMBER_NOISE = new Set(["about", "approximately", "roughly", "exactly", "around", "just"]);
+const NUMBER_NOISE = new Set([
+  "about",
+  "approximately",
+  "roughly",
+  "exactly",
+  "around",
+  "just",
+  "celsius",
+  "fahrenheit",
+  "degrees",
+  "degree",
+  "percent",
+  "per",
+  "cent",
+]);
+
+const YEAR_ZERO = new Set(["oh", "o", "zero"]);
+
+function normalizeNumberToken(token: string): string {
+  if (token === "fourty") return "forty";
+  return token;
+}
+
+function cleanNumberPhrase(user: string): string {
+  return foldChars(user)
+    .toLowerCase()
+    .replace(/,/g, "")
+    .replace(/[-–—]/g, " ")
+    .replace(/[^a-z0-9]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
 
 function parseNumberWords(phrase: string): number | null {
-  const tokens = phrase.split(" ").filter((token) => token && token !== "and");
+  const tokens = phrase
+    .split(" ")
+    .filter((token) => token && token !== "and")
+    .map(normalizeNumberToken);
   if (tokens.length === 0) return null;
   if (tokens.length === 1 && /^\d+$/.test(tokens[0])) return Number(tokens[0]);
   if (tokens.some((token) => /^\d+$/.test(token))) return null;
@@ -338,13 +372,42 @@ function applySign(value: number | null, user: string): number | null {
   return value;
 }
 
+function parseSpokenYear(phrase: string): number | null {
+  const tokens = phrase.split(" ").filter((token) => token && token !== "and").map(normalizeNumberToken);
+  if (tokens.length === 0) return null;
+
+  if (tokens[0] === "two" && tokens[1] === "thousand") {
+    const tail = tokens.slice(2).join(" ");
+    if (!tail) return 2000;
+    const extra = parseNumberWords(tail);
+    if (extra === null || extra < 0 || extra >= 1000) return null;
+    return 2000 + extra;
+  }
+
+  const full = parseNumberWords(tokens.join(" "));
+  if (full !== null && full >= 1000 && full <= 2999) return full;
+
+  if (tokens.length >= 2) {
+    const headVal = ONES[tokens[0]] ?? TENS[tokens[0]] ?? null;
+    if (headVal === null || headVal < 10 || headVal > 29) return null;
+
+    if (
+      tokens.length >= 3 &&
+      YEAR_ZERO.has(tokens[1]) &&
+      tokens[2] in ONES &&
+      ONES[tokens[2]] < 10
+    ) {
+      return headVal * 100 + ONES[tokens[2]];
+    }
+
+    const tail = parseNumberWords(tokens.slice(1).join(" "));
+    if (tail !== null && tail >= 0 && tail <= 99) return headVal * 100 + tail;
+  }
+  return null;
+}
+
 function parseLooseNumber(user: string, question: string): number | null {
-  const cleaned = foldChars(user)
-    .toLowerCase()
-    .replace(/,/g, "")
-    .replace(/[^a-z0-9]+/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
+  const cleaned = cleanNumberPhrase(user);
   const direct = parseNumberWords(cleaned);
   if (
     direct !== null &&
@@ -379,13 +442,38 @@ function parseLooseNumber(user: string, question: string): number | null {
   return applySign(parseNumberWords(kept.join(" ")), user);
 }
 
+const YEAR_NOISE = new Set([
+  "ad",
+  "bc",
+  "bce",
+  "ce",
+  "circa",
+  "c",
+  "around",
+  "about",
+  "in",
+  "year",
+  "the",
+]);
+
 function extractYears(user: string): number[] {
   const spaced = user.replace(/[^\d]+/g, " ").trim();
-  if (!spaced) return [];
-  return spaced
-    .split(/\s+/)
-    .filter((part) => /^\d{3,4}$/.test(part))
-    .map(Number);
+  if (spaced) {
+    const fromDigits = spaced
+      .split(/\s+/)
+      .filter((part) => /^\d{3,4}$/.test(part))
+      .map(Number);
+    if (fromDigits.length > 0) return fromDigits;
+  }
+
+  const kept = cleanNumberPhrase(user)
+    .split(" ")
+    .filter(
+      (token) =>
+        token && !YEAR_NOISE.has(token) && !NUMBER_NOISE.has(token) && !ARTICLES.has(token),
+    );
+  const spoken = parseSpokenYear(kept.join(" "));
+  return spoken !== null ? [spoken] : [];
 }
 
 const SUBSCRIPTS = "₀₁₂₃₄₅₆₇₈₉";
