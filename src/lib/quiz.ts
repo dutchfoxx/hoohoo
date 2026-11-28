@@ -91,10 +91,10 @@ export function dealRound(
   return picked;
 }
 
-export function scoreLine(correct: number, total: number): string {
-  if (total <= 0) return "No questions in that mix.";
-  const ratio = correct / total;
-  if (ratio === 1) return "Full marks. The bar is buying.";
+export function scoreLine(earned: number, available: number): string {
+  if (available <= 0) return "No questions in that mix.";
+  const ratio = earned / available;
+  if (earned >= available) return "Full marks. The bar is buying.";
   if (ratio >= 0.8) return "A formidable round.";
   if (ratio >= 0.6) return "Respectable. Stay for the next one.";
   if (ratio >= 0.4) return "Halfway to glory.";

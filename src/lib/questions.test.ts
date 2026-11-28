@@ -13,10 +13,10 @@ const questions = JSON.parse(
 const publicRoot = join(dirname(fileURLToPath(import.meta.url)), "../../public");
 
 describe("question bank", () => {
-  it("has 500 general questions and a large Maps bank, ranked 1 to 5", () => {
+  it("has at least 500 general questions and a large Maps bank, ranked 1 to 5", () => {
     const general = questions.filter((question) => question.category !== "Maps");
     const maps = questions.filter((question) => question.category === "Maps");
-    assert.equal(general.length, 500);
+    assert.ok(general.length >= 500, `general bank has only ${general.length}`);
     assert.ok(maps.length >= 400, `Maps has only ${maps.length} questions`);
     const ids = new Set(questions.map((question) => question.id));
     assert.equal(ids.size, questions.length);
@@ -45,7 +45,7 @@ describe("question bank", () => {
     for (const category of GENERAL_CATEGORIES) {
       const inCategory = questions.filter((question) => question.category === category);
       assert.ok(
-        inCategory.length >= 33 && inCategory.length <= 34,
+        inCategory.length >= 33,
         `${category} has ${inCategory.length} questions`,
       );
       for (const level of [1, 2, 3, 4, 5]) {
@@ -81,6 +81,7 @@ describe("question bank", () => {
     atMost("lit:sherlock", 1);
     atMost("mus:queen", 1);
     atMost("food:guacamole", 1);
+    atMost("treaty:versailles", 1);
     atMost("maps:country:ita", 1);
     atMost("maps:outline:ita", 1);
     atMost("maps:lake:lake-baikal", 1);
@@ -91,6 +92,7 @@ describe("question bank", () => {
     atLeast("math:banach-tarski", 5);
     atLeast("myth:ratatoskr", 5);
     atLeast("gk:zarf", 5);
+    atLeast("treaty:picquigny", 5);
     atLeast("maps:country:btn", 4);
     atLeast("maps:country:lso", 4);
     atLeast("maps:outline:btn", 4);
@@ -197,7 +199,7 @@ describe("question bank", () => {
     );
 
     const mixed = {
-      categories: ["General Knowledge" as const],
+      categories: ["Miscellaneous" as const],
       mapTopics: [] as (typeof MAP_TOPICS)[number][],
       count: 10,
       minDifficulty: 1,
@@ -240,7 +242,7 @@ describe("question bank", () => {
 function card(id: string, subtype?: string): Question {
   return {
     id,
-    category: "General Knowledge",
+    category: "Miscellaneous",
     difficulty: 4,
     prompt: `${id}?`,
     answers: ["x"],

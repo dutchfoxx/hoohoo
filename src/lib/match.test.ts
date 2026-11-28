@@ -6,7 +6,7 @@ import type { Question } from "./types.ts";
 function question(partial: Partial<Question> & Pick<Question, "prompt" | "answers">): Question {
   return {
     id: "t",
-    category: "General Knowledge",
+    category: "Miscellaneous",
     difficulty: 1,
     kind: "text",
     ...partial,

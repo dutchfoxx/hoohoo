@@ -557,5 +557,176 @@
       "Skolem paradox",
       "Russell's paradox"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "How many degrees are there in a full turn of a circle?",
+    "answers": [
+      "360"
+    ],
+    "kind": "number",
+    "note": "Babylonian base-60 and a roughly 360-day year are the usual explanations. Mathematicians would have been fine with 400 gradians.",
+    "family": "math:circle-360",
+    "choices": [
+      "360",
+      "180",
+      "90",
+      "400"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is the positive number which, multiplied by itself, equals 9?",
+    "answers": [
+      "3",
+      "three"
+    ],
+    "kind": "number",
+    "note": "The principal square root is the non-negative one, so −3 sits in the corner and is not invited.",
+    "family": "math:square-root-9",
+    "choices": [
+      "3",
+      "6",
+      "9",
+      "1"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What name is given to a whole number greater than 1 whose only positive divisors are 1 and itself?",
+    "answers": [
+      "Prime number",
+      "prime",
+      "a prime"
+    ],
+    "kind": "text",
+    "note": "Euclid proved there are infinitely many. The hunt for the next huge one is now a hobby that needs a data centre.",
+    "family": "math:prime",
+    "choices": [
+      "Prime number",
+      "Composite number",
+      "Even number",
+      "Perfect number"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What name is given to a quantity larger than any finite number, often written as a sideways eight?",
+    "answers": [
+      "Infinity"
+    ],
+    "kind": "text",
+    "note": "John Wallis introduced the symbol in 1655. Cantor later showed that some infinities are ruder than others.",
+    "family": "math:infinity",
+    "choices": [
+      "Infinity",
+      "Aleph",
+      "Omega",
+      "Pi"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which triangular array of binomial coefficients is named after a French mathematician, though the Chinese knew it earlier?",
+    "answers": [
+      "Pascal's triangle",
+      "Pascal triangle"
+    ],
+    "kind": "text",
+    "note": "Yang Hui's version is from the thirteenth century. Pascal's treatise made the binomial pattern a European celebrity.",
+    "family": "math:pascal-triangle",
+    "choices": [
+      "Pascal's triangle",
+      "Sierpiński triangle",
+      "Tartaglia's triangle",
+      "Fibonacci spiral"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which symbol, the letter i in most textbooks, stands for the square root of minus one?",
+    "answers": [
+      "i",
+      "the imaginary unit"
+    ],
+    "kind": "formula",
+    "note": "Engineers sometimes use j because i already meant current. Either way, it stopped quadratic equations running out of answers.",
+    "family": "math:imaginary-i",
+    "choices": [
+      "i",
+      "e",
+      "π",
+      "n"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which German mathematician's unproved hypothesis says that the interesting zeros of the zeta function all have real part 1/2?",
+    "answers": [
+      "Bernhard Riemann",
+      "Riemann"
+    ],
+    "kind": "name",
+    "note": "A million-dollar Clay prize still sits on it. The prime-number theorem is the little brother that did get proved.",
+    "family": "math:riemann",
+    "choices": [
+      "Bernhard Riemann",
+      "David Hilbert",
+      "G. H. Hardy",
+      "Atle Selberg"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Scottish mathematician popularised logarithms in 1614, turning multiplication into addition for generations of navigators?",
+    "answers": [
+      "John Napier",
+      "Napier"
+    ],
+    "kind": "name",
+    "note": "His 'Napier's bones' were ivory rods for multiplying. He also dabbled in apocalypse timelines, as one does in 1614.",
+    "family": "math:napier",
+    "choices": [
+      "John Napier",
+      "Henry Briggs",
+      "William Oughtred",
+      "John Wallis"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which logician's incompleteness theorems showed that any rich enough formal system contains true statements it cannot prove?",
+    "answers": [
+      "Kurt Gödel",
+      "Gödel",
+      "Godel"
+    ],
+    "kind": "name",
+    "note": "He coded statements as numbers and built a sentence that says 'this sentence is not provable'. Then he worried about refrigerators.",
+    "family": "math:goedel",
+    "choices": [
+      "Kurt Gödel",
+      "Alfred Tarski",
+      "Alonzo Church",
+      "Alan Turing"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which hypothesis, shown independent of standard set theory, says there is no set whose size sits between the integers and the reals?",
+    "answers": [
+      "Continuum hypothesis",
+      "the continuum hypothesis",
+      "CH"
+    ],
+    "kind": "text",
+    "note": "Gödel showed you cannot disprove it from ZFC; Cohen showed you cannot prove it either. Set theorists have been choosing sides since.",
+    "family": "math:continuum",
+    "choices": [
+      "Continuum hypothesis",
+      "Axiom of choice",
+      "Generalised continuum hypothesis",
+      "Suslin's problem"
+    ]
   }
 ]

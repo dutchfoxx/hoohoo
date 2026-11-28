@@ -555,5 +555,174 @@
       "Project Xanadu",
       "Knowledge Navigator"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which search engine, launched in 1998 by Larry Page and Sergey Brin, became the web's default front door?",
+    "answers": [
+      "Google"
+    ],
+    "kind": "text",
+    "note": "It started as a Stanford research project named after a misspelling of googol. The garage in Menlo Park is now a museum piece.",
+    "family": "tech:google",
+    "choices": [
+      "Google",
+      "Yahoo",
+      "AltaVista",
+      "Bing"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What name is given to the family of cables and ports that replaced a jungle of printer and mouse plugs?",
+    "answers": [
+      "USB",
+      "Universal Serial Bus"
+    ],
+    "kind": "short",
+    "note": "The connector that only goes in the third way is a folk legend with a grain of truth. USB-C finally called the bluff.",
+    "family": "tech:usb",
+    "choices": [
+      "USB",
+      "HDMI",
+      "VGA",
+      "SCSI"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What name is given to the electronic messages that Ray Tomlinson first sent between computers in 1971, using the @ sign?",
+    "answers": [
+      "Email",
+      "e-mail",
+      "electronic mail"
+    ],
+    "kind": "text",
+    "note": "He picked @ because it was unlikely to appear in a person's name. We have been shouting at inboxes ever since.",
+    "family": "tech:email",
+    "choices": [
+      "Email",
+      "Usenet",
+      "IRC",
+      "FTP"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which semiconductor device, invented at Bell Labs in 1947, replaced valves and made modern computers possible?",
+    "answers": [
+      "Transistor"
+    ],
+    "kind": "text",
+    "note": "Bardeen, Brattain and Shockley won the Nobel. Shockley then went to California and, accidentally, helped start Silicon Valley.",
+    "family": "tech:transistor",
+    "choices": [
+      "Transistor",
+      "Capacitor",
+      "Vacuum tube",
+      "Relay"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which British mathematician proposed a test of machine intelligence and was later persecuted for his homosexuality?",
+    "answers": [
+      "Alan Turing",
+      "Turing"
+    ],
+    "kind": "name",
+    "note": "The Imitation Game is a later nickname. He also broke Lorenz ciphers at Bletchley and sketched a stored-program computer.",
+    "family": "tech:turing",
+    "choices": [
+      "Alan Turing",
+      "John von Neumann",
+      "Alonzo Church",
+      "Claude Shannon"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What everyday name is given to wireless local networking based on the IEEE 802.11 standards?",
+    "answers": [
+      "Wi-Fi",
+      "Wifi",
+      "WiFi",
+      "wireless fidelity"
+    ],
+    "kind": "text",
+    "note": "The name is a made-up brand, not short for wireless fidelity, however many brochures claim otherwise.",
+    "family": "tech:wifi",
+    "choices": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Ethernet",
+      "NFC"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1940s American machine, filling a room at the University of Pennsylvania, is often called the first general-purpose electronic computer?",
+    "answers": [
+      "ENIAC"
+    ],
+    "kind": "text",
+    "note": "Programmers including Kay McNulty and Betty Jennings literally rewired it. The press called them operators; they were not.",
+    "family": "tech:eniac",
+    "choices": [
+      "ENIAC",
+      "Colossus",
+      "UNIVAC",
+      "EDVAC"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which method of chopping data into addressed chunks, pioneered by Paul Baran and Donald Davies, underpins the internet?",
+    "answers": [
+      "Packet switching",
+      "packet-switched networking"
+    ],
+    "kind": "text",
+    "note": "Circuit switching kept a whole line open. Packets wander, reassemble, and occasionally vanish into a black hole called the network.",
+    "family": "tech:packet-switching",
+    "choices": [
+      "Packet switching",
+      "Circuit switching",
+      "Message switching",
+      "Token ring"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Bletchley Park machine, designed by Tommy Flowers, broke Lorenz-encrypted teleprinter traffic in 1943–44?",
+    "answers": [
+      "Colossus"
+    ],
+    "kind": "text",
+    "note": "It was secret for decades, which is why ENIAC got the public credit. Flowers was told to smash the blueprints.",
+    "family": "tech:colossus",
+    "choices": [
+      "Colossus",
+      "ENIAC",
+      "Bombe",
+      "Heath Robinson"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Charles Babbage design, never fully built in his lifetime, was a mechanical calculator for polynomial tables?",
+    "answers": [
+      "Difference Engine",
+      "the Difference Engine"
+    ],
+    "kind": "text",
+    "note": "The Science Museum later built one to his drawings. It works. The unfinished Analytical Engine is the one that would have been a computer.",
+    "family": "tech:difference-engine",
+    "choices": [
+      "Difference Engine",
+      "Analytical Engine",
+      "Pascaline",
+      "Stepped Reckoner"
+    ]
   }
 ]

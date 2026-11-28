@@ -574,5 +574,175 @@
       "Agnès Varda",
       "Jacqueline Audry"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which 1942 film ends with Rick telling Louis that this is the beginning of a beautiful friendship, in a foggy Moroccan airport?",
+    "answers": [
+      "Casablanca"
+    ],
+    "kind": "text",
+    "note": "Ingrid Bergman never knew, take to take, whether Ilsa would stay with Rick or leave with Laszlo. It shows.",
+    "family": "film:casablanca",
+    "choices": [
+      "Casablanca",
+      "The Maltese Falcon",
+      "Notorious",
+      "To Have and Have Not"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which 1982 Steven Spielberg film follows a stranded extra-terrestrial who wants to phone home?",
+    "answers": [
+      "E.T. the Extra-Terrestrial",
+      "E.T.",
+      "ET",
+      "E.T. the Extra Terrestrial"
+    ],
+    "kind": "text",
+    "note": "The government agents were recut in a later edition to hold walkie-talkies instead of guns, a change Spielberg later reversed.",
+    "family": "film:et",
+    "choices": [
+      "E.T. the Extra-Terrestrial",
+      "Close Encounters of the Third Kind",
+      "Starman",
+      "The Iron Giant"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Quentin Tarantino film interleaves a briefcase, a dance contest and a very bad day for a boxer named Butch?",
+    "answers": [
+      "Pulp Fiction"
+    ],
+    "kind": "text",
+    "note": "The briefcase contents are never shown. Rumours say it is Marcellus Wallace's soul, or just a lightbulb. Tarantino will not say.",
+    "family": "film:pulp-fiction",
+    "choices": [
+      "Pulp Fiction",
+      "Reservoir Dogs",
+      "Jackie Brown",
+      "Kill Bill"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 1981 Steven Spielberg adventure sends Harrison Ford after the Ark of the Covenant ahead of the Nazis?",
+    "answers": [
+      "Raiders of the Lost Ark",
+      "Indiana Jones and the Raiders of the Lost Ark",
+      "Raiders"
+    ],
+    "kind": "text",
+    "note": "The boulder was a fibreglass prop. Ford's real-life bullwhip practice and a bout of dysentery shaped several gags.",
+    "family": "film:raiders",
+    "choices": [
+      "Raiders of the Lost Ark",
+      "Temple of Doom",
+      "The Last Crusade",
+      "Kingdom of the Crystal Skull"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1958 Alfred Hitchcock film sends James Stewart's acrophobic detective up a mission tower after Kim Novak?",
+    "answers": [
+      "Vertigo"
+    ],
+    "kind": "text",
+    "note": "It flopped, then spent decades climbing Sight and Sound's poll until it briefly knocked Citizen Kane off the top.",
+    "family": "film:vertigo",
+    "choices": [
+      "Vertigo",
+      "Rear Window",
+      "North by Northwest",
+      "Psycho"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1968 Stanley Kubrick film cuts from a thrown bone to an orbiting satellite and never bothers to explain HAL's murder spree in words?",
+    "answers": [
+      "2001: A Space Odyssey",
+      "2001",
+      "Two Thousand and One"
+    ],
+    "kind": "text",
+    "note": "Ligeti and Strauss do most of the talking. Clarke's companion novel is chatty; the film prefers the silent treatment.",
+    "family": "film:2001",
+    "choices": [
+      "2001: A Space Odyssey",
+      "A Clockwork Orange",
+      "Solaris",
+      "Silent Running"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1950 Akira Kurosawa film tells one crime through several contradictory witnesses and gave English a word for that trick?",
+    "answers": [
+      "Rashomon"
+    ],
+    "kind": "text",
+    "note": "The woodcutter, the bandit, the wife and the dead man via a medium all disagree. Courtrooms have been quoting it ever since.",
+    "family": "film:rashomon",
+    "choices": [
+      "Rashomon",
+      "Seven Samurai",
+      "Yojimbo",
+      "Throne of Blood"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1982 Werner Herzog film dragged a steamship over a Peruvian hill because the hero wanted to build an opera house in the jungle?",
+    "answers": [
+      "Fitzcarraldo"
+    ],
+    "kind": "text",
+    "note": "Herzog used a real ship and a real hill. Klaus Kinski screamed, the extras mutinied, and the documentary Burden of Dreams is almost better.",
+    "family": "film:fitzcarraldo",
+    "choices": [
+      "Fitzcarraldo",
+      "Aguirre, the Wrath of God",
+      "The Mission",
+      "Apocalypse Now"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1929 Luis Buñuel and Salvador Dalí short opens with a razor slicing an eyeball and never quite becomes a plot?",
+    "answers": [
+      "Un Chien Andalou",
+      "Un chien andalou",
+      "An Andalusian Dog"
+    ],
+    "kind": "text",
+    "note": "They wrote it by telling each other dreams and cutting anything that made sense. Sixteen minutes of that policy.",
+    "family": "film:chien-andalou",
+    "choices": [
+      "Un Chien Andalou",
+      "L'Âge d'Or",
+      "Entr'acte",
+      "Ballet Mécanique"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1975 Chantal Akerman film watches a Belgian widow make veal, peel potatoes and then, almost casually, commit a murder?",
+    "answers": [
+      "Jeanne Dielman",
+      "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles"
+    ],
+    "kind": "text",
+    "note": "At 201 minutes of real-time housework it topped Sight and Sound's 2022 poll, to the surprise of people who like plot.",
+    "family": "film:jeanne-dielman",
+    "choices": [
+      "Jeanne Dielman",
+      "News from Home",
+      "Beau Travail",
+      "Cléo from 5 to 7"
+    ]
   }
 ]

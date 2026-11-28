@@ -642,6 +642,205 @@
     "family": "geo:bir-tawil"
   },
   {
+    "id": "2978fb649ef2",
+    "category": "Geography",
+    "difficulty": 1,
+    "prompt": "Which African river is widely treated as the world's longest, flowing north into the Mediterranean?",
+    "answers": [
+      "Nile",
+      "The Nile",
+      "River Nile",
+      "Nile River"
+    ],
+    "choices": [
+      "Nile",
+      "Congo",
+      "Niger",
+      "Zambezi"
+    ],
+    "kind": "place",
+    "note": "The Nile–Amazon length argument will never die, but school atlases still give the Nile the crown.",
+    "family": "geo:nile",
+    "subtype": "which african *"
+  },
+  {
+    "id": "60a2a5da202c",
+    "category": "Geography",
+    "difficulty": 1,
+    "prompt": "Which desert is the world's largest hot desert, stretching across North Africa?",
+    "answers": [
+      "Sahara",
+      "The Sahara",
+      "Sahara Desert"
+    ],
+    "choices": [
+      "Sahara",
+      "Gobi",
+      "Kalahari",
+      "Arabian"
+    ],
+    "kind": "place",
+    "note": "Antarctica is larger, but it is cold; the Sahara is the giant made of sand, rock and the odd surprising lake bed.",
+    "family": "geo:sahara"
+  },
+  {
+    "id": "5d2ee13e8b39",
+    "category": "Geography",
+    "difficulty": 2,
+    "prompt": "Which mountain range runs the length of western South America?",
+    "answers": [
+      "Andes",
+      "The Andes",
+      "Andean range"
+    ],
+    "choices": [
+      "Andes",
+      "Rockies",
+      "Sierra Madre",
+      "Brazilian Highlands"
+    ],
+    "kind": "place",
+    "note": "They are the longest continental mountain range on Earth, and home to the highest peaks outside Asia.",
+    "family": "geo:andes"
+  },
+  {
+    "id": "66cc2bb90eb9",
+    "category": "Geography",
+    "difficulty": 2,
+    "prompt": "Which hypersaline lake between Israel, Jordan and the West Bank is Earth's lowest point on land?",
+    "answers": [
+      "Dead Sea",
+      "The Dead Sea"
+    ],
+    "choices": [
+      "Dead Sea",
+      "Caspian Sea",
+      "Sea of Galilee",
+      "Great Salt Lake"
+    ],
+    "kind": "place",
+    "note": "You float without trying, and the shore sits more than 400 metres below sea level and is still dropping.",
+    "family": "geo:dead-sea"
+  },
+  {
+    "id": "04e4fa191c3c",
+    "category": "Geography",
+    "difficulty": 3,
+    "prompt": "Which landlocked sea, really a giant lake, is the largest inland body of water on Earth?",
+    "answers": [
+      "Caspian Sea",
+      "The Caspian",
+      "Caspian"
+    ],
+    "choices": [
+      "Caspian Sea",
+      "Black Sea",
+      "Aral Sea",
+      "Lake Superior"
+    ],
+    "kind": "place",
+    "note": "Five countries share its shores, and they have spent decades arguing whether it counts as a sea or a lake for oil rights.",
+    "family": "geo:caspian"
+  },
+  {
+    "id": "806e6e5565b6",
+    "category": "Geography",
+    "difficulty": 3,
+    "prompt": "Which strait at the southern tip of South America was Magellan's cramped shortcut from Atlantic to Pacific?",
+    "answers": [
+      "Strait of Magellan",
+      "Magellan Strait",
+      "Magellan's Strait"
+    ],
+    "choices": [
+      "Strait of Magellan",
+      "Drake Passage",
+      "Beagle Channel",
+      "Strait of Gibraltar"
+    ],
+    "kind": "place",
+    "note": "It is safer than Cape Horn in theory, but the channels are so twisty that clipper captains still often preferred the cape.",
+    "family": "geo:magellan-strait"
+  },
+  {
+    "id": "4065c954e2e3",
+    "category": "Geography",
+    "difficulty": 4,
+    "prompt": "Which African great lake is the world's second-largest freshwater lake by surface area?",
+    "answers": [
+      "Lake Victoria",
+      "Victoria",
+      "Victoria Nyanza"
+    ],
+    "choices": [
+      "Lake Victoria",
+      "Lake Tanganyika",
+      "Lake Malawi",
+      "Lake Chad"
+    ],
+    "kind": "place",
+    "note": "Named by Speke for a queen who never saw it, it feeds the White Nile and sits across Tanzania, Uganda and Kenya.",
+    "family": "geo:victoria",
+    "subtype": "which african *"
+  },
+  {
+    "id": "8202066b686f",
+    "category": "Geography",
+    "difficulty": 4,
+    "prompt": "Which tropic line, at about 23.5 degrees south, marks the southern edge of the tropics?",
+    "answers": [
+      "Tropic of Capricorn",
+      "Capricorn"
+    ],
+    "choices": [
+      "Tropic of Capricorn",
+      "Tropic of Cancer",
+      "Equator",
+      "Antarctic Circle"
+    ],
+    "kind": "text",
+    "note": "In December the noon sun sits overhead here; the goat in the name is the zodiac, not Australian livestock.",
+    "family": "geo:capricorn"
+  },
+  {
+    "id": "69e0e624d518",
+    "category": "Geography",
+    "difficulty": 5,
+    "prompt": "Which Venezuelan river is South America's third-longest and still the namesake of a whole basin of tepuis?",
+    "answers": [
+      "Orinoco",
+      "Orinoco River",
+      "The Orinoco"
+    ],
+    "choices": [
+      "Orinoco",
+      "Paraná",
+      "São Francisco",
+      "Magdalena"
+    ],
+    "kind": "place",
+    "note": "A natural channel, the Casiquiare, leaks Orinoco water into the Amazon, so the two basins are not quite separate.",
+    "family": "geo:orinoco"
+  },
+  {
+    "id": "a6d1bf9db3aa",
+    "category": "Geography",
+    "difficulty": 5,
+    "prompt": "What nickname is given to the point at latitude 0, longitude 0 in the Gulf of Guinea, a cartographers' joke with a weather buoy?",
+    "answers": [
+      "Null Island"
+    ],
+    "choices": [
+      "Null Island",
+      "Point Nemo",
+      "Bouvet Island",
+      "Saint Helena"
+    ],
+    "kind": "place",
+    "note": "No island exists there. GIS software parks bad coordinates on this phantom, which then shows up on maps as if it were real.",
+    "family": "geo:null-island"
+  },
+  {
     "id": "0a24b1d62145",
     "category": "History",
     "difficulty": 1,
@@ -678,7 +877,8 @@
     ],
     "kind": "year",
     "note": "Neil Armstrong stepped onto the Sea of Tranquillity on 20 July 1969.",
-    "family": "hist:apollo11"
+    "family": "hist:apollo11",
+    "subtype": "year"
   },
   {
     "id": "df1483e69e7f",
@@ -794,7 +994,8 @@
     ],
     "kind": "year",
     "note": "King Harold II had marched south after defeating a Viking invasion at Stamford Bridge less than three weeks earlier.",
-    "family": "hist:hastings"
+    "family": "hist:hastings",
+    "subtype": "year"
   },
   {
     "id": "1ada57045763",
@@ -1186,25 +1387,6 @@
     "family": "hist:cleveland"
   },
   {
-    "id": "caa31636efab",
-    "category": "History",
-    "difficulty": 4,
-    "prompt": "Which 1814 treaty signed in a Belgian city formally ended the War of 1812 between Britain and the United States?",
-    "answers": [
-      "Treaty of Ghent",
-      "Ghent"
-    ],
-    "choices": [
-      "Treaty of Ghent",
-      "Treaty of Brussels",
-      "Treaty of Antwerp",
-      "Treaty of Bruges"
-    ],
-    "kind": "text",
-    "note": "News travelled so slowly across the Atlantic that the Battle of New Orleans was fought two weeks after peace was signed.",
-    "family": "hist:ghent"
-  },
-  {
     "id": "6608571d7c4f",
     "category": "History",
     "difficulty": 4,
@@ -1299,6 +1481,996 @@
     "note": "Modenese soldiers raided Bologna's central well for the bucket as a cheeky trophy during a wider Guelph-versus-Ghibelline feud.",
     "family": "hist:war-of-the-bucket",
     "subtype": "which italian *"
+  },
+  {
+    "id": "d7c72b262e83",
+    "category": "History",
+    "difficulty": 1,
+    "prompt": "Which 1805 naval battle saw Nelson die aboard HMS Victory after defeating the combined French and Spanish fleets?",
+    "answers": [
+      "Trafalgar",
+      "Battle of Trafalgar",
+      "Cape Trafalgar"
+    ],
+    "choices": [
+      "Trafalgar",
+      "Nile",
+      "Jutland",
+      "Copenhagen"
+    ],
+    "kind": "text",
+    "note": "His body came home pickled in brandy. The column in London still has him looking permanently south.",
+    "family": "hist:trafalgar"
+  },
+  {
+    "id": "71f8bef16c01",
+    "category": "History",
+    "difficulty": 1,
+    "prompt": "In which year did the Great Fire of London destroy much of the medieval City?",
+    "answers": [
+      "1666"
+    ],
+    "choices": [
+      "1666",
+      "1665",
+      "1642",
+      "1688"
+    ],
+    "kind": "year",
+    "note": "It started in a Pudding Lane bakery and, grimly, followed a year after the city's last great plague outbreak.",
+    "family": "hist:great-fire",
+    "subtype": "year"
+  },
+  {
+    "id": "badbcaa2f1bf",
+    "category": "History",
+    "difficulty": 2,
+    "prompt": "In which year did Christopher Columbus first make landfall in the Caribbean, on an island he named San Salvador?",
+    "answers": [
+      "1492"
+    ],
+    "choices": [
+      "1492",
+      "1488",
+      "1519",
+      "1588"
+    ],
+    "kind": "year",
+    "note": "He died still insisting he had found the edge of Asia. The people already living there were not consulted.",
+    "family": "hist:columbus",
+    "subtype": "year"
+  },
+  {
+    "id": "71e4df9040f0",
+    "category": "History",
+    "difficulty": 2,
+    "prompt": "Which 1815 battle ended Napoleon's rule for good, fought in fields south of Brussels?",
+    "answers": [
+      "Waterloo",
+      "Battle of Waterloo"
+    ],
+    "choices": [
+      "Waterloo",
+      "Austerlitz",
+      "Leipzig",
+      "Borodino"
+    ],
+    "kind": "text",
+    "note": "Wellington called it a close-run thing. Blücher's Prussians arriving late afternoon turned close-run into decisive.",
+    "family": "hist:waterloo"
+  },
+  {
+    "id": "107d45ee9e2a",
+    "category": "History",
+    "difficulty": 3,
+    "prompt": "Which 1773 protest in Boston Harbour saw colonists dump a taxed cargo overboard dressed, poorly, as Mohawk warriors?",
+    "answers": [
+      "Boston Tea Party",
+      "The Boston Tea Party"
+    ],
+    "choices": [
+      "Boston Tea Party",
+      "Boston Massacre",
+      "Stamp Act Congress",
+      "Whiskey Rebellion"
+    ],
+    "kind": "text",
+    "note": "The tea was East India Company stock. Britain answered with the Coercive Acts, which rather missed the mood.",
+    "family": "hist:boston-tea"
+  },
+  {
+    "id": "baf857ecc316",
+    "category": "History",
+    "difficulty": 3,
+    "prompt": "Which French queen, wife of Louis XVI, was guillotined in 1793 after the Revolution turned on the monarchy?",
+    "answers": [
+      "Marie Antoinette",
+      "Marie-Antoinette"
+    ],
+    "choices": [
+      "Marie Antoinette",
+      "Joséphine de Beauharnais",
+      "Madame de Pompadour",
+      "Catherine de' Medici"
+    ],
+    "kind": "name",
+    "note": "The 'let them eat cake' line is almost certainly later gossip. The diamond necklace affair did her real damage.",
+    "family": "hist:marie-antoinette",
+    "subtype": "which french *"
+  },
+  {
+    "id": "5cb5ec00a8fd",
+    "category": "History",
+    "difficulty": 4,
+    "prompt": "Which embroidered cloth, probably made in the 1070s, is the great pictorial record of the Norman Conquest?",
+    "answers": [
+      "Bayeux Tapestry",
+      "the Bayeux Tapestry",
+      "Bayeux embroidery"
+    ],
+    "choices": [
+      "Bayeux Tapestry",
+      "Overlord embroidery",
+      "Unicorn Tapestries",
+      "Prestonpans Tapestry"
+    ],
+    "kind": "text",
+    "note": "It is embroidery, not a tapestry, about 70 metres long, and ends just as the Normans start to feast. The finale is missing.",
+    "family": "hist:bayeux"
+  },
+  {
+    "id": "0c1780ad990d",
+    "category": "History",
+    "difficulty": 4,
+    "prompt": "Which 216 BC battle saw Hannibal encircle and destroy a far larger Roman army in Apulia?",
+    "answers": [
+      "Cannae",
+      "Battle of Cannae"
+    ],
+    "choices": [
+      "Cannae",
+      "Zama",
+      "Lake Trasimene",
+      "Trebia"
+    ],
+    "kind": "text",
+    "note": "It remains the textbook double envelopment. Rome lost perhaps 50,000 men in an afternoon and still refused to surrender.",
+    "family": "hist:cannae"
+  },
+  {
+    "id": "7d8bcef721d5",
+    "category": "History",
+    "difficulty": 5,
+    "prompt": "Which 1518 outbreak in Strasbourg saw crowds dance for weeks, some until they collapsed, in a still-unexplained mania?",
+    "answers": [
+      "Dancing Plague",
+      "Dancing Plague of 1518",
+      "dancing mania"
+    ],
+    "choices": [
+      "Dancing Plague",
+      "Black Death",
+      "Great Fear",
+      "St Vitus' dance"
+    ],
+    "kind": "text",
+    "note": "City fathers hired musicians, thinking more music would help. It did not. Ergot, stress, or mass psychogenic illness are the usual suspects.",
+    "family": "hist:dancing-plague"
+  },
+  {
+    "id": "56ee4c3e54b7",
+    "category": "History",
+    "difficulty": 5,
+    "prompt": "Which Roman year, AD 69, saw Galba, Otho, Vitellius and Vespasian all hold the imperial title in turn?",
+    "answers": [
+      "Year of the Four Emperors",
+      "the Year of the Four Emperors",
+      "AD 69"
+    ],
+    "choices": [
+      "Year of the Four Emperors",
+      "Year of the Five Emperors",
+      "Year of the Six Emperors",
+      "Crisis of the Third Century"
+    ],
+    "kind": "text",
+    "note": "Nero's suicide the year before left a vacuum. Vespasian won, founded the Flavian dynasty, and started the Colosseum.",
+    "family": "hist:four-emperors"
+  },
+  {
+    "id": "a9c171f72f70",
+    "category": "Treaties",
+    "difficulty": 1,
+    "prompt": "Which 1919 treaty formally ended the First World War with Germany?",
+    "answers": [
+      "Treaty of Versailles",
+      "Versailles"
+    ],
+    "choices": [
+      "Treaty of Versailles",
+      "Treaty of Paris",
+      "Treaty of Utrecht",
+      "Treaty of Ghent"
+    ],
+    "kind": "text",
+    "note": "Germany signed in the Hall of Mirrors at Versailles, the same gallery where the German Empire had been proclaimed in 1871.",
+    "family": "treaty:versailles"
+  },
+  {
+    "id": "0033849965d9",
+    "category": "Treaties",
+    "difficulty": 1,
+    "prompt": "Which 1494 treaty divided the newly explored world between Spain and Portugal along a meridian in the Atlantic?",
+    "answers": [
+      "Treaty of Tordesillas",
+      "Tordesillas"
+    ],
+    "choices": [
+      "Treaty of Tordesillas",
+      "Treaty of Zaragoza",
+      "Treaty of Alcáçovas",
+      "Treaty of Madrid"
+    ],
+    "kind": "text",
+    "note": "Pope Alexander VI had already drawn a line; Tordesillas shoved it a few hundred leagues west, which is why Brazil speaks Portuguese.",
+    "family": "treaty:tordesillas"
+  },
+  {
+    "id": "56b99c14d310",
+    "category": "Treaties",
+    "difficulty": 1,
+    "prompt": "Which 1783 treaty recognised the independence of the United States from Britain?",
+    "answers": [
+      "Treaty of Paris",
+      "Paris Peace Treaty"
+    ],
+    "choices": [
+      "Treaty of Paris",
+      "Treaty of Ghent",
+      "Jay Treaty",
+      "Treaty of Utrecht"
+    ],
+    "kind": "text",
+    "note": "Several Treaties of Paris clutter the history books; this one was signed at the Hôtel d'York, not at Versailles.",
+    "family": "treaty:paris-1783"
+  },
+  {
+    "id": "bf1b9341e955",
+    "category": "Treaties",
+    "difficulty": 1,
+    "prompt": "What name is given to the international treaties that set the rules of war and the treatment of prisoners and civilians?",
+    "answers": [
+      "Geneva Conventions",
+      "The Geneva Conventions"
+    ],
+    "choices": [
+      "Geneva Conventions",
+      "Hague Conventions",
+      "Nuremberg Principles",
+      "Kellogg–Briand Pact"
+    ],
+    "kind": "text",
+    "note": "The first convention, in 1864, grew out of Henri Dunant's horror at the Battle of Solferino and the founding of the Red Cross.",
+    "family": "treaty:geneva-conventions",
+    "subtype": "what name is given to *"
+  },
+  {
+    "id": "6c3e757aae20",
+    "category": "Treaties",
+    "difficulty": 1,
+    "prompt": "Which 1949 North Atlantic treaty created a military alliance whose members treat an attack on one as an attack on all?",
+    "answers": [
+      "North Atlantic Treaty",
+      "NATO",
+      "NATO treaty"
+    ],
+    "choices": [
+      "North Atlantic Treaty",
+      "Warsaw Pact",
+      "Treaty of Rome",
+      "SEATO"
+    ],
+    "kind": "text",
+    "note": "Article 5 has been invoked only once, after the 11 September 2001 attacks on the United States.",
+    "family": "treaty:nato"
+  },
+  {
+    "id": "2e49ae4e7423",
+    "category": "Treaties",
+    "difficulty": 1,
+    "prompt": "Which 1840 treaty between the British Crown and Māori chiefs is regarded as New Zealand's founding document?",
+    "answers": [
+      "Treaty of Waitangi",
+      "Waitangi",
+      "Te Tiriti o Waitangi",
+      "Te Tiriti"
+    ],
+    "choices": [
+      "Treaty of Waitangi",
+      "Treaty of Versailles",
+      "ANZUS Treaty",
+      "Treaty of Paris"
+    ],
+    "kind": "text",
+    "note": "English and Māori texts disagree on whether sovereignty was ceded, which is why Waitangi Day still sparks argument.",
+    "family": "treaty:waitangi"
+  },
+  {
+    "id": "dee886c2b51d",
+    "category": "Treaties",
+    "difficulty": 1,
+    "prompt": "Which 1959 treaty froze territorial claims and reserved an entire continent for peaceful scientific use?",
+    "answers": [
+      "Antarctic Treaty",
+      "The Antarctic Treaty"
+    ],
+    "choices": [
+      "Antarctic Treaty",
+      "Svalbard Treaty",
+      "Outer Space Treaty",
+      "Law of the Sea"
+    ],
+    "kind": "text",
+    "note": "It remains one of the few Cold War deals that still works: no military bases, no mining, and lots of penguins.",
+    "family": "treaty:antarctic"
+  },
+  {
+    "id": "e41782b589c3",
+    "category": "Treaties",
+    "difficulty": 1,
+    "prompt": "Which 1978 accords, named after a US presidential retreat, produced a peace deal between Egypt and Israel?",
+    "answers": [
+      "Camp David Accords",
+      "Camp David"
+    ],
+    "choices": [
+      "Camp David Accords",
+      "Oslo Accords",
+      "Abraham Accords",
+      "Dayton Accords"
+    ],
+    "kind": "text",
+    "note": "Anwar Sadat and Menachem Begin shared the Nobel Peace Prize the following year; Sadat was assassinated two years after that.",
+    "family": "treaty:camp-david"
+  },
+  {
+    "id": "0b6e6bac2607",
+    "category": "Treaties",
+    "difficulty": 2,
+    "prompt": "Which 1648 pair of treaties ended the Thirty Years' War and is often treated as the birth of the modern state system?",
+    "answers": [
+      "Peace of Westphalia",
+      "Treaties of Westphalia",
+      "Westphalia"
+    ],
+    "choices": [
+      "Peace of Westphalia",
+      "Peace of Augsburg",
+      "Treaty of Utrecht",
+      "Congress of Vienna"
+    ],
+    "kind": "text",
+    "note": "Signed at Münster and Osnabrück, they let rulers pick their own religion and stopped the Holy Roman Emperor pretending he ran Europe.",
+    "family": "treaty:westphalia"
+  },
+  {
+    "id": "90c1d492abb6",
+    "category": "Treaties",
+    "difficulty": 2,
+    "prompt": "Which 1713 treaty ended the War of the Spanish Succession and confirmed Britain's hold on Gibraltar?",
+    "answers": [
+      "Treaty of Utrecht",
+      "Peace of Utrecht",
+      "Utrecht"
+    ],
+    "choices": [
+      "Treaty of Utrecht",
+      "Treaty of Aix-la-Chapelle",
+      "Treaty of Rastatt",
+      "Treaty of Ryswick"
+    ],
+    "kind": "text",
+    "note": "Britain also won the asiento, a contract to sell enslaved Africans to Spanish America—an uglier clause textbooks sometimes skip.",
+    "family": "treaty:utrecht"
+  },
+  {
+    "id": "8614230c1d37",
+    "category": "Treaties",
+    "difficulty": 2,
+    "prompt": "Which 1992 treaty created the European Union and paved the way for the euro?",
+    "answers": [
+      "Maastricht Treaty",
+      "Treaty of Maastricht",
+      "Maastricht"
+    ],
+    "choices": [
+      "Maastricht Treaty",
+      "Treaty of Rome",
+      "Treaty of Lisbon",
+      "Treaty of Nice"
+    ],
+    "kind": "text",
+    "note": "Danish voters first rejected it, then passed a second referendum after opt-outs on the euro and defence were bolted on.",
+    "family": "treaty:maastricht"
+  },
+  {
+    "id": "48ed9fd32787",
+    "category": "Treaties",
+    "difficulty": 2,
+    "prompt": "Which 1998 agreement, named after a Christian holy day, largely ended the Troubles in Northern Ireland?",
+    "answers": [
+      "Good Friday Agreement",
+      "Belfast Agreement",
+      "Good Friday",
+      "the Belfast Agreement"
+    ],
+    "choices": [
+      "Good Friday Agreement",
+      "Sunningdale Agreement",
+      "Anglo-Irish Agreement",
+      "St Andrews Agreement"
+    ],
+    "kind": "text",
+    "note": "It was signed on 10 April 1998, which that year fell on Good Friday, and created a power-sharing assembly at Stormont.",
+    "family": "treaty:good-friday"
+  },
+  {
+    "id": "53ff583a3c61",
+    "category": "Treaties",
+    "difficulty": 2,
+    "prompt": "Which 1997 protocol was the first major international treaty to set binding greenhouse-gas targets for industrialised countries?",
+    "answers": [
+      "Kyoto Protocol",
+      "Kyoto"
+    ],
+    "choices": [
+      "Kyoto Protocol",
+      "Paris Agreement",
+      "Montreal Protocol",
+      "Rio Declaration"
+    ],
+    "kind": "text",
+    "note": "The United States signed but never ratified it; Canada later walked out. Paris, in 2015, tried a gentler, universal approach.",
+    "family": "treaty:kyoto"
+  },
+  {
+    "id": "6494e404e4ea",
+    "category": "Treaties",
+    "difficulty": 2,
+    "prompt": "Which 1968 treaty aims to stop the spread of nuclear weapons while still allowing civilian nuclear energy?",
+    "answers": [
+      "Nuclear Non-Proliferation Treaty",
+      "Non-Proliferation Treaty",
+      "NPT"
+    ],
+    "choices": [
+      "Nuclear Non-Proliferation Treaty",
+      "Partial Test Ban Treaty",
+      "START I",
+      "INF Treaty"
+    ],
+    "kind": "text",
+    "note": "Five recognised nuclear-weapon states promised to disarm, eventually. The 'eventually' is doing a lot of work.",
+    "family": "treaty:npt"
+  },
+  {
+    "id": "18dc23dbd172",
+    "category": "Treaties",
+    "difficulty": 2,
+    "prompt": "Which 1957 treaty created the European Economic Community, the forerunner of the European Union?",
+    "answers": [
+      "Treaty of Rome",
+      "Rome Treaties",
+      "Treaties of Rome"
+    ],
+    "choices": [
+      "Treaty of Rome",
+      "Maastricht Treaty",
+      "Treaty of Paris",
+      "Schengen Agreement"
+    ],
+    "kind": "text",
+    "note": "Six countries signed in the Palazzo dei Conservatori on the Capitoline Hill, under a statue of Pope Innocent X looking unimpressed.",
+    "family": "treaty:rome-1957"
+  },
+  {
+    "id": "aa24f0b887f1",
+    "category": "Treaties",
+    "difficulty": 2,
+    "prompt": "Which 2009 treaty, named after Portugal's capital, is the European Union's current constitutional rulebook?",
+    "answers": [
+      "Treaty of Lisbon",
+      "Lisbon Treaty",
+      "Lisbon"
+    ],
+    "choices": [
+      "Treaty of Lisbon",
+      "Treaty of Nice",
+      "Maastricht Treaty",
+      "Treaty of Rome"
+    ],
+    "kind": "text",
+    "note": "It recycled most of the failed EU Constitution after French and Dutch voters had thrown that document in the bin.",
+    "family": "treaty:lisbon"
+  },
+  {
+    "id": "6c098ca27ed6",
+    "category": "Treaties",
+    "difficulty": 3,
+    "prompt": "Which 1918 treaty saw Bolshevik Russia exit the First World War at a huge territorial cost?",
+    "answers": [
+      "Treaty of Brest-Litovsk",
+      "Brest-Litovsk"
+    ],
+    "choices": [
+      "Treaty of Brest-Litovsk",
+      "Treaty of Versailles",
+      "Treaty of Rapallo",
+      "Treaty of Trianon"
+    ],
+    "kind": "text",
+    "note": "Lenin called it a breathing space. Germany lost the war anyway, and the treaty was scrapped in months.",
+    "family": "treaty:brest-litovsk"
+  },
+  {
+    "id": "1fcf4bd11f7e",
+    "category": "Treaties",
+    "difficulty": 3,
+    "prompt": "Which 1920 treaty stripped Hungary of about two-thirds of its pre-war territory?",
+    "answers": [
+      "Treaty of Trianon",
+      "Trianon"
+    ],
+    "choices": [
+      "Treaty of Trianon",
+      "Treaty of Saint-Germain",
+      "Treaty of Neuilly",
+      "Treaty of Sèvres"
+    ],
+    "kind": "text",
+    "note": "Signed in the Grand Trianon palace at Versailles, it is still a live political wound in Hungarian memory.",
+    "family": "treaty:trianon"
+  },
+  {
+    "id": "483a622918b7",
+    "category": "Treaties",
+    "difficulty": 3,
+    "prompt": "Which 1929 pacts between Mussolini's Italy and the Holy See created Vatican City as a sovereign state?",
+    "answers": [
+      "Lateran Treaty",
+      "Lateran Pacts",
+      "Lateran Accords",
+      "Lateran Treaties"
+    ],
+    "choices": [
+      "Lateran Treaty",
+      "Concordat of Worms",
+      "Treaty of Venice",
+      "Peace of Constance"
+    ],
+    "kind": "text",
+    "note": "The Pope had been a 'prisoner in the Vatican' since 1870; these deals ended that sulk and put a postage-stamp country on the map.",
+    "family": "treaty:lateran"
+  },
+  {
+    "id": "6b75fc17e8ce",
+    "category": "Treaties",
+    "difficulty": 3,
+    "prompt": "Which 1928 pact, named after an American secretary of state and a French foreign minister, tried to outlaw war?",
+    "answers": [
+      "Kellogg–Briand Pact",
+      "Kellogg-Briand Pact",
+      "Pact of Paris"
+    ],
+    "choices": [
+      "Kellogg–Briand Pact",
+      "Locarno Treaties",
+      "League Covenant",
+      "Geneva Protocol"
+    ],
+    "kind": "text",
+    "note": "Sixty-two countries signed. Then the 1930s happened. It is still cited as a legal basis for crimes against peace.",
+    "family": "treaty:kellogg-briand"
+  },
+  {
+    "id": "bb5b13228136",
+    "category": "Treaties",
+    "difficulty": 3,
+    "prompt": "Which 1939 non-aggression pact between Nazi Germany and the Soviet Union secretly carved up Eastern Europe?",
+    "answers": [
+      "Molotov–Ribbentrop Pact",
+      "Molotov-Ribbentrop Pact",
+      "Nazi–Soviet Pact",
+      "Hitler–Stalin Pact"
+    ],
+    "choices": [
+      "Molotov–Ribbentrop Pact",
+      "Anti-Comintern Pact",
+      "Pact of Steel",
+      "Tripartite Pact"
+    ],
+    "kind": "text",
+    "note": "The public text smiled about non-aggression; a secret protocol assigned Poland, the Baltics and Bessarabia to spheres of influence.",
+    "family": "treaty:molotov-ribbentrop"
+  },
+  {
+    "id": "a36ca264ec8b",
+    "category": "Treaties",
+    "difficulty": 3,
+    "prompt": "Which 1905 treaty, brokered by Theodore Roosevelt in a New Hampshire shipyard town, ended the Russo-Japanese War?",
+    "answers": [
+      "Treaty of Portsmouth",
+      "Portsmouth"
+    ],
+    "choices": [
+      "Treaty of Portsmouth",
+      "Treaty of Shimonoseki",
+      "Treaty of Kanagawa",
+      "Treaty of San Francisco"
+    ],
+    "kind": "text",
+    "note": "Roosevelt won the Nobel Peace Prize for it—the first American to do so—while neither Russia nor Japan left entirely happy.",
+    "family": "treaty:portsmouth"
+  },
+  {
+    "id": "c0eb24641a41",
+    "category": "Treaties",
+    "difficulty": 3,
+    "prompt": "Which 1951 treaty formally ended the Allied occupation of Japan and restored Japanese sovereignty?",
+    "answers": [
+      "Treaty of San Francisco",
+      "San Francisco Peace Treaty"
+    ],
+    "choices": [
+      "Treaty of San Francisco",
+      "Treaty of Versailles",
+      "Potsdam Agreement",
+      "Treaty of Taipei"
+    ],
+    "kind": "text",
+    "note": "The Soviet Union refused to sign, which is one reason the Kuril Islands dispute with Japan has never quite died.",
+    "family": "treaty:san-francisco-1951"
+  },
+  {
+    "id": "79554392c711",
+    "category": "Treaties",
+    "difficulty": 3,
+    "prompt": "Which 1848 treaty ended the Mexican–American War and transferred California and much of the Southwest to the United States?",
+    "answers": [
+      "Treaty of Guadalupe Hidalgo",
+      "Guadalupe Hidalgo"
+    ],
+    "choices": [
+      "Treaty of Guadalupe Hidalgo",
+      "Adams–Onís Treaty",
+      "Gadsden Purchase",
+      "Treaty of Paris"
+    ],
+    "kind": "text",
+    "note": "Mexico lost more than half its territory for 15 million dollars, a bargain the US still prefers not to dwell on.",
+    "family": "treaty:guadalupe-hidalgo"
+  },
+  {
+    "id": "b4eb9562c9dc",
+    "category": "Treaties",
+    "difficulty": 4,
+    "prompt": "Which 1814 treaty signed in a Belgian city formally ended the War of 1812 between Britain and the United States?",
+    "answers": [
+      "Treaty of Ghent",
+      "Ghent"
+    ],
+    "choices": [
+      "Treaty of Ghent",
+      "Treaty of Brussels",
+      "Treaty of Antwerp",
+      "Treaty of Bruges"
+    ],
+    "kind": "text",
+    "note": "News travelled so slowly across the Atlantic that the Battle of New Orleans was fought two weeks after peace was signed.",
+    "family": "treaty:ghent"
+  },
+  {
+    "id": "d0de259dd3b3",
+    "category": "Treaties",
+    "difficulty": 4,
+    "prompt": "Which 1920 treaty, later replaced, carved up the Ottoman Empire after the First World War?",
+    "answers": [
+      "Treaty of Sèvres",
+      "Treaty of Sevres",
+      "Sèvres",
+      "Sevres"
+    ],
+    "choices": [
+      "Treaty of Sèvres",
+      "Treaty of Lausanne",
+      "Treaty of Trianon",
+      "Sykes–Picot Agreement"
+    ],
+    "kind": "text",
+    "note": "Turkish nationalists under Mustafa Kemal rejected it, fought on, and forced the Allies to start again at Lausanne.",
+    "family": "treaty:sevres"
+  },
+  {
+    "id": "62b6cc1a00f9",
+    "category": "Treaties",
+    "difficulty": 4,
+    "prompt": "Which 1923 treaty replaced Sèvres and set the borders of modern Turkey?",
+    "answers": [
+      "Treaty of Lausanne",
+      "Lausanne"
+    ],
+    "choices": [
+      "Treaty of Lausanne",
+      "Treaty of Sèvres",
+      "Treaty of Ankara",
+      "Treaty of Moscow"
+    ],
+    "kind": "text",
+    "note": "It also arranged a brutal population exchange: Orthodox Christians out of Turkey, Muslims out of Greece, by the hundred thousand.",
+    "family": "treaty:lausanne"
+  },
+  {
+    "id": "6cab524d0a81",
+    "category": "Treaties",
+    "difficulty": 4,
+    "prompt": "Which 1922 treaty saw Weimar Germany and Soviet Russia recognise each other and drop war-reparations claims?",
+    "answers": [
+      "Treaty of Rapallo",
+      "Rapallo"
+    ],
+    "choices": [
+      "Treaty of Rapallo",
+      "Treaty of Locarno",
+      "Treaty of Brest-Litovsk",
+      "Rapallo Conference"
+    ],
+    "kind": "text",
+    "note": "Signed on the Italian Riviera during a wider Genoa conference, it horrified the Western Allies, who had not been invited to the chat.",
+    "family": "treaty:rapallo"
+  },
+  {
+    "id": "f87be7294dec",
+    "category": "Treaties",
+    "difficulty": 4,
+    "prompt": "Which 1721 treaty ended the Great Northern War and confirmed Russia's rise as a Baltic power?",
+    "answers": [
+      "Treaty of Nystad",
+      "Nystad",
+      "Treaty of Nystadt"
+    ],
+    "choices": [
+      "Treaty of Nystad",
+      "Treaty of Stolbovo",
+      "Treaty of Fredrikshamn",
+      "Peace of Oliva"
+    ],
+    "kind": "text",
+    "note": "Sweden lost Livonia, Estonia and Ingria. Peter the Great took the title emperor, and a new great power had arrived.",
+    "family": "treaty:nystad"
+  },
+  {
+    "id": "32bed6e2e8eb",
+    "category": "Treaties",
+    "difficulty": 4,
+    "prompt": "Which 1842 treaty ended the First Opium War and ceded Hong Kong Island to Britain?",
+    "answers": [
+      "Treaty of Nanking",
+      "Treaty of Nanjing",
+      "Nanking",
+      "Nanjing"
+    ],
+    "choices": [
+      "Treaty of Nanking",
+      "Boxer Protocol",
+      "Treaty of Tientsin",
+      "Convention of Peking"
+    ],
+    "kind": "text",
+    "note": "China still calls it the first of the 'unequal treaties': five ports opened, tariffs fixed, and a lump of silver in reparations.",
+    "family": "treaty:nanjing"
+  },
+  {
+    "id": "665f75b1773b",
+    "category": "Treaties",
+    "difficulty": 4,
+    "prompt": "Which 1819 treaty saw Spain cede Florida to the United States?",
+    "answers": [
+      "Adams–Onís Treaty",
+      "Adams-Onis Treaty",
+      "Transcontinental Treaty",
+      "Florida Treaty"
+    ],
+    "choices": [
+      "Adams–Onís Treaty",
+      "Pinckney's Treaty",
+      "Jay Treaty",
+      "Treaty of Guadalupe Hidalgo"
+    ],
+    "kind": "text",
+    "note": "It also drew a line across the continent to the Pacific, quietly writing Spain out of Oregon country.",
+    "family": "treaty:adams-onis"
+  },
+  {
+    "id": "b3c324e6d4ad",
+    "category": "Treaties",
+    "difficulty": 4,
+    "prompt": "Which 1925 pacts saw Germany accept its western borders with France and Belgium after the First World War?",
+    "answers": [
+      "Locarno Treaties",
+      "Locarno Pact",
+      "Pact of Locarno",
+      "Treaties of Locarno"
+    ],
+    "choices": [
+      "Locarno Treaties",
+      "Kellogg–Briand Pact",
+      "Dawes Plan",
+      "Young Plan"
+    ],
+    "kind": "text",
+    "note": "The eastern borders with Poland were left fuzzier, a hint of the trouble that would follow in the 1930s.",
+    "family": "treaty:locarno"
+  },
+  {
+    "id": "c16ac2a41d2b",
+    "category": "Treaties",
+    "difficulty": 5,
+    "prompt": "Which 1689 treaty, China's first with a European power, fixed the Sino-Russian border along the Stanovoy Range?",
+    "answers": [
+      "Treaty of Nerchinsk",
+      "Nerchinsk"
+    ],
+    "choices": [
+      "Treaty of Nerchinsk",
+      "Treaty of Aigun",
+      "Treaty of Kyakhta",
+      "Convention of Peking"
+    ],
+    "kind": "text",
+    "note": "The Latin, Russian and Manchu texts were mediated by Jesuits. Moscow later grumbled it had given away the Amur too cheaply.",
+    "family": "treaty:nerchinsk"
+  },
+  {
+    "id": "c3cdaeb8f6c5",
+    "category": "Treaties",
+    "difficulty": 5,
+    "prompt": "Which 1807 treaties, signed on a raft in the River Neman, briefly allied Napoleonic France with Russia and Prussia?",
+    "answers": [
+      "Treaties of Tilsit",
+      "Treaty of Tilsit",
+      "Tilsit"
+    ],
+    "choices": [
+      "Treaties of Tilsit",
+      "Treaty of Pressburg",
+      "Treaty of Schönbrunn",
+      "Concordat of 1801"
+    ],
+    "kind": "text",
+    "note": "Alexander I and Napoleon met on a specially built raft at Tilsit, now Sovetsk, while Prussia waited on the bank to be carved up.",
+    "family": "treaty:tilsit"
+  },
+  {
+    "id": "1fcf3831af30",
+    "category": "Treaties",
+    "difficulty": 5,
+    "prompt": "Which 1559 treaty ended the Italian Wars between France and Habsburg Spain?",
+    "answers": [
+      "Treaty of Cateau-Cambrésis",
+      "Treaty of Cateau-Cambresis",
+      "Cateau-Cambrésis",
+      "Cateau-Cambresis"
+    ],
+    "choices": [
+      "Treaty of Cateau-Cambrésis",
+      "Peace of Cambrai",
+      "Treaty of Vervins",
+      "Peace of Cateau"
+    ],
+    "kind": "text",
+    "note": "France kept Calais's loss on the chin and dropped Italy; Spain's grip on the peninsula lasted another century and a half.",
+    "family": "treaty:cateau-cambresis"
+  },
+  {
+    "id": "df03e518a634",
+    "category": "Treaties",
+    "difficulty": 5,
+    "prompt": "Which 1386 Anglo-Portuguese treaty is often called the world's oldest diplomatic alliance still in force?",
+    "answers": [
+      "Treaty of Windsor",
+      "Windsor Treaty"
+    ],
+    "choices": [
+      "Treaty of Windsor",
+      "Treaty of Methuen",
+      "Anglo-Portuguese Treaty",
+      "Treaty of Windsor 1175"
+    ],
+    "kind": "text",
+    "note": "It bound the two crowns 'for ever', a phrase that has survived Armada, Napoleon, and the occasional awkward football match.",
+    "family": "treaty:windsor-1386"
+  },
+  {
+    "id": "20af2ad0ad36",
+    "category": "Treaties",
+    "difficulty": 5,
+    "prompt": "Which 1699 treaty marked the Ottoman Empire's first major territorial retreat in Europe after defeat by the Holy League?",
+    "answers": [
+      "Treaty of Karlowitz",
+      "Karlowitz",
+      "Treaty of Carlowitz"
+    ],
+    "choices": [
+      "Treaty of Karlowitz",
+      "Treaty of Passarowitz",
+      "Treaty of Belgrade",
+      "Peace of Szeged"
+    ],
+    "kind": "text",
+    "note": "Negotiated in a village in today's Serbia, it handed Hungary and Transylvania to the Habsburgs and Morea to Venice.",
+    "family": "treaty:karlowitz"
+  },
+  {
+    "id": "2f3d2ced9c78",
+    "category": "Treaties",
+    "difficulty": 5,
+    "prompt": "Which 1774 treaty gave Russia a protectorate over Orthodox Christians in the Ottoman Empire and access to the Black Sea?",
+    "answers": [
+      "Treaty of Küçük Kaynarca",
+      "Treaty of Kucuk Kaynarca",
+      "Küçük Kaynarca",
+      "Kuchuk Kainarji",
+      "Treaty of Kuchuk Kainarji"
+    ],
+    "choices": [
+      "Treaty of Küçük Kaynarca",
+      "Treaty of Jassy",
+      "Treaty of Adrianople",
+      "Treaty of Bucharest"
+    ],
+    "kind": "text",
+    "note": "Catherine the Great's diplomats used that 'protectorate' clause for decades as a licence to meddle in Ottoman affairs.",
+    "family": "treaty:kucuk-kaynarca"
+  },
+  {
+    "id": "703ba15fda40",
+    "category": "Treaties",
+    "difficulty": 5,
+    "prompt": "Which 1529 treaty, a Pacific counterpart to Tordesillas, sold Spain's claim to the Moluccas to Portugal?",
+    "answers": [
+      "Treaty of Zaragoza",
+      "Treaty of Saragossa",
+      "Zaragoza",
+      "Saragossa"
+    ],
+    "choices": [
+      "Treaty of Zaragoza",
+      "Treaty of Tordesillas",
+      "Treaty of Madrid",
+      "Treaty of Alcáçovas"
+    ],
+    "kind": "text",
+    "note": "Spain took 350,000 ducats and later still grabbed the Philippines, which sat on Portugal's side of the line. Geography is messy.",
+    "family": "treaty:zaragoza"
+  },
+  {
+    "id": "9a30df0e347b",
+    "category": "Treaties",
+    "difficulty": 5,
+    "prompt": "Which 1475 treaty, sealed with a kiss through a wooden grille on a Somme bridge, ended Edward IV's invasion of France?",
+    "answers": [
+      "Treaty of Picquigny",
+      "Picquigny"
+    ],
+    "choices": [
+      "Treaty of Picquigny",
+      "Treaty of Troyes",
+      "Treaty of Brétigny",
+      "Peace of Étaples"
+    ],
+    "kind": "text",
+    "note": "Louis XI paid Edward a fat pension to go home. The grille was there so neither king could be grabbed mid-embrace.",
+    "family": "treaty:picquigny"
   },
   {
     "id": "b1c24e65d579",
@@ -1499,7 +2671,8 @@
     ],
     "kind": "name",
     "note": "He returned to find a stray speck of mould dissolving all the bacteria around it.",
-    "family": "sci:penicillin"
+    "family": "sci:penicillin",
+    "subtype": "which scottish *"
   },
   {
     "id": "981b1ae65341",
@@ -1942,6 +3115,201 @@
     "kind": "text",
     "note": "Spotted by Hawaii's Pan-STARRS telescope, the elongated reddish rock sped past the Sun and will never return.",
     "family": "sci:oumuamua"
+  },
+  {
+    "id": "8f62ffc56a7a",
+    "category": "Science",
+    "difficulty": 1,
+    "prompt": "Which scientist's 1905 papers introduced special relativity and the idea that light comes in packets?",
+    "answers": [
+      "Albert Einstein",
+      "Einstein"
+    ],
+    "choices": [
+      "Albert Einstein",
+      "Niels Bohr",
+      "Max Planck",
+      "Werner Heisenberg"
+    ],
+    "kind": "name",
+    "note": "The photoelectric-effect paper, not relativity, is what later won him the Nobel. E = mc² was a short follow-up note.",
+    "family": "sci:einstein"
+  },
+  {
+    "id": "6f91cd35c716",
+    "category": "Science",
+    "difficulty": 1,
+    "prompt": "What is the name of the table that arranges the chemical elements by atomic number?",
+    "answers": [
+      "Periodic table",
+      "the periodic table",
+      "periodic table of the elements"
+    ],
+    "choices": [
+      "Periodic table",
+      "pH scale",
+      "reactivity series",
+      "electromagnetic spectrum"
+    ],
+    "kind": "text",
+    "note": "Mendeleev left gaps for elements nobody had found yet, then looked rather smug when gallium and germanium turned up.",
+    "family": "sci:periodic-table"
+  },
+  {
+    "id": "60f66d905dbd",
+    "category": "Science",
+    "difficulty": 2,
+    "prompt": "Which molecule carries genetic instructions in most living things, with a double-helix structure?",
+    "answers": [
+      "DNA",
+      "Deoxyribonucleic acid"
+    ],
+    "choices": [
+      "DNA",
+      "RNA",
+      "ATP",
+      "NADPH"
+    ],
+    "kind": "text",
+    "note": "Franklin's X-ray Photograph 51 showed the helix; Watson and Crick built the model and wrote the snappy paper.",
+    "family": "sci:dna"
+  },
+  {
+    "id": "7d784021226a",
+    "category": "Science",
+    "difficulty": 2,
+    "prompt": "Which English physicist stated the three laws of motion and the inverse-square law of gravitation?",
+    "answers": [
+      "Isaac Newton",
+      "Sir Isaac Newton",
+      "Newton"
+    ],
+    "choices": [
+      "Isaac Newton",
+      "Galileo Galilei",
+      "Johannes Kepler",
+      "Robert Hooke"
+    ],
+    "kind": "name",
+    "note": "He also spent years on alchemy and biblical chronology. The apple story was his own later embellishment.",
+    "family": "sci:newton",
+    "subtype": "which english *"
+  },
+  {
+    "id": "689d3fdbb161",
+    "category": "Science",
+    "difficulty": 3,
+    "prompt": "Roughly how many kilometres per second does light travel in a vacuum?",
+    "answers": [
+      "300000",
+      "300,000"
+    ],
+    "choices": [
+      "300000",
+      "150000",
+      "30000",
+      "3000000"
+    ],
+    "kind": "number",
+    "note": "The exact figure is 299,792.458 km/s, now a defined constant that actually sets the length of the metre.",
+    "family": "sci:light-speed"
+  },
+  {
+    "id": "a7edfac563b4",
+    "category": "Science",
+    "difficulty": 3,
+    "prompt": "Which layer of Earth's atmosphere contains the ozone that blocks most incoming ultraviolet light?",
+    "answers": [
+      "Stratosphere",
+      "the stratosphere"
+    ],
+    "choices": [
+      "Stratosphere",
+      "Troposphere",
+      "Mesosphere",
+      "Thermosphere"
+    ],
+    "kind": "text",
+    "note": "The hole over Antarctica was a CFCs story; the Montreal Protocol is why that particular apocalypse is slowly reversing.",
+    "family": "sci:ozone-layer"
+  },
+  {
+    "id": "6ea7d5079892",
+    "category": "Science",
+    "difficulty": 4,
+    "prompt": "Which dwarf planet was reclassified in 2006 after astronomers found other icy worlds in its neighbourhood?",
+    "answers": [
+      "Pluto"
+    ],
+    "choices": [
+      "Pluto",
+      "Ceres",
+      "Eris",
+      "Haumea"
+    ],
+    "kind": "text",
+    "note": "The IAU's new rules also created the category 'dwarf planet'. Eris, the interloper that started the row, is slightly more massive.",
+    "family": "sci:pluto"
+  },
+  {
+    "id": "22b9e86c7a70",
+    "category": "Science",
+    "difficulty": 4,
+    "prompt": "Which Italian scientist's hypothesis, later turned into a constant of about 6.02 × 10²³, counts particles in a mole?",
+    "answers": [
+      "Amedeo Avogadro",
+      "Avogadro"
+    ],
+    "choices": [
+      "Amedeo Avogadro",
+      "André-Marie Ampère",
+      "John Dalton",
+      "Jöns Jacob Berzelius"
+    ],
+    "kind": "name",
+    "note": "He never measured the number. He only proposed that equal volumes of gas hold equal numbers of molecules.",
+    "family": "sci:avogadro",
+    "subtype": "which italian *"
+  },
+  {
+    "id": "1d25d1ef08f6",
+    "category": "Science",
+    "difficulty": 5,
+    "prompt": "Which exclusion principle says that no two fermions can occupy the same quantum state?",
+    "answers": [
+      "Pauli exclusion principle",
+      "Pauli principle",
+      "Pauli's exclusion principle"
+    ],
+    "choices": [
+      "Pauli exclusion principle",
+      "Heisenberg uncertainty principle",
+      "Aufbau principle",
+      "Hund's rule"
+    ],
+    "kind": "text",
+    "note": "Without it, all electrons would sit in the ground state and chemistry, and chairs, would not exist.",
+    "family": "sci:pauli"
+  },
+  {
+    "id": "bf5c88d963c1",
+    "category": "Science",
+    "difficulty": 5,
+    "prompt": "Which state of matter, seen in liquid helium below 2.17 K, flows with zero viscosity?",
+    "answers": [
+      "Superfluid",
+      "superfluidity",
+      "superfluid helium"
+    ],
+    "choices": [
+      "Superfluid",
+      "Bose–Einstein condensate",
+      "Plasma",
+      "Supercritical fluid"
+    ],
+    "kind": "text",
+    "note": "It will climb the walls of a beaker and drip off the bottom. Kapitsa, Allen and Misener spotted the oddness in 1938.",
+    "family": "sci:superfluid"
   },
   {
     "id": "f0e15870c497",
@@ -2410,7 +3778,8 @@
     ],
     "kind": "text",
     "note": "Males boom like a foghorn from shallow bowls dug into hillsides to attract mates across kilometres of forest.",
-    "family": "nat:kakapo"
+    "family": "nat:kakapo",
+    "subtype": "which flightless *"
   },
   {
     "id": "c813075df301",
@@ -2561,6 +3930,208 @@
     "note": "Botanists think the channels reduce wind-whipped branch breakage and stop leaf-eating insects jumping tree to tree.",
     "family": "nat:crown-shyness",
     "subtype": "what two word *"
+  },
+  {
+    "id": "f788b8bd4764",
+    "category": "Nature",
+    "difficulty": 1,
+    "prompt": "Which African mammal is the world's largest land animal?",
+    "answers": [
+      "Elephant",
+      "African elephant",
+      "African bush elephant",
+      "the elephant"
+    ],
+    "choices": [
+      "Elephant",
+      "Hippopotamus",
+      "White rhinoceros",
+      "Giraffe"
+    ],
+    "kind": "text",
+    "note": "A big bull bush elephant can weigh six tonnes. The trunk is a fused nose and upper lip with about 40,000 muscles.",
+    "family": "nat:elephant",
+    "subtype": "which african *"
+  },
+  {
+    "id": "0b5d73aa5ffe",
+    "category": "Nature",
+    "difficulty": 1,
+    "prompt": "Which flightless Antarctic bird incubates a single egg on its feet through the polar winter?",
+    "answers": [
+      "Emperor penguin",
+      "Emperor",
+      "Aptenodytes forsteri"
+    ],
+    "choices": [
+      "Emperor penguin",
+      "King penguin",
+      "Adélie penguin",
+      "Chinstrap penguin"
+    ],
+    "kind": "text",
+    "note": "Males fast for months in a huddle at −40 °C while females walk to the sea. March of the Penguins made them film stars.",
+    "family": "nat:emperor-penguin",
+    "subtype": "which flightless *"
+  },
+  {
+    "id": "f40dfddc0d58",
+    "category": "Nature",
+    "difficulty": 2,
+    "prompt": "Which big cat, native to the snowy mountains of Central Asia, is famous for its enormous furry tail?",
+    "answers": [
+      "Snow leopard",
+      "ounce",
+      "Panthera uncia"
+    ],
+    "choices": [
+      "Snow leopard",
+      "Clouded leopard",
+      "Lynx",
+      "Cheetah"
+    ],
+    "kind": "text",
+    "note": "The tail is almost as long as the body and doubles as a scarf and a counterweight on cliffs.",
+    "family": "nat:snow-leopard"
+  },
+  {
+    "id": "ba34e67f7d4b",
+    "category": "Nature",
+    "difficulty": 2,
+    "prompt": "Which insect order includes bees, wasps and ants, all sharing a narrow 'wasp waist'?",
+    "answers": [
+      "Hymenoptera",
+      "hymenopterans"
+    ],
+    "choices": [
+      "Hymenoptera",
+      "Diptera",
+      "Coleoptera",
+      "Lepidoptera"
+    ],
+    "kind": "text",
+    "note": "The name means 'membrane wings'. Social bees and ants are the celebrity subset of a vast, mostly solitary group.",
+    "family": "nat:hymenoptera"
+  },
+  {
+    "id": "1edf775041b9",
+    "category": "Nature",
+    "difficulty": 3,
+    "prompt": "Which slow-moving Amazon mammal hangs from branches and grows algae in its fur?",
+    "answers": [
+      "Sloth",
+      "three-toed sloth",
+      "two-toed sloth"
+    ],
+    "choices": [
+      "Sloth",
+      "Anteater",
+      "Armadillo",
+      "Kinkajou"
+    ],
+    "kind": "text",
+    "note": "They come down about once a week to defecate, which is when eagles and jaguars tend to notice them.",
+    "family": "nat:sloth"
+  },
+  {
+    "id": "bbe8c70e0636",
+    "category": "Nature",
+    "difficulty": 3,
+    "prompt": "Which flightless New Zealand bird, a national emblem, has nostrils at the tip of its long bill?",
+    "answers": [
+      "Kiwi"
+    ],
+    "choices": [
+      "Kiwi",
+      "Kakapo",
+      "Takahe",
+      "Weka"
+    ],
+    "kind": "text",
+    "note": "They are nocturnal, egg-laying tanks with hair-like feathers, and their eggs can weigh a quarter of the female.",
+    "family": "nat:kiwi",
+    "subtype": "which flightless *"
+  },
+  {
+    "id": "004ddc0e730e",
+    "category": "Nature",
+    "difficulty": 4,
+    "prompt": "Which deep-sea fish hunts with a bioluminescent lure dangling from a modified dorsal spine?",
+    "answers": [
+      "Anglerfish",
+      "angler",
+      "deep-sea anglerfish"
+    ],
+    "choices": [
+      "Anglerfish",
+      "Viperfish",
+      "Gulper eel",
+      "Lanternfish"
+    ],
+    "kind": "text",
+    "note": "In some species the tiny male fuses to the female and lives as a parasite with a shared bloodstream. Romance.",
+    "family": "nat:anglerfish"
+  },
+  {
+    "id": "47e9566eda5c",
+    "category": "Nature",
+    "difficulty": 4,
+    "prompt": "Which desert tree, native to the Horn of Africa and Arabia, is tapped for a resin used as incense?",
+    "answers": [
+      "Frankincense tree",
+      "Boswellia",
+      "Boswellia sacra",
+      "olibanum tree"
+    ],
+    "choices": [
+      "Frankincense tree",
+      "Myrrh tree",
+      "Acacia",
+      "Baobab"
+    ],
+    "kind": "text",
+    "note": "The tears of resin were once worth their weight along incense roads from Oman to the Mediterranean.",
+    "family": "nat:frankincense"
+  },
+  {
+    "id": "c53c2b65f79f",
+    "category": "Nature",
+    "difficulty": 5,
+    "prompt": "Which cave-dwelling salamander of the Dinaric karst can live for decades and was once thought to be a baby dragon?",
+    "answers": [
+      "Olm",
+      "proteus",
+      "Proteus anguinus",
+      "human fish"
+    ],
+    "choices": [
+      "Olm",
+      "Axolotl",
+      "Hellbender",
+      "Mudpuppy"
+    ],
+    "kind": "text",
+    "note": "Slovenians called it the human fish. It can go years without food and senses prey in total darkness.",
+    "family": "nat:olm"
+  },
+  {
+    "id": "96a0eaa43f52",
+    "category": "Nature",
+    "difficulty": 5,
+    "prompt": "Which Namib Desert plant grows only two leaves in a lifetime, which then shred into ribbons for centuries?",
+    "answers": [
+      "Welwitschia",
+      "Welwitschia mirabilis"
+    ],
+    "choices": [
+      "Welwitschia",
+      "Baobab",
+      "Puya raimondii",
+      "Ginkgo"
+    ],
+    "kind": "text",
+    "note": "Joseph Dalton Hooker named it after the Austrian explorer Friedrich Welwitsch, who sent the first specimens in the 1860s.",
+    "family": "nat:welwitschia"
   },
   {
     "id": "20e1fd270004",
@@ -3187,6 +4758,199 @@
     "kind": "name",
     "note": "Tristram's digressions are so relentless that he does not even manage to get himself born until Volume III.",
     "family": "lit:tristram-shandy"
+  },
+  {
+    "id": "f3466196487c",
+    "category": "Literature",
+    "difficulty": 1,
+    "prompt": "Which wardrobe-and-lamp-post land did C. S. Lewis invent for four wartime children?",
+    "answers": [
+      "Narnia",
+      "The Chronicles of Narnia",
+      "Narnia series"
+    ],
+    "choices": [
+      "Narnia",
+      "Middle-earth",
+      "Westeros",
+      "Hogwarts"
+    ],
+    "kind": "text",
+    "note": "Lewis populated it with talking animals and a lion who is not, he insisted, only a lion.",
+    "family": "lit:narnia"
+  },
+  {
+    "id": "480582f850b2",
+    "category": "Literature",
+    "difficulty": 1,
+    "prompt": "Which Charles Dickens novella sends Ebenezer Scrooge three ghosts in a single Christmas Eve?",
+    "answers": [
+      "A Christmas Carol",
+      "Christmas Carol"
+    ],
+    "choices": [
+      "A Christmas Carol",
+      "Oliver Twist",
+      "Great Expectations",
+      "Bleak House"
+    ],
+    "kind": "text",
+    "note": "It was written in six weeks in 1843 and did more for Christmas sentimentality than most sermons.",
+    "family": "lit:christmas-carol"
+  },
+  {
+    "id": "de82307a44bf",
+    "category": "Literature",
+    "difficulty": 2,
+    "prompt": "Which Charlotte Brontë heroine takes a job as a governess at Thornfield Hall and finds a wife in the attic?",
+    "answers": [
+      "Jane Eyre"
+    ],
+    "choices": [
+      "Jane Eyre",
+      "Catherine Earnshaw",
+      "Elizabeth Bennet",
+      "Dorothea Brooke"
+    ],
+    "kind": "name",
+    "note": "The madwoman, Bertha Mason, has since become a whole other novel in Jean Rhys's Wide Sargasso Sea.",
+    "family": "lit:jane-eyre"
+  },
+  {
+    "id": "1b75fbb01ced",
+    "category": "Literature",
+    "difficulty": 2,
+    "prompt": "Which Greek epic follows Odysseus on a ten-year wander home to Ithaca after the Trojan War?",
+    "answers": [
+      "The Odyssey",
+      "Odyssey",
+      "Homer's Odyssey"
+    ],
+    "choices": [
+      "The Odyssey",
+      "The Iliad",
+      "The Aeneid",
+      "The Argonautica"
+    ],
+    "kind": "text",
+    "note": "The first word in Greek is andra, 'man'. The poem then spends twenty-four books refusing to let him get home quickly.",
+    "family": "lit:odyssey",
+    "subtype": "which greek *"
+  },
+  {
+    "id": "906edbb3f1f3",
+    "category": "Literature",
+    "difficulty": 3,
+    "prompt": "Which Joseph Heller novel gave English a word for a no-win bureaucratic trap, set among US bomber crews in Italy?",
+    "answers": [
+      "Catch-22",
+      "Catch 22"
+    ],
+    "choices": [
+      "Catch-22",
+      "Slaughterhouse-Five",
+      "The Naked and the Dead",
+      "Goodbye, Columbus"
+    ],
+    "kind": "text",
+    "note": "You can only be grounded for insanity, but wanting to be grounded proves you are sane. Hence the title.",
+    "family": "lit:catch-22"
+  },
+  {
+    "id": "a00c822a5e79",
+    "category": "Literature",
+    "difficulty": 3,
+    "prompt": "Which Franz Kafka novella opens with a travelling salesman waking up as a giant insect?",
+    "answers": [
+      "The Metamorphosis",
+      "Metamorphosis",
+      "Die Verwandlung"
+    ],
+    "choices": [
+      "The Metamorphosis",
+      "The Trial",
+      "The Castle",
+      "Amerika"
+    ],
+    "kind": "text",
+    "note": "The German Ungeziefer is vaguer than 'cockroach'; translators have fought about the bug for a century.",
+    "family": "lit:metamorphosis"
+  },
+  {
+    "id": "0f96d14c8c19",
+    "category": "Literature",
+    "difficulty": 4,
+    "prompt": "Which Old English epic, surviving in a single burnt manuscript, pits a Geatish hero against Grendel, Grendel's mother and a dragon?",
+    "answers": [
+      "Beowulf"
+    ],
+    "choices": [
+      "Beowulf",
+      "Sir Gawain and the Green Knight",
+      "The Wanderer",
+      "The Battle of Maldon"
+    ],
+    "kind": "text",
+    "note": "The Nowell Codex was singed in the Cotton Library fire of 1731. Seamus Heaney's version made it a 1990s bestseller.",
+    "family": "lit:beowulf"
+  },
+  {
+    "id": "5de28ca7de60",
+    "category": "Literature",
+    "difficulty": 4,
+    "prompt": "Which fourteenth-century Florentine poem walks its author through Hell, Purgatory and Paradise with Virgil as a guide?",
+    "answers": [
+      "The Divine Comedy",
+      "Divine Comedy",
+      "La Divina Commedia",
+      "The Inferno"
+    ],
+    "choices": [
+      "The Divine Comedy",
+      "Paradise Lost",
+      "The Faerie Queene",
+      "Jerusalem Delivered"
+    ],
+    "kind": "text",
+    "note": "Inferno is only the first third. Dante still puts a few popes in the ice, which did his Vatican reviews no favours.",
+    "family": "lit:dante"
+  },
+  {
+    "id": "bcf68bc2bdda",
+    "category": "Literature",
+    "difficulty": 5,
+    "prompt": "Which James Joyce novel begins 'riverrun, past Eve and Adam's' and more or less refuses to stop being a dream?",
+    "answers": [
+      "Finnegans Wake",
+      "Finnegan's Wake"
+    ],
+    "choices": [
+      "Finnegans Wake",
+      "Ulysses",
+      "A Portrait of the Artist as a Young Man",
+      "Dubliners"
+    ],
+    "kind": "text",
+    "note": "The missing apostrophe is deliberate. Joyce spent seventeen years on it; most readers spend seventeen minutes and go back to Ulysses.",
+    "family": "lit:finnegans-wake"
+  },
+  {
+    "id": "3f2ae0b9260c",
+    "category": "Literature",
+    "difficulty": 5,
+    "prompt": "Which archaic Greek lyric poet from Lesbos survives mostly in fragments, including a few lines about a girl in a yellow gown?",
+    "answers": [
+      "Sappho"
+    ],
+    "choices": [
+      "Sappho",
+      "Pindar",
+      "Alcaeus",
+      "Anacreon"
+    ],
+    "kind": "name",
+    "note": "The Library of Alexandria had nine books of her. We have one complete poem and a pile of papyrus scraps from mummy wrappings.",
+    "family": "lit:sappho"
   },
   {
     "id": "a8bb5766a6a5",
@@ -3835,6 +5599,195 @@
     "surname": false
   },
   {
+    "id": "5d341584773a",
+    "category": "Film & Television",
+    "difficulty": 1,
+    "prompt": "Which 1942 film ends with Rick telling Louis that this is the beginning of a beautiful friendship, in a foggy Moroccan airport?",
+    "answers": [
+      "Casablanca"
+    ],
+    "choices": [
+      "Casablanca",
+      "The Maltese Falcon",
+      "Notorious",
+      "To Have and Have Not"
+    ],
+    "kind": "text",
+    "note": "Ingrid Bergman never knew, take to take, whether Ilsa would stay with Rick or leave with Laszlo. It shows.",
+    "family": "film:casablanca"
+  },
+  {
+    "id": "01ca131111d0",
+    "category": "Film & Television",
+    "difficulty": 1,
+    "prompt": "Which 1982 Steven Spielberg film follows a stranded extra-terrestrial who wants to phone home?",
+    "answers": [
+      "E.T. the Extra-Terrestrial",
+      "E.T.",
+      "ET",
+      "E.T. the Extra Terrestrial"
+    ],
+    "choices": [
+      "E.T. the Extra-Terrestrial",
+      "Close Encounters of the Third Kind",
+      "Starman",
+      "The Iron Giant"
+    ],
+    "kind": "text",
+    "note": "The government agents were recut in a later edition to hold walkie-talkies instead of guns, a change Spielberg later reversed.",
+    "family": "film:et"
+  },
+  {
+    "id": "d1d5835632d1",
+    "category": "Film & Television",
+    "difficulty": 2,
+    "prompt": "Which Quentin Tarantino film interleaves a briefcase, a dance contest and a very bad day for a boxer named Butch?",
+    "answers": [
+      "Pulp Fiction"
+    ],
+    "choices": [
+      "Pulp Fiction",
+      "Reservoir Dogs",
+      "Jackie Brown",
+      "Kill Bill"
+    ],
+    "kind": "text",
+    "note": "The briefcase contents are never shown. Rumours say it is Marcellus Wallace's soul, or just a lightbulb. Tarantino will not say.",
+    "family": "film:pulp-fiction"
+  },
+  {
+    "id": "7b08e3284d09",
+    "category": "Film & Television",
+    "difficulty": 2,
+    "prompt": "Which 1981 Steven Spielberg adventure sends Harrison Ford after the Ark of the Covenant ahead of the Nazis?",
+    "answers": [
+      "Raiders of the Lost Ark",
+      "Indiana Jones and the Raiders of the Lost Ark",
+      "Raiders"
+    ],
+    "choices": [
+      "Raiders of the Lost Ark",
+      "Temple of Doom",
+      "The Last Crusade",
+      "Kingdom of the Crystal Skull"
+    ],
+    "kind": "text",
+    "note": "The boulder was a fibreglass prop. Ford's real-life bullwhip practice and a bout of dysentery shaped several gags.",
+    "family": "film:raiders"
+  },
+  {
+    "id": "6bf2c4b60c0d",
+    "category": "Film & Television",
+    "difficulty": 3,
+    "prompt": "Which 1958 Alfred Hitchcock film sends James Stewart's acrophobic detective up a mission tower after Kim Novak?",
+    "answers": [
+      "Vertigo"
+    ],
+    "choices": [
+      "Vertigo",
+      "Rear Window",
+      "North by Northwest",
+      "Psycho"
+    ],
+    "kind": "text",
+    "note": "It flopped, then spent decades climbing Sight and Sound's poll until it briefly knocked Citizen Kane off the top.",
+    "family": "film:vertigo"
+  },
+  {
+    "id": "0fb88eb2b00d",
+    "category": "Film & Television",
+    "difficulty": 3,
+    "prompt": "Which 1968 Stanley Kubrick film cuts from a thrown bone to an orbiting satellite and never bothers to explain HAL's murder spree in words?",
+    "answers": [
+      "2001: A Space Odyssey",
+      "2001",
+      "Two Thousand and One"
+    ],
+    "choices": [
+      "2001: A Space Odyssey",
+      "A Clockwork Orange",
+      "Solaris",
+      "Silent Running"
+    ],
+    "kind": "text",
+    "note": "Ligeti and Strauss do most of the talking. Clarke's companion novel is chatty; the film prefers the silent treatment.",
+    "family": "film:2001"
+  },
+  {
+    "id": "23e674201942",
+    "category": "Film & Television",
+    "difficulty": 4,
+    "prompt": "Which 1950 Akira Kurosawa film tells one crime through several contradictory witnesses and gave English a word for that trick?",
+    "answers": [
+      "Rashomon"
+    ],
+    "choices": [
+      "Rashomon",
+      "Seven Samurai",
+      "Yojimbo",
+      "Throne of Blood"
+    ],
+    "kind": "text",
+    "note": "The woodcutter, the bandit, the wife and the dead man via a medium all disagree. Courtrooms have been quoting it ever since.",
+    "family": "film:rashomon"
+  },
+  {
+    "id": "25a00dc887ea",
+    "category": "Film & Television",
+    "difficulty": 4,
+    "prompt": "Which 1982 Werner Herzog film dragged a steamship over a Peruvian hill because the hero wanted to build an opera house in the jungle?",
+    "answers": [
+      "Fitzcarraldo"
+    ],
+    "choices": [
+      "Fitzcarraldo",
+      "Aguirre, the Wrath of God",
+      "The Mission",
+      "Apocalypse Now"
+    ],
+    "kind": "text",
+    "note": "Herzog used a real ship and a real hill. Klaus Kinski screamed, the extras mutinied, and the documentary Burden of Dreams is almost better.",
+    "family": "film:fitzcarraldo"
+  },
+  {
+    "id": "88c48b3162f0",
+    "category": "Film & Television",
+    "difficulty": 5,
+    "prompt": "Which 1929 Luis Buñuel and Salvador Dalí short opens with a razor slicing an eyeball and never quite becomes a plot?",
+    "answers": [
+      "Un Chien Andalou",
+      "An Andalusian Dog"
+    ],
+    "choices": [
+      "Un Chien Andalou",
+      "L'Âge d'Or",
+      "Entr'acte",
+      "Ballet Mécanique"
+    ],
+    "kind": "text",
+    "note": "They wrote it by telling each other dreams and cutting anything that made sense. Sixteen minutes of that policy.",
+    "family": "film:chien-andalou"
+  },
+  {
+    "id": "4d6e9c9f1838",
+    "category": "Film & Television",
+    "difficulty": 5,
+    "prompt": "Which 1975 Chantal Akerman film watches a Belgian widow make veal, peel potatoes and then, almost casually, commit a murder?",
+    "answers": [
+      "Jeanne Dielman",
+      "Jeanne Dielman, 23 quai du Commerce, 1080 Bruxelles"
+    ],
+    "choices": [
+      "Jeanne Dielman",
+      "News from Home",
+      "Beau Travail",
+      "Cléo from 5 to 7"
+    ],
+    "kind": "text",
+    "note": "At 201 minutes of real-time housework it topped Sight and Sound's 2022 poll, to the surprise of people who like plot.",
+    "family": "film:jeanne-dielman"
+  },
+  {
     "id": "f5b21f63f067",
     "category": "Music",
     "difficulty": 1,
@@ -3852,7 +5805,7 @@
     "kind": "text",
     "note": "Their 1969 album 'Abbey Road' took its cover photo on a zebra crossing outside the studio in just ten minutes.",
     "family": "mus:beatles",
-    "subtype": "which british *"
+    "subtype": "which british rock *"
   },
   {
     "id": "70c246c35dd8",
@@ -3872,7 +5825,7 @@
     "note": "He first unveiled the moonwalk during the 1983 'Motown 25' television special while performing 'Billie Jean'.",
     "family": "mus:michael-jackson",
     "surname": false,
-    "subtype": "which american *"
+    "subtype": "which american pop *"
   },
   {
     "id": "02113415a57d",
@@ -4003,7 +5956,7 @@
     "kind": "text",
     "note": "The album spent more than 900 weeks on the Billboard 200 chart—over 17 years in total.",
     "family": "mus:pink-floyd",
-    "subtype": "which british *"
+    "subtype": "which british rock *"
   },
   {
     "id": "bdf71f807443",
@@ -4465,6 +6418,203 @@
     "family": "mus:serpent"
   },
   {
+    "id": "04ed666f37ec",
+    "category": "Music",
+    "difficulty": 1,
+    "prompt": "Which Salzburg-born composer wrote The Magic Flute, Eine kleine Nachtmusik, and died at 35 in 1791?",
+    "answers": [
+      "Wolfgang Amadeus Mozart",
+      "Mozart",
+      "W. A. Mozart"
+    ],
+    "choices": [
+      "Wolfgang Amadeus Mozart",
+      "Joseph Haydn",
+      "Ludwig van Beethoven",
+      "Antonio Salieri"
+    ],
+    "kind": "name",
+    "note": "The unmarked pauper's grave is a later myth; he had a standard third-class funeral. The Requiem really was unfinished.",
+    "family": "mus:mozart"
+  },
+  {
+    "id": "cc84e344bcf6",
+    "category": "Music",
+    "difficulty": 1,
+    "prompt": "Which British rock band, fronted by Mick Jagger, recorded '(I Can't Get No) Satisfaction' in 1965?",
+    "answers": [
+      "The Rolling Stones",
+      "Rolling Stones",
+      "the Stones"
+    ],
+    "choices": [
+      "The Rolling Stones",
+      "The Beatles",
+      "The Who",
+      "The Kinks"
+    ],
+    "kind": "text",
+    "note": "Keith Richards dreamed the riff and recorded it on a cassette beside the bed, fuzz box and all, then went back to sleep.",
+    "family": "mus:rolling-stones",
+    "subtype": "which british rock *"
+  },
+  {
+    "id": "18b703b14d76",
+    "category": "Music",
+    "difficulty": 2,
+    "prompt": "Which Baroque composer wrote the Brandenburg Concertos and spent most of his career as a Leipzig church musician?",
+    "answers": [
+      "Johann Sebastian Bach",
+      "J. S. Bach",
+      "Bach"
+    ],
+    "choices": [
+      "Johann Sebastian Bach",
+      "George Frideric Handel",
+      "Georg Philipp Telemann",
+      "Domenico Scarlatti"
+    ],
+    "kind": "name",
+    "note": "Only a handful of his works were published in his lifetime. Mendelssohn's 1829 St Matthew Passion revival made him a saint of counterpoint.",
+    "family": "mus:bach"
+  },
+  {
+    "id": "8d7212d19e0a",
+    "category": "Music",
+    "difficulty": 2,
+    "prompt": "Which American pop star's 1984 album Like a Virgin and 1990 Blond Ambition tour made cone bras a news story?",
+    "answers": [
+      "Madonna",
+      "Madonna Ciccone",
+      "Madonna Louise Ciccone"
+    ],
+    "choices": [
+      "Madonna",
+      "Cyndi Lauper",
+      "Whitney Houston",
+      "Janet Jackson"
+    ],
+    "kind": "name",
+    "note": "She has sold more singles than anyone in Warner's ledger. The surname Ciccone almost never appears on the records.",
+    "family": "mus:madonna",
+    "subtype": "which american pop *"
+  },
+  {
+    "id": "74ad7706f681",
+    "category": "Music",
+    "difficulty": 3,
+    "prompt": "Which Georges Bizet opera, a flop at its 1875 premiere, follows a factory girl in Seville who lives by the cards?",
+    "answers": [
+      "Carmen"
+    ],
+    "choices": [
+      "Carmen",
+      "La traviata",
+      "Tosca",
+      "The Barber of Seville"
+    ],
+    "kind": "text",
+    "note": "Bizet died three months after the opening, convinced it had failed. It is now one of the most staged operas on Earth.",
+    "family": "mus:carmen"
+  },
+  {
+    "id": "c41d73ae7002",
+    "category": "Music",
+    "difficulty": 3,
+    "prompt": "Which Seattle neighbourhood and sound, with Nirvana and Pearl Jam at the front, defined early-1990s American rock?",
+    "answers": [
+      "Grunge"
+    ],
+    "choices": [
+      "Grunge",
+      "Britpop",
+      "Hair metal",
+      "Shoegaze"
+    ],
+    "kind": "text",
+    "note": "Sub Pop's jokey press releases invented half the myth. Flannel was cheap, not a manifesto, until the magazines said otherwise.",
+    "family": "mus:grunge"
+  },
+  {
+    "id": "00db8414de5f",
+    "category": "Music",
+    "difficulty": 4,
+    "prompt": "Which Richard Wagner cycle of four operas, including Die Walküre, is staged over four nights and involves a cursed ring?",
+    "answers": [
+      "Der Ring des Nibelungen",
+      "The Ring Cycle",
+      "Ring Cycle",
+      "The Ring of the Nibelung"
+    ],
+    "choices": [
+      "Der Ring des Nibelungen",
+      "Tristan und Isolde",
+      "Parsifal",
+      "Lohengrin"
+    ],
+    "kind": "text",
+    "note": "Bayreuth still builds a new production for it as if it were a civic religion. The whole thing runs about fifteen hours.",
+    "family": "mus:ring-cycle"
+  },
+  {
+    "id": "41b34df4d4d3",
+    "category": "Music",
+    "difficulty": 4,
+    "prompt": "Which jazz composer led the Arkestra, claimed Saturn as a hometown, and dressed his band like a space programme?",
+    "answers": [
+      "Sun Ra",
+      "Herman Poole Blount",
+      "Le Sony'r Ra"
+    ],
+    "choices": [
+      "Sun Ra",
+      "George Clinton",
+      "Ornette Coleman",
+      "Rahsaan Roland Kirk"
+    ],
+    "kind": "name",
+    "note": "He insisted he was not from Birmingham, Alabama, but from elsewhere. The records, from jazz to noise, back the alibi.",
+    "family": "mus:sun-ra"
+  },
+  {
+    "id": "67bfd4034c8c",
+    "category": "Music",
+    "difficulty": 5,
+    "prompt": "Which medieval technique stacks repeating rhythmic cells against a longer melody, as in Machaut's Messe de Nostre Dame?",
+    "answers": [
+      "Isorhythm",
+      "isorhythmic motet"
+    ],
+    "choices": [
+      "Isorhythm",
+      "Organum",
+      "Hocket",
+      "Musica ficta"
+    ],
+    "kind": "text",
+    "note": "A talea (rhythm) repeats under a color (pitch). It is serialism six centuries early, with better hats.",
+    "family": "mus:isorhythm"
+  },
+  {
+    "id": "4967cb3f7001",
+    "category": "Music",
+    "difficulty": 5,
+    "prompt": "Which late-Renaissance prince-composer of madrigals murdered his wife and her lover in 1590, then kept writing chromatic nightmares?",
+    "answers": [
+      "Carlo Gesualdo",
+      "Gesualdo"
+    ],
+    "choices": [
+      "Carlo Gesualdo",
+      "Claudio Monteverdi",
+      "Luca Marenzio",
+      "Orlande de Lassus"
+    ],
+    "kind": "name",
+    "note": "Noble rank saved him from trial. Stravinsky later visited the castle and came home talking about those madrigals for years.",
+    "family": "mus:gesualdo"
+  },
+  {
     "id": "c7823a15a03e",
     "category": "Art",
     "difficulty": 1,
@@ -4680,7 +6830,7 @@
     "kind": "name",
     "note": "He said he painted Campbell's soup because he had eaten the exact same soup for lunch almost every day for twenty years.",
     "family": "art:warhol",
-    "subtype": "which american *"
+    "subtype": "which american pop *"
   },
   {
     "id": "7266d5dfd034",
@@ -5119,6 +7269,200 @@
     "kind": "text",
     "note": "Taken from the Italian word for 'repentance', pentimenti let conservators catch old masters changing their minds mid-canvas.",
     "family": "art:pentimento"
+  },
+  {
+    "id": "9b5d9e0f60cb",
+    "category": "Art",
+    "difficulty": 1,
+    "prompt": "Which Leonardo da Vinci mural in a Milan refectory shows Christ announcing a betrayal among twelve disciples?",
+    "answers": [
+      "The Last Supper",
+      "Last Supper",
+      "Il Cenacolo"
+    ],
+    "choices": [
+      "The Last Supper",
+      "The School of Athens",
+      "The Creation of Adam",
+      "The Arnolfini Portrait"
+    ],
+    "kind": "text",
+    "note": "Painted on dry plaster rather than true fresco, it started flaking in Leonardo's own lifetime. Napoleon's soldiers later stabled horses under it.",
+    "family": "art:last-supper"
+  },
+  {
+    "id": "2f9fc0da802c",
+    "category": "Art",
+    "difficulty": 1,
+    "prompt": "Which Michelangelo marble in the Accademia, Florence, shows a biblical king as a naked young man with a sling?",
+    "answers": [
+      "David"
+    ],
+    "choices": [
+      "David",
+      "Moses",
+      "Pietà",
+      "Dying Slave"
+    ],
+    "kind": "text",
+    "note": "It was meant for a cathedral buttress, then parked in a piazza for centuries. The original now stands indoors; pigeons get a replica.",
+    "family": "art:david"
+  },
+  {
+    "id": "4179a7203df6",
+    "category": "Art",
+    "difficulty": 2,
+    "prompt": "Which Dutch painter's Night Watch hangs in the Rijksmuseum and was trimmed on all four sides to fit a new town-hall wall?",
+    "answers": [
+      "Rembrandt",
+      "Rembrandt van Rijn",
+      "Rembrandt Harmenszoon van Rijn"
+    ],
+    "choices": [
+      "Rembrandt",
+      "Frans Hals",
+      "Johannes Vermeer",
+      "Jan Steen"
+    ],
+    "kind": "name",
+    "note": "The missing strips survive only in copies. Even so, the surviving canvas is still about 3.6 metres across.",
+    "family": "art:rembrandt",
+    "subtype": "which dutch *"
+  },
+  {
+    "id": "3d5804c5e109",
+    "category": "Art",
+    "difficulty": 2,
+    "prompt": "Which French Post-Impressionist painted Mont Sainte-Victoire again and again from his studio near Aix?",
+    "answers": [
+      "Paul Cézanne",
+      "Cézanne",
+      "Cezanne"
+    ],
+    "choices": [
+      "Paul Cézanne",
+      "Paul Gauguin",
+      "Georges Seurat",
+      "Henri Rousseau"
+    ],
+    "kind": "name",
+    "note": "He told a friend he wanted to do Poussin over again from nature. Cubism later treated those planes as a starter kit.",
+    "family": "art:cezanne",
+    "subtype": "which french *"
+  },
+  {
+    "id": "ea00ea52511d",
+    "category": "Art",
+    "difficulty": 3,
+    "prompt": "Which Grant Wood painting shows a pitchfork-holding farmer and a woman in front of a Carpenter Gothic house?",
+    "answers": [
+      "American Gothic"
+    ],
+    "choices": [
+      "American Gothic",
+      "Nighthawks",
+      "Christina's World",
+      "Whistler's Mother"
+    ],
+    "kind": "text",
+    "note": "The models were Wood's sister and his dentist. Iowans first took it as a joke at their expense; it then became a national meme.",
+    "family": "art:american-gothic"
+  },
+  {
+    "id": "631adb3375cc",
+    "category": "Art",
+    "difficulty": 3,
+    "prompt": "Which British painter of storms and steam trains left more than 30,000 works to the nation, now partly housed at Tate Britain?",
+    "answers": [
+      "J. M. W. Turner",
+      "Turner",
+      "Joseph Mallord William Turner"
+    ],
+    "choices": [
+      "J. M. W. Turner",
+      "John Constable",
+      "Thomas Gainsborough",
+      "William Blake"
+    ],
+    "kind": "name",
+    "note": "Rain, Steam and Speed puts a hare in front of the Great Western. Critics at the time thought he had gone mad with yellow.",
+    "family": "art:turner",
+    "subtype": "which british *"
+  },
+  {
+    "id": "06f648a3276a",
+    "category": "Art",
+    "difficulty": 4,
+    "prompt": "Which Velázquez canvas in the Prado shows the Infanta Margarita, her maids, and the painter himself at an easel?",
+    "answers": [
+      "Las Meninas"
+    ],
+    "choices": [
+      "Las Meninas",
+      "The Surrender of Breda",
+      "The Spinners",
+      "The Rokeby Venus"
+    ],
+    "kind": "text",
+    "note": "The king and queen appear only as a reflection in a back-wall mirror. Foucault later spent a chapter just looking at the lookers.",
+    "family": "art:las-meninas"
+  },
+  {
+    "id": "734189aa0d14",
+    "category": "Art",
+    "difficulty": 4,
+    "prompt": "Which Abstract Expressionist's stacked rectangles of colour, often in maroon and black, hang like quiet chapels?",
+    "answers": [
+      "Mark Rothko",
+      "Rothko"
+    ],
+    "choices": [
+      "Mark Rothko",
+      "Barnett Newman",
+      "Clyfford Still",
+      "Ad Reinhardt"
+    ],
+    "kind": "name",
+    "note": "He insisted they were not decorative. The Seagram murals were withdrawn from a restaurant and later given to the Tate.",
+    "family": "art:rothko"
+  },
+  {
+    "id": "fe77c51b521c",
+    "category": "Art",
+    "difficulty": 5,
+    "prompt": "Which Renaissance painting technique, from the Italian for 'smoke', softens outlines into haze, as in the Mona Lisa's smile?",
+    "answers": [
+      "Sfumato"
+    ],
+    "choices": [
+      "Sfumato",
+      "Chiaroscuro",
+      "Cangiante",
+      "Unione"
+    ],
+    "kind": "text",
+    "note": "Leonardo described it as without lines or borders, in the manner of smoke. It is why her mouth will not sit still.",
+    "family": "art:sfumato"
+  },
+  {
+    "id": "0ec0d521b001",
+    "category": "Art",
+    "difficulty": 5,
+    "prompt": "From which Boston museum were thirteen works, including a Vermeer, stolen in 1990 in America's most famous unsolved art theft?",
+    "answers": [
+      "Isabella Stewart Gardner Museum",
+      "Gardner Museum",
+      "Isabella Stewart Gardner"
+    ],
+    "choices": [
+      "Isabella Stewart Gardner Museum",
+      "Museum of Fine Arts",
+      "Frick Collection",
+      "Barnes Foundation"
+    ],
+    "kind": "place",
+    "note": "Empty frames still hang as placeholders. The thieves dressed as policemen. The reward is in the millions and still unclaimed.",
+    "family": "art:gardner-theft"
   },
   {
     "id": "b711e2e4f3b9",
@@ -5755,6 +8099,206 @@
     "family": "spo:archers-paradox"
   },
   {
+    "id": "33dc02373884",
+    "category": "Sports",
+    "difficulty": 1,
+    "prompt": "Which trophy, a golden football nicknamed the Jules Rimet after 1946, is awarded to the men's World Cup winners?",
+    "answers": [
+      "FIFA World Cup Trophy",
+      "World Cup trophy",
+      "Jules Rimet Trophy"
+    ],
+    "choices": [
+      "FIFA World Cup Trophy",
+      "Ballon d'Or",
+      "Coppa Italia",
+      "European Cup"
+    ],
+    "kind": "text",
+    "note": "Brazil kept the original Jules Rimet after three wins; it was later stolen. The current trophy is FIFA's until someone wins it.",
+    "family": "spo:world-cup-trophy"
+  },
+  {
+    "id": "a274df581603",
+    "category": "Sports",
+    "difficulty": 1,
+    "prompt": "Which American basketball player, who wore number 23 for the Chicago Bulls, won six NBA titles in the 1990s?",
+    "answers": [
+      "Michael Jordan",
+      "Jordan",
+      "MJ"
+    ],
+    "choices": [
+      "Michael Jordan",
+      "Magic Johnson",
+      "Larry Bird",
+      "Kobe Bryant"
+    ],
+    "kind": "name",
+    "note": "He also retired twice, played baseball, and sold more sneakers than most nations have citizens.",
+    "family": "spo:jordan",
+    "subtype": "which american *"
+  },
+  {
+    "id": "4de0d7f1c2a1",
+    "category": "Sports",
+    "difficulty": 2,
+    "prompt": "In association football, what rule penalises an attacker who is nearer the opponent's goal line than both the ball and the second-last defender when the ball is played?",
+    "answers": [
+      "Offside",
+      "the offside rule",
+      "offside law"
+    ],
+    "choices": [
+      "Offside",
+      "Handball",
+      "Obstruction",
+      "Advantage"
+    ],
+    "kind": "text",
+    "note": "The law has been rewritten more often than most national constitutions. VAR then made everyone angrier about the millimetres.",
+    "family": "spo:offside"
+  },
+  {
+    "id": "62b5359924ec",
+    "category": "Sports",
+    "difficulty": 2,
+    "prompt": "Which motor-racing championship, run by the FIA, is the top tier of single-seater racing and includes Monaco on its calendar?",
+    "answers": [
+      "Formula One",
+      "Formula 1",
+      "F1"
+    ],
+    "choices": [
+      "Formula One",
+      "MotoGP",
+      "IndyCar",
+      "World Rally Championship"
+    ],
+    "kind": "text",
+    "note": "The 'formula' is the rulebook. Senna, Schumacher and Hamilton turned it into a soap opera with very expensive cars.",
+    "family": "spo:formula-one"
+  },
+  {
+    "id": "99037bb29959",
+    "category": "Sports",
+    "difficulty": 3,
+    "prompt": "In cricket, how many stumps make up a wicket at each end of the pitch?",
+    "answers": [
+      "3",
+      "three"
+    ],
+    "choices": [
+      "3",
+      "2",
+      "4",
+      "6"
+    ],
+    "kind": "number",
+    "note": "Two bails sit on top. Knocking them off is the cleanest way to get a batter out, and the prettiest sound in the sport.",
+    "family": "spo:wicket-stumps"
+  },
+  {
+    "id": "5d5ab4db5ad6",
+    "category": "Sports",
+    "difficulty": 3,
+    "prompt": "Which 1995 European Court of Justice ruling let footballers move freely at contract's end and remade the transfer market?",
+    "answers": [
+      "Bosman ruling",
+      "Bosman",
+      "Bosman judgement"
+    ],
+    "choices": [
+      "Bosman ruling",
+      "Kolpak ruling",
+      "Webster ruling",
+      "Home Grown Player rule"
+    ],
+    "kind": "text",
+    "note": "Jean-Marc Bosman just wanted to leave RFC Liège. UEFA's entire labour system then had to be rebuilt around him.",
+    "family": "spo:bosman"
+  },
+  {
+    "id": "9e21007ee581",
+    "category": "Sports",
+    "difficulty": 4,
+    "prompt": "Which 1932–33 Ashes series in Australia was infamous for England's bodyline tactic of short-pitched bowling at the body?",
+    "answers": [
+      "Bodyline",
+      "Bodyline series"
+    ],
+    "choices": [
+      "Bodyline",
+      "Botham's Ashes",
+      "Invincibles tour",
+      "Underarm incident"
+    ],
+    "kind": "text",
+    "note": "Douglas Jardine set a leg-side field and told Harold Larwood to aim at ribs. Australia called it unsporting; England called it winning.",
+    "family": "spo:bodyline"
+  },
+  {
+    "id": "023c3a907961",
+    "category": "Sports",
+    "difficulty": 4,
+    "prompt": "Which 90-kilometre Swedish ski race, first run in 1922, claims to be the world's biggest and ends in Mora?",
+    "answers": [
+      "Vasaloppet",
+      "Vasa race",
+      "the Vasa"
+    ],
+    "choices": [
+      "Vasaloppet",
+      "Birkebeinerrennet",
+      "Iditarod",
+      "Tour de Ski"
+    ],
+    "kind": "text",
+    "note": "It commemorates Gustav Vasa's 1520 flight from Danish troops. About 15,000 skiers now follow the same woods, rather more slowly.",
+    "family": "spo:vasaloppet"
+  },
+  {
+    "id": "83f7b299c572",
+    "category": "Sports",
+    "difficulty": 5,
+    "prompt": "Which indoor ancestor of lawn tennis, still played in a handful of courts with a penthouse and a tambour, is also called jeu de paume?",
+    "answers": [
+      "Real tennis",
+      "royal tennis",
+      "court tennis"
+    ],
+    "choices": [
+      "Real tennis",
+      "Rackets",
+      "Squash",
+      "Pelota"
+    ],
+    "kind": "text",
+    "note": "Henry VIII was keen. The scoring, the crooked wall and the dead penthouse roof are why lawn tennis looked like a simplification.",
+    "family": "spo:real-tennis"
+  },
+  {
+    "id": "768297750ecb",
+    "category": "Sports",
+    "difficulty": 5,
+    "prompt": "Which ancient Chinese kicking game, sometimes cited as a distant ancestor of football, used a feathered ball and a net?",
+    "answers": [
+      "Cuju",
+      "Ts'u-chü",
+      "tsu chu"
+    ],
+    "choices": [
+      "Cuju",
+      "Kemari",
+      "Calcio storico",
+      "Episkyros"
+    ],
+    "kind": "text",
+    "note": "Han-dynasty records describe it as military training. FIFA likes the story; historians like the caveats.",
+    "family": "spo:cuju",
+    "subtype": "which ancient *"
+  },
+  {
     "id": "f906285e8bd8",
     "category": "Food & Drink",
     "difficulty": 1,
@@ -6376,6 +8920,194 @@
     "family": "food:socarrat"
   },
   {
+    "id": "346bfa399bcd",
+    "category": "Food & Drink",
+    "difficulty": 1,
+    "prompt": "Which Italian staple is a long, thin wheat pasta whose name means 'little twine'?",
+    "answers": [
+      "Spaghetti"
+    ],
+    "choices": [
+      "Spaghetti",
+      "Fettuccine",
+      "Linguine",
+      "Bucatini"
+    ],
+    "kind": "text",
+    "note": "The British still argue about whether it needs a spoon. Naples industrialised it; tomatoes arrived from the Americas later.",
+    "family": "food:spaghetti",
+    "subtype": "which italian *"
+  },
+  {
+    "id": "31ba77a86ba7",
+    "category": "Food & Drink",
+    "difficulty": 1,
+    "prompt": "Which short, strong coffee is made by forcing hot water through finely ground beans under pressure?",
+    "answers": [
+      "Espresso"
+    ],
+    "choices": [
+      "Espresso",
+      "Americano",
+      "Macchiato",
+      "Ristretto"
+    ],
+    "kind": "text",
+    "note": "The name means 'expressed' or 'pressed out', not 'express' as in fast, though it is that as well.",
+    "family": "food:espresso"
+  },
+  {
+    "id": "fab4fcf87d56",
+    "category": "Food & Drink",
+    "difficulty": 2,
+    "prompt": "Which Valencian rice dish, traditionally cooked over orange-wood in a wide shallow pan, is Spain's most argued-over plate?",
+    "answers": [
+      "Paella"
+    ],
+    "choices": [
+      "Paella",
+      "Risotto",
+      "Jambalaya",
+      "Pilaf"
+    ],
+    "kind": "text",
+    "note": "Purists in Valencia will fight you over chorizo. The socarrat crust at the bottom is the bit worth fighting for.",
+    "family": "food:paella"
+  },
+  {
+    "id": "3de85ec7f38a",
+    "category": "Food & Drink",
+    "difficulty": 2,
+    "prompt": "Which English hard cheese, originally from a Somerset village, is the country's most copied pale block?",
+    "answers": [
+      "Cheddar"
+    ],
+    "choices": [
+      "Cheddar",
+      "Red Leicester",
+      "Double Gloucester",
+      "Wensleydale"
+    ],
+    "kind": "text",
+    "note": "The village still makes it. Most of the world's cheddar, sadly, is a mild industrial cousin that would not be recognised there.",
+    "family": "food:cheddar",
+    "subtype": "which english *"
+  },
+  {
+    "id": "7b4d8c99c6af",
+    "category": "Food & Drink",
+    "difficulty": 3,
+    "prompt": "Which fermented soybean paste is the savoury backbone of much Japanese soup, glaze and pickling?",
+    "answers": [
+      "Miso"
+    ],
+    "choices": [
+      "Miso",
+      "Gochujang",
+      "Doenjang",
+      "Tahini"
+    ],
+    "kind": "text",
+    "note": "White, yellow and red are the usual colours, a function of koji, soy ratio and how long you forget it in a vat.",
+    "family": "food:miso"
+  },
+  {
+    "id": "207b22b66a3c",
+    "category": "Food & Drink",
+    "difficulty": 3,
+    "prompt": "Which cooked mixture of flour and fat is the starting point for many French sauces, from béchamel to velouté?",
+    "answers": [
+      "Roux"
+    ],
+    "choices": [
+      "Roux",
+      "Beurre manié",
+      "Liaison",
+      "Slurry"
+    ],
+    "kind": "text",
+    "note": "White, blond or brown, depending how long you stare at the pan. Escoffier built a career on not burning it.",
+    "family": "food:roux"
+  },
+  {
+    "id": "8dd75078e6cc",
+    "category": "Food & Drink",
+    "difficulty": 4,
+    "prompt": "Which Scottish dish packs a sheep's offal, oatmeal and spices into a cleaned stomach and boils the lot?",
+    "answers": [
+      "Haggis"
+    ],
+    "choices": [
+      "Haggis",
+      "Black pudding",
+      "White pudding",
+      "Andouillette"
+    ],
+    "kind": "text",
+    "note": "Burns Night still addresses it as the great chieftain of the pudding-race. The US import ban was a long-running farce about lungs.",
+    "family": "food:haggis",
+    "subtype": "which scottish *"
+  },
+  {
+    "id": "bdd65f80cd94",
+    "category": "Food & Drink",
+    "difficulty": 4,
+    "prompt": "Which anise-flavoured spirit, once banned in France, turned milky when water was added and was blamed for poets going mad?",
+    "answers": [
+      "Absinthe"
+    ],
+    "choices": [
+      "Absinthe",
+      "Pernod",
+      "Ouzo",
+      "Pastis"
+    ],
+    "kind": "text",
+    "note": "The wormwood scare was mostly temperance propaganda. It is legal again, and still tastes like liquorice arguing with a hedge.",
+    "family": "food:absinthe"
+  },
+  {
+    "id": "dbf8c55a6649",
+    "category": "Food & Drink",
+    "difficulty": 5,
+    "prompt": "Which Japanese breakfast side of fermented soybeans is famously sticky, smelly, and an acquired taste even in Tokyo?",
+    "answers": [
+      "Nattō",
+      "Natto"
+    ],
+    "choices": [
+      "Nattō",
+      "Tofu",
+      "Tempeh",
+      "Edamame"
+    ],
+    "kind": "text",
+    "note": "Bacillus subtilis var. natto does the work. The strings can stretch across a table. Foreigners are not the only ones who flinch.",
+    "family": "food:natto",
+    "subtype": "which japanese *"
+  },
+  {
+    "id": "1fcf83e5db08",
+    "category": "Food & Drink",
+    "difficulty": 5,
+    "prompt": "Which Chinese preserved egg, packed in clay, ash and salt for weeks, has a translucent brown white and a creamy yolk?",
+    "answers": [
+      "Century egg",
+      "pidan",
+      "thousand-year egg",
+      "preserved egg"
+    ],
+    "choices": [
+      "Century egg",
+      "Tea egg",
+      "Salted duck egg",
+      "Balut"
+    ],
+    "kind": "text",
+    "note": "It is not a century old. Alkaline chemistry turns the white into a gel and the sulphur into that particular aroma.",
+    "family": "food:century-egg"
+  },
+  {
     "id": "feaa18e1c5ba",
     "category": "Language",
     "difficulty": 1,
@@ -6715,7 +9447,8 @@
     ],
     "kind": "text",
     "note": "Reverend William Archibald Spooner supposedly once toasted Queen Victoria as 'our queer old dean'.",
-    "family": "lang:spoonerism"
+    "family": "lang:spoonerism",
+    "subtype": "what name is given to *"
   },
   {
     "id": "058c4debf348",
@@ -7005,6 +9738,198 @@
     "family": "lang:boustrophedon"
   },
   {
+    "id": "cbfecdc470a8",
+    "category": "Language",
+    "difficulty": 1,
+    "prompt": "What do we call a word that means almost the same as another word, such as 'big' and 'large'?",
+    "answers": [
+      "Synonym",
+      "a synonym"
+    ],
+    "choices": [
+      "Synonym",
+      "Antonym",
+      "Homonym",
+      "Hyponym"
+    ],
+    "kind": "text",
+    "note": "True synonyms are rarer than thesauruses pretend. Big and large still refuse to swap in every sentence.",
+    "family": "lang:synonym"
+  },
+  {
+    "id": "ea3e76c4e879",
+    "category": "Language",
+    "difficulty": 1,
+    "prompt": "Which punctuation mark ends a statement and is the most used stop in English prose?",
+    "answers": [
+      "Full stop",
+      "period",
+      "full point"
+    ],
+    "choices": [
+      "Full stop",
+      "Comma",
+      "Semicolon",
+      "Colon"
+    ],
+    "kind": "text",
+    "note": "Americans call it a period. Printers used to pay by the em, so extra stops were not a business model.",
+    "family": "lang:full-stop"
+  },
+  {
+    "id": "9c4a44c3b797",
+    "category": "Language",
+    "difficulty": 2,
+    "prompt": "What name is given to the repetition of the same sound at the start of nearby words, as in 'wild and whirling words'?",
+    "answers": [
+      "Alliteration"
+    ],
+    "choices": [
+      "Alliteration",
+      "Assonance",
+      "Onomatopoeia",
+      "Consonance"
+    ],
+    "kind": "text",
+    "note": "Old English poetry ran on it instead of rhyme. Advertising still does, with less dignity.",
+    "family": "lang:alliteration",
+    "subtype": "what name is given to *"
+  },
+  {
+    "id": "c4aaa2718dcd",
+    "category": "Language",
+    "difficulty": 2,
+    "prompt": "Which ancient language of Rome is the parent of French, Spanish, Italian, Portuguese and Romanian?",
+    "answers": [
+      "Latin"
+    ],
+    "choices": [
+      "Latin",
+      "Ancient Greek",
+      "Sanskrit",
+      "Old Church Slavonic"
+    ],
+    "kind": "text",
+    "note": "Nobody in ancient Rome thought they were speaking a 'dead language'. The grandchildren just moved out and changed the locks.",
+    "family": "lang:latin",
+    "subtype": "which ancient *"
+  },
+  {
+    "id": "b9e664c8b732",
+    "category": "Language",
+    "difficulty": 3,
+    "prompt": "What name is given to a verb form ending in -ing that behaves like a noun, as in 'Swimming is fun'?",
+    "answers": [
+      "Gerund"
+    ],
+    "choices": [
+      "Gerund",
+      "Participle",
+      "Infinitive",
+      "Gerundive"
+    ],
+    "kind": "text",
+    "note": "Participles look the same and cause playground fights among grammarians. If it takes an object, some still call it a gerund.",
+    "family": "lang:gerund",
+    "subtype": "what name is given to *"
+  },
+  {
+    "id": "ba9c9f28666c",
+    "category": "Language",
+    "difficulty": 3,
+    "prompt": "Which two dots over a German vowel, as in Schön, mark a change in the vowel sound?",
+    "answers": [
+      "Umlaut"
+    ],
+    "choices": [
+      "Umlaut",
+      "Circumflex",
+      "Cedilla",
+      "Tilde"
+    ],
+    "kind": "text",
+    "note": "English still uses the diaeresis in naïve and coöperate, mostly in The New Yorker, as a personality test.",
+    "family": "lang:umlaut"
+  },
+  {
+    "id": "6792e0e5f7ce",
+    "category": "Language",
+    "difficulty": 4,
+    "prompt": "What name is given to the consonants in Zulu and Xhosa, written c, q and x, that are made by sucking air with the tongue?",
+    "answers": [
+      "Clicks",
+      "click consonants",
+      "click sounds"
+    ],
+    "choices": [
+      "Clicks",
+      "Implosives",
+      "Ejectives",
+      "Tones"
+    ],
+    "kind": "text",
+    "note": "They were borrowed from Khoisan neighbours. English speakers attempting q in Xhosa often produce an apology instead.",
+    "family": "lang:clicks",
+    "subtype": "what name is given to *"
+  },
+  {
+    "id": "8c0a9d3b94f9",
+    "category": "Language",
+    "difficulty": 4,
+    "prompt": "Which minimal constructed language, created by Sonja Lang, has about 120 root words and a name meaning 'good language'?",
+    "answers": [
+      "Toki Pona"
+    ],
+    "choices": [
+      "Toki Pona",
+      "Esperanto",
+      "Ido",
+      "Lojban"
+    ],
+    "kind": "text",
+    "note": "You can say almost anything if you are willing to talk around it. The community treats that as the point.",
+    "family": "lang:toki-pona"
+  },
+  {
+    "id": "f6c8fef508b2",
+    "category": "Language",
+    "difficulty": 5,
+    "prompt": "What name is given to a writing system that records consonants and leaves most vowels to the reader, as in Arabic and Hebrew?",
+    "answers": [
+      "Abjad"
+    ],
+    "choices": [
+      "Abjad",
+      "Abugida",
+      "Syllabary",
+      "Logography"
+    ],
+    "kind": "text",
+    "note": "Full alphabets write vowels too. Abjads often add optional marks later, which learners treat as not optional at all.",
+    "family": "lang:abjad",
+    "subtype": "what name is given to *"
+  },
+  {
+    "id": "9b50ee5e2c3c",
+    "category": "Language",
+    "difficulty": 5,
+    "prompt": "Which consonant, produced with the tongue against the uvula, is the French r in many Parisian accents?",
+    "answers": [
+      "Uvular fricative",
+      "uvular r",
+      "uvular"
+    ],
+    "choices": [
+      "Uvular fricative",
+      "Glottal stop",
+      "Alveolar trill",
+      "Velar fricative"
+    ],
+    "kind": "text",
+    "note": "It is not the only French r, and it is not uniquely French. Arabic qāf and some German dialects also live back there.",
+    "family": "lang:uvular"
+  },
+  {
     "id": "729ebd9436e7",
     "category": "Mythology",
     "difficulty": 1,
@@ -7261,7 +10186,8 @@
     ],
     "kind": "name",
     "note": "Mary Shelley's 'Frankenstein' even carries the subtitle 'The Modern Prometheus'.",
-    "family": "myth:prometheus"
+    "family": "myth:prometheus",
+    "subtype": "which greek *"
   },
   {
     "id": "0409912d58fc",
@@ -7624,6 +10550,197 @@
     "note": "His name roughly translates as 'drill-tooth' or 'bore-tooth', and his sole cosmic job is stirring up gossip between the two beasts.",
     "family": "myth:ratatoskr",
     "subtype": "in norse mythology what is the name *"
+  },
+  {
+    "id": "ec99442020b0",
+    "category": "Mythology",
+    "difficulty": 1,
+    "prompt": "Which Greek hero, son of Zeus and Alcmene, completed twelve labours as penance for a terrible crime?",
+    "answers": [
+      "Heracles",
+      "Hercules"
+    ],
+    "choices": [
+      "Heracles",
+      "Theseus",
+      "Perseus",
+      "Jason"
+    ],
+    "kind": "name",
+    "note": "Romans called him Hercules. The Nemean lion, the Augean stables and the rest were a to-do list with very poor health and safety.",
+    "family": "myth:heracles",
+    "subtype": "which greek *"
+  },
+  {
+    "id": "533aab185621",
+    "category": "Mythology",
+    "difficulty": 1,
+    "prompt": "Which Greek god of the sea carries a trident and is said to cause earthquakes when he is in a mood?",
+    "answers": [
+      "Poseidon",
+      "Neptune"
+    ],
+    "choices": [
+      "Poseidon",
+      "Hades",
+      "Apollo",
+      "Ares"
+    ],
+    "kind": "name",
+    "note": "Homer calls him earth-shaker. Horses and bulls were also in his portfolio, which makes the chariot logistics interesting.",
+    "family": "myth:poseidon",
+    "subtype": "which greek *"
+  },
+  {
+    "id": "5d32e557dc3f",
+    "category": "Mythology",
+    "difficulty": 2,
+    "prompt": "Which Norse trickster god is blood-brother to Odin, parent of Fenrir, and eventually bound with his son's entrails?",
+    "answers": [
+      "Loki"
+    ],
+    "choices": [
+      "Loki",
+      "Odin",
+      "Thor",
+      "Baldur"
+    ],
+    "kind": "name",
+    "note": "He both causes and occasionally solves the Aesir's problems. Marvel's handsome variant is a separate, better-dressed person.",
+    "family": "myth:loki"
+  },
+  {
+    "id": "084f27ea5973",
+    "category": "Mythology",
+    "difficulty": 2,
+    "prompt": "Which Greek goddess of love and beauty was said to have risen from the sea foam near Cyprus?",
+    "answers": [
+      "Aphrodite",
+      "Venus"
+    ],
+    "choices": [
+      "Aphrodite",
+      "Hera",
+      "Athena",
+      "Artemis"
+    ],
+    "kind": "name",
+    "note": "Hesiod has her born from Uranus's severed bits; Homer makes her a daughter of Zeus. The painters preferred the shell.",
+    "family": "myth:aphrodite",
+    "subtype": "which greek *"
+  },
+  {
+    "id": "c3a63c3b992e",
+    "category": "Mythology",
+    "difficulty": 3,
+    "prompt": "Which Egyptian god of the underworld, murdered and reassembled by Isis, judged the dead against a feather?",
+    "answers": [
+      "Osiris"
+    ],
+    "choices": [
+      "Osiris",
+      "Anubis",
+      "Horus",
+      "Ra"
+    ],
+    "kind": "name",
+    "note": "Set cut him into pieces. Isis found all but one, which is why some hymns are more delicate than others.",
+    "family": "myth:osiris"
+  },
+  {
+    "id": "4ae6f9254260",
+    "category": "Mythology",
+    "difficulty": 3,
+    "prompt": "Which monstrous wolf of Norse myth is bound until Ragnarök, when he is fated to swallow Odin?",
+    "answers": [
+      "Fenrir",
+      "Fenris",
+      "Fenrisúlfr"
+    ],
+    "choices": [
+      "Fenrir",
+      "Jörmungandr",
+      "Garm",
+      "Sleipnir"
+    ],
+    "kind": "text",
+    "note": "The gods bound him with a silk-like fetter made of impossible things. Tyr lost a hand in the process, which was the point.",
+    "family": "myth:fenrir"
+  },
+  {
+    "id": "fdd41ae9f4bc",
+    "category": "Mythology",
+    "difficulty": 4,
+    "prompt": "Which wild man of Mesopotamian epic is created to rival Gilgamesh, then becomes his friend after a wrestling match?",
+    "answers": [
+      "Enkidu"
+    ],
+    "choices": [
+      "Enkidu",
+      "Gilgamesh",
+      "Humbaba",
+      "Utnapishtim"
+    ],
+    "kind": "name",
+    "note": "A temple-complex woman civilises him first. After they kill Humbaba and the Bull of Heaven, the gods decide Enkidu has to die.",
+    "family": "myth:enkidu"
+  },
+  {
+    "id": "68672e2e66ab",
+    "category": "Mythology",
+    "difficulty": 4,
+    "prompt": "Which Scottish and Norse seal-people can shed their skins to walk on land, and are in trouble if a fisherman hides the pelt?",
+    "answers": [
+      "Selkie",
+      "selkies",
+      "silkies"
+    ],
+    "choices": [
+      "Selkie",
+      "Kelpie",
+      "Finfolk",
+      "Merrow"
+    ],
+    "kind": "text",
+    "note": "The stolen-skin wife who stares at the sea is the usual plot. Orkney and Shetland tell it as if it happened last Tuesday.",
+    "family": "myth:selkie",
+    "subtype": "which scottish *"
+  },
+  {
+    "id": "b8a334450e53",
+    "category": "Mythology",
+    "difficulty": 5,
+    "prompt": "Which Orkney monster is a skinless horse-demon with a 'nook of lag' for a head, too horrible even for kelpie company?",
+    "answers": [
+      "Nuckelavee"
+    ],
+    "choices": [
+      "Nuckelavee",
+      "Kelpie",
+      "Each-uisge",
+      "Bäckahäst"
+    ],
+    "kind": "text",
+    "note": "It cannot cross fresh water. Islanders blamed it for drought and plague, which is a lot to put on one flayed horse.",
+    "family": "myth:nuckelavee"
+  },
+  {
+    "id": "aae921ffbcee",
+    "category": "Mythology",
+    "difficulty": 5,
+    "prompt": "Which Aztec rain god, often shown with goggle eyes and fangs, received child sacrifices on the Tlalocan cult's worst days?",
+    "answers": [
+      "Tlaloc"
+    ],
+    "choices": [
+      "Tlaloc",
+      "Quetzalcoatl",
+      "Huitzilopochtli",
+      "Tezcatlipoca"
+    ],
+    "kind": "name",
+    "note": "The Templo Mayor in Tenochtitlan split its summit between him and Huitzilopochtli. The droughts were not a metaphor.",
+    "family": "myth:tlaloc"
   },
   {
     "id": "1d150942a26d",
@@ -8258,6 +11375,197 @@
     "family": "tech:memex"
   },
   {
+    "id": "1a9e4afa5fd2",
+    "category": "Technology",
+    "difficulty": 1,
+    "prompt": "Which search engine, launched in 1998 by Larry Page and Sergey Brin, became the web's default front door?",
+    "answers": [
+      "Google"
+    ],
+    "choices": [
+      "Google",
+      "Yahoo",
+      "AltaVista",
+      "Bing"
+    ],
+    "kind": "text",
+    "note": "It started as a Stanford research project named after a misspelling of googol. The garage in Menlo Park is now a museum piece.",
+    "family": "tech:google"
+  },
+  {
+    "id": "15c5e80b4bbc",
+    "category": "Technology",
+    "difficulty": 1,
+    "prompt": "What name is given to the family of cables and ports that replaced a jungle of printer and mouse plugs?",
+    "answers": [
+      "USB",
+      "Universal Serial Bus"
+    ],
+    "choices": [
+      "USB",
+      "HDMI",
+      "VGA",
+      "SCSI"
+    ],
+    "kind": "short",
+    "note": "The connector that only goes in the third way is a folk legend with a grain of truth. USB-C finally called the bluff.",
+    "family": "tech:usb",
+    "subtype": "what name is given to *"
+  },
+  {
+    "id": "916965c2be3a",
+    "category": "Technology",
+    "difficulty": 2,
+    "prompt": "What name is given to the electronic messages that Ray Tomlinson first sent between computers in 1971, using the @ sign?",
+    "answers": [
+      "Email",
+      "e-mail",
+      "electronic mail"
+    ],
+    "choices": [
+      "Email",
+      "Usenet",
+      "IRC",
+      "FTP"
+    ],
+    "kind": "text",
+    "note": "He picked @ because it was unlikely to appear in a person's name. We have been shouting at inboxes ever since.",
+    "family": "tech:email",
+    "subtype": "what name is given to *"
+  },
+  {
+    "id": "cf483cf8cbf5",
+    "category": "Technology",
+    "difficulty": 2,
+    "prompt": "Which semiconductor device, invented at Bell Labs in 1947, replaced valves and made modern computers possible?",
+    "answers": [
+      "Transistor"
+    ],
+    "choices": [
+      "Transistor",
+      "Capacitor",
+      "Vacuum tube",
+      "Relay"
+    ],
+    "kind": "text",
+    "note": "Bardeen, Brattain and Shockley won the Nobel. Shockley then went to California and, accidentally, helped start Silicon Valley.",
+    "family": "tech:transistor"
+  },
+  {
+    "id": "efa95dac92d9",
+    "category": "Technology",
+    "difficulty": 3,
+    "prompt": "Which British mathematician proposed a test of machine intelligence and was later persecuted for his homosexuality?",
+    "answers": [
+      "Alan Turing",
+      "Turing"
+    ],
+    "choices": [
+      "Alan Turing",
+      "John von Neumann",
+      "Alonzo Church",
+      "Claude Shannon"
+    ],
+    "kind": "name",
+    "note": "The Imitation Game is a later nickname. He also broke Lorenz ciphers at Bletchley and sketched a stored-program computer.",
+    "family": "tech:turing",
+    "subtype": "which british *"
+  },
+  {
+    "id": "0d79e2e6de14",
+    "category": "Technology",
+    "difficulty": 3,
+    "prompt": "What everyday name is given to wireless local networking based on the IEEE 802.11 standards?",
+    "answers": [
+      "Wi-Fi",
+      "Wifi",
+      "wireless fidelity"
+    ],
+    "choices": [
+      "Wi-Fi",
+      "Bluetooth",
+      "Ethernet",
+      "NFC"
+    ],
+    "kind": "text",
+    "note": "The name is a made-up brand, not short for wireless fidelity, however many brochures claim otherwise.",
+    "family": "tech:wifi"
+  },
+  {
+    "id": "9fb2fb152ffd",
+    "category": "Technology",
+    "difficulty": 4,
+    "prompt": "Which 1940s American machine, filling a room at the University of Pennsylvania, is often called the first general-purpose electronic computer?",
+    "answers": [
+      "ENIAC"
+    ],
+    "choices": [
+      "ENIAC",
+      "Colossus",
+      "UNIVAC",
+      "EDVAC"
+    ],
+    "kind": "text",
+    "note": "Programmers including Kay McNulty and Betty Jennings literally rewired it. The press called them operators; they were not.",
+    "family": "tech:eniac"
+  },
+  {
+    "id": "4c8c128b59b8",
+    "category": "Technology",
+    "difficulty": 4,
+    "prompt": "Which method of chopping data into addressed chunks, pioneered by Paul Baran and Donald Davies, underpins the internet?",
+    "answers": [
+      "Packet switching",
+      "packet-switched networking"
+    ],
+    "choices": [
+      "Packet switching",
+      "Circuit switching",
+      "Message switching",
+      "Token ring"
+    ],
+    "kind": "text",
+    "note": "Circuit switching kept a whole line open. Packets wander, reassemble, and occasionally vanish into a black hole called the network.",
+    "family": "tech:packet-switching"
+  },
+  {
+    "id": "1ad4fc06f906",
+    "category": "Technology",
+    "difficulty": 5,
+    "prompt": "Which Bletchley Park machine, designed by Tommy Flowers, broke Lorenz-encrypted teleprinter traffic in 1943–44?",
+    "answers": [
+      "Colossus"
+    ],
+    "choices": [
+      "Colossus",
+      "ENIAC",
+      "Bombe",
+      "Heath Robinson"
+    ],
+    "kind": "text",
+    "note": "It was secret for decades, which is why ENIAC got the public credit. Flowers was told to smash the blueprints.",
+    "family": "tech:colossus"
+  },
+  {
+    "id": "65123228710e",
+    "category": "Technology",
+    "difficulty": 5,
+    "prompt": "Which Charles Babbage design, never fully built in his lifetime, was a mechanical calculator for polynomial tables?",
+    "answers": [
+      "Difference Engine",
+      "the Difference Engine"
+    ],
+    "choices": [
+      "Difference Engine",
+      "Analytical Engine",
+      "Pascaline",
+      "Stepped Reckoner"
+    ],
+    "kind": "text",
+    "note": "The Science Museum later built one to his drawings. It works. The unfinished Analytical Engine is the one that would have been a computer.",
+    "family": "tech:difference-engine"
+  },
+  {
     "id": "b3e1b6d54615",
     "category": "Mathematics",
     "difficulty": 1,
@@ -8889,8 +12197,203 @@
     "family": "math:banach-tarski"
   },
   {
+    "id": "62e186503da1",
+    "category": "Mathematics",
+    "difficulty": 1,
+    "prompt": "How many degrees are there in a full turn of a circle?",
+    "answers": [
+      "360"
+    ],
+    "choices": [
+      "360",
+      "180",
+      "90",
+      "400"
+    ],
+    "kind": "number",
+    "note": "Babylonian base-60 and a roughly 360-day year are the usual explanations. Mathematicians would have been fine with 400 gradians.",
+    "family": "math:circle-360"
+  },
+  {
+    "id": "4b2ffdfc17f6",
+    "category": "Mathematics",
+    "difficulty": 1,
+    "prompt": "What is the positive number which, multiplied by itself, equals 9?",
+    "answers": [
+      "3",
+      "three"
+    ],
+    "choices": [
+      "3",
+      "6",
+      "9",
+      "1"
+    ],
+    "kind": "number",
+    "note": "The principal square root is the non-negative one, so −3 sits in the corner and is not invited.",
+    "family": "math:square-root-9"
+  },
+  {
+    "id": "8c0ccbfb39fc",
+    "category": "Mathematics",
+    "difficulty": 2,
+    "prompt": "What name is given to a whole number greater than 1 whose only positive divisors are 1 and itself?",
+    "answers": [
+      "Prime number",
+      "prime",
+      "a prime"
+    ],
+    "choices": [
+      "Prime number",
+      "Composite number",
+      "Even number",
+      "Perfect number"
+    ],
+    "kind": "text",
+    "note": "Euclid proved there are infinitely many. The hunt for the next huge one is now a hobby that needs a data centre.",
+    "family": "math:prime",
+    "subtype": "what name is given to *"
+  },
+  {
+    "id": "0fd4df31ee2d",
+    "category": "Mathematics",
+    "difficulty": 2,
+    "prompt": "What name is given to a quantity larger than any finite number, often written as a sideways eight?",
+    "answers": [
+      "Infinity"
+    ],
+    "choices": [
+      "Infinity",
+      "Aleph",
+      "Omega",
+      "Pi"
+    ],
+    "kind": "text",
+    "note": "John Wallis introduced the symbol in 1655. Cantor later showed that some infinities are ruder than others.",
+    "family": "math:infinity",
+    "subtype": "what name is given to *"
+  },
+  {
+    "id": "738a0c5db761",
+    "category": "Mathematics",
+    "difficulty": 3,
+    "prompt": "Which triangular array of binomial coefficients is named after a French mathematician, though the Chinese knew it earlier?",
+    "answers": [
+      "Pascal's triangle",
+      "Pascal triangle"
+    ],
+    "choices": [
+      "Pascal's triangle",
+      "Sierpiński triangle",
+      "Tartaglia's triangle",
+      "Fibonacci spiral"
+    ],
+    "kind": "text",
+    "note": "Yang Hui's version is from the thirteenth century. Pascal's treatise made the binomial pattern a European celebrity.",
+    "family": "math:pascal-triangle"
+  },
+  {
+    "id": "b29c69e57f7a",
+    "category": "Mathematics",
+    "difficulty": 3,
+    "prompt": "Which symbol, the letter i in most textbooks, stands for the square root of minus one?",
+    "answers": [
+      "i",
+      "the imaginary unit"
+    ],
+    "choices": [
+      "i",
+      "e",
+      "π",
+      "n"
+    ],
+    "kind": "formula",
+    "note": "Engineers sometimes use j because i already meant current. Either way, it stopped quadratic equations running out of answers.",
+    "family": "math:imaginary-i"
+  },
+  {
+    "id": "de6d90b01d47",
+    "category": "Mathematics",
+    "difficulty": 4,
+    "prompt": "Which German mathematician's unproved hypothesis says that the interesting zeros of the zeta function all have real part 1/2?",
+    "answers": [
+      "Bernhard Riemann",
+      "Riemann"
+    ],
+    "choices": [
+      "Bernhard Riemann",
+      "David Hilbert",
+      "G. H. Hardy",
+      "Atle Selberg"
+    ],
+    "kind": "name",
+    "note": "A million-dollar Clay prize still sits on it. The prime-number theorem is the little brother that did get proved.",
+    "family": "math:riemann",
+    "subtype": "which german *"
+  },
+  {
+    "id": "9a3543a7a391",
+    "category": "Mathematics",
+    "difficulty": 4,
+    "prompt": "Which Scottish mathematician popularised logarithms in 1614, turning multiplication into addition for generations of navigators?",
+    "answers": [
+      "John Napier",
+      "Napier"
+    ],
+    "choices": [
+      "John Napier",
+      "Henry Briggs",
+      "William Oughtred",
+      "John Wallis"
+    ],
+    "kind": "name",
+    "note": "His 'Napier's bones' were ivory rods for multiplying. He also dabbled in apocalypse timelines, as one does in 1614.",
+    "family": "math:napier",
+    "subtype": "which scottish *"
+  },
+  {
+    "id": "fd47d2c0bafa",
+    "category": "Mathematics",
+    "difficulty": 5,
+    "prompt": "Which logician's incompleteness theorems showed that any rich enough formal system contains true statements it cannot prove?",
+    "answers": [
+      "Kurt Gödel",
+      "Gödel",
+      "Godel"
+    ],
+    "choices": [
+      "Kurt Gödel",
+      "Alfred Tarski",
+      "Alonzo Church",
+      "Alan Turing"
+    ],
+    "kind": "name",
+    "note": "He coded statements as numbers and built a sentence that says 'this sentence is not provable'. Then he worried about refrigerators.",
+    "family": "math:goedel"
+  },
+  {
+    "id": "f0890377aaff",
+    "category": "Mathematics",
+    "difficulty": 5,
+    "prompt": "Which hypothesis, shown independent of standard set theory, says there is no set whose size sits between the integers and the reals?",
+    "answers": [
+      "Continuum hypothesis",
+      "the continuum hypothesis",
+      "CH"
+    ],
+    "choices": [
+      "Continuum hypothesis",
+      "Axiom of choice",
+      "Generalised continuum hypothesis",
+      "Suslin's problem"
+    ],
+    "kind": "text",
+    "note": "Gödel showed you cannot disprove it from ZFC; Cohen showed you cannot prove it either. Set theorists have been choosing sides since.",
+    "family": "math:continuum"
+  },
+  {
     "id": "80e973314ddf",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 1,
     "prompt": "In the classic board game Monopoly, what is the name of the corner square where every player starts and collects money each time they pass?",
     "answers": [
@@ -8909,7 +12412,7 @@
   },
   {
     "id": "717ae8b83e91",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 1,
     "prompt": "What traditional Japanese art gets its name from the words for 'folding' and 'paper'?",
     "answers": [
@@ -8927,7 +12430,7 @@
   },
   {
     "id": "b0c7e3c6669f",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 1,
     "prompt": "How many faces does a standard Rubik's Cube have?",
     "answers": [
@@ -8945,7 +12448,7 @@
   },
   {
     "id": "1904a6402708",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 1,
     "prompt": "Which famous Danish toy company's name is a contraction of the words 'leg godt', meaning 'play well'?",
     "answers": [
@@ -8964,7 +12467,7 @@
   },
   {
     "id": "196f8fd00da7",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 1,
     "prompt": "What colour are the iconic London double-decker buses?",
     "answers": [
@@ -8982,7 +12485,7 @@
   },
   {
     "id": "7b9ab96414cb",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 1,
     "prompt": "In Morse code, which famous three-letter international distress signal is transmitted as three dots, three dashes, and three dots?",
     "answers": [
@@ -9000,7 +12503,7 @@
   },
   {
     "id": "54b62ef6d80d",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 1,
     "prompt": "What shape is a standard road stop sign in most of the world?",
     "answers": [
@@ -9020,7 +12523,7 @@
   },
   {
     "id": "3d8f7815aa6c",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 2,
     "prompt": "What is the official name of the clock tower at the Palace of Westminster—often mistakenly called 'Big Ben', which is actually the bell inside?",
     "answers": [
@@ -9039,7 +12542,7 @@
   },
   {
     "id": "bccebeda20d2",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 2,
     "prompt": "In standard English Scrabble, how many points are the highest-scoring letter tiles—Q and Z—worth each?",
     "answers": [
@@ -9057,7 +12560,7 @@
   },
   {
     "id": "5ff185d3aa84",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 2,
     "prompt": "What precious metal makes up more than 90% of a modern Olympic gold medal?",
     "answers": [
@@ -9075,7 +12578,7 @@
   },
   {
     "id": "47e0a49cb664",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 2,
     "prompt": "Which iconic New York landmark was gifted to the United States by France and originally shone shiny copper-brown before weathering to green?",
     "answers": [
@@ -9095,7 +12598,7 @@
   },
   {
     "id": "68a53d9aae72",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 2,
     "prompt": "In aviation, what bright colour are commercial aeroplane 'black boxes' actually painted so search crews can spot them easily in wreckage?",
     "answers": [
@@ -9115,7 +12618,7 @@
   },
   {
     "id": "a55fa00e1098",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 2,
     "prompt": "Which Swiss-designed pocket multitool features a white cross on a red handle and has been standard issue for Alpine soldiers since 1891?",
     "answers": [
@@ -9134,7 +12637,7 @@
   },
   {
     "id": "45440d7933b4",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 2,
     "prompt": "On a standard Western playing card deck, which king is nicknamed the 'suicide king' because he appears to be plunging his sword behind his own head?",
     "answers": [
@@ -9153,7 +12656,7 @@
   },
   {
     "id": "679be744d028",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 2,
     "prompt": "Which famous annual awards—presented in Stockholm and Oslo—were funded by the fortune of the Swedish chemist who invented dynamite?",
     "answers": [
@@ -9174,7 +12677,7 @@
   },
   {
     "id": "5e39ef62cc44",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 2,
     "prompt": "Which everyday sticky-note office staple was invented by accident at 3M when scientist Spencer Silver created a glue that was too weak to stick permanently?",
     "answers": [
@@ -9195,7 +12698,7 @@
   },
   {
     "id": "2c923b6e0a92",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 3,
     "prompt": "Which famous tyre company created the world's most prestigious restaurant star rating guide in 1900 to encourage French motorists to drive farther and wear out more tyres?",
     "answers": [
@@ -9214,7 +12717,7 @@
   },
   {
     "id": "6509607355cb",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 3,
     "prompt": "What is the name of the tiny plastic or metal tip crimped onto the end of a shoelace to keep it from fraying?",
     "answers": [
@@ -9233,7 +12736,7 @@
   },
   {
     "id": "836edd4934cf",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 3,
     "prompt": "What is the only letter of the English alphabet that does not appear anywhere in the name of any of the 50 US states?",
     "answers": [
@@ -9252,7 +12755,7 @@
   },
   {
     "id": "ee631742850a",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 3,
     "prompt": "What is the traditional name for the Japanese art of repairing broken pottery with lacquer dusted in powdered gold, celebrating its flaws?",
     "answers": [
@@ -9271,7 +12774,7 @@
   },
   {
     "id": "e5135a2959dc",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 3,
     "prompt": "What is the official name of the pleasant earthy smell rising from dry ground right after the first rain falls?",
     "answers": [
@@ -9289,7 +12792,7 @@
   },
   {
     "id": "4dbd657ddbd4",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 3,
     "prompt": "What nautical unit of speed equals one nautical mile per hour—named after sailors literally tying spacing points along a trailing rope?",
     "answers": [
@@ -9309,7 +12812,7 @@
   },
   {
     "id": "07adf034c665",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 3,
     "prompt": "Which famous luxury Swiss watchmaker is actually owned by a non-profit charitable foundation headquartered in Geneva?",
     "answers": [
@@ -9328,7 +12831,7 @@
   },
   {
     "id": "bcf6fccd8cf1",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 3,
     "prompt": "What is the name of the quirky annual spoof award—held at Harvard and handed out by real Nobel laureates—honouring research that 'first makes people laugh, and then makes them think'?",
     "answers": [
@@ -9348,7 +12851,7 @@
   },
   {
     "id": "edfd66ebedbd",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 4,
     "prompt": "What is the name of the famous London black-cab driver's gruelling mental exam requiring candidates to memorise 25,000 streets and 20,000 landmarks within six miles of Charing Cross?",
     "answers": [
@@ -9368,7 +12871,7 @@
   },
   {
     "id": "73928db3271a",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 4,
     "prompt": "What is the name of the mysterious 15th-century illustrated manuscript housed at Yale University, filled with unknown plants and written in a script nobody has ever deciphered?",
     "answers": [
@@ -9388,7 +12891,7 @@
   },
   {
     "id": "9e00012ded88",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 4,
     "prompt": "What is the name of the psychological illusion in which you suddenly start noticing a new car model or unfamiliar word everywhere right after first learning about it?",
     "answers": [
@@ -9409,7 +12912,7 @@
   },
   {
     "id": "ce0dbe23dd98",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 4,
     "prompt": "What Japanese word describes the relatable habit of buying piles of books and letting them stack up unread at home?",
     "answers": [
@@ -9427,7 +12930,7 @@
   },
   {
     "id": "4a3f269c5efd",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 4,
     "prompt": "What architectural term describes the deliberately decorative mock ruins, fake castles, or whimsical towers built purely for ornament on 18th-century British country estates?",
     "answers": [
@@ -9447,7 +12950,7 @@
   },
   {
     "id": "242263d11171",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 4,
     "prompt": "What is the technical name for the distinctive hollow indentation pushed up into the bottom of most wine and champagne bottles?",
     "answers": [
@@ -9467,7 +12970,7 @@
   },
   {
     "id": "5ad68e51de09",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 5,
     "prompt": "Which self-taught Yorkshire carpenter solved the centuries-old problem of measuring longitude at sea by building the H4 marine chronometer?",
     "answers": [
@@ -9486,7 +12989,7 @@
   },
   {
     "id": "bbb46527cb80",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 5,
     "prompt": "What is the anatomical name for the tiny vertical groove located directly underneath your nose on your upper lip?",
     "answers": [
@@ -9505,7 +13008,7 @@
   },
   {
     "id": "282cd86fc2ec",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 5,
     "prompt": "What is the technical name for the faint, shimmering coloured shapes and flashes of light you see when you rub your closed eyes in the dark?",
     "answers": [
@@ -9524,7 +13027,7 @@
   },
   {
     "id": "14dd24888e1b",
-    "category": "General Knowledge",
+    "category": "Miscellaneous",
     "difficulty": 5,
     "prompt": "What four-letter word—borrowed from Arabic via Ottoman metal coffee-cup holders—is the official name for the cardboard sleeve wrapped around a takeaway hot coffee cup?",
     "answers": [
@@ -9540,6 +13043,201 @@
     "kind": "short",
     "note": "Originally ornate silver or brass holders for handleless Turkish coffee cups, patent lawyers revived the word for modern paper sleeves.",
     "family": "gk:zarf"
+  },
+  {
+    "id": "1894c9441c8c",
+    "category": "Miscellaneous",
+    "difficulty": 1,
+    "prompt": "Which iron lattice tower, built for the 1889 Exposition Universelle, is Paris's most recognised silhouette?",
+    "answers": [
+      "Eiffel Tower",
+      "the Eiffel Tower",
+      "Tour Eiffel"
+    ],
+    "choices": [
+      "Eiffel Tower",
+      "Arc de Triomphe",
+      "Notre-Dame",
+      "Sacré-Cœur"
+    ],
+    "kind": "text",
+    "note": "It was meant to be temporary. Parisians first called it a factory chimney; they then put it on every tea towel in Europe.",
+    "family": "gk:eiffel"
+  },
+  {
+    "id": "5916e05ffb27",
+    "category": "Miscellaneous",
+    "difficulty": 1,
+    "prompt": "What name is given to the British flag that combines the crosses of St George, St Andrew and St Patrick?",
+    "answers": [
+      "Union Jack",
+      "Union Flag",
+      "the Union Jack"
+    ],
+    "choices": [
+      "Union Jack",
+      "St George's Cross",
+      "Royal Standard",
+      "White Ensign"
+    ],
+    "kind": "text",
+    "note": "Purists say Union Flag on land and Union Jack at sea. Everyone else says Union Jack, including the Flag Institute on most days.",
+    "family": "gk:union-jack",
+    "subtype": "what name is given to *"
+  },
+  {
+    "id": "c94a5e1a80b6",
+    "category": "Miscellaneous",
+    "difficulty": 2,
+    "prompt": "Which raised-dot writing system, invented in 1824 by a French teenager, is used by many blind readers?",
+    "answers": [
+      "Braille"
+    ],
+    "choices": [
+      "Braille",
+      "Moon type",
+      "Tadoma",
+      "Semaphore"
+    ],
+    "kind": "text",
+    "note": "Louis Braille was 15. The army's night-writing code was the spark; he slimmed it to six dots so a fingertip could cover a cell.",
+    "family": "gk:braille"
+  },
+  {
+    "id": "30265bcaca5c",
+    "category": "Miscellaneous",
+    "difficulty": 2,
+    "prompt": "Which code of dots and dashes, once tapped down telegraph wires, uses SOS as its distress call?",
+    "answers": [
+      "Morse code",
+      "Morse"
+    ],
+    "choices": [
+      "Morse code",
+      "Baudot code",
+      "ASCII",
+      "Semaphore"
+    ],
+    "kind": "text",
+    "note": "Samuel Morse and Alfred Vail built the American version. The international one that sailors used is a later, cleaner cousin.",
+    "family": "gk:morse"
+  },
+  {
+    "id": "a41e90a92a1e",
+    "category": "Miscellaneous",
+    "difficulty": 3,
+    "prompt": "Which striped pole outside a shop historically advertised bloodletting as well as a haircut?",
+    "answers": [
+      "Barber pole",
+      "barber's pole"
+    ],
+    "choices": [
+      "Barber pole",
+      "Caduceus",
+      "Pestle and mortar",
+      "Pawnbroker's balls"
+    ],
+    "kind": "text",
+    "note": "Red was blood, white was bandages, and the pole was what the patient gripped. Modern versions keep the stripes and drop the leeches.",
+    "family": "gk:barber-pole"
+  },
+  {
+    "id": "ba40c897e3cf",
+    "category": "Miscellaneous",
+    "difficulty": 3,
+    "prompt": "Which machine-readable pattern of stripes, first scanned on a pack of Wrigley's gum in 1974, prices most supermarket goods?",
+    "answers": [
+      "Barcode",
+      "bar code",
+      "UPC",
+      "EAN"
+    ],
+    "choices": [
+      "Barcode",
+      "QR code",
+      "RFID tag",
+      "Magnetic stripe"
+    ],
+    "kind": "text",
+    "note": "The quiet beep is a laser reading a binary of thick and thin. QR codes later did the two-dimensional encore.",
+    "family": "gk:barcode"
+  },
+  {
+    "id": "f96341ce8142",
+    "category": "Miscellaneous",
+    "difficulty": 4,
+    "prompt": "What is the study of flags called, a hobby that cares deeply about ratios, colours and whether a saltire is fimbriated?",
+    "answers": [
+      "Vexillology"
+    ],
+    "choices": [
+      "Vexillology",
+      "Heraldry",
+      "Semiotics",
+      "Phaleristics"
+    ],
+    "kind": "text",
+    "note": "Whitney Smith coined the word in 1957. Good flags, he argued, are simple enough to be drawn from memory. Many are not.",
+    "family": "gk:vexillology"
+  },
+  {
+    "id": "53343c39a0be",
+    "category": "Miscellaneous",
+    "difficulty": 4,
+    "prompt": "What name is given to a manuscript whose original text was scraped off so the parchment could be written on again?",
+    "answers": [
+      "Palimpsest"
+    ],
+    "choices": [
+      "Palimpsest",
+      "Codex",
+      "Incunable",
+      "Ostracon"
+    ],
+    "kind": "text",
+    "note": "Ultraviolet and imaging now read the ghosts. Archimedes' treatise on the method survived under a medieval prayer book.",
+    "family": "gk:palimpsest",
+    "subtype": "what name is given to *"
+  },
+  {
+    "id": "2a98d4c6d2c0",
+    "category": "Miscellaneous",
+    "difficulty": 5,
+    "prompt": "Which Andean knotted-string device recorded numbers, and perhaps more, for the Inca state?",
+    "answers": [
+      "Quipu",
+      "khipu",
+      "quipo"
+    ],
+    "choices": [
+      "Quipu",
+      "Abacus",
+      "Yupana",
+      "Tally stick"
+    ],
+    "kind": "text",
+    "note": "Spanish chroniclers saw accountants using them. Whether they also encoded stories is an argument still being unpicked, knot by knot.",
+    "family": "gk:quipu"
+  },
+  {
+    "id": "bc0b77659112",
+    "category": "Miscellaneous",
+    "difficulty": 5,
+    "prompt": "What name did Renaissance collectors give to a room of fossils, instruments and oddities, a private museum before museums?",
+    "answers": [
+      "Wunderkammer",
+      "cabinet of curiosities",
+      "cabinet of wonder"
+    ],
+    "choices": [
+      "Wunderkammer",
+      "Kunstkammer",
+      "Studiolo",
+      "Panopticon"
+    ],
+    "kind": "text",
+    "note": "Ole Worm in Copenhagen and Rudolf II in Prague kept famous ones. The British Museum is what happens when the cabinet gets a budget.",
+    "family": "gk:wunderkammer"
   },
   {
     "id": "8e71330b6514",

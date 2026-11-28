@@ -544,5 +544,184 @@
       "Apical dominance",
       "Leaf mosaic"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which African mammal is the world's largest land animal?",
+    "answers": [
+      "Elephant",
+      "African elephant",
+      "African bush elephant",
+      "the elephant"
+    ],
+    "kind": "text",
+    "note": "A big bull bush elephant can weigh six tonnes. The trunk is a fused nose and upper lip with about 40,000 muscles.",
+    "family": "nat:elephant",
+    "choices": [
+      "Elephant",
+      "Hippopotamus",
+      "White rhinoceros",
+      "Giraffe"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which flightless Antarctic bird incubates a single egg on its feet through the polar winter?",
+    "answers": [
+      "Emperor penguin",
+      "Emperor",
+      "Aptenodytes forsteri"
+    ],
+    "kind": "text",
+    "note": "Males fast for months in a huddle at −40 °C while females walk to the sea. March of the Penguins made them film stars.",
+    "family": "nat:emperor-penguin",
+    "choices": [
+      "Emperor penguin",
+      "King penguin",
+      "Adélie penguin",
+      "Chinstrap penguin"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which big cat, native to the snowy mountains of Central Asia, is famous for its enormous furry tail?",
+    "answers": [
+      "Snow leopard",
+      "ounce",
+      "Panthera uncia"
+    ],
+    "kind": "text",
+    "note": "The tail is almost as long as the body and doubles as a scarf and a counterweight on cliffs.",
+    "family": "nat:snow-leopard",
+    "choices": [
+      "Snow leopard",
+      "Clouded leopard",
+      "Lynx",
+      "Cheetah"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which insect order includes bees, wasps and ants, all sharing a narrow 'wasp waist'?",
+    "answers": [
+      "Hymenoptera",
+      "hymenopterans"
+    ],
+    "kind": "text",
+    "note": "The name means 'membrane wings'. Social bees and ants are the celebrity subset of a vast, mostly solitary group.",
+    "family": "nat:hymenoptera",
+    "choices": [
+      "Hymenoptera",
+      "Diptera",
+      "Coleoptera",
+      "Lepidoptera"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which slow-moving Amazon mammal hangs from branches and grows algae in its fur?",
+    "answers": [
+      "Sloth",
+      "three-toed sloth",
+      "two-toed sloth"
+    ],
+    "kind": "text",
+    "note": "They come down about once a week to defecate, which is when eagles and jaguars tend to notice them.",
+    "family": "nat:sloth",
+    "choices": [
+      "Sloth",
+      "Anteater",
+      "Armadillo",
+      "Kinkajou"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which flightless New Zealand bird, a national emblem, has nostrils at the tip of its long bill?",
+    "answers": [
+      "Kiwi"
+    ],
+    "kind": "text",
+    "note": "They are nocturnal, egg-laying tanks with hair-like feathers, and their eggs can weigh a quarter of the female.",
+    "family": "nat:kiwi",
+    "choices": [
+      "Kiwi",
+      "Kakapo",
+      "Takahe",
+      "Weka"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which deep-sea fish hunts with a bioluminescent lure dangling from a modified dorsal spine?",
+    "answers": [
+      "Anglerfish",
+      "angler",
+      "deep-sea anglerfish"
+    ],
+    "kind": "text",
+    "note": "In some species the tiny male fuses to the female and lives as a parasite with a shared bloodstream. Romance.",
+    "family": "nat:anglerfish",
+    "choices": [
+      "Anglerfish",
+      "Viperfish",
+      "Gulper eel",
+      "Lanternfish"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which desert tree, native to the Horn of Africa and Arabia, is tapped for a resin used as incense?",
+    "answers": [
+      "Frankincense tree",
+      "Boswellia",
+      "Boswellia sacra",
+      "olibanum tree"
+    ],
+    "kind": "text",
+    "note": "The tears of resin were once worth their weight along incense roads from Oman to the Mediterranean.",
+    "family": "nat:frankincense",
+    "choices": [
+      "Frankincense tree",
+      "Myrrh tree",
+      "Acacia",
+      "Baobab"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which cave-dwelling salamander of the Dinaric karst can live for decades and was once thought to be a baby dragon?",
+    "answers": [
+      "Olm",
+      "proteus",
+      "Proteus anguinus",
+      "human fish"
+    ],
+    "kind": "text",
+    "note": "Slovenians called it the human fish. It can go years without food and senses prey in total darkness.",
+    "family": "nat:olm",
+    "choices": [
+      "Olm",
+      "Axolotl",
+      "Hellbender",
+      "Mudpuppy"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Namib Desert plant grows only two leaves in a lifetime, which then shred into ribbons for centuries?",
+    "answers": [
+      "Welwitschia",
+      "Welwitschia mirabilis"
+    ],
+    "kind": "text",
+    "note": "Joseph Dalton Hooker named it after the Austrian explorer Friedrich Welwitsch, who sent the first specimens in the 1860s.",
+    "family": "nat:welwitschia",
+    "choices": [
+      "Welwitschia",
+      "Baobab",
+      "Puya raimondii",
+      "Ginkgo"
+    ]
   }
 ]

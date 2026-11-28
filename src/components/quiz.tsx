@@ -23,7 +23,15 @@ import {
   type RoundSettings,
   type TimerSeconds,
 } from "@/lib/quiz";
-import { formatPoints, markPoints, type AnswerMode } from "@/lib/scoring";
+import {
+  formatPoints,
+  formatSignedPoints,
+  markPoints,
+  maxPointsFor,
+  stakePoints,
+  tierScore,
+  type AnswerMode,
+} from "@/lib/scoring";
 import {
   GENERAL_CATEGORIES,
   MAP_TOPICS,
@@ -36,7 +44,7 @@ import {
 import { CATEGORY_ICONS, MAP_TOPIC_ICONS } from "@/lib/subject-icons";
 
 const QUESTIONS = bank as Question[];
-const STORAGE_KEY = "the-snug-v3";
+const STORAGE_KEY = "the-snug-v4";
 
 const PRESETS: { label: string; min: number; max: number }[] = [
   { label: "Gentle", min: 1, max: 2 },
@@ -153,14 +161,24 @@ function bandLabel(min: number, max: number): string {
   return `${difficultyLabel(low)} through ${difficultyLabel(high)}`;
 }
 
+function pointsOf(mark: Mark): number {
+  return markPoints({
+    status: mark.status,
+    mode: mark.mode,
+    difficulty: mark.question.difficulty,
+  });
+}
+
 function verdictCopy(mark: Mark): string {
+  const delta = formatSignedPoints(pointsOf(mark));
   if (mark.status === "passed") return "Passed.";
   if (mark.status === "timed") return "Time.";
   if (mark.status === "close") return "Close.";
-  if (mark.status === "wrong") return "No.";
-  if (mark.status === "correct" && mark.mode === "choice") return "Yes — half a point.";
-  if (mark.via === "typo") return "Near enough.";
-  return "Yes.";
+  if (mark.status === "wrong") {
+    return mark.mode === "choice" ? `No (${delta}).` : "No.";
+  }
+  if (mark.via === "typo") return `Near enough — ${delta}.`;
+  return `Yes — ${delta}.`;
 }
 
 function tone(status: Mark["status"]): string {
@@ -176,6 +194,37 @@ function headerButton(current: boolean): string {
       ? "border-brass bg-brass/15 text-brass"
       : "border-chalk/25 text-chalk/85 hover:border-brass hover:text-chalk"
   }`;
+}
+
+function stakeLook(level: number): { wrap: string; text: string } {
+  if (level <= 1) {
+    return {
+      wrap: "mt-3 inline-flex items-center",
+      text: "text-sm font-medium tracking-[0.22em] text-ink-soft uppercase",
+    };
+  }
+  if (level === 2) {
+    return {
+      wrap: "mt-3 inline-flex items-center",
+      text: "text-base font-medium tracking-[0.18em] text-moss uppercase",
+    };
+  }
+  if (level === 3) {
+    return {
+      wrap: "mt-3 inline-flex items-center rounded-full border border-brass-deep/35 bg-brass/20 px-3 py-1",
+      text: "font-display text-lg tracking-[0.12em] text-brass-deep",
+    };
+  }
+  if (level === 4) {
+    return {
+      wrap: "mt-3 inline-flex items-center rounded-full border border-brass-deep bg-brass/40 px-3.5 py-1.5",
+      text: "font-display text-xl tracking-[0.1em] text-brass-deep",
+    };
+  }
+  return {
+    wrap: "mt-3 inline-flex items-center rounded-full border-2 border-claret bg-claret/15 px-4 py-1.5 shadow-[0_0_28px_rgba(141,53,66,0.28)]",
+    text: "font-display text-2xl tracking-[0.08em] text-claret sm:text-3xl",
+  };
 }
 
 export function Quiz() {
@@ -194,6 +243,8 @@ export function Quiz() {
   const nextRef = useRef<HTMLButtonElement>(null);
   const answerModeRef = useRef(answerMode);
   const question = round[index];
+  const stake = question ? stakePoints(question.difficulty, answerMode) : 0;
+  const stakeStyle = stakeLook(question?.difficulty ?? 1);
 
   useEffect(() => {
     answerModeRef.current = answerMode;
@@ -262,7 +313,8 @@ export function Quiz() {
 
   const pool = useMemo(() => poolFor(QUESTIONS, settings), [settings]);
   const settled = revealed ? [...marks, revealed] : marks;
-  const correctCount = settled.reduce((sum, mark) => sum + markPoints(mark), 0);
+  const scoreSoFar = settled.reduce((sum, mark) => sum + pointsOf(mark), 0);
+  const maxSoFar = settled.reduce((sum, mark) => sum + maxPointsFor(mark.question.difficulty), 0);
   const streak = streakOf(settled);
   const remainingSeconds =
     timer && question && timer.id === question.id && screen === "play" && !revealed
@@ -317,10 +369,10 @@ export function Quiz() {
   function grade(passed: boolean) {
     if (!question || revealed) return;
     const input = draft.trim();
-    if (!passed && !input) return;
-    const result = passed ? null : matchAnswer(input, question);
-    const mark: Mark = passed
-      ? { question, input: "", status: "passed", mode: "type" }
+    const skipping = passed || !input;
+    const result = skipping ? null : matchAnswer(input, question);
+    const mark: Mark = skipping
+      ? { question, input: "", status: "passed", mode: answerMode }
       : {
           question,
           input,
@@ -363,7 +415,7 @@ export function Quiz() {
   function onSubmit(event: FormEvent) {
     event.preventDefault();
     if (revealed) advance();
-    else grade(false);
+    else grade(!draft.trim());
   }
 
   function goHome() {
@@ -436,7 +488,7 @@ export function Quiz() {
                   {remainingSeconds}s ·{" "}
                 </span>
               ) : null}
-              {formatPoints(correctCount)} point{correctCount === 1 ? "" : "s"}
+              {formatPoints(scoreSoFar)} / {formatPoints(maxSoFar)} pts
             </p>
           </div>
           <div className="mb-6 h-1.5 overflow-hidden rounded-full bg-paper-edge">
@@ -447,6 +499,9 @@ export function Quiz() {
           </div>
           <p className="text-xs tracking-[0.18em] text-brass-deep uppercase">
             {subjectLine(question)} · {difficultyLabel(question.difficulty)}
+          </p>
+          <p className={stakeStyle.wrap}>
+            <span className={stakeStyle.text}>For {stake} points</span>
           </p>
           <h2 className="font-display mt-2 text-3xl leading-tight text-ink sm:text-4xl">
             {question.prompt}
@@ -464,11 +519,11 @@ export function Quiz() {
                 autoComplete="off"
                 autoCapitalize="off"
                 spellCheck={false}
-                enterKeyHint={revealed ? "next" : "done"}
-                placeholder="Type the answer"
+                enterKeyHint={revealed ? "next" : draft.trim() ? "done" : "go"}
+                placeholder="Type the answer · Enter to pass"
                 readOnly={revealed !== null}
                 onChange={(event) => setDraft(event.target.value)}
-                className="h-12 bg-white/50 px-4 text-base md:text-base"
+                className="h-20! min-h-20 bg-white/50 px-5 py-4 text-xl! md:text-xl!"
               />
               <div className="mt-3 flex flex-col gap-2 sm:flex-row">
                 {revealed ? (
@@ -477,34 +532,28 @@ export function Quiz() {
                   </Button>
                 ) : (
                   <>
-                    <Button type="submit" disabled={!draft.trim()} className="h-12 flex-1 text-base">
-                      Answer
+                    <Button type="submit" className="h-12 flex-1 text-base">
+                      {draft.trim() ? "Answer" : "Pass"}
                     </Button>
                     <Button
                       type="button"
                       variant="outline"
-                      className="h-12 text-base sm:w-36"
-                      onClick={() => grade(true)}
+                      className="h-12 text-base sm:w-40"
+                      title={`Four answers · ${formatSignedPoints(tierScore(question.difficulty).mcqCorrect)} if you are right, ${formatSignedPoints(tierScore(question.difficulty).mcqWrong)} if not`}
+                      onClick={switchToChoices}
                     >
-                      Pass
+                      Multichoice
                     </Button>
                   </>
                 )}
               </div>
-              {!revealed ? (
-                <button
-                  type="button"
-                  className="mt-4 text-sm text-ink-soft underline-offset-4 hover:text-ink hover:underline"
-                  onClick={switchToChoices}
-                >
-                  Switch to 4 answers
-                  <span className="text-ink-soft/80"> · half a point if you&apos;re right</span>
-                </button>
-              ) : null}
             </form>
           ) : (
             <div className="mt-6">
-              <p className="text-sm text-ink-soft">Pick one — half a point for a correct answer.</p>
+              <p className="text-sm text-ink-soft">
+                Pick one — {formatSignedPoints(tierScore(question.difficulty).mcqCorrect)} if you
+                are right, {formatSignedPoints(tierScore(question.difficulty).mcqWrong)} if not.
+              </p>
               <div className="mt-3 grid gap-2 sm:grid-cols-2">
                 {choiceOptions.map((option) => (
                   <Button
@@ -528,7 +577,16 @@ export function Quiz() {
                 >
                   {index + 1 >= round.length ? "See the scores" : "Next"}
                 </Button>
-              ) : null}
+              ) : (
+                <Button
+                  type="button"
+                  variant="outline"
+                  className="mt-3 h-12 w-full text-base"
+                  onClick={() => grade(true)}
+                >
+                  Pass
+                </Button>
+              )}
             </div>
           )}
           {revealed ? <Reveal mark={revealed} /> : null}
@@ -552,7 +610,7 @@ function streakOf(marks: Mark[]): number {
   let count = 0;
   for (let index = marks.length - 1; index >= 0; index--) {
     const mark = marks[index];
-    if (!mark || markPoints(mark) < 1) break;
+    if (!mark || mark.status !== "correct") break;
     count += 1;
   }
   return count;
@@ -829,7 +887,8 @@ function Results({
   onAgain: () => void;
   onSetup: () => void;
 }) {
-  const correct = marks.reduce((sum, mark) => sum + markPoints(mark), 0);
+  const earned = marks.reduce((sum, mark) => sum + pointsOf(mark), 0);
+  const available = marks.reduce((sum, mark) => sum + maxPointsFor(mark.question.difficulty), 0);
   const visible = missedOnly ? marks.filter((mark) => mark.status !== "correct") : marks;
 
   return (
@@ -837,10 +896,10 @@ function Results({
       <section className="board rounded-sm px-5 py-7 text-center sm:px-8">
         <p className="text-xs tracking-[0.28em] text-brass uppercase">The scores</p>
         <p className="font-display mt-2 text-6xl text-chalk">
-          {formatPoints(correct)}
-          <span className="text-3xl text-chalk/60"> / {marks.length}</span>
+          {formatPoints(earned)}
+          <span className="text-3xl text-chalk/60"> / {formatPoints(available)}</span>
         </p>
-        <p className="font-display mt-3 text-2xl text-chalk">{scoreLine(correct, marks.length)}</p>
+        <p className="font-display mt-3 text-2xl text-chalk">{scoreLine(earned, available)}</p>
       </section>
       <section className="paper rounded-2xl p-5 sm:p-7">
         <div className="flex flex-col gap-3 sm:flex-row">
@@ -883,12 +942,12 @@ function Results({
                     : mark.status === "timed"
                       ? "Time"
                       : mark.status === "correct"
-                        ? mark.mode === "choice"
-                          ? "Yes (½ pt)"
-                          : "Yes"
+                        ? `Yes (${formatSignedPoints(pointsOf(mark))})`
                         : mark.status === "close"
                           ? "Close"
-                          : "No"}
+                          : mark.mode === "choice"
+                            ? `No (${formatSignedPoints(pointsOf(mark))})`
+                            : "No"}
                   . {mark.question.answers[0]}
                   {mark.input && mark.status !== "correct" ? ` You wrote “${mark.input}”.` : ""}
                 </p>

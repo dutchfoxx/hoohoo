@@ -8,6 +8,7 @@ import {
   Earth,
   FlaskConical,
   Globe,
+  Handshake,
   Landmark,
   Languages,
   LayoutGrid,
@@ -36,6 +37,7 @@ export const MAP_TOPIC_ICONS: Record<MapTopic, LucideIcon> = {
 export const CATEGORY_ICONS: Record<GeneralCategory, LucideIcon> = {
   Geography: Earth,
   History: ScrollText,
+  Treaties: Handshake,
   Science: FlaskConical,
   Nature: Leaf,
   Literature: BookOpen,
@@ -48,7 +50,7 @@ export const CATEGORY_ICONS: Record<GeneralCategory, LucideIcon> = {
   Mythology: Sparkles,
   Technology: Cpu,
   Mathematics: Calculator,
-  "General Knowledge": Lightbulb,
+  Miscellaneous: Lightbulb,
 };
 
 export const ALL_MAPS_ICON = Map;

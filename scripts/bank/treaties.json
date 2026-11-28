@@ -1,0 +1,716 @@
+[
+  {
+    "difficulty": 1,
+    "prompt": "Which 1919 treaty formally ended the First World War with Germany?",
+    "answers": [
+      "Treaty of Versailles",
+      "Versailles"
+    ],
+    "kind": "text",
+    "note": "Germany signed in the Hall of Mirrors at Versailles, the same gallery where the German Empire had been proclaimed in 1871.",
+    "family": "treaty:versailles",
+    "choices": [
+      "Treaty of Versailles",
+      "Treaty of Paris",
+      "Treaty of Utrecht",
+      "Treaty of Ghent"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which 1494 treaty divided the newly explored world between Spain and Portugal along a meridian in the Atlantic?",
+    "answers": [
+      "Treaty of Tordesillas",
+      "Tordesillas"
+    ],
+    "kind": "text",
+    "note": "Pope Alexander VI had already drawn a line; Tordesillas shoved it a few hundred leagues west, which is why Brazil speaks Portuguese.",
+    "family": "treaty:tordesillas",
+    "choices": [
+      "Treaty of Tordesillas",
+      "Treaty of Zaragoza",
+      "Treaty of Alcáçovas",
+      "Treaty of Madrid"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which 1783 treaty recognised the independence of the United States from Britain?",
+    "answers": [
+      "Treaty of Paris",
+      "Paris Peace Treaty"
+    ],
+    "kind": "text",
+    "note": "Several Treaties of Paris clutter the history books; this one was signed at the Hôtel d'York, not at Versailles.",
+    "family": "treaty:paris-1783",
+    "choices": [
+      "Treaty of Paris",
+      "Treaty of Ghent",
+      "Jay Treaty",
+      "Treaty of Utrecht"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What name is given to the international treaties that set the rules of war and the treatment of prisoners and civilians?",
+    "answers": [
+      "Geneva Conventions",
+      "The Geneva Conventions"
+    ],
+    "kind": "text",
+    "note": "The first convention, in 1864, grew out of Henri Dunant's horror at the Battle of Solferino and the founding of the Red Cross.",
+    "family": "treaty:geneva-conventions",
+    "choices": [
+      "Geneva Conventions",
+      "Hague Conventions",
+      "Nuremberg Principles",
+      "Kellogg–Briand Pact"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which 1949 North Atlantic treaty created a military alliance whose members treat an attack on one as an attack on all?",
+    "answers": [
+      "North Atlantic Treaty",
+      "NATO",
+      "NATO treaty"
+    ],
+    "kind": "text",
+    "note": "Article 5 has been invoked only once, after the 11 September 2001 attacks on the United States.",
+    "family": "treaty:nato",
+    "choices": [
+      "North Atlantic Treaty",
+      "Warsaw Pact",
+      "Treaty of Rome",
+      "SEATO"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which 1840 treaty between the British Crown and Māori chiefs is regarded as New Zealand's founding document?",
+    "answers": [
+      "Treaty of Waitangi",
+      "Waitangi",
+      "Te Tiriti o Waitangi",
+      "Te Tiriti"
+    ],
+    "kind": "text",
+    "note": "English and Māori texts disagree on whether sovereignty was ceded, which is why Waitangi Day still sparks argument.",
+    "family": "treaty:waitangi",
+    "choices": [
+      "Treaty of Waitangi",
+      "Treaty of Versailles",
+      "ANZUS Treaty",
+      "Treaty of Paris"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which 1959 treaty froze territorial claims and reserved an entire continent for peaceful scientific use?",
+    "answers": [
+      "Antarctic Treaty",
+      "The Antarctic Treaty"
+    ],
+    "kind": "text",
+    "note": "It remains one of the few Cold War deals that still works: no military bases, no mining, and lots of penguins.",
+    "family": "treaty:antarctic",
+    "choices": [
+      "Antarctic Treaty",
+      "Svalbard Treaty",
+      "Outer Space Treaty",
+      "Law of the Sea"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which 1978 accords, named after a US presidential retreat, produced a peace deal between Egypt and Israel?",
+    "answers": [
+      "Camp David Accords",
+      "Camp David"
+    ],
+    "kind": "text",
+    "note": "Anwar Sadat and Menachem Begin shared the Nobel Peace Prize the following year; Sadat was assassinated two years after that.",
+    "family": "treaty:camp-david",
+    "choices": [
+      "Camp David Accords",
+      "Oslo Accords",
+      "Abraham Accords",
+      "Dayton Accords"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 1648 pair of treaties ended the Thirty Years' War and is often treated as the birth of the modern state system?",
+    "answers": [
+      "Peace of Westphalia",
+      "Treaties of Westphalia",
+      "Westphalia"
+    ],
+    "kind": "text",
+    "note": "Signed at Münster and Osnabrück, they let rulers pick their own religion and stopped the Holy Roman Emperor pretending he ran Europe.",
+    "family": "treaty:westphalia",
+    "choices": [
+      "Peace of Westphalia",
+      "Peace of Augsburg",
+      "Treaty of Utrecht",
+      "Congress of Vienna"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 1713 treaty ended the War of the Spanish Succession and confirmed Britain's hold on Gibraltar?",
+    "answers": [
+      "Treaty of Utrecht",
+      "Peace of Utrecht",
+      "Utrecht"
+    ],
+    "kind": "text",
+    "note": "Britain also won the asiento, a contract to sell enslaved Africans to Spanish America—an uglier clause textbooks sometimes skip.",
+    "family": "treaty:utrecht",
+    "choices": [
+      "Treaty of Utrecht",
+      "Treaty of Aix-la-Chapelle",
+      "Treaty of Rastatt",
+      "Treaty of Ryswick"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 1992 treaty created the European Union and paved the way for the euro?",
+    "answers": [
+      "Maastricht Treaty",
+      "Treaty of Maastricht",
+      "Maastricht"
+    ],
+    "kind": "text",
+    "note": "Danish voters first rejected it, then passed a second referendum after opt-outs on the euro and defence were bolted on.",
+    "family": "treaty:maastricht",
+    "choices": [
+      "Maastricht Treaty",
+      "Treaty of Rome",
+      "Treaty of Lisbon",
+      "Treaty of Nice"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 1998 agreement, named after a Christian holy day, largely ended the Troubles in Northern Ireland?",
+    "answers": [
+      "Good Friday Agreement",
+      "Belfast Agreement",
+      "Good Friday",
+      "the Belfast Agreement"
+    ],
+    "kind": "text",
+    "note": "It was signed on 10 April 1998, which that year fell on Good Friday, and created a power-sharing assembly at Stormont.",
+    "family": "treaty:good-friday",
+    "choices": [
+      "Good Friday Agreement",
+      "Sunningdale Agreement",
+      "Anglo-Irish Agreement",
+      "St Andrews Agreement"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 1997 protocol was the first major international treaty to set binding greenhouse-gas targets for industrialised countries?",
+    "answers": [
+      "Kyoto Protocol",
+      "Kyoto"
+    ],
+    "kind": "text",
+    "note": "The United States signed but never ratified it; Canada later walked out. Paris, in 2015, tried a gentler, universal approach.",
+    "family": "treaty:kyoto",
+    "choices": [
+      "Kyoto Protocol",
+      "Paris Agreement",
+      "Montreal Protocol",
+      "Rio Declaration"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 1968 treaty aims to stop the spread of nuclear weapons while still allowing civilian nuclear energy?",
+    "answers": [
+      "Nuclear Non-Proliferation Treaty",
+      "Non-Proliferation Treaty",
+      "NPT"
+    ],
+    "kind": "text",
+    "note": "Five recognised nuclear-weapon states promised to disarm, eventually. The 'eventually' is doing a lot of work.",
+    "family": "treaty:npt",
+    "choices": [
+      "Nuclear Non-Proliferation Treaty",
+      "Partial Test Ban Treaty",
+      "START I",
+      "INF Treaty"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 1957 treaty created the European Economic Community, the forerunner of the European Union?",
+    "answers": [
+      "Treaty of Rome",
+      "Rome Treaties",
+      "Treaties of Rome"
+    ],
+    "kind": "text",
+    "note": "Six countries signed in the Palazzo dei Conservatori on the Capitoline Hill, under a statue of Pope Innocent X looking unimpressed.",
+    "family": "treaty:rome-1957",
+    "choices": [
+      "Treaty of Rome",
+      "Maastricht Treaty",
+      "Treaty of Paris",
+      "Schengen Agreement"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 2009 treaty, named after Portugal's capital, is the European Union's current constitutional rulebook?",
+    "answers": [
+      "Treaty of Lisbon",
+      "Lisbon Treaty",
+      "Lisbon"
+    ],
+    "kind": "text",
+    "note": "It recycled most of the failed EU Constitution after French and Dutch voters had thrown that document in the bin.",
+    "family": "treaty:lisbon",
+    "choices": [
+      "Treaty of Lisbon",
+      "Treaty of Nice",
+      "Maastricht Treaty",
+      "Treaty of Rome"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1918 treaty saw Bolshevik Russia exit the First World War at a huge territorial cost?",
+    "answers": [
+      "Treaty of Brest-Litovsk",
+      "Brest-Litovsk"
+    ],
+    "kind": "text",
+    "note": "Lenin called it a breathing space. Germany lost the war anyway, and the treaty was scrapped in months.",
+    "family": "treaty:brest-litovsk",
+    "choices": [
+      "Treaty of Brest-Litovsk",
+      "Treaty of Versailles",
+      "Treaty of Rapallo",
+      "Treaty of Trianon"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1920 treaty stripped Hungary of about two-thirds of its pre-war territory?",
+    "answers": [
+      "Treaty of Trianon",
+      "Trianon"
+    ],
+    "kind": "text",
+    "note": "Signed in the Grand Trianon palace at Versailles, it is still a live political wound in Hungarian memory.",
+    "family": "treaty:trianon",
+    "choices": [
+      "Treaty of Trianon",
+      "Treaty of Saint-Germain",
+      "Treaty of Neuilly",
+      "Treaty of Sèvres"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1929 pacts between Mussolini's Italy and the Holy See created Vatican City as a sovereign state?",
+    "answers": [
+      "Lateran Treaty",
+      "Lateran Pacts",
+      "Lateran Accords",
+      "Lateran Treaties"
+    ],
+    "kind": "text",
+    "note": "The Pope had been a 'prisoner in the Vatican' since 1870; these deals ended that sulk and put a postage-stamp country on the map.",
+    "family": "treaty:lateran",
+    "choices": [
+      "Lateran Treaty",
+      "Concordat of Worms",
+      "Treaty of Venice",
+      "Peace of Constance"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1928 pact, named after an American secretary of state and a French foreign minister, tried to outlaw war?",
+    "answers": [
+      "Kellogg–Briand Pact",
+      "Kellogg-Briand Pact",
+      "Pact of Paris"
+    ],
+    "kind": "text",
+    "note": "Sixty-two countries signed. Then the 1930s happened. It is still cited as a legal basis for crimes against peace.",
+    "family": "treaty:kellogg-briand",
+    "choices": [
+      "Kellogg–Briand Pact",
+      "Locarno Treaties",
+      "League Covenant",
+      "Geneva Protocol"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1939 non-aggression pact between Nazi Germany and the Soviet Union secretly carved up Eastern Europe?",
+    "answers": [
+      "Molotov–Ribbentrop Pact",
+      "Molotov-Ribbentrop Pact",
+      "Nazi–Soviet Pact",
+      "Hitler–Stalin Pact"
+    ],
+    "kind": "text",
+    "note": "The public text smiled about non-aggression; a secret protocol assigned Poland, the Baltics and Bessarabia to spheres of influence.",
+    "family": "treaty:molotov-ribbentrop",
+    "choices": [
+      "Molotov–Ribbentrop Pact",
+      "Anti-Comintern Pact",
+      "Pact of Steel",
+      "Tripartite Pact"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1905 treaty, brokered by Theodore Roosevelt in a New Hampshire shipyard town, ended the Russo-Japanese War?",
+    "answers": [
+      "Treaty of Portsmouth",
+      "Portsmouth"
+    ],
+    "kind": "text",
+    "note": "Roosevelt won the Nobel Peace Prize for it—the first American to do so—while neither Russia nor Japan left entirely happy.",
+    "family": "treaty:portsmouth",
+    "choices": [
+      "Treaty of Portsmouth",
+      "Treaty of Shimonoseki",
+      "Treaty of Kanagawa",
+      "Treaty of San Francisco"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1951 treaty formally ended the Allied occupation of Japan and restored Japanese sovereignty?",
+    "answers": [
+      "Treaty of San Francisco",
+      "San Francisco Peace Treaty"
+    ],
+    "kind": "text",
+    "note": "The Soviet Union refused to sign, which is one reason the Kuril Islands dispute with Japan has never quite died.",
+    "family": "treaty:san-francisco-1951",
+    "choices": [
+      "Treaty of San Francisco",
+      "Treaty of Versailles",
+      "Potsdam Agreement",
+      "Treaty of Taipei"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1848 treaty ended the Mexican–American War and transferred California and much of the Southwest to the United States?",
+    "answers": [
+      "Treaty of Guadalupe Hidalgo",
+      "Guadalupe Hidalgo"
+    ],
+    "kind": "text",
+    "note": "Mexico lost more than half its territory for 15 million dollars, a bargain the US still prefers not to dwell on.",
+    "family": "treaty:guadalupe-hidalgo",
+    "choices": [
+      "Treaty of Guadalupe Hidalgo",
+      "Adams–Onís Treaty",
+      "Gadsden Purchase",
+      "Treaty of Paris"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1814 treaty signed in a Belgian city formally ended the War of 1812 between Britain and the United States?",
+    "answers": [
+      "Treaty of Ghent",
+      "Ghent"
+    ],
+    "kind": "text",
+    "note": "News travelled so slowly across the Atlantic that the Battle of New Orleans was fought two weeks after peace was signed.",
+    "family": "treaty:ghent",
+    "choices": [
+      "Treaty of Ghent",
+      "Treaty of Brussels",
+      "Treaty of Antwerp",
+      "Treaty of Bruges"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1920 treaty, later replaced, carved up the Ottoman Empire after the First World War?",
+    "answers": [
+      "Treaty of Sèvres",
+      "Treaty of Sevres",
+      "Sèvres",
+      "Sevres"
+    ],
+    "kind": "text",
+    "note": "Turkish nationalists under Mustafa Kemal rejected it, fought on, and forced the Allies to start again at Lausanne.",
+    "family": "treaty:sevres",
+    "choices": [
+      "Treaty of Sèvres",
+      "Treaty of Lausanne",
+      "Treaty of Trianon",
+      "Sykes–Picot Agreement"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1923 treaty replaced Sèvres and set the borders of modern Turkey?",
+    "answers": [
+      "Treaty of Lausanne",
+      "Lausanne"
+    ],
+    "kind": "text",
+    "note": "It also arranged a brutal population exchange: Orthodox Christians out of Turkey, Muslims out of Greece, by the hundred thousand.",
+    "family": "treaty:lausanne",
+    "choices": [
+      "Treaty of Lausanne",
+      "Treaty of Sèvres",
+      "Treaty of Ankara",
+      "Treaty of Moscow"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1922 treaty saw Weimar Germany and Soviet Russia recognise each other and drop war-reparations claims?",
+    "answers": [
+      "Treaty of Rapallo",
+      "Rapallo"
+    ],
+    "kind": "text",
+    "note": "Signed on the Italian Riviera during a wider Genoa conference, it horrified the Western Allies, who had not been invited to the chat.",
+    "family": "treaty:rapallo",
+    "choices": [
+      "Treaty of Rapallo",
+      "Treaty of Locarno",
+      "Treaty of Brest-Litovsk",
+      "Rapallo Conference"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1721 treaty ended the Great Northern War and confirmed Russia's rise as a Baltic power?",
+    "answers": [
+      "Treaty of Nystad",
+      "Nystad",
+      "Treaty of Nystadt"
+    ],
+    "kind": "text",
+    "note": "Sweden lost Livonia, Estonia and Ingria. Peter the Great took the title emperor, and a new great power had arrived.",
+    "family": "treaty:nystad",
+    "choices": [
+      "Treaty of Nystad",
+      "Treaty of Stolbovo",
+      "Treaty of Fredrikshamn",
+      "Peace of Oliva"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1842 treaty ended the First Opium War and ceded Hong Kong Island to Britain?",
+    "answers": [
+      "Treaty of Nanking",
+      "Treaty of Nanjing",
+      "Nanking",
+      "Nanjing"
+    ],
+    "kind": "text",
+    "note": "China still calls it the first of the 'unequal treaties': five ports opened, tariffs fixed, and a lump of silver in reparations.",
+    "family": "treaty:nanjing",
+    "choices": [
+      "Treaty of Nanking",
+      "Boxer Protocol",
+      "Treaty of Tientsin",
+      "Convention of Peking"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1819 treaty saw Spain cede Florida to the United States?",
+    "answers": [
+      "Adams–Onís Treaty",
+      "Adams-Onis Treaty",
+      "Transcontinental Treaty",
+      "Florida Treaty"
+    ],
+    "kind": "text",
+    "note": "It also drew a line across the continent to the Pacific, quietly writing Spain out of Oregon country.",
+    "family": "treaty:adams-onis",
+    "choices": [
+      "Adams–Onís Treaty",
+      "Pinckney's Treaty",
+      "Jay Treaty",
+      "Treaty of Guadalupe Hidalgo"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1925 pacts saw Germany accept its western borders with France and Belgium after the First World War?",
+    "answers": [
+      "Locarno Treaties",
+      "Locarno Pact",
+      "Pact of Locarno",
+      "Treaties of Locarno"
+    ],
+    "kind": "text",
+    "note": "The eastern borders with Poland were left fuzzier, a hint of the trouble that would follow in the 1930s.",
+    "family": "treaty:locarno",
+    "choices": [
+      "Locarno Treaties",
+      "Kellogg–Briand Pact",
+      "Dawes Plan",
+      "Young Plan"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1689 treaty, China's first with a European power, fixed the Sino-Russian border along the Stanovoy Range?",
+    "answers": [
+      "Treaty of Nerchinsk",
+      "Nerchinsk"
+    ],
+    "kind": "text",
+    "note": "The Latin, Russian and Manchu texts were mediated by Jesuits. Moscow later grumbled it had given away the Amur too cheaply.",
+    "family": "treaty:nerchinsk",
+    "choices": [
+      "Treaty of Nerchinsk",
+      "Treaty of Aigun",
+      "Treaty of Kyakhta",
+      "Convention of Peking"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1807 treaties, signed on a raft in the River Neman, briefly allied Napoleonic France with Russia and Prussia?",
+    "answers": [
+      "Treaties of Tilsit",
+      "Treaty of Tilsit",
+      "Tilsit"
+    ],
+    "kind": "text",
+    "note": "Alexander I and Napoleon met on a specially built raft at Tilsit, now Sovetsk, while Prussia waited on the bank to be carved up.",
+    "family": "treaty:tilsit",
+    "choices": [
+      "Treaties of Tilsit",
+      "Treaty of Pressburg",
+      "Treaty of Schönbrunn",
+      "Concordat of 1801"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1559 treaty ended the Italian Wars between France and Habsburg Spain?",
+    "answers": [
+      "Treaty of Cateau-Cambrésis",
+      "Treaty of Cateau-Cambresis",
+      "Cateau-Cambrésis",
+      "Cateau-Cambresis"
+    ],
+    "kind": "text",
+    "note": "France kept Calais's loss on the chin and dropped Italy; Spain's grip on the peninsula lasted another century and a half.",
+    "family": "treaty:cateau-cambresis",
+    "choices": [
+      "Treaty of Cateau-Cambrésis",
+      "Peace of Cambrai",
+      "Treaty of Vervins",
+      "Peace of Cateau"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1386 Anglo-Portuguese treaty is often called the world's oldest diplomatic alliance still in force?",
+    "answers": [
+      "Treaty of Windsor",
+      "Windsor Treaty"
+    ],
+    "kind": "text",
+    "note": "It bound the two crowns 'for ever', a phrase that has survived Armada, Napoleon, and the occasional awkward football match.",
+    "family": "treaty:windsor-1386",
+    "choices": [
+      "Treaty of Windsor",
+      "Treaty of Methuen",
+      "Anglo-Portuguese Treaty",
+      "Treaty of Windsor 1175"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1699 treaty marked the Ottoman Empire's first major territorial retreat in Europe after defeat by the Holy League?",
+    "answers": [
+      "Treaty of Karlowitz",
+      "Karlowitz",
+      "Treaty of Carlowitz"
+    ],
+    "kind": "text",
+    "note": "Negotiated in a village in today's Serbia, it handed Hungary and Transylvania to the Habsburgs and Morea to Venice.",
+    "family": "treaty:karlowitz",
+    "choices": [
+      "Treaty of Karlowitz",
+      "Treaty of Passarowitz",
+      "Treaty of Belgrade",
+      "Peace of Szeged"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1774 treaty gave Russia a protectorate over Orthodox Christians in the Ottoman Empire and access to the Black Sea?",
+    "answers": [
+      "Treaty of Küçük Kaynarca",
+      "Treaty of Kucuk Kaynarca",
+      "Küçük Kaynarca",
+      "Kuchuk Kainarji",
+      "Treaty of Kuchuk Kainarji"
+    ],
+    "kind": "text",
+    "note": "Catherine the Great's diplomats used that 'protectorate' clause for decades as a licence to meddle in Ottoman affairs.",
+    "family": "treaty:kucuk-kaynarca",
+    "choices": [
+      "Treaty of Küçük Kaynarca",
+      "Treaty of Jassy",
+      "Treaty of Adrianople",
+      "Treaty of Bucharest"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1529 treaty, a Pacific counterpart to Tordesillas, sold Spain's claim to the Moluccas to Portugal?",
+    "answers": [
+      "Treaty of Zaragoza",
+      "Treaty of Saragossa",
+      "Zaragoza",
+      "Saragossa"
+    ],
+    "kind": "text",
+    "note": "Spain took 350,000 ducats and later still grabbed the Philippines, which sat on Portugal's side of the line. Geography is messy.",
+    "family": "treaty:zaragoza",
+    "choices": [
+      "Treaty of Zaragoza",
+      "Treaty of Tordesillas",
+      "Treaty of Madrid",
+      "Treaty of Alcáçovas"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1475 treaty, sealed with a kiss through a wooden grille on a Somme bridge, ended Edward IV's invasion of France?",
+    "answers": [
+      "Treaty of Picquigny",
+      "Picquigny"
+    ],
+    "kind": "text",
+    "note": "Louis XI paid Edward a fat pension to go home. The grille was there so neither king could be grabbed mid-embrace.",
+    "family": "treaty:picquigny",
+    "choices": [
+      "Treaty of Picquigny",
+      "Treaty of Troyes",
+      "Treaty of Brétigny",
+      "Peace of Étaples"
+    ]
+  }
+]

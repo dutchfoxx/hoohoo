@@ -551,5 +551,180 @@
       "Bass horn",
       "Cimbasso"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which Salzburg-born composer wrote The Magic Flute, Eine kleine Nachtmusik, and died at 35 in 1791?",
+    "answers": [
+      "Wolfgang Amadeus Mozart",
+      "Mozart",
+      "W. A. Mozart"
+    ],
+    "kind": "name",
+    "note": "The unmarked pauper's grave is a later myth; he had a standard third-class funeral. The Requiem really was unfinished.",
+    "family": "mus:mozart",
+    "choices": [
+      "Wolfgang Amadeus Mozart",
+      "Joseph Haydn",
+      "Ludwig van Beethoven",
+      "Antonio Salieri"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which British rock band, fronted by Mick Jagger, recorded '(I Can't Get No) Satisfaction' in 1965?",
+    "answers": [
+      "The Rolling Stones",
+      "Rolling Stones",
+      "the Stones"
+    ],
+    "kind": "text",
+    "note": "Keith Richards dreamed the riff and recorded it on a cassette beside the bed, fuzz box and all, then went back to sleep.",
+    "family": "mus:rolling-stones",
+    "choices": [
+      "The Rolling Stones",
+      "The Beatles",
+      "The Who",
+      "The Kinks"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Baroque composer wrote the Brandenburg Concertos and spent most of his career as a Leipzig church musician?",
+    "answers": [
+      "Johann Sebastian Bach",
+      "J. S. Bach",
+      "Bach"
+    ],
+    "kind": "name",
+    "note": "Only a handful of his works were published in his lifetime. Mendelssohn's 1829 St Matthew Passion revival made him a saint of counterpoint.",
+    "family": "mus:bach",
+    "choices": [
+      "Johann Sebastian Bach",
+      "George Frideric Handel",
+      "Georg Philipp Telemann",
+      "Domenico Scarlatti"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which American pop star's 1984 album Like a Virgin and 1990 Blond Ambition tour made cone bras a news story?",
+    "answers": [
+      "Madonna",
+      "Madonna Ciccone",
+      "Madonna Louise Ciccone"
+    ],
+    "kind": "name",
+    "note": "She has sold more singles than anyone in Warner's ledger. The surname Ciccone almost never appears on the records.",
+    "family": "mus:madonna",
+    "choices": [
+      "Madonna",
+      "Cyndi Lauper",
+      "Whitney Houston",
+      "Janet Jackson"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Georges Bizet opera, a flop at its 1875 premiere, follows a factory girl in Seville who lives by the cards?",
+    "answers": [
+      "Carmen"
+    ],
+    "kind": "text",
+    "note": "Bizet died three months after the opening, convinced it had failed. It is now one of the most staged operas on Earth.",
+    "family": "mus:carmen",
+    "choices": [
+      "Carmen",
+      "La traviata",
+      "Tosca",
+      "The Barber of Seville"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Seattle neighbourhood and sound, with Nirvana and Pearl Jam at the front, defined early-1990s American rock?",
+    "answers": [
+      "Grunge"
+    ],
+    "kind": "text",
+    "note": "Sub Pop's jokey press releases invented half the myth. Flannel was cheap, not a manifesto, until the magazines said otherwise.",
+    "family": "mus:grunge",
+    "choices": [
+      "Grunge",
+      "Britpop",
+      "Hair metal",
+      "Shoegaze"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Richard Wagner cycle of four operas, including Die Walküre, is staged over four nights and involves a cursed ring?",
+    "answers": [
+      "Der Ring des Nibelungen",
+      "The Ring Cycle",
+      "Ring Cycle",
+      "The Ring of the Nibelung"
+    ],
+    "kind": "text",
+    "note": "Bayreuth still builds a new production for it as if it were a civic religion. The whole thing runs about fifteen hours.",
+    "family": "mus:ring-cycle",
+    "choices": [
+      "Der Ring des Nibelungen",
+      "Tristan und Isolde",
+      "Parsifal",
+      "Lohengrin"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which jazz composer led the Arkestra, claimed Saturn as a hometown, and dressed his band like a space programme?",
+    "answers": [
+      "Sun Ra",
+      "Herman Poole Blount",
+      "Le Sony'r Ra"
+    ],
+    "kind": "name",
+    "note": "He insisted he was not from Birmingham, Alabama, but from elsewhere. The records, from jazz to noise, back the alibi.",
+    "family": "mus:sun-ra",
+    "choices": [
+      "Sun Ra",
+      "George Clinton",
+      "Ornette Coleman",
+      "Rahsaan Roland Kirk"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which medieval technique stacks repeating rhythmic cells against a longer melody, as in Machaut's Messe de Nostre Dame?",
+    "answers": [
+      "Isorhythm",
+      "isorhythmic motet"
+    ],
+    "kind": "text",
+    "note": "A talea (rhythm) repeats under a color (pitch). It is serialism six centuries early, with better hats.",
+    "family": "mus:isorhythm",
+    "choices": [
+      "Isorhythm",
+      "Organum",
+      "Hocket",
+      "Musica ficta"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which late-Renaissance prince-composer of madrigals murdered his wife and her lover in 1590, then kept writing chromatic nightmares?",
+    "answers": [
+      "Carlo Gesualdo",
+      "Gesualdo"
+    ],
+    "kind": "name",
+    "note": "Noble rank saved him from trial. Stravinsky later visited the castle and came home talking about those madrigals for years.",
+    "family": "mus:gesualdo",
+    "choices": [
+      "Carlo Gesualdo",
+      "Claudio Monteverdi",
+      "Luca Marenzio",
+      "Orlande de Lassus"
+    ]
   }
 ]

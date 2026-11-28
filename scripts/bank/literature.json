@@ -551,5 +551,177 @@
       "Jonathan Swift",
       "Henry Brooke"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which wardrobe-and-lamp-post land did C. S. Lewis invent for four wartime children?",
+    "answers": [
+      "Narnia",
+      "The Chronicles of Narnia",
+      "Narnia series"
+    ],
+    "kind": "text",
+    "note": "Lewis populated it with talking animals and a lion who is not, he insisted, only a lion.",
+    "family": "lit:narnia",
+    "choices": [
+      "Narnia",
+      "Middle-earth",
+      "Westeros",
+      "Hogwarts"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which Charles Dickens novella sends Ebenezer Scrooge three ghosts in a single Christmas Eve?",
+    "answers": [
+      "A Christmas Carol",
+      "Christmas Carol"
+    ],
+    "kind": "text",
+    "note": "It was written in six weeks in 1843 and did more for Christmas sentimentality than most sermons.",
+    "family": "lit:christmas-carol",
+    "choices": [
+      "A Christmas Carol",
+      "Oliver Twist",
+      "Great Expectations",
+      "Bleak House"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Charlotte Brontë heroine takes a job as a governess at Thornfield Hall and finds a wife in the attic?",
+    "answers": [
+      "Jane Eyre"
+    ],
+    "kind": "name",
+    "note": "The madwoman, Bertha Mason, has since become a whole other novel in Jean Rhys's Wide Sargasso Sea.",
+    "family": "lit:jane-eyre",
+    "choices": [
+      "Jane Eyre",
+      "Catherine Earnshaw",
+      "Elizabeth Bennet",
+      "Dorothea Brooke"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Greek epic follows Odysseus on a ten-year wander home to Ithaca after the Trojan War?",
+    "answers": [
+      "The Odyssey",
+      "Odyssey",
+      "Homer's Odyssey"
+    ],
+    "kind": "text",
+    "note": "The first word in Greek is andra, 'man'. The poem then spends twenty-four books refusing to let him get home quickly.",
+    "family": "lit:odyssey",
+    "choices": [
+      "The Odyssey",
+      "The Iliad",
+      "The Aeneid",
+      "The Argonautica"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Joseph Heller novel gave English a word for a no-win bureaucratic trap, set among US bomber crews in Italy?",
+    "answers": [
+      "Catch-22",
+      "Catch 22"
+    ],
+    "kind": "text",
+    "note": "You can only be grounded for insanity, but wanting to be grounded proves you are sane. Hence the title.",
+    "family": "lit:catch-22",
+    "choices": [
+      "Catch-22",
+      "Slaughterhouse-Five",
+      "The Naked and the Dead",
+      "Goodbye, Columbus"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Franz Kafka novella opens with a travelling salesman waking up as a giant insect?",
+    "answers": [
+      "The Metamorphosis",
+      "Metamorphosis",
+      "Die Verwandlung"
+    ],
+    "kind": "text",
+    "note": "The German Ungeziefer is vaguer than 'cockroach'; translators have fought about the bug for a century.",
+    "family": "lit:metamorphosis",
+    "choices": [
+      "The Metamorphosis",
+      "The Trial",
+      "The Castle",
+      "Amerika"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Old English epic, surviving in a single burnt manuscript, pits a Geatish hero against Grendel, Grendel's mother and a dragon?",
+    "answers": [
+      "Beowulf"
+    ],
+    "kind": "text",
+    "note": "The Nowell Codex was singed in the Cotton Library fire of 1731. Seamus Heaney's version made it a 1990s bestseller.",
+    "family": "lit:beowulf",
+    "choices": [
+      "Beowulf",
+      "Sir Gawain and the Green Knight",
+      "The Wanderer",
+      "The Battle of Maldon"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which fourteenth-century Florentine poem walks its author through Hell, Purgatory and Paradise with Virgil as a guide?",
+    "answers": [
+      "The Divine Comedy",
+      "Divine Comedy",
+      "La Divina Commedia",
+      "The Inferno"
+    ],
+    "kind": "text",
+    "note": "Inferno is only the first third. Dante still puts a few popes in the ice, which did his Vatican reviews no favours.",
+    "family": "lit:dante",
+    "choices": [
+      "The Divine Comedy",
+      "Paradise Lost",
+      "The Faerie Queene",
+      "Jerusalem Delivered"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which James Joyce novel begins 'riverrun, past Eve and Adam's' and more or less refuses to stop being a dream?",
+    "answers": [
+      "Finnegans Wake",
+      "Finnegan's Wake"
+    ],
+    "kind": "text",
+    "note": "The missing apostrophe is deliberate. Joyce spent seventeen years on it; most readers spend seventeen minutes and go back to Ulysses.",
+    "family": "lit:finnegans-wake",
+    "choices": [
+      "Finnegans Wake",
+      "Ulysses",
+      "A Portrait of the Artist as a Young Man",
+      "Dubliners"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which archaic Greek lyric poet from Lesbos survives mostly in fragments, including a few lines about a girl in a yellow gown?",
+    "answers": [
+      "Sappho"
+    ],
+    "kind": "name",
+    "note": "The Library of Alexandria had nine books of her. We have one complete poem and a pile of papyrus scraps from mummy wrappings.",
+    "family": "lit:sappho",
+    "choices": [
+      "Sappho",
+      "Pindar",
+      "Alcaeus",
+      "Anacreon"
+    ]
   }
 ]

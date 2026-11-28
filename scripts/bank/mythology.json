@@ -540,5 +540,172 @@
       "Heidrun",
       "Duneyrr"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which Greek hero, son of Zeus and Alcmene, completed twelve labours as penance for a terrible crime?",
+    "answers": [
+      "Heracles",
+      "Hercules"
+    ],
+    "kind": "name",
+    "note": "Romans called him Hercules. The Nemean lion, the Augean stables and the rest were a to-do list with very poor health and safety.",
+    "family": "myth:heracles",
+    "choices": [
+      "Heracles",
+      "Theseus",
+      "Perseus",
+      "Jason"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which Greek god of the sea carries a trident and is said to cause earthquakes when he is in a mood?",
+    "answers": [
+      "Poseidon",
+      "Neptune"
+    ],
+    "kind": "name",
+    "note": "Homer calls him earth-shaker. Horses and bulls were also in his portfolio, which makes the chariot logistics interesting.",
+    "family": "myth:poseidon",
+    "choices": [
+      "Poseidon",
+      "Hades",
+      "Apollo",
+      "Ares"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Norse trickster god is blood-brother to Odin, parent of Fenrir, and eventually bound with his son's entrails?",
+    "answers": [
+      "Loki"
+    ],
+    "kind": "name",
+    "note": "He both causes and occasionally solves the Aesir's problems. Marvel's handsome variant is a separate, better-dressed person.",
+    "family": "myth:loki",
+    "choices": [
+      "Loki",
+      "Odin",
+      "Thor",
+      "Baldur"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Greek goddess of love and beauty was said to have risen from the sea foam near Cyprus?",
+    "answers": [
+      "Aphrodite",
+      "Venus"
+    ],
+    "kind": "name",
+    "note": "Hesiod has her born from Uranus's severed bits; Homer makes her a daughter of Zeus. The painters preferred the shell.",
+    "family": "myth:aphrodite",
+    "choices": [
+      "Aphrodite",
+      "Hera",
+      "Athena",
+      "Artemis"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Egyptian god of the underworld, murdered and reassembled by Isis, judged the dead against a feather?",
+    "answers": [
+      "Osiris"
+    ],
+    "kind": "name",
+    "note": "Set cut him into pieces. Isis found all but one, which is why some hymns are more delicate than others.",
+    "family": "myth:osiris",
+    "choices": [
+      "Osiris",
+      "Anubis",
+      "Horus",
+      "Ra"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which monstrous wolf of Norse myth is bound until Ragnarök, when he is fated to swallow Odin?",
+    "answers": [
+      "Fenrir",
+      "Fenris",
+      "Fenrisúlfr"
+    ],
+    "kind": "text",
+    "note": "The gods bound him with a silk-like fetter made of impossible things. Tyr lost a hand in the process, which was the point.",
+    "family": "myth:fenrir",
+    "choices": [
+      "Fenrir",
+      "Jörmungandr",
+      "Garm",
+      "Sleipnir"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which wild man of Mesopotamian epic is created to rival Gilgamesh, then becomes his friend after a wrestling match?",
+    "answers": [
+      "Enkidu"
+    ],
+    "kind": "name",
+    "note": "A temple-complex woman civilises him first. After they kill Humbaba and the Bull of Heaven, the gods decide Enkidu has to die.",
+    "family": "myth:enkidu",
+    "choices": [
+      "Enkidu",
+      "Gilgamesh",
+      "Humbaba",
+      "Utnapishtim"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Scottish and Norse seal-people can shed their skins to walk on land, and are in trouble if a fisherman hides the pelt?",
+    "answers": [
+      "Selkie",
+      "selkies",
+      "silkies"
+    ],
+    "kind": "text",
+    "note": "The stolen-skin wife who stares at the sea is the usual plot. Orkney and Shetland tell it as if it happened last Tuesday.",
+    "family": "myth:selkie",
+    "choices": [
+      "Selkie",
+      "Kelpie",
+      "Finfolk",
+      "Merrow"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Orkney monster is a skinless horse-demon with a 'nook of lag' for a head, too horrible even for kelpie company?",
+    "answers": [
+      "Nuckelavee"
+    ],
+    "kind": "text",
+    "note": "It cannot cross fresh water. Islanders blamed it for drought and plague, which is a lot to put on one flayed horse.",
+    "family": "myth:nuckelavee",
+    "choices": [
+      "Nuckelavee",
+      "Kelpie",
+      "Each-uisge",
+      "Bäckahäst"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Aztec rain god, often shown with goggle eyes and fangs, received child sacrifices on the Tlalocan cult's worst days?",
+    "answers": [
+      "Tlaloc"
+    ],
+    "kind": "name",
+    "note": "The Templo Mayor in Tenochtitlan split its summit between him and Huitzilopochtli. The droughts were not a metaphor.",
+    "family": "myth:tlaloc",
+    "choices": [
+      "Tlaloc",
+      "Quetzalcoatl",
+      "Huitzilopochtli",
+      "Tezcatlipoca"
+    ]
   }
 ]

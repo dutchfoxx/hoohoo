@@ -5,15 +5,62 @@ export type MarkStatus = "correct" | "close" | "wrong" | "passed" | "timed";
 export type RoundMark = {
   status: MarkStatus;
   mode: AnswerMode;
+  difficulty: number;
 };
 
-/** One point for a typed correct answer; half a point for a correct four-option pick. */
+type TierScore = {
+  typedCorrect: number;
+  typedWrong: number;
+  mcqCorrect: number;
+  mcqWrong: number;
+};
+
+/** Scaled option B: typed answers pay more; multichoice pays less and can go negative. */
+export const TIER_SCORES: Record<1 | 2 | 3 | 4 | 5, TierScore> = {
+  1: { typedCorrect: 20, typedWrong: 0, mcqCorrect: 10, mcqWrong: -5 },
+  2: { typedCorrect: 30, typedWrong: 0, mcqCorrect: 10, mcqWrong: -5 },
+  3: { typedCorrect: 50, typedWrong: 0, mcqCorrect: 20, mcqWrong: -10 },
+  4: { typedCorrect: 70, typedWrong: 0, mcqCorrect: 30, mcqWrong: -15 },
+  5: { typedCorrect: 100, typedWrong: 0, mcqCorrect: 40, mcqWrong: -20 },
+};
+
+function clampTier(difficulty: number): 1 | 2 | 3 | 4 | 5 {
+  const level = Math.min(5, Math.max(1, Math.round(difficulty))) as 1 | 2 | 3 | 4 | 5;
+  return level;
+}
+
+export function tierScore(difficulty: number): TierScore {
+  return TIER_SCORES[clampTier(difficulty)];
+}
+
+export function maxPointsFor(difficulty: number): number {
+  return tierScore(difficulty).typedCorrect;
+}
+
+/** Points on offer for a correct answer in the current mode. */
+export function stakePoints(difficulty: number, mode: AnswerMode): number {
+  const tier = tierScore(difficulty);
+  return mode === "choice" ? tier.mcqCorrect : tier.typedCorrect;
+}
+
 export function markPoints(mark: RoundMark): number {
-  if (mark.status !== "correct") return 0;
-  return mark.mode === "choice" ? 0.5 : 1;
+  const tier = tierScore(mark.difficulty);
+  if (mark.status === "passed" || mark.status === "timed" || mark.status === "close") return 0;
+  if (mark.status === "correct") {
+    return mark.mode === "choice" ? tier.mcqCorrect : tier.typedCorrect;
+  }
+  if (mark.status === "wrong") {
+    return mark.mode === "choice" ? tier.mcqWrong : tier.typedWrong;
+  }
+  return 0;
 }
 
 export function formatPoints(total: number): string {
   if (Number.isInteger(total)) return String(total);
   return total.toFixed(1).replace(/\.0$/, "");
+}
+
+export function formatSignedPoints(total: number): string {
+  if (total > 0) return `+${formatPoints(total)}`;
+  return formatPoints(total);
 }

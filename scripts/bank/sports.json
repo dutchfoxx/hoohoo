@@ -560,5 +560,183 @@
       "Twin paradox",
       "Olbers' paradox"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which trophy, a golden football nicknamed the Jules Rimet after 1946, is awarded to the men's World Cup winners?",
+    "answers": [
+      "FIFA World Cup Trophy",
+      "World Cup trophy",
+      "Jules Rimet Trophy"
+    ],
+    "kind": "text",
+    "note": "Brazil kept the original Jules Rimet after three wins; it was later stolen. The current trophy is FIFA's until someone wins it.",
+    "family": "spo:world-cup-trophy",
+    "choices": [
+      "FIFA World Cup Trophy",
+      "Ballon d'Or",
+      "Coppa Italia",
+      "European Cup"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which American basketball player, who wore number 23 for the Chicago Bulls, won six NBA titles in the 1990s?",
+    "answers": [
+      "Michael Jordan",
+      "Jordan",
+      "MJ"
+    ],
+    "kind": "name",
+    "note": "He also retired twice, played baseball, and sold more sneakers than most nations have citizens.",
+    "family": "spo:jordan",
+    "choices": [
+      "Michael Jordan",
+      "Magic Johnson",
+      "Larry Bird",
+      "Kobe Bryant"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In association football, what rule penalises an attacker who is nearer the opponent's goal line than both the ball and the second-last defender when the ball is played?",
+    "answers": [
+      "Offside",
+      "the offside rule",
+      "offside law"
+    ],
+    "kind": "text",
+    "note": "The law has been rewritten more often than most national constitutions. VAR then made everyone angrier about the millimetres.",
+    "family": "spo:offside",
+    "choices": [
+      "Offside",
+      "Handball",
+      "Obstruction",
+      "Advantage"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which motor-racing championship, run by the FIA, is the top tier of single-seater racing and includes Monaco on its calendar?",
+    "answers": [
+      "Formula One",
+      "Formula 1",
+      "F1"
+    ],
+    "kind": "text",
+    "note": "The 'formula' is the rulebook. Senna, Schumacher and Hamilton turned it into a soap opera with very expensive cars.",
+    "family": "spo:formula-one",
+    "choices": [
+      "Formula One",
+      "MotoGP",
+      "IndyCar",
+      "World Rally Championship"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "In cricket, how many stumps make up a wicket at each end of the pitch?",
+    "answers": [
+      "3",
+      "three"
+    ],
+    "kind": "number",
+    "note": "Two bails sit on top. Knocking them off is the cleanest way to get a batter out, and the prettiest sound in the sport.",
+    "family": "spo:wicket-stumps",
+    "choices": [
+      "3",
+      "2",
+      "4",
+      "6"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1995 European Court of Justice ruling let footballers move freely at contract's end and remade the transfer market?",
+    "answers": [
+      "Bosman ruling",
+      "Bosman",
+      "Bosman judgement"
+    ],
+    "kind": "text",
+    "note": "Jean-Marc Bosman just wanted to leave RFC Liège. UEFA's entire labour system then had to be rebuilt around him.",
+    "family": "spo:bosman",
+    "choices": [
+      "Bosman ruling",
+      "Kolpak ruling",
+      "Webster ruling",
+      "Home Grown Player rule"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 1932–33 Ashes series in Australia was infamous for England's bodyline tactic of short-pitched bowling at the body?",
+    "answers": [
+      "Bodyline",
+      "Bodyline series"
+    ],
+    "kind": "text",
+    "note": "Douglas Jardine set a leg-side field and told Harold Larwood to aim at ribs. Australia called it unsporting; England called it winning.",
+    "family": "spo:bodyline",
+    "choices": [
+      "Bodyline",
+      "Botham's Ashes",
+      "Invincibles tour",
+      "Underarm incident"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 90-kilometre Swedish ski race, first run in 1922, claims to be the world's biggest and ends in Mora?",
+    "answers": [
+      "Vasaloppet",
+      "Vasa race",
+      "the Vasa"
+    ],
+    "kind": "text",
+    "note": "It commemorates Gustav Vasa's 1520 flight from Danish troops. About 15,000 skiers now follow the same woods, rather more slowly.",
+    "family": "spo:vasaloppet",
+    "choices": [
+      "Vasaloppet",
+      "Birkebeinerrennet",
+      "Iditarod",
+      "Tour de Ski"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which indoor ancestor of lawn tennis, still played in a handful of courts with a penthouse and a tambour, is also called jeu de paume?",
+    "answers": [
+      "Real tennis",
+      "royal tennis",
+      "court tennis"
+    ],
+    "kind": "text",
+    "note": "Henry VIII was keen. The scoring, the crooked wall and the dead penthouse roof are why lawn tennis looked like a simplification.",
+    "family": "spo:real-tennis",
+    "choices": [
+      "Real tennis",
+      "Rackets",
+      "Squash",
+      "Pelota"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which ancient Chinese kicking game, sometimes cited as a distant ancestor of football, used a feathered ball and a net?",
+    "answers": [
+      "Cuju",
+      "Ts'u-chü",
+      "tsu chu"
+    ],
+    "kind": "text",
+    "note": "Han-dynasty records describe it as military training. FIFA likes the story; historians like the caveats.",
+    "family": "spo:cuju",
+    "choices": [
+      "Cuju",
+      "Kemari",
+      "Calcio storico",
+      "Episkyros"
+    ]
   }
 ]

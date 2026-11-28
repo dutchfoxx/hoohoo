@@ -556,5 +556,173 @@
       "Sinistrograde",
       "Dextrograde"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What do we call a word that means almost the same as another word, such as 'big' and 'large'?",
+    "answers": [
+      "Synonym",
+      "a synonym"
+    ],
+    "kind": "text",
+    "note": "True synonyms are rarer than thesauruses pretend. Big and large still refuse to swap in every sentence.",
+    "family": "lang:synonym",
+    "choices": [
+      "Synonym",
+      "Antonym",
+      "Homonym",
+      "Hyponym"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which punctuation mark ends a statement and is the most used stop in English prose?",
+    "answers": [
+      "Full stop",
+      "period",
+      "full point"
+    ],
+    "kind": "text",
+    "note": "Americans call it a period. Printers used to pay by the em, so extra stops were not a business model.",
+    "family": "lang:full-stop",
+    "choices": [
+      "Full stop",
+      "Comma",
+      "Semicolon",
+      "Colon"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What name is given to the repetition of the same sound at the start of nearby words, as in 'wild and whirling words'?",
+    "answers": [
+      "Alliteration"
+    ],
+    "kind": "text",
+    "note": "Old English poetry ran on it instead of rhyme. Advertising still does, with less dignity.",
+    "family": "lang:alliteration",
+    "choices": [
+      "Alliteration",
+      "Assonance",
+      "Onomatopoeia",
+      "Consonance"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which ancient language of Rome is the parent of French, Spanish, Italian, Portuguese and Romanian?",
+    "answers": [
+      "Latin"
+    ],
+    "kind": "text",
+    "note": "Nobody in ancient Rome thought they were speaking a 'dead language'. The grandchildren just moved out and changed the locks.",
+    "family": "lang:latin",
+    "choices": [
+      "Latin",
+      "Ancient Greek",
+      "Sanskrit",
+      "Old Church Slavonic"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What name is given to a verb form ending in -ing that behaves like a noun, as in 'Swimming is fun'?",
+    "answers": [
+      "Gerund"
+    ],
+    "kind": "text",
+    "note": "Participles look the same and cause playground fights among grammarians. If it takes an object, some still call it a gerund.",
+    "family": "lang:gerund",
+    "choices": [
+      "Gerund",
+      "Participle",
+      "Infinitive",
+      "Gerundive"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which two dots over a German vowel, as in Schön, mark a change in the vowel sound?",
+    "answers": [
+      "Umlaut"
+    ],
+    "kind": "text",
+    "note": "English still uses the diaeresis in naïve and coöperate, mostly in The New Yorker, as a personality test.",
+    "family": "lang:umlaut",
+    "choices": [
+      "Umlaut",
+      "Circumflex",
+      "Cedilla",
+      "Tilde"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What name is given to the consonants in Zulu and Xhosa, written c, q and x, that are made by sucking air with the tongue?",
+    "answers": [
+      "Clicks",
+      "click consonants",
+      "click sounds"
+    ],
+    "kind": "text",
+    "note": "They were borrowed from Khoisan neighbours. English speakers attempting q in Xhosa often produce an apology instead.",
+    "family": "lang:clicks",
+    "choices": [
+      "Clicks",
+      "Implosives",
+      "Ejectives",
+      "Tones"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which minimal constructed language, created by Sonja Lang, has about 120 root words and a name meaning 'good language'?",
+    "answers": [
+      "Toki Pona",
+      "toki pona"
+    ],
+    "kind": "text",
+    "note": "You can say almost anything if you are willing to talk around it. The community treats that as the point.",
+    "family": "lang:toki-pona",
+    "choices": [
+      "Toki Pona",
+      "Esperanto",
+      "Ido",
+      "Lojban"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What name is given to a writing system that records consonants and leaves most vowels to the reader, as in Arabic and Hebrew?",
+    "answers": [
+      "Abjad"
+    ],
+    "kind": "text",
+    "note": "Full alphabets write vowels too. Abjads often add optional marks later, which learners treat as not optional at all.",
+    "family": "lang:abjad",
+    "choices": [
+      "Abjad",
+      "Abugida",
+      "Syllabary",
+      "Logography"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which consonant, produced with the tongue against the uvula, is the French r in many Parisian accents?",
+    "answers": [
+      "Uvular fricative",
+      "uvular r",
+      "uvular"
+    ],
+    "kind": "text",
+    "note": "It is not the only French r, and it is not uniquely French. Arabic qāf and some German dialects also live back there.",
+    "family": "lang:uvular",
+    "choices": [
+      "Uvular fricative",
+      "Glottal stop",
+      "Alveolar trill",
+      "Velar fricative"
+    ]
   }
 ]

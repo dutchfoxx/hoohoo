@@ -476,23 +476,6 @@
   },
   {
     "difficulty": 4,
-    "prompt": "Which 1814 treaty signed in a Belgian city formally ended the War of 1812 between Britain and the United States?",
-    "answers": [
-      "Treaty of Ghent",
-      "Ghent"
-    ],
-    "kind": "text",
-    "note": "News travelled so slowly across the Atlantic that the Battle of New Orleans was fought two weeks after peace was signed.",
-    "family": "hist:ghent",
-    "choices": [
-      "Treaty of Ghent",
-      "Treaty of Brussels",
-      "Treaty of Antwerp",
-      "Treaty of Bruges"
-    ]
-  },
-  {
-    "difficulty": 4,
     "prompt": "In 1618, Protestant nobles threw Catholic officials out of a third-storey window in which European city, helping spark the Thirty Years' War?",
     "answers": [
       "Prague"
@@ -574,6 +557,178 @@
       "Ferrara",
       "Parma",
       "Mantua"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which 1805 naval battle saw Nelson die aboard HMS Victory after defeating the combined French and Spanish fleets?",
+    "answers": [
+      "Trafalgar",
+      "Battle of Trafalgar",
+      "Cape Trafalgar"
+    ],
+    "kind": "text",
+    "note": "His body came home pickled in brandy. The column in London still has him looking permanently south.",
+    "family": "hist:trafalgar",
+    "choices": [
+      "Trafalgar",
+      "Nile",
+      "Jutland",
+      "Copenhagen"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "In which year did the Great Fire of London destroy much of the medieval City?",
+    "answers": [
+      "1666"
+    ],
+    "kind": "year",
+    "note": "It started in a Pudding Lane bakery and, grimly, followed a year after the city's last great plague outbreak.",
+    "family": "hist:great-fire",
+    "choices": [
+      "1666",
+      "1665",
+      "1642",
+      "1688"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "In which year did Christopher Columbus first make landfall in the Caribbean, on an island he named San Salvador?",
+    "answers": [
+      "1492"
+    ],
+    "kind": "year",
+    "note": "He died still insisting he had found the edge of Asia. The people already living there were not consulted.",
+    "family": "hist:columbus",
+    "choices": [
+      "1492",
+      "1488",
+      "1519",
+      "1588"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which 1815 battle ended Napoleon's rule for good, fought in fields south of Brussels?",
+    "answers": [
+      "Waterloo",
+      "Battle of Waterloo"
+    ],
+    "kind": "text",
+    "note": "Wellington called it a close-run thing. Blücher's Prussians arriving late afternoon turned close-run into decisive.",
+    "family": "hist:waterloo",
+    "choices": [
+      "Waterloo",
+      "Austerlitz",
+      "Leipzig",
+      "Borodino"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1773 protest in Boston Harbour saw colonists dump a taxed cargo overboard dressed, poorly, as Mohawk warriors?",
+    "answers": [
+      "Boston Tea Party",
+      "The Boston Tea Party"
+    ],
+    "kind": "text",
+    "note": "The tea was East India Company stock. Britain answered with the Coercive Acts, which rather missed the mood.",
+    "family": "hist:boston-tea",
+    "choices": [
+      "Boston Tea Party",
+      "Boston Massacre",
+      "Stamp Act Congress",
+      "Whiskey Rebellion"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which French queen, wife of Louis XVI, was guillotined in 1793 after the Revolution turned on the monarchy?",
+    "answers": [
+      "Marie Antoinette",
+      "Marie-Antoinette"
+    ],
+    "kind": "name",
+    "note": "The 'let them eat cake' line is almost certainly later gossip. The diamond necklace affair did her real damage.",
+    "family": "hist:marie-antoinette",
+    "choices": [
+      "Marie Antoinette",
+      "Joséphine de Beauharnais",
+      "Madame de Pompadour",
+      "Catherine de' Medici"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which embroidered cloth, probably made in the 1070s, is the great pictorial record of the Norman Conquest?",
+    "answers": [
+      "Bayeux Tapestry",
+      "the Bayeux Tapestry",
+      "Bayeux embroidery"
+    ],
+    "kind": "text",
+    "note": "It is embroidery, not a tapestry, about 70 metres long, and ends just as the Normans start to feast. The finale is missing.",
+    "family": "hist:bayeux",
+    "choices": [
+      "Bayeux Tapestry",
+      "Overlord embroidery",
+      "Unicorn Tapestries",
+      "Prestonpans Tapestry"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which 216 BC battle saw Hannibal encircle and destroy a far larger Roman army in Apulia?",
+    "answers": [
+      "Cannae",
+      "Battle of Cannae"
+    ],
+    "kind": "text",
+    "note": "It remains the textbook double envelopment. Rome lost perhaps 50,000 men in an afternoon and still refused to surrender.",
+    "family": "hist:cannae",
+    "choices": [
+      "Cannae",
+      "Zama",
+      "Lake Trasimene",
+      "Trebia"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which 1518 outbreak in Strasbourg saw crowds dance for weeks, some until they collapsed, in a still-unexplained mania?",
+    "answers": [
+      "Dancing Plague",
+      "Dancing Plague of 1518",
+      "dancing mania"
+    ],
+    "kind": "text",
+    "note": "City fathers hired musicians, thinking more music would help. It did not. Ergot, stress, or mass psychogenic illness are the usual suspects.",
+    "family": "hist:dancing-plague",
+    "choices": [
+      "Dancing Plague",
+      "Black Death",
+      "Great Fear",
+      "St Vitus' dance"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Roman year, AD 69, saw Galba, Otho, Vitellius and Vespasian all hold the imperial title in turn?",
+    "answers": [
+      "Year of the Four Emperors",
+      "the Year of the Four Emperors",
+      "AD 69"
+    ],
+    "kind": "text",
+    "note": "Nero's suicide the year before left a vacuum. Vespasian won, founded the Flavian dynasty, and started the Colosseum.",
+    "family": "hist:four-emperors",
+    "choices": [
+      "Year of the Four Emperors",
+      "Year of the Five Emperors",
+      "Year of the Six Emperors",
+      "Crisis of the Third Century"
     ]
   }
 ]

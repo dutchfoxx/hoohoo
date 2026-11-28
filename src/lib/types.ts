@@ -1,6 +1,7 @@
 export const GENERAL_CATEGORIES = [
   "Geography",
   "History",
+  "Treaties",
   "Science",
   "Nature",
   "Literature",
@@ -13,7 +14,7 @@ export const GENERAL_CATEGORIES = [
   "Mythology",
   "Technology",
   "Mathematics",
-  "General Knowledge",
+  "Miscellaneous",
 ] as const;
 
 export const MAP_TOPICS = ["Countries", "Outlines", "Capitals", "Rivers", "Lakes"] as const;

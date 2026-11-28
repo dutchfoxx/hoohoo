@@ -18,6 +18,7 @@ OUT = ROOT / "src" / "data" / "questions.json"
 CATEGORY_FILES: list[tuple[str, str]] = [
     ("Geography", "geography.json"),
     ("History", "history.json"),
+    ("Treaties", "treaties.json"),
     ("Science", "science.json"),
     ("Nature", "nature.json"),
     ("Literature", "literature.json"),
@@ -30,14 +31,15 @@ CATEGORY_FILES: list[tuple[str, str]] = [
     ("Mythology", "mythology.json"),
     ("Technology", "technology.json"),
     ("Mathematics", "mathematics.json"),
-    ("General Knowledge", "general_knowledge.json"),
+    ("Miscellaneous", "miscellaneous.json"),
     ("Maps", "maps.json"),
 ]
 
 KINDS = {"text", "name", "place", "year", "number", "formula", "short"}
 MAP_TOPICS = {"Countries", "Outlines", "Capitals", "Rivers", "Lakes"}
 MAX_DIFFICULTY = 5
-GENERAL_TOTAL = 500
+GENERAL_MINIMUM = 500
+CATEGORY_MINIMUM = 33
 MAPS_MINIMUM = 400
 
 
@@ -200,15 +202,15 @@ def main() -> None:
             for topic in MAP_TOPICS:
                 if topics[topic] < 8:
                     raise SystemExit(f"Maps topic {topic} has only {topics[topic]} questions")
-        elif not 33 <= len(raw_items) <= 34:
-            raise SystemExit(f"{category} has {len(raw_items)} questions; expected 33 or 34")
+        elif len(raw_items) < CATEGORY_MINIMUM:
+            raise SystemExit(f"{category} has {len(raw_items)} questions; expected at least {CATEGORY_MINIMUM}")
         for level in range(1, MAX_DIFFICULTY + 1):
             if cat_diffs[level] < 2:
                 raise SystemExit(f"{category} has only {cat_diffs[level]} questions at difficulty {level}")
 
     general = sum(1 for question in questions if question["category"] != "Maps")
-    if general != GENERAL_TOTAL:
-        raise SystemExit(f"Expected {GENERAL_TOTAL} general questions, got {general}")
+    if general < GENERAL_MINIMUM:
+        raise SystemExit(f"Expected at least {GENERAL_MINIMUM} general questions, got {general}")
 
     assign_subtypes(questions)
 

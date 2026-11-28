@@ -566,5 +566,183 @@
       "Ilemi Triangle",
       "Abyei Area"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which African river is widely treated as the world's longest, flowing north into the Mediterranean?",
+    "answers": [
+      "Nile",
+      "The Nile",
+      "River Nile",
+      "Nile River"
+    ],
+    "kind": "place",
+    "note": "The Nile–Amazon length argument will never die, but school atlases still give the Nile the crown.",
+    "family": "geo:nile",
+    "choices": [
+      "Nile",
+      "Congo",
+      "Niger",
+      "Zambezi"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which desert is the world's largest hot desert, stretching across North Africa?",
+    "answers": [
+      "Sahara",
+      "The Sahara",
+      "Sahara Desert"
+    ],
+    "kind": "place",
+    "note": "Antarctica is larger, but it is cold; the Sahara is the giant made of sand, rock and the odd surprising lake bed.",
+    "family": "geo:sahara",
+    "choices": [
+      "Sahara",
+      "Gobi",
+      "Kalahari",
+      "Arabian"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which mountain range runs the length of western South America?",
+    "answers": [
+      "Andes",
+      "The Andes",
+      "Andean range"
+    ],
+    "kind": "place",
+    "note": "They are the longest continental mountain range on Earth, and home to the highest peaks outside Asia.",
+    "family": "geo:andes",
+    "choices": [
+      "Andes",
+      "Rockies",
+      "Sierra Madre",
+      "Brazilian Highlands"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which hypersaline lake between Israel, Jordan and the West Bank is Earth's lowest point on land?",
+    "answers": [
+      "Dead Sea",
+      "The Dead Sea"
+    ],
+    "kind": "place",
+    "note": "You float without trying, and the shore sits more than 400 metres below sea level and is still dropping.",
+    "family": "geo:dead-sea",
+    "choices": [
+      "Dead Sea",
+      "Caspian Sea",
+      "Sea of Galilee",
+      "Great Salt Lake"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which landlocked sea, really a giant lake, is the largest inland body of water on Earth?",
+    "answers": [
+      "Caspian Sea",
+      "The Caspian",
+      "Caspian"
+    ],
+    "kind": "place",
+    "note": "Five countries share its shores, and they have spent decades arguing whether it counts as a sea or a lake for oil rights.",
+    "family": "geo:caspian",
+    "choices": [
+      "Caspian Sea",
+      "Black Sea",
+      "Aral Sea",
+      "Lake Superior"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which strait at the southern tip of South America was Magellan's cramped shortcut from Atlantic to Pacific?",
+    "answers": [
+      "Strait of Magellan",
+      "Magellan Strait",
+      "Magellan's Strait"
+    ],
+    "kind": "place",
+    "note": "It is safer than Cape Horn in theory, but the channels are so twisty that clipper captains still often preferred the cape.",
+    "family": "geo:magellan-strait",
+    "choices": [
+      "Strait of Magellan",
+      "Drake Passage",
+      "Beagle Channel",
+      "Strait of Gibraltar"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which African great lake is the world's second-largest freshwater lake by surface area?",
+    "answers": [
+      "Lake Victoria",
+      "Victoria",
+      "Victoria Nyanza"
+    ],
+    "kind": "place",
+    "note": "Named by Speke for a queen who never saw it, it feeds the White Nile and sits across Tanzania, Uganda and Kenya.",
+    "family": "geo:victoria",
+    "choices": [
+      "Lake Victoria",
+      "Lake Tanganyika",
+      "Lake Malawi",
+      "Lake Chad"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which tropic line, at about 23.5 degrees south, marks the southern edge of the tropics?",
+    "answers": [
+      "Tropic of Capricorn",
+      "Capricorn"
+    ],
+    "kind": "text",
+    "note": "In December the noon sun sits overhead here; the goat in the name is the zodiac, not Australian livestock.",
+    "family": "geo:capricorn",
+    "choices": [
+      "Tropic of Capricorn",
+      "Tropic of Cancer",
+      "Equator",
+      "Antarctic Circle"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Venezuelan river is South America's third-longest and still the namesake of a whole basin of tepuis?",
+    "answers": [
+      "Orinoco",
+      "Orinoco River",
+      "The Orinoco"
+    ],
+    "kind": "place",
+    "note": "A natural channel, the Casiquiare, leaks Orinoco water into the Amazon, so the two basins are not quite separate.",
+    "family": "geo:orinoco",
+    "choices": [
+      "Orinoco",
+      "Paraná",
+      "São Francisco",
+      "Magdalena"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What nickname is given to the point at latitude 0, longitude 0 in the Gulf of Guinea, a cartographers' joke with a weather buoy?",
+    "answers": [
+      "Null Island",
+      "Null island"
+    ],
+    "kind": "place",
+    "note": "No island exists there. GIS software parks bad coordinates on this phantom, which then shows up on maps as if it were real.",
+    "family": "geo:null-island",
+    "choices": [
+      "Null Island",
+      "Point Nemo",
+      "Bouvet Island",
+      "Saint Helena"
+    ]
   }
 ]

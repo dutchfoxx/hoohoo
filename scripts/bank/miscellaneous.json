@@ -577,5 +577,178 @@
       "Hajj",
       "Wadi"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which iron lattice tower, built for the 1889 Exposition Universelle, is Paris's most recognised silhouette?",
+    "answers": [
+      "Eiffel Tower",
+      "the Eiffel Tower",
+      "Tour Eiffel"
+    ],
+    "kind": "text",
+    "note": "It was meant to be temporary. Parisians first called it a factory chimney; they then put it on every tea towel in Europe.",
+    "family": "gk:eiffel",
+    "choices": [
+      "Eiffel Tower",
+      "Arc de Triomphe",
+      "Notre-Dame",
+      "Sacré-Cœur"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What name is given to the British flag that combines the crosses of St George, St Andrew and St Patrick?",
+    "answers": [
+      "Union Jack",
+      "Union Flag",
+      "the Union Jack"
+    ],
+    "kind": "text",
+    "note": "Purists say Union Flag on land and Union Jack at sea. Everyone else says Union Jack, including the Flag Institute on most days.",
+    "family": "gk:union-jack",
+    "choices": [
+      "Union Jack",
+      "St George's Cross",
+      "Royal Standard",
+      "White Ensign"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which raised-dot writing system, invented in 1824 by a French teenager, is used by many blind readers?",
+    "answers": [
+      "Braille"
+    ],
+    "kind": "text",
+    "note": "Louis Braille was 15. The army's night-writing code was the spark; he slimmed it to six dots so a fingertip could cover a cell.",
+    "family": "gk:braille",
+    "choices": [
+      "Braille",
+      "Moon type",
+      "Tadoma",
+      "Semaphore"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which code of dots and dashes, once tapped down telegraph wires, uses SOS as its distress call?",
+    "answers": [
+      "Morse code",
+      "Morse"
+    ],
+    "kind": "text",
+    "note": "Samuel Morse and Alfred Vail built the American version. The international one that sailors used is a later, cleaner cousin.",
+    "family": "gk:morse",
+    "choices": [
+      "Morse code",
+      "Baudot code",
+      "ASCII",
+      "Semaphore"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which striped pole outside a shop historically advertised bloodletting as well as a haircut?",
+    "answers": [
+      "Barber pole",
+      "barber's pole"
+    ],
+    "kind": "text",
+    "note": "Red was blood, white was bandages, and the pole was what the patient gripped. Modern versions keep the stripes and drop the leeches.",
+    "family": "gk:barber-pole",
+    "choices": [
+      "Barber pole",
+      "Caduceus",
+      "Pestle and mortar",
+      "Pawnbroker's balls"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which machine-readable pattern of stripes, first scanned on a pack of Wrigley's gum in 1974, prices most supermarket goods?",
+    "answers": [
+      "Barcode",
+      "bar code",
+      "UPC",
+      "EAN"
+    ],
+    "kind": "text",
+    "note": "The quiet beep is a laser reading a binary of thick and thin. QR codes later did the two-dimensional encore.",
+    "family": "gk:barcode",
+    "choices": [
+      "Barcode",
+      "QR code",
+      "RFID tag",
+      "Magnetic stripe"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What is the study of flags called, a hobby that cares deeply about ratios, colours and whether a saltire is fimbriated?",
+    "answers": [
+      "Vexillology"
+    ],
+    "kind": "text",
+    "note": "Whitney Smith coined the word in 1957. Good flags, he argued, are simple enough to be drawn from memory. Many are not.",
+    "family": "gk:vexillology",
+    "choices": [
+      "Vexillology",
+      "Heraldry",
+      "Semiotics",
+      "Phaleristics"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What name is given to a manuscript whose original text was scraped off so the parchment could be written on again?",
+    "answers": [
+      "Palimpsest"
+    ],
+    "kind": "text",
+    "note": "Ultraviolet and imaging now read the ghosts. Archimedes' treatise on the method survived under a medieval prayer book.",
+    "family": "gk:palimpsest",
+    "choices": [
+      "Palimpsest",
+      "Codex",
+      "Incunable",
+      "Ostracon"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Andean knotted-string device recorded numbers, and perhaps more, for the Inca state?",
+    "answers": [
+      "Quipu",
+      "khipu",
+      "quipo"
+    ],
+    "kind": "text",
+    "note": "Spanish chroniclers saw accountants using them. Whether they also encoded stories is an argument still being unpicked, knot by knot.",
+    "family": "gk:quipu",
+    "choices": [
+      "Quipu",
+      "Abacus",
+      "Yupana",
+      "Tally stick"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What name did Renaissance collectors give to a room of fossils, instruments and oddities, a private museum before museums?",
+    "answers": [
+      "Wunderkammer",
+      "cabinet of curiosities",
+      "cabinet of wonder"
+    ],
+    "kind": "text",
+    "note": "Ole Worm in Copenhagen and Rudolf II in Prague kept famous ones. The British Museum is what happens when the cabinet gets a budget.",
+    "family": "gk:wunderkammer",
+    "choices": [
+      "Wunderkammer",
+      "Kunstkammer",
+      "Studiolo",
+      "Panopticon"
+    ]
   }
 ]

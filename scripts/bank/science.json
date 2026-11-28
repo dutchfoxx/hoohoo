@@ -570,5 +570,179 @@
       "Hi'iaka",
       "Namaka"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which scientist's 1905 papers introduced special relativity and the idea that light comes in packets?",
+    "answers": [
+      "Albert Einstein",
+      "Einstein"
+    ],
+    "kind": "name",
+    "note": "The photoelectric-effect paper, not relativity, is what later won him the Nobel. E = mc² was a short follow-up note.",
+    "family": "sci:einstein",
+    "choices": [
+      "Albert Einstein",
+      "Niels Bohr",
+      "Max Planck",
+      "Werner Heisenberg"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is the name of the table that arranges the chemical elements by atomic number?",
+    "answers": [
+      "Periodic table",
+      "the periodic table",
+      "periodic table of the elements"
+    ],
+    "kind": "text",
+    "note": "Mendeleev left gaps for elements nobody had found yet, then looked rather smug when gallium and germanium turned up.",
+    "family": "sci:periodic-table",
+    "choices": [
+      "Periodic table",
+      "pH scale",
+      "reactivity series",
+      "electromagnetic spectrum"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which molecule carries genetic instructions in most living things, with a double-helix structure?",
+    "answers": [
+      "DNA",
+      "Deoxyribonucleic acid",
+      "deoxyribonucleic acid"
+    ],
+    "kind": "text",
+    "note": "Franklin's X-ray Photograph 51 showed the helix; Watson and Crick built the model and wrote the snappy paper.",
+    "family": "sci:dna",
+    "choices": [
+      "DNA",
+      "RNA",
+      "ATP",
+      "NADPH"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which English physicist stated the three laws of motion and the inverse-square law of gravitation?",
+    "answers": [
+      "Isaac Newton",
+      "Sir Isaac Newton",
+      "Newton"
+    ],
+    "kind": "name",
+    "note": "He also spent years on alchemy and biblical chronology. The apple story was his own later embellishment.",
+    "family": "sci:newton",
+    "choices": [
+      "Isaac Newton",
+      "Galileo Galilei",
+      "Johannes Kepler",
+      "Robert Hooke"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Roughly how many kilometres per second does light travel in a vacuum?",
+    "answers": [
+      "300000",
+      "300,000"
+    ],
+    "kind": "number",
+    "note": "The exact figure is 299,792.458 km/s, now a defined constant that actually sets the length of the metre.",
+    "family": "sci:light-speed",
+    "choices": [
+      "300000",
+      "150000",
+      "30000",
+      "3000000"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which layer of Earth's atmosphere contains the ozone that blocks most incoming ultraviolet light?",
+    "answers": [
+      "Stratosphere",
+      "the stratosphere"
+    ],
+    "kind": "text",
+    "note": "The hole over Antarctica was a CFCs story; the Montreal Protocol is why that particular apocalypse is slowly reversing.",
+    "family": "sci:ozone-layer",
+    "choices": [
+      "Stratosphere",
+      "Troposphere",
+      "Mesosphere",
+      "Thermosphere"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which dwarf planet was reclassified in 2006 after astronomers found other icy worlds in its neighbourhood?",
+    "answers": [
+      "Pluto"
+    ],
+    "kind": "text",
+    "note": "The IAU's new rules also created the category 'dwarf planet'. Eris, the interloper that started the row, is slightly more massive.",
+    "family": "sci:pluto",
+    "choices": [
+      "Pluto",
+      "Ceres",
+      "Eris",
+      "Haumea"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Italian scientist's hypothesis, later turned into a constant of about 6.02 × 10²³, counts particles in a mole?",
+    "answers": [
+      "Amedeo Avogadro",
+      "Avogadro"
+    ],
+    "kind": "name",
+    "note": "He never measured the number. He only proposed that equal volumes of gas hold equal numbers of molecules.",
+    "family": "sci:avogadro",
+    "choices": [
+      "Amedeo Avogadro",
+      "André-Marie Ampère",
+      "John Dalton",
+      "Jöns Jacob Berzelius"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which exclusion principle says that no two fermions can occupy the same quantum state?",
+    "answers": [
+      "Pauli exclusion principle",
+      "Pauli principle",
+      "Pauli's exclusion principle"
+    ],
+    "kind": "text",
+    "note": "Without it, all electrons would sit in the ground state and chemistry, and chairs, would not exist.",
+    "family": "sci:pauli",
+    "choices": [
+      "Pauli exclusion principle",
+      "Heisenberg uncertainty principle",
+      "Aufbau principle",
+      "Hund's rule"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which state of matter, seen in liquid helium below 2.17 K, flows with zero viscosity?",
+    "answers": [
+      "Superfluid",
+      "superfluidity",
+      "superfluid helium"
+    ],
+    "kind": "text",
+    "note": "It will climb the walls of a beaker and drip off the bottom. Kapitsa, Allen and Misener spotted the oddness in 1938.",
+    "family": "sci:superfluid",
+    "choices": [
+      "Superfluid",
+      "Bose–Einstein condensate",
+      "Plasma",
+      "Supercritical fluid"
+    ]
   }
 ]

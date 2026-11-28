@@ -572,5 +572,176 @@
       "Craquelure",
       "Impasto"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which Leonardo da Vinci mural in a Milan refectory shows Christ announcing a betrayal among twelve disciples?",
+    "answers": [
+      "The Last Supper",
+      "Last Supper",
+      "Il Cenacolo"
+    ],
+    "kind": "text",
+    "note": "Painted on dry plaster rather than true fresco, it started flaking in Leonardo's own lifetime. Napoleon's soldiers later stabled horses under it.",
+    "family": "art:last-supper",
+    "choices": [
+      "The Last Supper",
+      "The School of Athens",
+      "The Creation of Adam",
+      "The Arnolfini Portrait"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which Michelangelo marble in the Accademia, Florence, shows a biblical king as a naked young man with a sling?",
+    "answers": [
+      "David"
+    ],
+    "kind": "text",
+    "note": "It was meant for a cathedral buttress, then parked in a piazza for centuries. The original now stands indoors; pigeons get a replica.",
+    "family": "art:david",
+    "choices": [
+      "David",
+      "Moses",
+      "Pietà",
+      "Dying Slave"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Dutch painter's Night Watch hangs in the Rijksmuseum and was trimmed on all four sides to fit a new town-hall wall?",
+    "answers": [
+      "Rembrandt",
+      "Rembrandt van Rijn",
+      "Rembrandt Harmenszoon van Rijn"
+    ],
+    "kind": "name",
+    "note": "The missing strips survive only in copies. Even so, the surviving canvas is still about 3.6 metres across.",
+    "family": "art:rembrandt",
+    "choices": [
+      "Rembrandt",
+      "Frans Hals",
+      "Johannes Vermeer",
+      "Jan Steen"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which French Post-Impressionist painted Mont Sainte-Victoire again and again from his studio near Aix?",
+    "answers": [
+      "Paul Cézanne",
+      "Cézanne",
+      "Cezanne"
+    ],
+    "kind": "name",
+    "note": "He told a friend he wanted to do Poussin over again from nature. Cubism later treated those planes as a starter kit.",
+    "family": "art:cezanne",
+    "choices": [
+      "Paul Cézanne",
+      "Paul Gauguin",
+      "Georges Seurat",
+      "Henri Rousseau"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which Grant Wood painting shows a pitchfork-holding farmer and a woman in front of a Carpenter Gothic house?",
+    "answers": [
+      "American Gothic"
+    ],
+    "kind": "text",
+    "note": "The models were Wood's sister and his dentist. Iowans first took it as a joke at their expense; it then became a national meme.",
+    "family": "art:american-gothic",
+    "choices": [
+      "American Gothic",
+      "Nighthawks",
+      "Christina's World",
+      "Whistler's Mother"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which British painter of storms and steam trains left more than 30,000 works to the nation, now partly housed at Tate Britain?",
+    "answers": [
+      "J. M. W. Turner",
+      "Turner",
+      "Joseph Mallord William Turner"
+    ],
+    "kind": "name",
+    "note": "Rain, Steam and Speed puts a hare in front of the Great Western. Critics at the time thought he had gone mad with yellow.",
+    "family": "art:turner",
+    "choices": [
+      "J. M. W. Turner",
+      "John Constable",
+      "Thomas Gainsborough",
+      "William Blake"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Velázquez canvas in the Prado shows the Infanta Margarita, her maids, and the painter himself at an easel?",
+    "answers": [
+      "Las Meninas"
+    ],
+    "kind": "text",
+    "note": "The king and queen appear only as a reflection in a back-wall mirror. Foucault later spent a chapter just looking at the lookers.",
+    "family": "art:las-meninas",
+    "choices": [
+      "Las Meninas",
+      "The Surrender of Breda",
+      "The Spinners",
+      "The Rokeby Venus"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Abstract Expressionist's stacked rectangles of colour, often in maroon and black, hang like quiet chapels?",
+    "answers": [
+      "Mark Rothko",
+      "Rothko"
+    ],
+    "kind": "name",
+    "note": "He insisted they were not decorative. The Seagram murals were withdrawn from a restaurant and later given to the Tate.",
+    "family": "art:rothko",
+    "choices": [
+      "Mark Rothko",
+      "Barnett Newman",
+      "Clyfford Still",
+      "Ad Reinhardt"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Renaissance painting technique, from the Italian for 'smoke', softens outlines into haze, as in the Mona Lisa's smile?",
+    "answers": [
+      "Sfumato"
+    ],
+    "kind": "text",
+    "note": "Leonardo described it as without lines or borders, in the manner of smoke. It is why her mouth will not sit still.",
+    "family": "art:sfumato",
+    "choices": [
+      "Sfumato",
+      "Chiaroscuro",
+      "Cangiante",
+      "Unione"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "From which Boston museum were thirteen works, including a Vermeer, stolen in 1990 in America's most famous unsolved art theft?",
+    "answers": [
+      "Isabella Stewart Gardner Museum",
+      "Gardner Museum",
+      "Isabella Stewart Gardner"
+    ],
+    "kind": "place",
+    "note": "Empty frames still hang as placeholders. The thieves dressed as policemen. The reward is in the millions and still unclaimed.",
+    "family": "art:gardner-theft",
+    "choices": [
+      "Isabella Stewart Gardner Museum",
+      "Museum of Fine Arts",
+      "Frick Collection",
+      "Barnes Foundation"
+    ]
   }
 ]

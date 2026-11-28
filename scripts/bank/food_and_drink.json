@@ -544,5 +544,169 @@
       "Fideuà",
       "Allioli"
     ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which Italian staple is a long, thin wheat pasta whose name means 'little twine'?",
+    "answers": [
+      "Spaghetti"
+    ],
+    "kind": "text",
+    "note": "The British still argue about whether it needs a spoon. Naples industrialised it; tomatoes arrived from the Americas later.",
+    "family": "food:spaghetti",
+    "choices": [
+      "Spaghetti",
+      "Fettuccine",
+      "Linguine",
+      "Bucatini"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which short, strong coffee is made by forcing hot water through finely ground beans under pressure?",
+    "answers": [
+      "Espresso"
+    ],
+    "kind": "text",
+    "note": "The name means 'expressed' or 'pressed out', not 'express' as in fast, though it is that as well.",
+    "family": "food:espresso",
+    "choices": [
+      "Espresso",
+      "Americano",
+      "Macchiato",
+      "Ristretto"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Valencian rice dish, traditionally cooked over orange-wood in a wide shallow pan, is Spain's most argued-over plate?",
+    "answers": [
+      "Paella"
+    ],
+    "kind": "text",
+    "note": "Purists in Valencia will fight you over chorizo. The socarrat crust at the bottom is the bit worth fighting for.",
+    "family": "food:paella",
+    "choices": [
+      "Paella",
+      "Risotto",
+      "Jambalaya",
+      "Pilaf"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which English hard cheese, originally from a Somerset village, is the country's most copied pale block?",
+    "answers": [
+      "Cheddar"
+    ],
+    "kind": "text",
+    "note": "The village still makes it. Most of the world's cheddar, sadly, is a mild industrial cousin that would not be recognised there.",
+    "family": "food:cheddar",
+    "choices": [
+      "Cheddar",
+      "Red Leicester",
+      "Double Gloucester",
+      "Wensleydale"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which fermented soybean paste is the savoury backbone of much Japanese soup, glaze and pickling?",
+    "answers": [
+      "Miso"
+    ],
+    "kind": "text",
+    "note": "White, yellow and red are the usual colours, a function of koji, soy ratio and how long you forget it in a vat.",
+    "family": "food:miso",
+    "choices": [
+      "Miso",
+      "Gochujang",
+      "Doenjang",
+      "Tahini"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which cooked mixture of flour and fat is the starting point for many French sauces, from béchamel to velouté?",
+    "answers": [
+      "Roux"
+    ],
+    "kind": "text",
+    "note": "White, blond or brown, depending how long you stare at the pan. Escoffier built a career on not burning it.",
+    "family": "food:roux",
+    "choices": [
+      "Roux",
+      "Beurre manié",
+      "Liaison",
+      "Slurry"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which Scottish dish packs a sheep's offal, oatmeal and spices into a cleaned stomach and boils the lot?",
+    "answers": [
+      "Haggis"
+    ],
+    "kind": "text",
+    "note": "Burns Night still addresses it as the great chieftain of the pudding-race. The US import ban was a long-running farce about lungs.",
+    "family": "food:haggis",
+    "choices": [
+      "Haggis",
+      "Black pudding",
+      "White pudding",
+      "Andouillette"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which anise-flavoured spirit, once banned in France, turned milky when water was added and was blamed for poets going mad?",
+    "answers": [
+      "Absinthe"
+    ],
+    "kind": "text",
+    "note": "The wormwood scare was mostly temperance propaganda. It is legal again, and still tastes like liquorice arguing with a hedge.",
+    "family": "food:absinthe",
+    "choices": [
+      "Absinthe",
+      "Pernod",
+      "Ouzo",
+      "Pastis"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Japanese breakfast side of fermented soybeans is famously sticky, smelly, and an acquired taste even in Tokyo?",
+    "answers": [
+      "Nattō",
+      "Natto"
+    ],
+    "kind": "text",
+    "note": "Bacillus subtilis var. natto does the work. The strings can stretch across a table. Foreigners are not the only ones who flinch.",
+    "family": "food:natto",
+    "choices": [
+      "Nattō",
+      "Tofu",
+      "Tempeh",
+      "Edamame"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which Chinese preserved egg, packed in clay, ash and salt for weeks, has a translucent brown white and a creamy yolk?",
+    "answers": [
+      "Century egg",
+      "pidan",
+      "thousand-year egg",
+      "preserved egg"
+    ],
+    "kind": "text",
+    "note": "It is not a century old. Alkaline chemistry turns the white into a gel and the sulphur into that particular aroma.",
+    "family": "food:century-egg",
+    "choices": [
+      "Century egg",
+      "Tea egg",
+      "Salted duck egg",
+      "Balut"
+    ]
   }
 ]
