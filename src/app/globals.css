@@ -263,7 +263,9 @@
   stroke-width: 1.1;
 }
 
-.pin-mark {
+.pin-reveal,
+.pin-mark,
+.pin-link {
   pointer-events: none;
 }
 
@@ -395,6 +397,68 @@
   max-height: min(28vh, 14rem);
 }
 
+.answer-preview {
+  --answer-preview-h: 12.5rem;
+  margin-top: 0.75rem;
+  width: 100%;
+  height: var(--answer-preview-h);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.pin-map.answer-preview .pin-stage {
+  height: var(--answer-preview-h);
+  min-height: 0;
+  cursor: default;
+  touch-action: auto;
+}
+
+.pin-map.answer-preview .pin-stage:active {
+  cursor: default;
+}
+
+.pin-map.answer-preview .pin-svg {
+  width: 100%;
+  height: 100%;
+  max-height: 100%;
+}
+
+.answer-preview .pin-mark-label {
+  font-size: 22px;
+}
+
+.answer-preview .pin-mark-score {
+  font-size: 32px;
+}
+
+.answer-preview .pin-link {
+  stroke-width: 3.2;
+  stroke-dasharray: 9 7;
+}
+
+.answer-preview .pin-mark-guess {
+  stroke-width: 4;
+}
+
+.picture-frame.answer-preview .picture-frame-inner {
+  height: 100%;
+  min-height: 0;
+  padding: 0.5rem;
+}
+
+.picture-frame.answer-preview .picture-frame-img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: 100%;
+}
+
+@media (min-width: 640px) {
+  .answer-preview {
+    --answer-preview-h: 14rem;
+  }
+}
+
 .paper {
   background:
     linear-gradient(180deg, rgba(255, 255, 255, 0.45), transparent 30%),
@@ -521,39 +585,6 @@
   border-radius: 1.05rem;
 }
 
-.picture-frame-preview {
-  width: 6.5rem;
-  flex-shrink: 0;
-}
-
-.picture-frame-preview .picture-frame-inner {
-  min-height: 0;
-  height: 4.85rem;
-  padding: 0.28rem;
-}
-
-.picture-frame-preview .picture-frame-img {
-  width: auto;
-  max-width: 100%;
-  height: 100%;
-  max-height: 4.3rem;
-}
-
-.picture-frame-preview.picture-frame-badge {
-  width: auto;
-}
-
-.picture-frame-preview.picture-frame-badge .picture-frame-inner {
-  width: 4.85rem;
-  height: 4.85rem;
-  aspect-ratio: 1;
-  padding: 0.5rem;
-  border-radius: 0.9rem;
-}
-
-.picture-frame-preview.picture-frame-badge .picture-frame-img {
-  max-height: none;
-}
 
 @media (min-width: 640px) {
   .picture-frame-badge .picture-frame-inner {
@@ -575,23 +606,6 @@
 
   .picture-frame-compact .picture-frame-img {
     max-height: min(38vh, 16rem);
-  }
-
-  .picture-frame-preview {
-    width: 8.25rem;
-  }
-
-  .picture-frame-preview .picture-frame-inner {
-    height: 6rem;
-  }
-
-  .picture-frame-preview .picture-frame-img {
-    max-height: 5.45rem;
-  }
-
-  .picture-frame-preview.picture-frame-badge .picture-frame-inner {
-    width: 6rem;
-    height: 6rem;
   }
 }
 

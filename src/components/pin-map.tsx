@@ -165,14 +165,7 @@ function CapitalReveal({
           y2={capital.y}
         />
       ) : null}
-      <circle className="pin-mark-target-ring" cx={capital.x} cy={capital.y} r={16} />
-      <polygon
-        className="pin-mark pin-mark-target"
-        points={starPoints(capital.x, capital.y, 11, 4.6)}
-      />
-      <text className="pin-mark-label" x={capital.x} y={targetLabelY}>
-        Capital
-      </text>
+      <CapitalStar capital={capital} labelY={targetLabelY} />
       <circle className="pin-mark-guess-dot" cx={guess.x} cy={guess.y} r={5.5} />
       <path
         className="pin-mark pin-mark-guess"
@@ -192,12 +185,28 @@ function CapitalReveal({
   );
 }
 
+function CapitalStar({ capital, labelY }: { capital: { x: number; y: number }; labelY: number }) {
+  return (
+    <>
+      <circle className="pin-mark-target-ring" cx={capital.x} cy={capital.y} r={16} />
+      <polygon
+        className="pin-mark pin-mark-target"
+        points={starPoints(capital.x, capital.y, 11, 4.6)}
+      />
+      <text className="pin-mark-label" x={capital.x} y={labelY}>
+        Capital
+      </text>
+    </>
+  );
+}
+
 export function PinMap({
   src,
   target,
   pickedCode,
   disabled = false,
   compact = false,
+  preview = false,
   mode = "country",
   guess,
   points,
@@ -209,12 +218,14 @@ export function PinMap({
   pickedCode?: string;
   disabled?: boolean;
   compact?: boolean;
+  preview?: boolean;
   mode?: "country" | "capital";
   guess?: { x: number; y: number };
   points?: number;
   onPick?: (code: string, name: string) => void;
   onDrop?: (point: { x: number; y: number; points: number }) => void;
 }) {
+  const locked = compact || preview;
   const stageRef = useRef<HTMLDivElement>(null);
   const drag = useRef<{
     pointer: number;
@@ -271,7 +282,7 @@ export function PinMap({
   }
 
   function onPointerDown(event: ReactPointerEvent<HTMLDivElement>) {
-    if (compact) return;
+    if (locked) return;
     if (event.target instanceof Element && event.target.closest(".pin-zoom")) return;
     event.currentTarget.setPointerCapture(event.pointerId);
     drag.current = {
@@ -303,7 +314,7 @@ export function PinMap({
     if (event.currentTarget.hasPointerCapture(event.pointerId)) {
       event.currentTarget.releasePointerCapture(event.pointerId);
     }
-    if (moved || disabled || compact) return;
+    if (moved || disabled || locked) return;
     if (mode === "capital") {
       const svg = svgRef.current;
       const capital = ready?.capital;
@@ -322,7 +333,7 @@ export function PinMap({
   }
 
   function onWheel(event: WheelEvent<HTMLDivElement>) {
-    if (compact) return;
+    if (locked) return;
     event.preventDefault();
     changeZoom(event.deltaY < 0 ? 1 : -1);
   }
@@ -331,7 +342,7 @@ export function PinMap({
   const picked = (pickedCode ?? "").toUpperCase();
 
   return (
-    <div className={`pin-map ${compact ? "pin-map-compact" : ""}`}>
+    <div className={`pin-map${compact ? " pin-map-compact" : ""}${preview ? " answer-preview" : ""}`}>
       <div
         ref={stageRef}
         className={`pin-stage${mode === "capital" ? " pin-stage-aim" : ""}`}
@@ -357,14 +368,6 @@ export function PinMap({
             {ready.land.map((d) => (
               <path key={d.slice(0, 24)} d={d} className="pin-land" />
             ))}
-            {mode === "capital" && ready.capital && guess ? (
-              <CapitalReveal
-                capital={ready.capital}
-                guess={guess}
-                points={points ?? 0}
-                animate={!compact}
-              />
-            ) : null}
             {ready.pins.map((pin) => {
               const code = pin.code.toUpperCase();
               const state =
@@ -397,9 +400,21 @@ export function PinMap({
                 />
               );
             })}
+            {mode === "capital" && ready.capital && guess ? (
+              <CapitalReveal
+                capital={ready.capital}
+                guess={guess}
+                points={points ?? 0}
+                animate={preview || !compact}
+              />
+            ) : mode === "capital" && ready.capital && (disabled || preview) ? (
+              <g className="pin-reveal" aria-hidden="true">
+                <CapitalStar capital={ready.capital} labelY={ready.capital.y < 36 ? ready.capital.y + 28 : ready.capital.y - 22} />
+              </g>
+            ) : null}
           </svg>
         )}
-        {compact ? null : (
+        {locked ? null : (
           <div className="pin-zoom" role="group" aria-label="Map zoom">
             <button
               type="button"
@@ -427,7 +442,7 @@ export function PinMap({
           </div>
         )}
       </div>
-      {compact ? null : (
+      {locked ? null : (
         <p className="pin-hint">
           {mode === "capital"
             ? "Tap the capital · drag to move · pinch or use + − to zoom"

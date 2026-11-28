@@ -101,7 +101,7 @@ export function QuestionFigure({
   return (
     <figure
       className={`picture-frame overflow-hidden rounded-xl border border-paper-edge bg-white/40 ${
-        preview ? "picture-frame-preview mt-0" : compact ? "picture-frame-compact mt-3" : "mt-4"
+        preview ? "answer-preview" : compact ? "picture-frame-compact mt-3" : "mt-4"
       }${badge ? " picture-frame-badge" : ""}`}
     >
       <div className="picture-frame-inner relative flex w-full items-center justify-center bg-paper-edge/20">

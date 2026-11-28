@@ -1233,6 +1233,9 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
           writtenVerb={revealed.mode === "pin" ? "tapped" : "wrote"}
           note={revealed.question.note}
           question={revealed.question}
+          pinGuess={revealed.pinGuess}
+          pinPoints={revealed.pinPoints}
+          pinPicked={revealed.matched}
           nextLabel={table || !lastQuestion ? "Next" : "See the scores"}
           nextDisabled={Boolean(table && playerResults === null && !tableError)}
           countdown={shownCountdown}

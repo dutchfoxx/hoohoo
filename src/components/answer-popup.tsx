@@ -5,6 +5,7 @@ import { ArrowRight, Trophy } from "lucide-react";
 import { FunFact } from "@/components/fun-fact";
 import { QuestionFigure } from "@/components/map-figure";
 import { OverlayPortal } from "@/components/overlay-portal";
+import { PinMap } from "@/components/pin-map";
 import { DifficultyNote } from "@/components/question-feedback";
 import { Button } from "@/components/ui/button";
 import { formatSignedPoints } from "@/lib/scoring";
@@ -19,6 +20,9 @@ export function AnswerPopup({
   writtenVerb,
   note,
   question,
+  pinGuess,
+  pinPoints,
+  pinPicked,
   nextLabel,
   nextDisabled,
   countdown,
@@ -36,6 +40,9 @@ export function AnswerPopup({
   writtenVerb?: string;
   note?: string;
   question: Question;
+  pinGuess?: { x: number; y: number };
+  pinPoints?: number;
+  pinPicked?: string;
   nextLabel: string;
   nextDisabled?: boolean;
   countdown: number | null;
@@ -53,25 +60,26 @@ export function AnswerPopup({
         role="dialog"
         aria-modal="true"
         aria-labelledby="answer-popup-title"
-        className="answer-pop paper relative mb-0 max-h-[90vh] w-full max-w-lg overflow-y-auto rounded-t-3xl px-5 pt-6 pb-5 shadow-2xl sm:mb-8 sm:rounded-3xl sm:px-8 sm:pt-8 sm:pb-6"
+        className="answer-pop paper relative mb-0 flex max-h-[90vh] w-full max-w-xl flex-col overflow-y-auto rounded-t-3xl px-5 pt-6 pb-5 shadow-2xl sm:mb-8 sm:rounded-3xl sm:px-8 sm:pt-8 sm:pb-6"
       >
         {hostOnly ? null : (
-          <p className={`font-display text-lg sm:text-xl ${tone(status)}`}>
+          <p className={`relative z-10 shrink-0 font-display text-lg sm:text-xl ${tone(status)}`}>
             {verdict}
             <PopupPoints value={points} />
           </p>
         )}
-        <div className="mt-2 flex items-start gap-3 sm:mt-3 sm:gap-4">
-          <p
-            id="answer-popup-title"
-            className="min-w-0 flex-1 font-display text-4xl leading-[0.95] text-ink sm:text-6xl"
-          >
-            {answer}
-          </p>
-          {question.image ? (
-            <QuestionFigure src={question.image} preview badge={question.topic === "Brands"} />
-          ) : null}
-        </div>
+        <p
+          id="answer-popup-title"
+          className="relative z-10 mt-2 shrink-0 font-display text-4xl leading-[0.95] text-ink sm:mt-3 sm:text-6xl"
+        >
+          {answer}
+        </p>
+        <AnswerMedia
+          question={question}
+          pinGuess={pinGuess}
+          pinPoints={pinPoints}
+          pinPicked={pinPicked}
+        />
         {written && status !== "correct" ? (
           <p className="mt-2 text-sm text-ink-soft">
             You {writtenVerb ?? "wrote"} “{written}”.
@@ -111,6 +119,35 @@ export function AnswerPopup({
     </div>
     </OverlayPortal>
   );
+}
+
+function AnswerMedia({
+  question,
+  pinGuess,
+  pinPoints,
+  pinPicked,
+}: {
+  question: Question;
+  pinGuess?: { x: number; y: number };
+  pinPoints?: number;
+  pinPicked?: string;
+}) {
+  if (!question.image) return null;
+  if (question.topic === "Pin the capital" || question.topic === "Pin the country") {
+    return (
+      <PinMap
+        src={question.image}
+        target={question.pinTarget ?? ""}
+        pickedCode={pinPicked}
+        disabled
+        preview
+        mode={question.topic === "Pin the capital" ? "capital" : "country"}
+        guess={pinGuess}
+        points={pinPoints}
+      />
+    );
+  }
+  return <QuestionFigure src={question.image} preview />;
 }
 
 function tone(status: "correct" | "close" | "wrong" | "passed" | "timed"): string {
