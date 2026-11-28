@@ -17,15 +17,18 @@ OUT = ROOT / "src" / "data" / "questions.json"
 
 CATEGORY_FILES: list[tuple[str, str]] = [
     ("Geography", "geography.json"),
-    ("History", "history.json"),
-    ("Treaties", "treaties.json"),
-    ("Science", "science.json"),
+    ("History & Treaties", "history.json"),
+    ("History & Treaties", "treaties.json"),
+    ("Politics", "politics.json"),
+    ("Science & Astronomy", "science.json"),
+    ("Science & Astronomy", "astronomy.json"),
     ("Nature", "nature.json"),
     ("Literature", "literature.json"),
     ("Film & Television", "film_and_television.json"),
     ("Music", "music.json"),
     ("Art", "art.json"),
     ("Sports", "sports.json"),
+    ("Gaming", "gaming.json"),
     ("Food & Drink", "food_and_drink.json"),
     ("Linguistics", "language.json"),
     ("Mythology", "mythology.json"),
@@ -37,12 +40,13 @@ CATEGORY_FILES: list[tuple[str, str]] = [
 ]
 
 KINDS = {"text", "name", "place", "year", "number", "formula", "short"}
-IMAGE_TOPICS = {"People", "Landmarks", "Flags", "Art pieces", "Languages"}
-MAP_TOPICS = {"Countries", "Outlines", "Capitals", "Rivers", "Lakes"}
+IMAGE_TOPICS = {"People", "Landmarks", "Flags", "Art pieces", "Brands", "Languages"}
+MAP_TOPICS = {"Countries", "Outlines", "Capitals", "Pin the country", "Rivers & Lakes"}
 MAX_DIFFICULTY = 5
 GENERAL_MINIMUM = 500
 CATEGORY_MINIMUM = 33
 IMAGES_MINIMUM = 32
+FLAGS_MINIMUM = 193
 MAPS_MINIMUM = 400
 
 
@@ -155,6 +159,9 @@ def validate_entry(category: str, index: int, entry: dict) -> dict:
         item["topic"] = topic
     elif topic:
         raise SystemExit(f"{category}[{index}]: unexpected topic {topic!r}")
+    pin_target = str(entry.get("pinTarget", "")).strip()
+    if pin_target:
+        item["pinTarget"] = pin_target
     if kind == "name" and entry.get("surname") is False:
         item["surname"] = False
     image = str(entry.get("image", "")).strip()
@@ -227,6 +234,8 @@ def main() -> None:
             for topic in IMAGE_TOPICS:
                 if topics[topic] < 8:
                     raise SystemExit(f"Images topic {topic} has only {topics[topic]} questions")
+            if topics["Flags"] < FLAGS_MINIMUM:
+                raise SystemExit(f"Flags has only {topics['Flags']} questions; expected at least {FLAGS_MINIMUM}")
         elif len(raw_items) < CATEGORY_MINIMUM:
             raise SystemExit(f"{category} has {len(raw_items)} questions; expected at least {CATEGORY_MINIMUM}")
         for level in range(1, MAX_DIFFICULTY + 1):

@@ -4,14 +4,18 @@
 from __future__ import annotations
 
 import json
+import re
 import sys
-import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from io import BytesIO
 from pathlib import Path
 
 from PIL import Image
+
+from commons_media import download_bytes, search_filename
+from image_overrides import COMMONS_FILES
 
 ROOT = Path(__file__).resolve().parents[1]
 BANK = Path(__file__).resolve().parent / "bank" / "images.json"
@@ -22,14 +26,15 @@ TOPIC_DIR = {
     "Landmarks": "landmarks",
     "Flags": "flags",
     "Art pieces": "art",
+    "Brands": "brands",
     "Languages": "languages",
 }
 
-MAX_WIDTH = {"Flags": 320, "People": 800, "Landmarks": 800, "Art pieces": 800}
+MAX_WIDTH = {"Flags": 320, "People": 800, "Landmarks": 800, "Art pieces": 800, "Brands": 256}
 WEBP_QUALITY = 82
-USER_AGENT = "the-snug/1.0 (quiz image fetch; contact via repo)"
-TIMEOUT = 60
-RETRIES = 3
+BRAND_ICON_SIZE = 256
+BRAND_ICON_PAD = 0.18
+SIMPLE_ICONS_UA = "whos-the-hoohoo/1.0 (quiz brand icons)"
 
 
 def local_path(item: dict) -> Path | None:
@@ -48,21 +53,143 @@ def public_path(path: Path) -> str:
     return f"/{rel.as_posix()}"
 
 
-def download(url: str) -> bytes:
+def commons_filename_from_url(url: str) -> str | None:
+    if "Special:FilePath/" not in url:
+        return None
+    encoded = url.split("Special:FilePath/", 1)[1].split("?", 1)[0]
+    return urllib.parse.unquote(encoded)
+
+
+def resolve_commons_file(item: dict) -> str:
+    family = str(item.get("family", ""))
+    if family in COMMONS_FILES:
+        return COMMONS_FILES[family]
+
+    image = str(item.get("image", "")).strip()
+    from_url = commons_filename_from_url(image) if image.startswith("http") else None
+    if from_url:
+        return from_url
+
+    raise RuntimeError(f"no Commons filename for {family!r}")
+
+
+def fetch_item_bytes(item: dict) -> bytes:
+    topic = item.get("topic", "")
+    width = MAX_WIDTH.get(topic, 800)
+    family = str(item.get("family", ""))
+    candidates: list[str] = []
+    if family in COMMONS_FILES:
+        candidates.append(COMMONS_FILES[family])
+    image = str(item.get("image", "")).strip()
+    from_url = commons_filename_from_url(image)
+    if from_url and from_url not in candidates:
+        candidates.append(from_url)
+    alt = str(item.get("imageAlt", "")).strip()
+    if alt:
+        candidates.append(alt)
+    candidates.append(str(item.get("answers", [""])[0]))
+
     last_error: Exception | None = None
-    for attempt in range(RETRIES):
+    seen: set[str] = set()
+    for candidate in candidates:
+        text = candidate.strip()
+        if not text or text in seen:
+            continue
+        seen.add(text)
         try:
-            request = urllib.request.Request(
-                url,
-                headers={"User-Agent": USER_AGENT},
-            )
-            with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
-                return response.read()
-        except (urllib.error.URLError, TimeoutError, OSError) as error:
+            return download_bytes(text, max_width=width)
+        except (FileNotFoundError, RuntimeError, OSError) as error:
             last_error = error
-            if attempt + 1 < RETRIES:
-                time.sleep(1.5 * (attempt + 1))
-    raise RuntimeError(f"download failed for {url}: {last_error}")
+            if not text.endswith((".jpg", ".png", ".jpeg", ".svg", ".webp")):
+                hit = search_filename(text)
+                if hit and hit not in seen:
+                    seen.add(hit)
+                    try:
+                        return download_bytes(hit, max_width=width)
+                    except (FileNotFoundError, RuntimeError, OSError) as nested:
+                        last_error = nested
+    raise RuntimeError(last_error or "download failed")
+
+
+def _hex_luminance(hex_color: str) -> float:
+    value = hex_color.removeprefix("#")
+    red = int(value[0:2], 16)
+    green = int(value[2:4], 16)
+    blue = int(value[4:6], 16)
+    return (0.2126 * red + 0.7152 * green + 0.0722 * blue) / 255
+
+
+def _download_url(url: str) -> bytes:
+    request = urllib.request.Request(url, headers={"User-Agent": SIMPLE_ICONS_UA})
+    with urllib.request.urlopen(request, timeout=30) as response:
+        return response.read()
+
+
+def _svg_to_png(svg: str, size: int) -> Image.Image:
+    try:
+        import cairosvg
+    except ImportError as error:
+        raise RuntimeError("cairosvg is required to render brand icons") from error
+    png = cairosvg.svg2png(bytestring=svg.encode("utf-8"), output_width=size, output_height=size)
+    return Image.open(BytesIO(png)).convert("RGBA")
+
+
+def _square_on_white(image: Image.Image, size: int = BRAND_ICON_SIZE, pad: float = BRAND_ICON_PAD) -> Image.Image:
+    image = image.convert("RGBA")
+    bbox = image.getbbox()
+    if bbox:
+        image = image.crop(bbox)
+    inner = max(1, int(size * (1 - 2 * pad)))
+    image.thumbnail((inner, inner), Image.Resampling.LANCZOS)
+    canvas = Image.new("RGBA", (size, size), (255, 255, 255, 255))
+    x = (size - image.width) // 2
+    y = (size - image.height) // 2
+    canvas.alpha_composite(image, (x, y))
+    return canvas.convert("RGB")
+
+
+def render_simple_icon(slug: str, version: str, hex_color: str) -> Image.Image:
+    url = f"https://cdn.jsdelivr.net/npm/simple-icons@{version}/icons/{slug}.svg"
+    try:
+        svg = _download_url(url).decode("utf-8")
+    except urllib.error.HTTPError as error:
+        raise RuntimeError(f"Simple Icons {slug}@{version}: HTTP {error.code}") from error
+    svg = re.sub(r"<title>[^<]*</title>", "", svg)
+    fill = hex_color.removeprefix("#").upper()
+    if _hex_luminance(fill) > 0.72:
+        fill = "111111"
+    if "fill=" not in svg:
+        svg = svg.replace("<path ", f'<path fill="#{fill}" ')
+        svg = svg.replace("<path\n", f'<path fill="#{fill}"\n')
+    return _square_on_white(_svg_to_png(svg, BRAND_ICON_SIZE * 2))
+
+
+def render_commons_icon(filename: str) -> Image.Image:
+    raw = download_bytes(filename, max_width=800)
+    head = raw.lstrip()[:200].lower()
+    if head.startswith(b"<svg") or head.startswith(b"<?xml"):
+        image = _svg_to_png(raw.decode("utf-8", errors="ignore"), BRAND_ICON_SIZE * 2)
+    else:
+        image = Image.open(BytesIO(raw)).convert("RGBA")
+    return _square_on_white(image)
+
+
+def render_brand_icon(spec: str) -> Image.Image:
+    kind, _, rest = spec.partition(":")
+    if kind == "simple":
+        slug, version, hex_color = rest.split(":", 2)
+        return render_simple_icon(slug, version, hex_color)
+    if kind == "commons":
+        return render_commons_icon(rest)
+    raise RuntimeError(f"unknown brand icon source {spec!r}")
+
+
+def save_brand_webp(item: dict, dest: Path) -> None:
+    spec = str(item.get("iconSource", "")).strip()
+    if not spec:
+        raise RuntimeError(f"brand card {item.get('family')!r} is missing iconSource")
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    render_brand_icon(spec).save(dest, format="WEBP", quality=WEBP_QUALITY, method=6)
 
 
 def save_webp(raw: bytes, dest: Path, max_width: int) -> None:
@@ -96,31 +223,62 @@ def process_item(item: dict, force: bool) -> bool:
             return True
         return False
 
-    if not image.startswith("http://") and not image.startswith("https://"):
-        raise SystemExit(f"missing remote URL and on-disk file for {item.get('family')!r}")
+    if item.get("topic") == "Brands":
+        try:
+            save_brand_webp(item, dest)
+        except Exception as error:
+            raise RuntimeError(error) from error
+        item["image"] = public_path(dest)
+        return True
 
-    raw = download(image)
+    if image.startswith("/") and dest.is_file():
+        return False
+
+    raw = fetch_item_bytes(item)
     save_webp(raw, dest, MAX_WIDTH.get(item.get("topic", ""), 800))
     item["image"] = public_path(dest)
     return True
 
 
+def topic_rank(item: dict) -> int:
+    topic = item.get("topic")
+    if topic == "Flags":
+        return 0
+    if topic == "Brands":
+        return 1
+    if topic == "Languages":
+        return 9
+    return 2
+
+
 def main() -> None:
     force = "--force" in sys.argv[1:]
+    only_missing = "--missing" in sys.argv[1:]
     if not BANK.exists():
         raise SystemExit(f"missing bank file {BANK}; run seed_images.py first")
+
+    try:
+        sys.stdout.reconfigure(line_buffering=True)
+    except Exception:
+        pass
 
     items: list[dict] = json.loads(BANK.read_text(encoding="utf-8"))
     changed = 0
     failures: list[str] = []
-    for index, item in enumerate(items):
+    order = sorted(range(len(items)), key=lambda index: topic_rank(items[index]))
+    for step, index in enumerate(order, start=1):
+        item = items[index]
+        dest = local_path(item)
+        if only_missing and dest and dest.is_file():
+            if str(item.get("image", "")).startswith("/"):
+                continue
         try:
             if process_item(item, force):
                 changed += 1
-                print(f"[{index + 1}/{len(items)}] {item['family']} -> {item['image']}")
+                print(f"[{step}/{len(items)}] {item['family']} -> {item['image']}", flush=True)
         except RuntimeError as error:
             failures.append(f"{item.get('family')}: {error}")
-            print(f"[{index + 1}/{len(items)}] SKIP {item.get('family')}: {error}")
+            print(f"[{step}/{len(items)}] FAIL {item.get('family')}: {error}", flush=True)
 
     BANK.write_text(json.dumps(items, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Wrote {len(items)} cards to {BANK}; refreshed {changed} image(s) under {OUT}")

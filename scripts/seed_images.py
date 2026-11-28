@@ -4,8 +4,12 @@
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
 from urllib.parse import quote
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from flag_set import flag_rows
 
 BANK = Path(__file__).resolve().parent / "bank" / "images.json"
 WIKI = "Wikimedia Commons"
@@ -181,92 +185,8 @@ def landmarks() -> list[dict]:
 
 
 def flags() -> list[dict]:
-    rows = [
-        (1, "us", "United States", ["United States", "USA", "US", "America", "United States of America"], ["United States", "Canada", "Australia", "New Zealand"]),
-        (1, "gb", "United Kingdom", ["United Kingdom", "UK", "Britain", "Great Britain"], ["United Kingdom", "Australia", "New Zealand", "Fiji"]),
-        (1, "fr", "France", ["France"], ["France", "Netherlands", "Russia", "Luxembourg"]),
-        (1, "de", "Germany", ["Germany"], ["Germany", "Belgium", "Armenia", "Lithuania"]),
-        (1, "jp", "Japan", ["Japan"], ["Japan", "Bangladesh", "Palau", "Greenland"]),
-        (1, "it", "Italy", ["Italy"], ["Italy", "Mexico", "Hungary", "Ireland"]),
-        (1, "ca", "Canada", ["Canada"], ["Canada", "Peru", "Lebanon", "Switzerland"]),
-        (1, "au", "Australia", ["Australia"], ["Australia", "New Zealand", "United Kingdom", "Tuvalu"]),
-        (2, "br", "Brazil", ["Brazil"], ["Brazil", "Senegal", "Cameroon", "Jamaica"]),
-        (2, "in", "India", ["India"], ["India", "Niger", "Ireland", "Côte d'Ivoire"]),
-        (2, "cn", "China", ["China", "People's Republic of China"], ["China", "Vietnam", "North Korea", "Kyrgyzstan"]),
-        (2, "es", "Spain", ["Spain"], ["Spain", "Andorra", "Venezuela", "Bolivia"]),
-        (2, "mx", "Mexico", ["Mexico"], ["Mexico", "Italy", "Iran", "Tajikistan"]),
-        (2, "ie", "Ireland", ["Ireland", "Republic of Ireland"], ["Ireland", "Italy", "Côte d'Ivoire", "India"]),
-        (2, "se", "Sweden", ["Sweden"], ["Sweden", "Denmark", "Finland", "Norway"]),
-        (2, "za", "South Africa", ["South Africa"], ["South Africa", "Seychelles", "Namibia", "Central African Republic"]),
-        (5, "gr", "Greece", ["Greece"], ["Greece", "Uruguay", "Israel", "Cuba"]),
-        (5, "tr", "Turkey", ["Turkey", "Türkiye"], ["Turkey", "Tunisia", "Algeria", "Pakistan"]),
-        (5, "ar", "Argentina", ["Argentina"], ["Argentina", "Uruguay", "Honduras", "El Salvador"]),
-        (5, "eg", "Egypt", ["Egypt"], ["Egypt", "Iraq", "Syria", "Yemen"]),
-        (3, "kr", "South Korea", ["South Korea", "Republic of Korea"], ["South Korea", "North Korea", "Japan", "Taiwan"]),
-        (3, "no", "Norway", ["Norway"], ["Norway", "Iceland", "Denmark", "Faroe Islands"]),
-        (3, "pt", "Portugal", ["Portugal"], ["Portugal", "Spain", "Morocco", "Ghana"]),
-        (3, "pl", "Poland", ["Poland"], ["Poland", "Indonesia", "Monaco", "Malta"]),
-        (4, "ua", "Ukraine", ["Ukraine"], ["Ukraine", "Sweden", "Gabon", "Rwanda"]),
-        (4, "ch", "Switzerland", ["Switzerland"], ["Switzerland", "Denmark", "Tonga", "Georgia"]),
-        (4, "th", "Thailand", ["Thailand"], ["Thailand", "Costa Rica", "Netherlands", "Paraguay"]),
-        (4, "ke", "Kenya", ["Kenya"], ["Kenya", "South Sudan", "Malawi", "Eswatini"]),
-        (4, "nz", "New Zealand", ["New Zealand"], ["New Zealand", "Australia", "Cook Islands", "Tuvalu"]),
-        (4, "ng", "Nigeria", ["Nigeria"], ["Nigeria", "Ireland", "India", "Côte d'Ivoire"]),
-        (4, "cl", "Chile", ["Chile"], ["Chile", "Texas", "Puerto Rico", "Cuba"]),
-        (4, "fi", "Finland", ["Finland"], ["Finland", "Sweden", "Norway", "Iceland"]),
-        (5, "bt", "Bhutan", ["Bhutan"], ["Bhutan", "Tibet", "Sikkim", "Nepal"]),
-        (5, "np", "Nepal", ["Nepal"], ["Nepal", "Switzerland", "Bhutan", "Tonga"]),
-        (5, "ee", "Estonia", ["Estonia"], ["Estonia", "Lithuania", "Finland", "Sierra Leone"]),
-        (5, "bb", "Barbados", ["Barbados"], ["Barbados", "Saint Lucia", "Trinidad and Tobago", "Bahamas"]),
-        (3, "jm", "Jamaica", ["Jamaica"], ["Jamaica", "Tanzania", "Saint Kitts and Nevis", "Mozambique"]),
-        (3, "is", "Iceland", ["Iceland"], ["Iceland", "Norway", "Faroe Islands", "Shetland"]),
-        (3, "hr", "Croatia", ["Croatia"], ["Croatia", "Slovakia", "Serbia", "Slovenia"]),
-        (3, "va", "Vatican City", ["Vatican City", "Vatican", "Holy See"], ["Vatican City", "Switzerland", "Monaco", "San Marino"]),
-    ]
-    notes = {
-        "us": "Fifty stars for the states and thirteen stripes for the original colonies, adopted in its current star count in 1960.",
-        "gb": "The Union Flag overlays the crosses of St George, St Andrew, and St Patrick; Wales is not separately represented.",
-        "fr": "The tricolour of blue, white, and red dates from the Revolution and is read as liberty, equality, fraternity.",
-        "de": "Black, red, and gold go back to the 19th-century liberal movement and the 1848 revolutions.",
-        "jp": "The Hinomaru, a red disc on white, is the rising sun; a simple banner with a long history.",
-        "it": "Green, white, and red were worn by Napoleon's Cisalpine Republic and later became the Italian tricolore.",
-        "ca": "The maple leaf flag of 1965 replaced the Red Ensign after a bitter debate in Parliament.",
-        "au": "The Union Flag, the Commonwealth Star, and the Southern Cross mark Australia's British and southern-sky identity.",
-        "br": "A yellow rhombus on green, with a starry blue globe and the motto Ordem e Progresso.",
-        "in": "Saffron, white, and green with Ashoka's 24-spoke dharma wheel at the centre.",
-        "cn": "A large star and four smaller ones on red, the large star standing for the Communist Party.",
-        "es": "Red-gold-red with the coat of arms; the gold band is twice the height of each red.",
-        "mx": "Green, white, and red with an eagle on a cactus eating a snake, an image from the founding of Tenochtitlan.",
-        "ie": "Green for Catholics, orange for Protestants, white for the peace hoped between them.",
-        "se": "A gold Nordic cross on blue, a design Scandinavia has been borrowing from itself since the Middle Ages.",
-        "za": "The 1994 'rainbow' flag combined ANC colours with the old red, white, and blue in a Y of convergence.",
-        "gr": "Nine stripes, said to stand for syllables of 'freedom or death', and a white cross in the canton.",
-        "tr": "A white crescent and star on red, a design with Ottoman roots still instantly readable.",
-        "ar": "Two pale-blue bands and the Sun of May, a face in a sunburst from the 1810 revolution.",
-        "eg": "Red, white, and black with Saladin's gold eagle, the Arab Liberation flag with a local charge.",
-        "kr": "Taegeuk red-and-blue at the centre, four trigrams at the corners, a cosmology in cloth.",
-        "no": "A blue Nordic cross fimbriated in white on red, designed in 1821 as a Swedish-Norwegian compromise.",
-        "pt": "Green and red with an armillary sphere, a reminder of the Age of Discoveries.",
-        "pl": "A plain white-over-red bicolour; in heraldry the white is the eagle of the Piasts.",
-        "ua": "Blue over gold, sky over wheat fields, banned in Soviet years and restored in 1992.",
-        "ch": "A white cross on a square red field, a rare square national flag, born of the Old Swiss Confederacy.",
-        "th": "Red, white, blue, white, red: the blue centre was added in 1917 for the Allies of the First World War.",
-        "ke": "Black, red, and green with a Maasai shield and crossed spears, from the independence movement.",
-        "nz": "Like Australia's, but with four red-outlined stars of the Southern Cross and no Commonwealth Star.",
-        "ng": "A simple green-white-green vertical tricolour, green for agriculture, white for peace.",
-        "cl": "A white star in a blue canton over a white-and-red field, sometimes nicknamed the Lone Star.",
-        "fi": "A blue Nordic cross on white, the blue for lakes and the white for snow.",
-        "bt": "A dragon, the Druk, across a diagonally divided yellow and orange field.",
-        "np": "The world's only non-rectangular national flag, two stacked pennants with a sun and a moon.",
-        "jm": "A gold saltire dividing green and black; it is the only national flag without red, white, or blue.",
-        "is": "A red Nordic cross fimbriated in white on blue, the colours of fire, ice, and the North Atlantic.",
-        "hr": "Red-white-blue with a chequerboard shield, the šahovnica, that Croats have used for centuries.",
-        "ee": "Blue, black, and white, the colours of a 19th-century students' association that became a nation.",
-        "bb": "Ultramarine bands and a black broken trident, Neptune's staff snapped to mark a break with the colonial past.",
-        "va": "Yellow and white with the papal tiara and crossed keys, the flag of the world's smallest state.",
-    }
     out = []
-    for difficulty, iso, name, answers, choices in rows:
+    for difficulty, iso, name, answers, choices, note in flag_rows():
         out.append(
             card(
                 difficulty,
@@ -274,7 +194,7 @@ def flags() -> list[dict]:
                 "Which country is this flag?",
                 answers,
                 "place",
-                notes[iso],
+                note,
                 f"img:flag:{iso}",
                 choices,
                 flag_url(iso),
@@ -351,6 +271,75 @@ def art() -> list[dict]:
     return out
 
 
+SIMPLE_ICONS = "Simple Icons"
+
+
+def brands() -> list[dict]:
+    # Pictograms and favicons only — no readable wordmarks.
+    # iconSource: simple:<slug>:<version>:<hex>  or  commons:<filename>
+    rows = [
+        (1, "Nike", ["Nike"], ["Nike", "Adidas", "Puma", "Reebok"], "nike", "simple:nike:13.21.0:111111", SIMPLE_ICONS, "The Swoosh was drawn in 1971 by a Portland student, Carolyn Davidson, who was paid thirty-five dollars."),
+        (1, "Adidas", ["Adidas"], ["Adidas", "Nike", "Puma", "Umbro"], "adidas", "simple:adidas:13.21.0:000000", SIMPLE_ICONS, "The three-bar mountain is Adi Dassler's mark; the name stitches Adi and the first letters of Dassler."),
+        (1, "McDonald's", ["McDonald's", "McDonalds"], ["McDonald's", "Burger King", "KFC", "Wendy's"], "mcdonalds", "simple:mcdonalds:13.21.0:FBC817", SIMPLE_ICONS, "The Golden Arches began as the real parabolic beams of early restaurants, then became the M."),
+        (1, "Apple", ["Apple"], ["Apple", "Microsoft", "IBM", "Dell"], "apple", "simple:apple:13.21.0:000000", SIMPLE_ICONS, "The bitten apple, in use since 1977, replaced a fiddly Newton-under-the-tree illustration nobody could read at small size."),
+        (1, "Google", ["Google"], ["Google", "Bing", "Yahoo", "DuckDuckGo"], "google", "simple:google:13.21.0:4285F4", SIMPLE_ICONS, "The four-colour G is the favicon of the search giant; the old serif wordmark was retired in 2015."),
+        (1, "Amazon", ["Amazon"], ["Amazon", "eBay", "Alibaba", "Walmart"], "amazon", "simple:amazon:13.21.0:FF9900", SIMPLE_ICONS, "The smile-arrow from a to z is the shop's app icon, a boast that it sells everything from A to Z."),
+        (1, "YouTube", ["YouTube"], ["YouTube", "Vimeo", "Twitch", "Dailymotion"], "youtube", "simple:youtube:13.21.0:FF0000", SIMPLE_ICONS, "A play button on a rounded red rectangle has meant online video since Google bought the site in 2006."),
+        (1, "Starbucks", ["Starbucks"], ["Starbucks", "Costa", "Pret A Manger", "Dunkin'"], "starbucks", "simple:starbucks:13.21.0:006241", SIMPLE_ICONS, "The twin-tailed siren comes from a 16th-century Norse woodcut; the green version dates from 1987."),
+        (2, "Microsoft", ["Microsoft"], ["Microsoft", "Apple", "Google", "IBM"], "microsoft", "commons:Windows logo - 2021.svg", WIKI, "The four-square window mark has stood for Windows and the parent company since a 2012 redesign."),
+        (2, "Pepsi", ["Pepsi"], ["Pepsi", "Coca-Cola", "RC Cola", "Fanta"], "pepsi", "simple:pepsi:9.21.0:2150A0", SIMPLE_ICONS, "The red, white, and blue globe has been restyled for decades; it began as a patriotic nod after the Second World War."),
+        (2, "BMW", ["BMW"], ["BMW", "Mercedes-Benz", "Audi", "Volkswagen"], "bmw", "simple:bmw:13.21.0:0066B1", SIMPLE_ICONS, "The roundel is often said to be a spinning propeller; BMW says it is simply Bavarian blue and white."),
+        (2, "Mercedes-Benz", ["Mercedes-Benz", "Mercedes"], ["Mercedes-Benz", "BMW", "Audi", "Lexus"], "mercedes", "simple:mercedes:13.21.0:242424", SIMPLE_ICONS, "The three-pointed star was meant to show engines on land, water, and air."),
+        (2, "PlayStation", ["PlayStation"], ["PlayStation", "Xbox", "Nintendo", "Sega"], "playstation", "simple:playstation:13.21.0:0070D1", SIMPLE_ICONS, "The overlapping P and S have badged Sony's console line since the original PlayStation launched in 1994."),
+        (2, "Netflix", ["Netflix"], ["Netflix", "Disney+", "HBO", "Amazon Prime"], "netflix", "simple:netflix:13.21.0:E50914", SIMPLE_ICONS, "The stacked red N replaced the old scrolling-film mark when the DVD-by-post firm became a streamer."),
+        (2, "Spotify", ["Spotify"], ["Spotify", "Apple Music", "Deezer", "Tidal"], "spotify", "simple:spotify:13.21.0:1ED760", SIMPLE_ICONS, "Three curved sound waves on green are the badge of the Swedish streaming service launched in 2008."),
+        (2, "Instagram", ["Instagram"], ["Instagram", "TikTok", "Snapchat", "Facebook"], "instagram", "simple:instagram:13.21.0:FF0069", SIMPLE_ICONS, "A rounded camera with a rainbow gradient is the app icon Facebook kept after buying the photo network."),
+        (3, "Facebook", ["Facebook", "Meta"], ["Facebook", "Instagram", "Twitter", "TikTok"], "facebook", "simple:facebook:13.21.0:0866FF", SIMPLE_ICONS, "A lowercase f on blue is still the favicon, even after the parent company renamed itself Meta."),
+        (3, "Twitter", ["Twitter", "X"], ["Twitter", "Facebook", "Instagram", "Threads"], "twitter", "simple:twitter:9.21.0:1DA1F2", SIMPLE_ICONS, "The blue bird was the face of the network before the 2023 rebrand to X."),
+        (3, "Snapchat", ["Snapchat"], ["Snapchat", "Instagram", "TikTok", "WhatsApp"], "snapchat", "simple:snapchat:13.21.0:FFFC00", SIMPLE_ICONS, "A ghost on yellow stands for photos that vanish; Evan Spiegel's app made ephemeral sharing mainstream."),
+        (3, "TikTok", ["TikTok"], ["TikTok", "Instagram", "YouTube", "Snapchat"], "tiktok", "simple:tiktok:13.21.0:000000", SIMPLE_ICONS, "A stylised musical note is the badge of ByteDance's short-video app that ate the 2020s."),
+        (3, "Target", ["Target"], ["Target", "Walmart", "Kmart", "Costco"], "target", "simple:target:13.21.0:CC0000", SIMPLE_ICONS, "A red bullseye has marked the Minneapolis discounter since the 1960s, on stores and ads alike."),
+        (3, "Airbnb", ["Airbnb"], ["Airbnb", "Booking.com", "Vrbo", "Expedia"], "airbnb", "simple:airbnb:13.21.0:FF5A5F", SIMPLE_ICONS, "The Bélo symbol is meant to look like a heart, a location pin, and a person at once."),
+        (3, "Shell", ["Shell"], ["Shell", "BP", "Exxon", "Total"], "shell", "simple:shell:13.21.0:FFD500", SIMPLE_ICONS, "The pecten scallop has advertised the oil company since the 1900s, redrawn into today's red-and-yellow shell."),
+        (3, "Wikipedia", ["Wikipedia"], ["Wikipedia", "Britannica", "Wiktionary", "Encarta"], "wikipedia", "commons:Wikipedia-logo-v2.svg", WIKI, "A globe of puzzle pieces, some still missing, stands for a free encyclopaedia anyone can edit."),
+        (4, "Android", ["Android"], ["Android", "iOS", "Windows", "HarmonyOS"], "android", "simple:android:13.21.0:34A853", SIMPLE_ICONS, "A little green robot, nicknamed Bugdroid, has stood for Google's phone OS since 2007."),
+        (4, "Xbox", ["Xbox"], ["Xbox", "PlayStation", "Nintendo", "Sega"], "xbox", "simple:xbox:9.21.0:107C10", SIMPLE_ICONS, "A sphere with a glowing X is the badge of Microsoft's console line, launched in 2001."),
+        (4, "Volkswagen", ["Volkswagen", "VW"], ["Volkswagen", "Audi", "BMW", "Mercedes-Benz"], "volkswagen", "simple:volkswagen:13.21.0:151F5D", SIMPLE_ICONS, "A V stacked on a W in a circle has badged the Wolfsburg people's car since the 1930s."),
+        (4, "Audi", ["Audi"], ["Audi", "BMW", "Mercedes-Benz", "Volkswagen"], "audi", "simple:audi:13.21.0:BB0A30", SIMPLE_ICONS, "Four interlocking rings stand for the four firms that merged into Auto Union, later Audi."),
+        (4, "Tesla", ["Tesla"], ["Tesla", "Rivian", "Ford", "BMW"], "tesla", "simple:tesla:13.21.0:CC0000", SIMPLE_ICONS, "A stylised T, read as a cross-section of an electric motor, is Elon Musk's car marque."),
+        (4, "GitHub", ["GitHub"], ["GitHub", "GitLab", "Bitbucket", "SourceForge"], "github", "simple:github:13.21.0:181717", SIMPLE_ICONS, "The Octocat — a cat with octopus arms — is the mascot of the Git host Microsoft bought in 2018."),
+        (4, "Reddit", ["Reddit"], ["Reddit", "Twitter", "Tumblr", "Digg"], "reddit", "simple:reddit:13.21.0:FF4500", SIMPLE_ICONS, "Snoo, an alien in a red spacesuit, has been the mascot of the link-and-forum site since 2005."),
+        (4, "Mastercard", ["Mastercard", "MasterCard"], ["Mastercard", "Visa", "American Express", "PayPal"], "mastercard", "simple:mastercard:13.21.0:EB001B", SIMPLE_ICONS, "Two overlapping red and yellow circles have marked the card network since the 1960s."),
+        (5, "Discord", ["Discord"], ["Discord", "Slack", "Teams", "Skype"], "discord", "simple:discord:13.21.0:5865F2", SIMPLE_ICONS, "A game-controller face, nicknamed Clyde, is the badge of the chat app that ate online gaming."),
+        (5, "Twitch", ["Twitch"], ["Twitch", "YouTube", "Kick", "Facebook Gaming"], "twitch", "simple:twitch:13.21.0:9146FF", SIMPLE_ICONS, "A speech-bubble with a sideways smirk, the Glitch, is the icon of Amazon's live-streaming site."),
+        (5, "WhatsApp", ["WhatsApp"], ["WhatsApp", "Telegram", "Signal", "Messenger"], "whatsapp", "simple:whatsapp:13.21.0:25D366", SIMPLE_ICONS, "A phone in a speech bubble on green is the favicon of the messenger Facebook bought in 2014."),
+        (5, "Puma", ["Puma"], ["Puma", "Nike", "Adidas", "Reebok"], "puma", "simple:puma:13.21.0:242B2F", SIMPLE_ICONS, "A leaping big cat, drawn in 1968, is the mark Rudolf Dassler chose after splitting from Adidas."),
+        (5, "Ferrari", ["Ferrari"], ["Ferrari", "Lamborghini", "Porsche", "Maserati"], "ferrari", "simple:ferrari:13.21.0:D40000", SIMPLE_ICONS, "The prancing horse was the badge of First World War ace Francesco Baracca, given to Enzo Ferrari."),
+        (5, "Olympics", ["Olympics", "Olympic Games", "IOC"], ["Olympics", "FIFA", "UEFA", "Commonwealth Games"], "olympics", "commons:Olympic rings without rims.svg", WIKI, "Five interlocking rings for the inhabited continents, designed by Pierre de Coubertin in 1913."),
+        (5, "Toyota", ["Toyota"], ["Toyota", "Honda", "Nissan", "Hyundai"], "toyota", "simple:toyota:13.21.0:EB0A1E", SIMPLE_ICONS, "Three overlapping ovals are said to make a T, a steering wheel, and the hearts of customer and company."),
+        (5, "Chevrolet", ["Chevrolet", "Chevy"], ["Chevrolet", "Ford", "Dodge", "GMC"], "chevrolet", "simple:chevrolet:13.21.0:CD9834", SIMPLE_ICONS, "The bowtie, registered in 1913, is often told as a pattern William Durant saw on wallpaper in Paris."),
+    ]
+    out = []
+    for difficulty, _name, answers, choices, slug, icon_source, credit, note in rows:
+        item = card(
+            difficulty,
+            "Brands",
+            "Which brand is this?",
+            answers,
+            "text",
+            note,
+            f"img:brand:{slug}",
+            choices,
+            f"/images/brands/{slug}.webp",
+            f"Icon of {answers[0]}",
+            credit,
+            "image-brand",
+        )
+        item["iconSource"] = icon_source
+        out.append(item)
+    return out
+
+
 def language_card(
     difficulty: int,
     slug: str,
@@ -376,7 +365,7 @@ def language_card(
         "scriptFont": font,
         "scriptDirection": direction,
         "imageAlt": "",
-        "imageCredit": "Phrase rendered for The Snug",
+        "imageCredit": "Phrase rendered for Who’s the hoohoo?",
     }
 
 
@@ -430,8 +419,33 @@ def languages() -> list[dict]:
     ]
 
 
+TOPIC_DIR = {
+    "People": "people",
+    "Landmarks": "landmarks",
+    "Flags": "flags",
+    "Art pieces": "art",
+    "Brands": "brands",
+}
+
+
+def keep_local_image(item: dict) -> None:
+    folder = TOPIC_DIR.get(str(item.get("topic", "")))
+    if not folder:
+        return
+    family = str(item.get("family", ""))
+    parts = family.split(":")
+    slug = parts[-1] if len(parts) >= 3 else ""
+    if not slug:
+        return
+    dest = Path(__file__).resolve().parents[1] / "public" / "images" / folder / f"{slug}.webp"
+    if dest.is_file():
+        item["image"] = f"/images/{folder}/{slug}.webp"
+
+
 def main() -> None:
-    items = people() + landmarks() + flags() + art() + languages()
+    items = people() + landmarks() + flags() + art() + brands() + languages()
+    for item in items:
+        keep_local_image(item)
     BANK.write_text(json.dumps(items, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     from collections import Counter
 

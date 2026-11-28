@@ -6,7 +6,7 @@ import {
   type Question,
 } from "./types.ts";
 
-export type TimerSeconds = 0 | 5 | 10;
+export type TimerSeconds = 0 | 5 | 10 | 15 | 20;
 
 export type PlayMode = "single" | "multi";
 
@@ -19,7 +19,6 @@ export type RoundSettings = {
   maxDifficulty: number;
   /** Per-question countdown; 0 means no timer. */
   timerSeconds?: TimerSeconds;
-  /** Multiplayer is stored, but play is still single-player until it is wired. */
   playMode?: PlayMode;
 };
 
@@ -112,11 +111,11 @@ export function dealRound(
 export function scoreLine(earned: number, available: number): string {
   if (available <= 0) return "No questions in that mix.";
   const ratio = earned / available;
-  if (earned >= available) return "Full marks. The bar is buying.";
-  if (ratio >= 0.8) return "A formidable round.";
-  if (ratio >= 0.6) return "Respectable. Stay for the next one.";
-  if (ratio >= 0.4) return "Halfway to glory.";
-  return "The quizmaster wins this one. Have a crisp.";
+  if (earned >= available) return "Full marks. Not a hoohoo in sight.";
+  if (ratio >= 0.8) return "Your brain held. Barely a hoohoo among you.";
+  if (ratio >= 0.6) return "You escaped hoohoo-hood. Just.";
+  if (ratio >= 0.4) return "Hoohoo adjacent.";
+  return "You're the hoohoo.";
 }
 
 export function difficultyLabel(level: number): string {

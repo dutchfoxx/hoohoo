@@ -1,4 +1,4 @@
-export type AnswerMode = "type" | "choice";
+export type AnswerMode = "type" | "choice" | "pin";
 
 export type MarkStatus = "correct" | "close" | "wrong" | "passed" | "timed";
 

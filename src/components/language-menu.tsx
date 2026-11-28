@@ -77,10 +77,7 @@ const OPTIONS = [
 export function LanguageMenu() {
   return (
     <Popover.Root>
-      <Popover.Trigger
-        aria-label="Language, English"
-        className="chrome-circle"
-      >
+      <Popover.Trigger aria-label="Language, English" className="chrome-circle">
         <FlagFrame label="United Kingdom" size="lg">
           <svg viewBox="0 0 60 30" className="h-full w-full" aria-hidden>
             <rect width="60" height="30" fill="#012169" />

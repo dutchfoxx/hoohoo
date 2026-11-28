@@ -90,6 +90,57 @@ describe("question bank", () => {
       const inTopic = images.filter((question) => question.topic === topic);
       assert.ok(inTopic.length >= 8, `Images ${topic} has only ${inTopic.length} questions`);
     }
+    const flags = images.filter((question) => question.topic === "Flags");
+    assert.ok(flags.length >= 193, `Flags has only ${flags.length} countries`);
+    const pins = maps.filter((question) => question.topic === "Pin the country");
+    assert.ok(pins.length >= 80, `Pin the country has only ${pins.length} questions`);
+    const water = maps.filter((question) => question.topic === "Rivers & Lakes");
+    assert.ok(water.length >= 80, `Rivers & Lakes has only ${water.length} questions`);
+    const obscureLakes = ["Nettilling", "Kuyto", "Wholdaia", "Yathkyed", "Akkajaure"];
+    for (const name of obscureLakes) {
+      assert.ok(
+        !water.some((question) => question.answers.some((answer) => answer.includes(name))),
+        `obscure lake still in bank: ${name}`,
+      );
+    }
+    assert.equal(
+      water.filter((question) => question.family?.startsWith("maps:lake:") && question.difficulty >= 5)
+        .length,
+      0,
+      "Lakes in Rivers & Lakes should not sit at difficulty 5",
+    );
+    for (const question of pins) {
+      assert.ok(question.pinTarget, `pin card missing target: ${question.prompt}`);
+    }
+    assert.equal(
+      new Set(flags.map((question) => question.family)).size,
+      flags.length,
+      "Flags families must be unique",
+    );
+    const brands = images.filter((question) => question.topic === "Brands");
+    assert.ok(brands.length >= 32, `Brands has only ${brands.length} questions`);
+    const wordmarkFamilies = [
+      "img:brand:coca-cola",
+      "img:brand:fedex",
+      "img:brand:uber",
+      "img:brand:ikea",
+      "img:brand:lego",
+      "img:brand:harrods",
+      "img:brand:prada",
+      "img:brand:nintendo",
+    ];
+    for (const family of wordmarkFamilies) {
+      assert.ok(
+        !brands.some((question) => question.family === family),
+        `wordmark brand still in bank: ${family}`,
+      );
+    }
+    for (const question of brands) {
+      assert.ok(
+        question.image?.startsWith("/images/brands/"),
+        `brand image path: ${question.family}`,
+      );
+    }
     for (const level of [1, 2, 3, 4, 5]) {
       const atLevel = images.filter((question) => question.difficulty === level);
       assert.ok(atLevel.length >= 2, `Images has only ${atLevel.length} questions at difficulty ${level}`);
@@ -133,7 +184,7 @@ describe("question bank", () => {
     atLeast("maps:country:btn", 4);
     atLeast("maps:country:lso", 4);
     atLeast("maps:outline:btn", 4);
-    atLeast("maps:lake:lake-nettilling", 5);
+    atLeast("maps:lake:lake-balkhash", 4);
     atLeast("maps:river:kolyma", 5);
 
     const levels12 = questions.filter((q) => q.difficulty >= 1 && q.difficulty <= 2);
@@ -203,7 +254,7 @@ describe("question bank", () => {
       }).length >= 20,
     );
     assert.ok(
-      poolFor(questions, { ...settings, categories: [], mapTopics: ["Rivers"] }).length >= 8,
+      poolFor(questions, { ...settings, categories: [], mapTopics: ["Rivers & Lakes"] }).length >= 8,
     );
   });
 

@@ -2,15 +2,26 @@
 
 import { useEffect, useRef, useState } from "react";
 
-const MAX_LOAD_ATTEMPTS = 4;
-const RETRY_DELAY_MS = 350;
+const MAX_LOAD_ATTEMPTS = 6;
+const RETRY_DELAY_MS = 400;
+
+function markLoaded(img: HTMLImageElement, onOk: () => void): void {
+  if (img.complete && img.naturalWidth > 0) onOk();
+}
+
+function imageSrc(src: string, attempt: number): string {
+  if (attempt === 0 || src.startsWith("/")) return src;
+  return `${src}${src.includes("?") ? "&" : "?"}retry=${attempt}`;
+}
 
 export function MapFigure({
   src,
   compact = false,
+  badge = false,
 }: {
   src: string;
   compact?: boolean;
+  badge?: boolean;
 }) {
   const [loaded, setLoaded] = useState(false);
   const [failed, setFailed] = useState(false);
@@ -21,8 +32,7 @@ export function MapFigure({
 
   ticketRef.current = ticket;
 
-  const cacheBust =
-    attempt > 0 ? `${src}${src.includes("?") ? "&" : "?"}retry=${attempt}` : src;
+  const resolvedSrc = imageSrc(src, attempt);
 
   useEffect(() => {
     setTicket((value) => value + 1);
@@ -46,28 +56,38 @@ export function MapFigure({
     setFailed(false);
   };
 
+  const scheduleRetry = (seen: number, value: number) => {
+    if (!isCurrent(seen)) return;
+    if (value + 1 >= MAX_LOAD_ATTEMPTS) {
+      setFailed(true);
+      return;
+    }
+    retryTimer.current = window.setTimeout(() => {
+      if (!isCurrent(seen)) return;
+      setLoaded(false);
+      setFailed(false);
+      setAttempt(value + 1);
+    }, RETRY_DELAY_MS);
+  };
+
   const handleError = (seen: number) => {
     if (!isCurrent(seen)) return;
     setAttempt((value) => {
-      if (value + 1 >= MAX_LOAD_ATTEMPTS) {
-        setFailed(true);
-        return value;
-      }
-      retryTimer.current = window.setTimeout(() => {
-        if (!isCurrent(seen)) return;
-        setLoaded(false);
-        setFailed(false);
-        setAttempt(value + 1);
-      }, RETRY_DELAY_MS);
+      scheduleRetry(seen, value);
       return value;
     });
+  };
+
+  const bindImage = (img: HTMLImageElement | null, seen: number) => {
+    if (!img) return;
+    markLoaded(img, () => handleLoad(seen));
   };
 
   return (
     <figure
       className={`picture-frame overflow-hidden rounded-xl border border-paper-edge bg-white/40 ${
         compact ? "picture-frame-compact mt-3" : "mt-4"
-      }`}
+      }${badge ? " picture-frame-badge" : ""}`}
     >
       <div className="picture-frame-inner relative flex w-full items-center justify-center bg-paper-edge/20">
         {!loaded && !failed ? (
@@ -84,11 +104,12 @@ export function MapFigure({
           /* eslint-disable-next-line @next/next/no-img-element */
           <img
             key={`${src}-${attempt}`}
-            src={cacheBust}
+            ref={(img) => bindImage(img, ticketRef.current)}
+            src={resolvedSrc}
             alt=""
             aria-hidden
             decoding="async"
-            referrerPolicy="no-referrer"
+            referrerPolicy={src.startsWith("/") ? undefined : "no-referrer"}
             onLoad={() => handleLoad(ticketRef.current)}
             onError={() => handleError(ticketRef.current)}
             className={`picture-frame-img transition-opacity duration-200 ${

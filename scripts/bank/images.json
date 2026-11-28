@@ -85,7 +85,7 @@
       "Grace Kelly",
       "Rita Hayworth"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Marilyn%20Monroe%20publicity%20photo.jpg?width=800",
+    "image": "/images/people/marilyn-monroe.webp",
     "imageAlt": "Portrait of Marilyn Monroe",
     "imageCredit": "Wikimedia Commons"
   },
@@ -244,7 +244,7 @@
       "Jesse Jackson",
       "John Lewis"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Martin%20Luther%20King%2C%20Jr..jpg?width=800",
+    "image": "/images/people/martin-luther-king-jr.webp",
     "imageAlt": "Portrait of Martin Luther King Jr.",
     "imageCredit": "Wikimedia Commons"
   },
@@ -288,7 +288,7 @@
       "George Harrison",
       "Ringo Starr"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/John%20Lennon%2C%201974%20%28border%20cropped%29.jpg?width=800",
+    "image": "/images/people/john-lennon.webp",
     "imageAlt": "Portrait of John Lennon",
     "imageCredit": "Wikimedia Commons"
   },
@@ -488,7 +488,7 @@
       "Sojourner Truth",
       "Ida B. Wells"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Rosaparks.jpg?width=800",
+    "image": "/images/people/rosa-parks.webp",
     "imageAlt": "Portrait of Rosa Parks",
     "imageCredit": "Wikimedia Commons"
   },
@@ -622,7 +622,7 @@
       "Averroes",
       "Al-Kindi"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait%20of%20Avicenna%20on%20a%20silver%20vase.jpg?width=800",
+    "image": "/images/people/ibn-sina.webp",
     "imageAlt": "Portrait of Ibn Sina",
     "imageCredit": "Wikimedia Commons"
   },
@@ -688,7 +688,7 @@
       "Sofia Kovalevskaya",
       "Amalie Emmy"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Emmy%20Noether%20%281882-1935%29.jpg?width=800",
+    "image": "/images/people/emmy-noether.webp",
     "imageAlt": "Portrait of Emmy Noether",
     "imageCredit": "Wikimedia Commons"
   },
@@ -778,7 +778,7 @@
       "Henri Christophe",
       "Alexandre Pétion"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/General%20Toussaint%20Louverture.jpg?width=800",
+    "image": "/images/people/toussaint-louverture.webp",
     "imageAlt": "Portrait of Toussaint Louverture",
     "imageCredit": "Wikimedia Commons"
   },
@@ -866,7 +866,7 @@
       "Yongle Emperor",
       "Marco Polo"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ZhengHe.jpg?width=800",
+    "image": "/images/people/zheng-he.webp",
     "imageAlt": "Portrait of Zheng He",
     "imageCredit": "Wikimedia Commons"
   },
@@ -887,7 +887,7 @@
       "Aspasia",
       "Sappho"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hypatia%20portrait.jpg?width=800",
+    "image": "/images/people/hypatia.webp",
     "imageAlt": "Portrait of Hypatia",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1221,7 +1221,7 @@
       "Jerash",
       "Madain Saleh"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Al%20Khazneh%20Petra%20Front.jpg?width=800",
+    "image": "/images/landmarks/petra.webp",
     "imageAlt": "Photograph of Petra",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1308,7 +1308,7 @@
       "Wave Rock",
       "Twelve Apostles"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Uluru%20%28Ayers%20Rock%29%2C%20Northern%20Territory%2C%20Australia.jpg?width=800",
+    "image": "/images/landmarks/uluru.webp",
     "imageAlt": "Photograph of Uluru",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1329,7 +1329,7 @@
       "Topkapi Palace",
       "Süleymaniye Mosque"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Hagia%20Sophia%201.jpg?width=800",
+    "image": "/images/landmarks/hagia-sophia.webp",
     "imageAlt": "Photograph of Hagia Sophia",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1441,7 +1441,7 @@
       "Lalibela",
       "Kilwa"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Great%20Zimbabwe%201.jpg?width=800",
+    "image": "/images/landmarks/great-zimbabwe.webp",
     "imageAlt": "Photograph of Great Zimbabwe",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1463,7 +1463,7 @@
       "Gondar",
       "Debre Damo"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bet%20Giyorgis%2002.jpg?width=800",
+    "image": "/images/landmarks/lalibela.webp",
     "imageAlt": "Photograph of Lalibela",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1548,7 +1548,7 @@
       "Angkor Wat",
       "Bayon"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Borobudur%202011.jpg?width=800",
+    "image": "/images/landmarks/borobudur.webp",
     "imageAlt": "Photograph of Borobudur",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1569,7 +1569,7 @@
       "Mystras",
       "Delphi"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Meteora%20monasteries.jpg?width=800",
+    "image": "/images/landmarks/meteora.webp",
     "imageAlt": "Photograph of Meteora",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1591,7 +1591,7 @@
       "Qorikancha",
       "Pisac"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Sacsayhuaman%2C%20Cusco%2C%20Per%C3%BA.jpg?width=800",
+    "image": "/images/landmarks/sacsayhuamán.webp",
     "imageAlt": "Photograph of Sacsayhuamán",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1613,7 +1613,7 @@
       "Jericho",
       "Stonehenge"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Gobekli%20Tepe.jpg?width=800",
+    "image": "/images/landmarks/göbekli-tepe.webp",
     "imageAlt": "Photograph of Göbekli Tepe",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1636,7 +1636,7 @@
       "Elephanta",
       "Mahabalipuram"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Kailasa%20temple%2C%20Ellora%2002.jpg?width=800",
+    "image": "/images/landmarks/ellora-caves.webp",
     "imageAlt": "Photograph of Ellora",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1657,7 +1657,7 @@
       "Rapa Nui",
       "Moai platforms"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Nan%20Madol.jpg?width=800",
+    "image": "/images/landmarks/nan-madol.webp",
     "imageAlt": "Photograph of Nan Madol",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1679,7 +1679,7 @@
       "Petra",
       "Kaymakli"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Derinkuyu%20Underground%20City.jpg?width=800",
+    "image": "/images/landmarks/derinkuyu.webp",
     "imageAlt": "Photograph of Derinkuyu",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1701,7 +1701,7 @@
       "Ahu Tongariki",
       "Rano Raraku"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Orongo%20Easter%20Island.jpg?width=800",
+    "image": "/images/landmarks/rapa-nui-orongo.webp",
     "imageAlt": "Photograph of Orongo",
     "imageCredit": "Wikimedia Commons"
   },
@@ -1771,28 +1771,3868 @@
     "imageCredit": "Wikimedia Commons"
   },
   {
-    "difficulty": 1,
+    "difficulty": 5,
     "prompt": "Which country is this flag?",
     "answers": [
-      "United States",
-      "USA",
-      "US",
-      "America",
-      "United States of America"
+      "Afghanistan"
     ],
     "kind": "place",
-    "note": "Fifty stars for the states and thirteen stripes for the original colonies, adopted in its current star count in 1960.",
-    "family": "img:flag:us",
+    "note": "The national flag of Afghanistan is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Afghanistan.",
+    "family": "img:flag:af",
     "subtype": "image-flag",
     "topic": "Flags",
     "choices": [
-      "United States",
-      "Canada",
+      "Afghanistan",
+      "Iraq",
+      "Niger",
+      "Togo"
+    ],
+    "image": "/images/flags/af.webp",
+    "imageAlt": "Flag of Afghanistan",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Albania"
+    ],
+    "kind": "place",
+    "note": "The national flag of Albania is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Albania.",
+    "family": "img:flag:al",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Albania",
+      "Taiwan",
+      "Czechia",
+      "Kyrgyzstan"
+    ],
+    "image": "/images/flags/al.webp",
+    "imageAlt": "Flag of Albania",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Algeria"
+    ],
+    "kind": "place",
+    "note": "The national flag of Algeria is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Algeria.",
+    "family": "img:flag:dz",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Algeria",
+      "Benin",
+      "Ghana",
+      "Micronesia"
+    ],
+    "image": "/images/flags/dz.webp",
+    "imageAlt": "Flag of Algeria",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Andorra"
+    ],
+    "kind": "place",
+    "note": "The national flag of Andorra is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Andorra.",
+    "family": "img:flag:ad",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Andorra",
+      "Tajikistan",
+      "Bolivia",
+      "Grenada"
+    ],
+    "image": "/images/flags/ad.webp",
+    "imageAlt": "Flag of Andorra",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Angola"
+    ],
+    "kind": "place",
+    "note": "The national flag of Angola is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Angola.",
+    "family": "img:flag:ao",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Angola",
+      "Equatorial Guinea",
+      "Lithuania",
+      "Samoa"
+    ],
+    "image": "/images/flags/ao.webp",
+    "imageAlt": "Flag of Angola",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Antigua and Barbuda"
+    ],
+    "kind": "place",
+    "note": "The national flag of Antigua and Barbuda is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Antigua and Barbuda.",
+    "family": "img:flag:ag",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Antigua and Barbuda",
+      "Paraguay",
+      "United Arab Emirates",
+      "Chad"
+    ],
+    "image": "/images/flags/ag.webp",
+    "imageAlt": "Flag of Antigua and Barbuda",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Argentina"
+    ],
+    "kind": "place",
+    "note": "Two pale-blue bands and the Sun of May, a face in a sunburst from the 1810 revolution.",
+    "family": "img:flag:ar",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Argentina",
+      "Saint Kitts and Nevis",
+      "Zambia",
+      "Croatia"
+    ],
+    "image": "/images/flags/ar.webp",
+    "imageAlt": "Flag of Argentina",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Armenia"
+    ],
+    "kind": "place",
+    "note": "The national flag of Armenia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Armenia.",
+    "family": "img:flag:am",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Armenia",
+      "Kenya",
+      "Papua New Guinea",
+      "Ukraine"
+    ],
+    "image": "/images/flags/am.webp",
+    "imageAlt": "Flag of Armenia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Australia"
+    ],
+    "kind": "place",
+    "note": "The Union Flag, the Commonwealth Star, and the Southern Cross mark Australia's British and southern-sky identity.",
+    "family": "img:flag:au",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
       "Australia",
+      "Seychelles",
+      "Andorra",
+      "Egypt"
+    ],
+    "image": "/images/flags/au.webp",
+    "imageAlt": "Flag of Australia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Austria"
+    ],
+    "kind": "place",
+    "note": "The national flag of Austria is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Austria.",
+    "family": "img:flag:at",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Austria",
+      "Brunei",
+      "Guyana",
+      "Mozambique"
+    ],
+    "image": "/images/flags/at.webp",
+    "imageAlt": "Flag of Austria",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Azerbaijan"
+    ],
+    "kind": "place",
+    "note": "The national flag of Azerbaijan is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Azerbaijan.",
+    "family": "img:flag:az",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Azerbaijan",
+      "Grenada",
+      "Monaco",
+      "South Sudan"
+    ],
+    "image": "/images/flags/az.webp",
+    "imageAlt": "Flag of Azerbaijan",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "The Bahamas",
+      "Bahamas"
+    ],
+    "kind": "place",
+    "note": "The national flag of The Bahamas is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of The Bahamas.",
+    "family": "img:flag:bs",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "The Bahamas",
+      "Mongolia",
+      "Spain",
+      "Bangladesh"
+    ],
+    "image": "/images/flags/bs.webp",
+    "imageAlt": "Flag of The Bahamas",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Bahrain"
+    ],
+    "kind": "place",
+    "note": "The national flag of Bahrain is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Bahrain.",
+    "family": "img:flag:bh",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Bahrain",
+      "Niger",
+      "Togo",
+      "Brunei"
+    ],
+    "image": "/images/flags/bh.webp",
+    "imageAlt": "Flag of Bahrain",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Bangladesh"
+    ],
+    "kind": "place",
+    "note": "The national flag of Bangladesh is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Bangladesh.",
+    "family": "img:flag:bd",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Bangladesh",
+      "Liberia",
+      "Saint Kitts and Nevis",
+      "Zambia"
+    ],
+    "image": "/images/flags/bd.webp",
+    "imageAlt": "Flag of Bangladesh",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Barbados"
+    ],
+    "kind": "place",
+    "note": "Ultramarine bands and a black broken trident, Neptune's staff snapped to mark a break with the colonial past.",
+    "family": "img:flag:bb",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Barbados",
+      "Mozambique",
+      "Suriname",
+      "Belgium"
+    ],
+    "image": "/images/flags/bb.webp",
+    "imageAlt": "Flag of Barbados",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Belarus"
+    ],
+    "kind": "place",
+    "note": "The national flag of Belarus is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Belarus.",
+    "family": "img:flag:by",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Belarus",
+      "Tuvalu",
+      "Cameroon",
+      "Indonesia"
+    ],
+    "image": "/images/flags/by.webp",
+    "imageAlt": "Flag of Belarus",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Belgium"
+    ],
+    "kind": "place",
+    "note": "The national flag of Belgium is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Belgium.",
+    "family": "img:flag:be",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Belgium",
+      "China",
+      "Italy",
+      "Norway"
+    ],
+    "image": "/images/flags/be.webp",
+    "imageAlt": "Flag of Belgium",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Belize"
+    ],
+    "kind": "place",
+    "note": "The national flag of Belize is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Belize.",
+    "family": "img:flag:bz",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Belize",
+      "Luxembourg",
+      "San Marino",
+      "Kosovo"
+    ],
+    "image": "/images/flags/bz.webp",
+    "imageAlt": "Flag of Belize",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Benin"
+    ],
+    "kind": "place",
+    "note": "The national flag of Benin is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Benin.",
+    "family": "img:flag:bj",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Benin",
+      "Thailand",
+      "Botswana",
+      "Guinea"
+    ],
+    "image": "/images/flags/bj.webp",
+    "imageAlt": "Flag of Benin",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Bhutan"
+    ],
+    "kind": "place",
+    "note": "A dragon, the Druk, across a diagonally divided yellow and orange field.",
+    "family": "img:flag:bt",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Bhutan",
+      "Azerbaijan",
+      "Fiji",
+      "Maldives"
+    ],
+    "image": "/images/flags/bt.webp",
+    "imageAlt": "Flag of Bhutan",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Bolivia"
+    ],
+    "kind": "place",
+    "note": "The national flag of Bolivia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Bolivia.",
+    "family": "img:flag:bo",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Bolivia",
+      "Singapore",
+      "Antigua and Barbuda",
+      "Equatorial Guinea"
+    ],
+    "image": "/images/flags/bo.webp",
+    "imageAlt": "Flag of Bolivia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Bosnia and Herzegovina"
+    ],
+    "kind": "place",
+    "note": "The national flag of Bosnia and Herzegovina is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Bosnia and Herzegovina.",
+    "family": "img:flag:ba",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Bosnia and Herzegovina",
+      "Andorra",
+      "Egypt",
+      "Libya"
+    ],
+    "image": "/images/flags/ba.webp",
+    "imageAlt": "Flag of Bosnia and Herzegovina",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Botswana"
+    ],
+    "kind": "place",
+    "note": "The national flag of Botswana is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Botswana.",
+    "family": "img:flag:bw",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Botswana",
+      "Zimbabwe",
+      "Cuba",
+      "South Korea"
+    ],
+    "image": "/images/flags/bw.webp",
+    "imageAlt": "Flag of Botswana",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Brazil"
+    ],
+    "kind": "place",
+    "note": "A yellow rhombus on green, with a starry blue globe and the motto Ordem e Progresso.",
+    "family": "img:flag:br",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Brazil",
+      "Sierra Leone",
+      "Angola",
+      "El Salvador"
+    ],
+    "image": "/images/flags/br.webp",
+    "imageAlt": "Flag of Brazil",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Brunei"
+    ],
+    "kind": "place",
+    "note": "The national flag of Brunei is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Brunei.",
+    "family": "img:flag:bn",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Brunei",
+      "Chad",
+      "Ireland",
+      "Nigeria"
+    ],
+    "image": "/images/flags/bn.webp",
+    "imageAlt": "Flag of Brunei",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Bulgaria"
+    ],
+    "kind": "place",
+    "note": "The national flag of Bulgaria is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Bulgaria.",
+    "family": "img:flag:bg",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Bulgaria",
+      "Libya",
+      "Saint Lucia",
+      "Zimbabwe"
+    ],
+    "image": "/images/flags/bg.webp",
+    "imageAlt": "Flag of Bulgaria",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Burkina Faso"
+    ],
+    "kind": "place",
+    "note": "The national flag of Burkina Faso is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Burkina Faso.",
+    "family": "img:flag:bf",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Burkina Faso",
+      "Kuwait",
+      "Poland",
+      "Uruguay"
+    ],
+    "image": "/images/flags/bf.webp",
+    "imageAlt": "Flag of Burkina Faso",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Burundi"
+    ],
+    "kind": "place",
+    "note": "The national flag of Burundi is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Burundi.",
+    "family": "img:flag:bi",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Burundi",
+      "Bhutan",
+      "Grenada",
+      "Monaco"
+    ],
+    "image": "/images/flags/bi.webp",
+    "imageAlt": "Flag of Burundi",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Cabo Verde"
+    ],
+    "kind": "place",
+    "note": "The national flag of Cabo Verde is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Cabo Verde.",
+    "family": "img:flag:cv",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Cabo Verde",
+      "Mauritania",
+      "Slovakia",
+      "Argentina"
+    ],
+    "image": "/images/flags/cv.webp",
+    "imageAlt": "Flag of Cabo Verde",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Cambodia"
+    ],
+    "kind": "place",
+    "note": "The national flag of Cambodia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Cambodia.",
+    "family": "img:flag:kh",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Cambodia",
+      "New Zealand",
+      "Thailand",
+      "Bosnia and Herzegovina"
+    ],
+    "image": "/images/flags/kh.webp",
+    "imageAlt": "Flag of Cambodia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Cameroon"
+    ],
+    "kind": "place",
+    "note": "The national flag of Cameroon is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Cameroon.",
+    "family": "img:flag:cm",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Cameroon",
+      "Poland",
+      "Uruguay",
+      "Colombia"
+    ],
+    "image": "/images/flags/cm.webp",
+    "imageAlt": "Flag of Cameroon",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Canada"
+    ],
+    "kind": "place",
+    "note": "The maple leaf flag of 1965 replaced the Red Ensign after a bitter debate in Parliament.",
+    "family": "img:flag:ca",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Canada",
+      "Somalia",
+      "Austria",
+      "Ethiopia"
+    ],
+    "image": "/images/flags/ca.webp",
+    "imageAlt": "Flag of Canada",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Central African Republic"
+    ],
+    "kind": "place",
+    "note": "The national flag of Central African Republic is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Central African Republic.",
+    "family": "img:flag:cf",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Central African Republic",
+      "Brunei",
+      "Haiti",
+      "Myanmar"
+    ],
+    "image": "/images/flags/cf.webp",
+    "imageAlt": "Flag of Central African Republic",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Chad"
+    ],
+    "kind": "place",
+    "note": "The national flag of Chad is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Chad.",
+    "family": "img:flag:td",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Chad",
+      "Finland",
+      "Mali",
+      "Seychelles"
+    ],
+    "image": "/images/flags/td.webp",
+    "imageAlt": "Flag of Chad",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Chile"
+    ],
+    "kind": "place",
+    "note": "A white star in a blue canton over a white-and-red field, sometimes nicknamed the Lone Star.",
+    "family": "img:flag:cl",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Chile",
+      "Mozambique",
+      "Suriname",
+      "Belarus"
+    ],
+    "image": "/images/flags/cl.webp",
+    "imageAlt": "Flag of Chile",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "China",
+      "People's Republic of China"
+    ],
+    "kind": "place",
+    "note": "A large star and four smaller ones on red, the large star standing for the Communist Party.",
+    "family": "img:flag:cn",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "China",
+      "Qatar",
+      "Vanuatu",
+      "Democratic Republic of the Congo"
+    ],
+    "image": "/images/flags/cn.webp",
+    "imageAlt": "Flag of China",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Colombia"
+    ],
+    "kind": "place",
+    "note": "The national flag of Colombia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Colombia.",
+    "family": "img:flag:co",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Colombia",
+      "Uzbekistan",
+      "Comoros",
+      "Japan"
+    ],
+    "image": "/images/flags/co.webp",
+    "imageAlt": "Flag of Colombia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Comoros"
+    ],
+    "kind": "place",
+    "note": "The national flag of Comoros is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Comoros.",
+    "family": "img:flag:km",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Comoros",
+      "Netherlands",
+      "Tanzania",
+      "Bolivia"
+    ],
+    "image": "/images/flags/km.webp",
+    "imageAlt": "Flag of Comoros",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Democratic Republic of the Congo",
+      "DRC",
+      "DR Congo"
+    ],
+    "kind": "place",
+    "note": "The national flag of Democratic Republic of the Congo is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Democratic Republic of the Congo.",
+    "family": "img:flag:cd",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Democratic Republic of the Congo",
+      "Denmark",
+      "Laos",
+      "Qatar"
+    ],
+    "image": "/images/flags/cd.webp",
+    "imageAlt": "Flag of Democratic Republic of the Congo",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Republic of the Congo",
+      "Congo-Brazzaville"
+    ],
+    "kind": "place",
+    "note": "The national flag of Republic of the Congo is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Republic of the Congo.",
+    "family": "img:flag:cg",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Republic of the Congo",
+      "Nicaragua",
+      "East Timor",
+      "Botswana"
+    ],
+    "image": "/images/flags/cg.webp",
+    "imageAlt": "Flag of Republic of the Congo",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Costa Rica"
+    ],
+    "kind": "place",
+    "note": "The national flag of Costa Rica is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Costa Rica.",
+    "family": "img:flag:cr",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Costa Rica",
+      "Czechia",
+      "Kyrgyzstan",
+      "Portugal"
+    ],
+    "image": "/images/flags/cr.webp",
+    "imageAlt": "Flag of Costa Rica",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Ivory Coast",
+      "Côte d'Ivoire",
+      "Cote d'Ivoire"
+    ],
+    "kind": "place",
+    "note": "The national flag of Ivory Coast is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Ivory Coast.",
+    "family": "img:flag:ci",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Ivory Coast",
+      "Haiti",
+      "Myanmar",
+      "Sweden"
+    ],
+    "image": "/images/flags/ci.webp",
+    "imageAlt": "Flag of Ivory Coast",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Croatia"
+    ],
+    "kind": "place",
+    "note": "Red-white-blue with a chequerboard shield, the šahovnica, that Croats have used for centuries.",
+    "family": "img:flag:hr",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Croatia",
+      "Kenya",
+      "Papua New Guinea",
+      "Ukraine"
+    ],
+    "image": "/images/flags/hr.webp",
+    "imageAlt": "Flag of Croatia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Cuba"
+    ],
+    "kind": "place",
+    "note": "The national flag of Cuba is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Cuba.",
+    "family": "img:flag:cu",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Cuba",
+      "Central African Republic",
+      "Ireland",
+      "Nigeria"
+    ],
+    "image": "/images/flags/cu.webp",
+    "imageAlt": "Flag of Cuba",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Cyprus"
+    ],
+    "kind": "place",
+    "note": "The national flag of Cyprus is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Cyprus.",
+    "family": "img:flag:cy",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Cyprus",
+      "Brunei",
+      "Haiti",
+      "Myanmar"
+    ],
+    "image": "/images/flags/cy.webp",
+    "imageAlt": "Flag of Cyprus",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Czechia",
+      "Czech Republic"
+    ],
+    "kind": "place",
+    "note": "The national flag of Czechia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Czechia.",
+    "family": "img:flag:cz",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Czechia",
+      "Jamaica",
+      "Oman",
+      "Turkey"
+    ],
+    "image": "/images/flags/cz.webp",
+    "imageAlt": "Flag of Czechia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Denmark"
+    ],
+    "kind": "place",
+    "note": "The national flag of Denmark is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Denmark.",
+    "family": "img:flag:dk",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Denmark",
+      "Italy",
+      "Norway",
+      "Tunisia"
+    ],
+    "image": "/images/flags/dk.webp",
+    "imageAlt": "Flag of Denmark",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Djibouti"
+    ],
+    "kind": "place",
+    "note": "The national flag of Djibouti is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Djibouti.",
+    "family": "img:flag:dj",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Djibouti",
+      "Azerbaijan",
+      "Fiji",
+      "Maldives"
+    ],
+    "image": "/images/flags/dj.webp",
+    "imageAlt": "Flag of Djibouti",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Dominica"
+    ],
+    "kind": "place",
+    "note": "The national flag of Dominica is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Dominica.",
+    "family": "img:flag:dm",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Dominica",
+      "Eswatini",
+      "Malawi",
+      "Saudi Arabia"
+    ],
+    "image": "/images/flags/dm.webp",
+    "imageAlt": "Flag of Dominica",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Dominican Republic"
+    ],
+    "kind": "place",
+    "note": "The national flag of Dominican Republic is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Dominican Republic.",
+    "family": "img:flag:do",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Dominican Republic",
+      "Eswatini",
+      "Malawi",
+      "Saudi Arabia"
+    ],
+    "image": "/images/flags/do.webp",
+    "imageAlt": "Flag of Dominican Republic",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Ecuador"
+    ],
+    "kind": "place",
+    "note": "The national flag of Ecuador is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Ecuador.",
+    "family": "img:flag:ec",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Ecuador",
+      "Samoa",
+      "Taiwan",
+      "Cyprus"
+    ],
+    "image": "/images/flags/ec.webp",
+    "imageAlt": "Flag of Ecuador",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Egypt"
+    ],
+    "kind": "place",
+    "note": "Red, white, and black with Saladin's gold eagle, the Arab Liberation flag with a local charge.",
+    "family": "img:flag:eg",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Egypt",
+      "Australia",
+      "Eswatini",
+      "Malawi"
+    ],
+    "image": "/images/flags/eg.webp",
+    "imageAlt": "Flag of Egypt",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "El Salvador"
+    ],
+    "kind": "place",
+    "note": "The national flag of El Salvador is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of El Salvador.",
+    "family": "img:flag:sv",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "El Salvador",
+      "Bolivia",
+      "Guatemala",
+      "Mongolia"
+    ],
+    "image": "/images/flags/sv.webp",
+    "imageAlt": "Flag of El Salvador",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Equatorial Guinea"
+    ],
+    "kind": "place",
+    "note": "The national flag of Equatorial Guinea is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Equatorial Guinea.",
+    "family": "img:flag:gq",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Equatorial Guinea",
+      "Bulgaria",
+      "Honduras",
+      "Namibia"
+    ],
+    "image": "/images/flags/gq.webp",
+    "imageAlt": "Flag of Equatorial Guinea",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Eritrea"
+    ],
+    "kind": "place",
+    "note": "The national flag of Eritrea is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Eritrea.",
+    "family": "img:flag:er",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Eritrea",
+      "Estonia",
+      "Madagascar",
+      "São Tomé and Príncipe"
+    ],
+    "image": "/images/flags/er.webp",
+    "imageAlt": "Flag of Eritrea",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Estonia"
+    ],
+    "kind": "place",
+    "note": "Blue, black, and white, the colours of a 19th-century students' association that became a nation.",
+    "family": "img:flag:ee",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Estonia",
+      "Rwanda",
+      "Yemen",
+      "Costa Rica"
+    ],
+    "image": "/images/flags/ee.webp",
+    "imageAlt": "Flag of Estonia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Eswatini",
+      "Swaziland"
+    ],
+    "kind": "place",
+    "note": "The national flag of Eswatini is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Eswatini.",
+    "family": "img:flag:sz",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Eswatini",
+      "Monaco",
+      "South Sudan",
+      "The Bahamas"
+    ],
+    "image": "/images/flags/sz.webp",
+    "imageAlt": "Flag of Eswatini",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Ethiopia"
+    ],
+    "kind": "place",
+    "note": "The national flag of Ethiopia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Ethiopia.",
+    "family": "img:flag:et",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Ethiopia",
+      "Liberia",
+      "Saint Kitts and Nevis",
+      "Zambia"
+    ],
+    "image": "/images/flags/et.webp",
+    "imageAlt": "Flag of Ethiopia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Fiji"
+    ],
+    "kind": "place",
+    "note": "The national flag of Fiji is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Fiji.",
+    "family": "img:flag:fj",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Fiji",
+      "Suriname",
+      "Belarus",
+      "Georgia"
+    ],
+    "image": "/images/flags/fj.webp",
+    "imageAlt": "Flag of Fiji",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Finland"
+    ],
+    "kind": "place",
+    "note": "A blue Nordic cross on white, the blue for lakes and the white for snow.",
+    "family": "img:flag:fi",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Finland",
+      "Cameroon",
+      "Iran",
+      "Nicaragua"
+    ],
+    "image": "/images/flags/fi.webp",
+    "imageAlt": "Flag of Finland",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "France"
+    ],
+    "kind": "place",
+    "note": "The tricolour of blue, white, and red dates from the Revolution and is read as liberty, equality, fraternity.",
+    "family": "img:flag:fr",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "France",
+      "Argentina",
+      "Equatorial Guinea",
+      "Luxembourg"
+    ],
+    "image": "/images/flags/fr.webp",
+    "imageAlt": "Flag of France",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Gabon"
+    ],
+    "kind": "place",
+    "note": "The national flag of Gabon is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Gabon.",
+    "family": "img:flag:ga",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Gabon",
+      "Qatar",
+      "Vanuatu",
+      "Comoros"
+    ],
+    "image": "/images/flags/ga.webp",
+    "imageAlt": "Flag of Gabon",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "The Gambia",
+      "Gambia"
+    ],
+    "kind": "place",
+    "note": "The national flag of The Gambia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of The Gambia.",
+    "family": "img:flag:gm",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "The Gambia",
+      "Eritrea",
+      "Madagascar",
+      "São Tomé and Príncipe"
+    ],
+    "image": "/images/flags/gm.webp",
+    "imageAlt": "Flag of The Gambia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Georgia"
+    ],
+    "kind": "place",
+    "note": "The national flag of Georgia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Georgia.",
+    "family": "img:flag:ge",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Georgia",
+      "Madagascar",
+      "São Tomé and Príncipe",
+      "Palestine"
+    ],
+    "image": "/images/flags/ge.webp",
+    "imageAlt": "Flag of Georgia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Germany"
+    ],
+    "kind": "place",
+    "note": "Black, red, and gold go back to the 19th-century liberal movement and the 1848 revolutions.",
+    "family": "img:flag:de",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Germany",
+      "Fiji",
+      "Mali",
+      "Seychelles"
+    ],
+    "image": "/images/flags/de.webp",
+    "imageAlt": "Flag of Germany",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Ghana"
+    ],
+    "kind": "place",
+    "note": "The national flag of Ghana is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Ghana.",
+    "family": "img:flag:gh",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Ghana",
+      "Morocco",
+      "Sudan",
+      "Barbados"
+    ],
+    "image": "/images/flags/gh.webp",
+    "imageAlt": "Flag of Ghana",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Greece"
+    ],
+    "kind": "place",
+    "note": "Nine stripes, said to stand for syllables of 'freedom or death', and a white cross in the canton.",
+    "family": "img:flag:gr",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Greece",
+      "United Kingdom",
+      "Chad",
+      "Israel"
+    ],
+    "image": "/images/flags/gr.webp",
+    "imageAlt": "Flag of Greece",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Grenada"
+    ],
+    "kind": "place",
+    "note": "The national flag of Grenada is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Grenada.",
+    "family": "img:flag:gd",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Grenada",
+      "Bhutan",
+      "Greece",
+      "Monaco"
+    ],
+    "image": "/images/flags/gd.webp",
+    "imageAlt": "Flag of Grenada",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Guatemala"
+    ],
+    "kind": "place",
+    "note": "The national flag of Guatemala is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Guatemala.",
+    "family": "img:flag:gt",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Guatemala",
+      "Turkmenistan",
+      "Cabo Verde",
+      "India"
+    ],
+    "image": "/images/flags/gt.webp",
+    "imageAlt": "Flag of Guatemala",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Guinea"
+    ],
+    "kind": "place",
+    "note": "The national flag of Guinea is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Guinea.",
+    "family": "img:flag:gn",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Guinea",
+      "Liberia",
+      "Saint Kitts and Nevis",
+      "Zambia"
+    ],
+    "image": "/images/flags/gn.webp",
+    "imageAlt": "Flag of Guinea",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Guinea-Bissau"
+    ],
+    "kind": "place",
+    "note": "The national flag of Guinea-Bissau is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Guinea-Bissau.",
+    "family": "img:flag:gw",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Guinea-Bissau",
+      "Suriname",
+      "Belarus",
+      "The Gambia"
+    ],
+    "image": "/images/flags/gw.webp",
+    "imageAlt": "Flag of Guinea-Bissau",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Guyana"
+    ],
+    "kind": "place",
+    "note": "The national flag of Guyana is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Guyana.",
+    "family": "img:flag:gy",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Guyana",
+      "Guinea",
+      "Morocco",
+      "Sudan"
+    ],
+    "image": "/images/flags/gy.webp",
+    "imageAlt": "Flag of Guyana",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Haiti"
+    ],
+    "kind": "place",
+    "note": "The national flag of Haiti is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Haiti.",
+    "family": "img:flag:ht",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Haiti",
+      "Croatia",
+      "South Korea",
+      "Philippines"
+    ],
+    "image": "/images/flags/ht.webp",
+    "imageAlt": "Flag of Haiti",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Honduras"
+    ],
+    "kind": "place",
+    "note": "The national flag of Honduras is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Honduras.",
+    "family": "img:flag:hn",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Honduras",
+      "Cuba",
+      "Kuwait",
+      "Poland"
+    ],
+    "image": "/images/flags/hn.webp",
+    "imageAlt": "Flag of Honduras",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Hungary"
+    ],
+    "kind": "place",
+    "note": "The national flag of Hungary is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Hungary.",
+    "family": "img:flag:hu",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Hungary",
+      "South Africa",
+      "Azerbaijan",
+      "Ethiopia"
+    ],
+    "image": "/images/flags/hu.webp",
+    "imageAlt": "Flag of Hungary",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Iceland"
+    ],
+    "kind": "place",
+    "note": "A red Nordic cross fimbriated in white on blue, the colours of fire, ice, and the North Atlantic.",
+    "family": "img:flag:is",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Iceland",
+      "Mauritius",
+      "Slovenia",
+      "Armenia"
+    ],
+    "image": "/images/flags/is.webp",
+    "imageAlt": "Flag of Iceland",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "India"
+    ],
+    "kind": "place",
+    "note": "Saffron, white, and green with Ashoka's 24-spoke dharma wheel at the centre.",
+    "family": "img:flag:in",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "India",
+      "Namibia",
+      "Switzerland",
+      "Belize"
+    ],
+    "image": "/images/flags/in.webp",
+    "imageAlt": "Flag of India",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Indonesia"
+    ],
+    "kind": "place",
+    "note": "The national flag of Indonesia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Indonesia.",
+    "family": "img:flag:id",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Indonesia",
+      "Peru",
+      "United Kingdom",
+      "Chad"
+    ],
+    "image": "/images/flags/id.webp",
+    "imageAlt": "Flag of Indonesia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Iran"
+    ],
+    "kind": "place",
+    "note": "The national flag of Iran is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Iran.",
+    "family": "img:flag:ir",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Iran",
+      "Norway",
+      "Tunisia",
+      "Burkina Faso"
+    ],
+    "image": "/images/flags/ir.webp",
+    "imageAlt": "Flag of Iran",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Iraq"
+    ],
+    "kind": "place",
+    "note": "The national flag of Iraq is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Iraq.",
+    "family": "img:flag:iq",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Iraq",
+      "Ecuador",
+      "Libya",
+      "Saint Lucia"
+    ],
+    "image": "/images/flags/iq.webp",
+    "imageAlt": "Flag of Iraq",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Ireland",
+      "Republic of Ireland"
+    ],
+    "kind": "place",
+    "note": "Green for Catholics, orange for Protestants, white for the peace hoped between them.",
+    "family": "img:flag:ie",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Ireland",
+      "Eswatini",
+      "Malaysia",
+      "Senegal"
+    ],
+    "image": "/images/flags/ie.webp",
+    "imageAlt": "Flag of Ireland",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Israel"
+    ],
+    "kind": "place",
+    "note": "The national flag of Israel is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Israel.",
+    "family": "img:flag:il",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Israel",
+      "Saint Kitts and Nevis",
+      "Zambia",
+      "Ivory Coast"
+    ],
+    "image": "/images/flags/il.webp",
+    "imageAlt": "Flag of Israel",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Italy"
+    ],
+    "kind": "place",
+    "note": "Green, white, and red were worn by Napoleon's Cisalpine Republic and later became the Italian tricolore.",
+    "family": "img:flag:it",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Italy",
+      "Central African Republic",
+      "Iraq",
+      "Nigeria"
+    ],
+    "image": "/images/flags/it.webp",
+    "imageAlt": "Flag of Italy",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Jamaica"
+    ],
+    "kind": "place",
+    "note": "A gold saltire dividing green and black; it is the only national flag without red, white, or blue.",
+    "family": "img:flag:jm",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Jamaica",
+      "United States",
+      "Chile",
+      "Israel"
+    ],
+    "image": "/images/flags/jm.webp",
+    "imageAlt": "Flag of Jamaica",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Japan"
+    ],
+    "kind": "place",
+    "note": "The Hinomaru, a red disc on white, is the rising sun; a simple banner with a long history.",
+    "family": "img:flag:jp",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Japan",
+      "Canada",
+      "Iran",
+      "Niger"
+    ],
+    "image": "/images/flags/jp.webp",
+    "imageAlt": "Flag of Japan",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Jordan"
+    ],
+    "kind": "place",
+    "note": "The national flag of Jordan is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Jordan.",
+    "family": "img:flag:jo",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Jordan",
+      "Barbados",
+      "Gabon",
+      "Mauritania"
+    ],
+    "image": "/images/flags/jo.webp",
+    "imageAlt": "Flag of Jordan",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Kazakhstan"
+    ],
+    "kind": "place",
+    "note": "The national flag of Kazakhstan is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Kazakhstan.",
+    "family": "img:flag:kz",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Kazakhstan",
+      "Albania",
+      "Dominica",
+      "Lesotho"
+    ],
+    "image": "/images/flags/kz.webp",
+    "imageAlt": "Flag of Kazakhstan",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Kenya"
+    ],
+    "kind": "place",
+    "note": "Black, red, and green with a Maasai shield and crossed spears, from the independence movement.",
+    "family": "img:flag:ke",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Kenya",
+      "Italy",
+      "Oman",
+      "Turkey"
+    ],
+    "image": "/images/flags/ke.webp",
+    "imageAlt": "Flag of Kenya",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Kiribati"
+    ],
+    "kind": "place",
+    "note": "The national flag of Kiribati is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Kiribati.",
+    "family": "img:flag:ki",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Kiribati",
+      "Azerbaijan",
+      "Ethiopia",
+      "Maldives"
+    ],
+    "image": "/images/flags/ki.webp",
+    "imageAlt": "Flag of Kiribati",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "North Korea",
+      "DPRK"
+    ],
+    "kind": "place",
+    "note": "The national flag of North Korea is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of North Korea.",
+    "family": "img:flag:kp",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "North Korea",
+      "Bolivia",
+      "Grenada",
+      "Mongolia"
+    ],
+    "image": "/images/flags/kp.webp",
+    "imageAlt": "Flag of North Korea",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "South Korea",
+      "Republic of Korea"
+    ],
+    "kind": "place",
+    "note": "Taegeuk red-and-blue at the centre, four trigrams at the corners, a cosmology in cloth.",
+    "family": "img:flag:kr",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "South Korea",
+      "Denmark",
+      "Latvia",
+      "Romania"
+    ],
+    "image": "/images/flags/kr.webp",
+    "imageAlt": "Flag of South Korea",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Kuwait"
+    ],
+    "kind": "place",
+    "note": "The national flag of Kuwait is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Kuwait.",
+    "family": "img:flag:kw",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Kuwait",
+      "Dominica",
+      "Lesotho",
+      "Rwanda"
+    ],
+    "image": "/images/flags/kw.webp",
+    "imageAlt": "Flag of Kuwait",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Kyrgyzstan"
+    ],
+    "kind": "place",
+    "note": "The national flag of Kyrgyzstan is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Kyrgyzstan.",
+    "family": "img:flag:kg",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Kyrgyzstan",
+      "Cabo Verde",
+      "Iceland",
+      "Netherlands"
+    ],
+    "image": "/images/flags/kg.webp",
+    "imageAlt": "Flag of Kyrgyzstan",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Laos"
+    ],
+    "kind": "place",
+    "note": "The national flag of Laos is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Laos.",
+    "family": "img:flag:la",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Laos",
+      "Croatia",
+      "North Korea",
+      "Philippines"
+    ],
+    "image": "/images/flags/la.webp",
+    "imageAlt": "Flag of Laos",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Latvia"
+    ],
+    "kind": "place",
+    "note": "The national flag of Latvia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Latvia.",
+    "family": "img:flag:lv",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Latvia",
+      "Guinea",
+      "Morocco",
+      "Sudan"
+    ],
+    "image": "/images/flags/lv.webp",
+    "imageAlt": "Flag of Latvia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Lebanon"
+    ],
+    "kind": "place",
+    "note": "The national flag of Lebanon is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Lebanon.",
+    "family": "img:flag:lb",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Lebanon",
+      "Denmark",
+      "Laos",
+      "Romania"
+    ],
+    "image": "/images/flags/lb.webp",
+    "imageAlt": "Flag of Lebanon",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Lesotho"
+    ],
+    "kind": "place",
+    "note": "The national flag of Lesotho is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Lesotho.",
+    "family": "img:flag:ls",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Lesotho",
+      "Mozambique",
+      "Suriname",
+      "Belarus"
+    ],
+    "image": "/images/flags/ls.webp",
+    "imageAlt": "Flag of Lesotho",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Liberia"
+    ],
+    "kind": "place",
+    "note": "The national flag of Liberia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Liberia.",
+    "family": "img:flag:lr",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Liberia",
+      "Seychelles",
+      "Andorra",
+      "Ecuador"
+    ],
+    "image": "/images/flags/lr.webp",
+    "imageAlt": "Flag of Liberia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Libya"
+    ],
+    "kind": "place",
+    "note": "The national flag of Libya is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Libya.",
+    "family": "img:flag:ly",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Libya",
+      "Liechtenstein",
+      "Saint Vincent and the Grenadines",
+      "Vatican City"
+    ],
+    "image": "/images/flags/ly.webp",
+    "imageAlt": "Flag of Libya",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Liechtenstein"
+    ],
+    "kind": "place",
+    "note": "The national flag of Liechtenstein is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Liechtenstein.",
+    "family": "img:flag:li",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Liechtenstein",
+      "Malaysia",
+      "Senegal",
+      "Albania"
+    ],
+    "image": "/images/flags/li.webp",
+    "imageAlt": "Flag of Liechtenstein",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Lithuania"
+    ],
+    "kind": "place",
+    "note": "The national flag of Lithuania is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Lithuania.",
+    "family": "img:flag:lt",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Lithuania",
+      "Egypt",
+      "Libya",
+      "Saint Vincent and the Grenadines"
+    ],
+    "image": "/images/flags/lt.webp",
+    "imageAlt": "Flag of Lithuania",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Luxembourg"
+    ],
+    "kind": "place",
+    "note": "The national flag of Luxembourg is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Luxembourg.",
+    "family": "img:flag:lu",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Luxembourg",
+      "Peru",
+      "United Kingdom",
+      "Chad"
+    ],
+    "image": "/images/flags/lu.webp",
+    "imageAlt": "Flag of Luxembourg",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Madagascar"
+    ],
+    "kind": "place",
+    "note": "The national flag of Madagascar is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Madagascar.",
+    "family": "img:flag:mg",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Madagascar",
+      "Bhutan",
+      "Greece",
+      "Monaco"
+    ],
+    "image": "/images/flags/mg.webp",
+    "imageAlt": "Flag of Madagascar",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Malawi"
+    ],
+    "kind": "place",
+    "note": "The national flag of Malawi is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Malawi.",
+    "family": "img:flag:mw",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Malawi",
+      "Tuvalu",
+      "Cambodia",
+      "India"
+    ],
+    "image": "/images/flags/mw.webp",
+    "imageAlt": "Flag of Malawi",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Malaysia"
+    ],
+    "kind": "place",
+    "note": "The national flag of Malaysia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Malaysia.",
+    "family": "img:flag:my",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Malaysia",
+      "Montenegro",
+      "Sri Lanka",
+      "Bangladesh"
+    ],
+    "image": "/images/flags/my.webp",
+    "imageAlt": "Flag of Malaysia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Maldives"
+    ],
+    "kind": "place",
+    "note": "The national flag of Maldives is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Maldives.",
+    "family": "img:flag:mv",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Maldives",
+      "Sudan",
+      "Barbados",
+      "Gabon"
+    ],
+    "image": "/images/flags/mv.webp",
+    "imageAlt": "Flag of Maldives",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Mali"
+    ],
+    "kind": "place",
+    "note": "The national flag of Mali is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Mali.",
+    "family": "img:flag:ml",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Mali",
+      "Central African Republic",
+      "Iraq",
+      "Nigeria"
+    ],
+    "image": "/images/flags/ml.webp",
+    "imageAlt": "Flag of Mali",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Malta"
+    ],
+    "kind": "place",
+    "note": "The national flag of Malta is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Malta.",
+    "family": "img:flag:mt",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Malta",
+      "Barbados",
+      "Gabon",
+      "Mauritania"
+    ],
+    "image": "/images/flags/mt.webp",
+    "imageAlt": "Flag of Malta",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Marshall Islands"
+    ],
+    "kind": "place",
+    "note": "The national flag of Marshall Islands is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Marshall Islands.",
+    "family": "img:flag:mh",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Marshall Islands",
+      "Central African Republic",
+      "Iraq",
+      "Nigeria"
+    ],
+    "image": "/images/flags/mh.webp",
+    "imageAlt": "Flag of Marshall Islands",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Mauritania"
+    ],
+    "kind": "place",
+    "note": "The national flag of Mauritania is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Mauritania.",
+    "family": "img:flag:mr",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Mauritania",
+      "Ukraine",
+      "Canada",
+      "Iran"
+    ],
+    "image": "/images/flags/mr.webp",
+    "imageAlt": "Flag of Mauritania",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Mauritius"
+    ],
+    "kind": "place",
+    "note": "The national flag of Mauritius is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Mauritius.",
+    "family": "img:flag:mu",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Mauritius",
+      "Canada",
+      "Iran",
+      "Niger"
+    ],
+    "image": "/images/flags/mu.webp",
+    "imageAlt": "Flag of Mauritius",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Mexico"
+    ],
+    "kind": "place",
+    "note": "Green, white, and red with an eagle on a cactus eating a snake, an image from the founding of Tenochtitlan.",
+    "family": "img:flag:mx",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Mexico",
+      "Croatia",
+      "North Korea",
+      "Philippines"
+    ],
+    "image": "/images/flags/mx.webp",
+    "imageAlt": "Flag of Mexico",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Micronesia",
+      "Federated States of Micronesia"
+    ],
+    "kind": "place",
+    "note": "The national flag of Micronesia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Micronesia.",
+    "family": "img:flag:fm",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Micronesia",
+      "Ireland",
+      "North Macedonia",
+      "Trinidad and Tobago"
+    ],
+    "image": "/images/flags/fm.webp",
+    "imageAlt": "Flag of Micronesia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Moldova"
+    ],
+    "kind": "place",
+    "note": "The national flag of Moldova is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Moldova.",
+    "family": "img:flag:md",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Moldova",
+      "Guatemala",
+      "Montenegro",
+      "Sri Lanka"
+    ],
+    "image": "/images/flags/md.webp",
+    "imageAlt": "Flag of Moldova",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Monaco"
+    ],
+    "kind": "place",
+    "note": "The national flag of Monaco is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Monaco.",
+    "family": "img:flag:mc",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Monaco",
+      "Colombia",
+      "Jamaica",
+      "Pakistan"
+    ],
+    "image": "/images/flags/mc.webp",
+    "imageAlt": "Flag of Monaco",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Mongolia"
+    ],
+    "kind": "place",
+    "note": "The national flag of Mongolia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Mongolia.",
+    "family": "img:flag:mn",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Mongolia",
+      "Syria",
+      "Benin",
+      "Ghana"
+    ],
+    "image": "/images/flags/mn.webp",
+    "imageAlt": "Flag of Mongolia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Montenegro"
+    ],
+    "kind": "place",
+    "note": "The national flag of Montenegro is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Montenegro.",
+    "family": "img:flag:me",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Montenegro",
+      "Mongolia",
+      "Sri Lanka",
+      "Bangladesh"
+    ],
+    "image": "/images/flags/me.webp",
+    "imageAlt": "Flag of Montenegro",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Morocco"
+    ],
+    "kind": "place",
+    "note": "The national flag of Morocco is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Morocco.",
+    "family": "img:flag:ma",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Morocco",
+      "Iraq",
+      "Nigeria",
+      "Tonga"
+    ],
+    "image": "/images/flags/ma.webp",
+    "imageAlt": "Flag of Morocco",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Mozambique"
+    ],
+    "kind": "place",
+    "note": "The national flag of Mozambique is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Mozambique.",
+    "family": "img:flag:mz",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Mozambique",
+      "Nigeria",
+      "Tonga",
+      "Brunei"
+    ],
+    "image": "/images/flags/mz.webp",
+    "imageAlt": "Flag of Mozambique",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Myanmar",
+      "Burma"
+    ],
+    "kind": "place",
+    "note": "The national flag of Myanmar is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Myanmar.",
+    "family": "img:flag:mm",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Myanmar",
+      "Burundi",
+      "Hungary",
+      "Nepal"
+    ],
+    "image": "/images/flags/mm.webp",
+    "imageAlt": "Flag of Myanmar",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Namibia"
+    ],
+    "kind": "place",
+    "note": "The national flag of Namibia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Namibia.",
+    "family": "img:flag:na",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Namibia",
+      "Mauritania",
+      "Slovenia",
+      "Armenia"
+    ],
+    "image": "/images/flags/na.webp",
+    "imageAlt": "Flag of Namibia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Nauru"
+    ],
+    "kind": "place",
+    "note": "The national flag of Nauru is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Nauru.",
+    "family": "img:flag:nr",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Nauru",
+      "Solomon Islands",
+      "Australia",
+      "Estonia"
+    ],
+    "image": "/images/flags/nr.webp",
+    "imageAlt": "Flag of Nauru",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Nepal"
+    ],
+    "kind": "place",
+    "note": "The world's only non-rectangular national flag, two stacked pennants with a sun and a moon.",
+    "family": "img:flag:np",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Nepal",
+      "Denmark",
+      "Laos",
+      "Romania"
+    ],
+    "image": "/images/flags/np.webp",
+    "imageAlt": "Flag of Nepal",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Netherlands",
+      "Holland"
+    ],
+    "kind": "place",
+    "note": "The national flag of Netherlands is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Netherlands.",
+    "family": "img:flag:nl",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Netherlands",
+      "Maldives",
+      "Seychelles",
+      "Andorra"
+    ],
+    "image": "/images/flags/nl.webp",
+    "imageAlt": "Flag of Netherlands",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
       "New Zealand"
     ],
-    "image": "/images/flags/us.webp",
-    "imageAlt": "Flag of United States",
+    "kind": "place",
+    "note": "Like Australia's, but with four red-outlined stars of the Southern Cross and no Commonwealth Star.",
+    "family": "img:flag:nz",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "New Zealand",
+      "Vietnam",
+      "Republic of the Congo",
+      "Kazakhstan"
+    ],
+    "image": "/images/flags/nz.webp",
+    "imageAlt": "Flag of New Zealand",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Nicaragua"
+    ],
+    "kind": "place",
+    "note": "The national flag of Nicaragua is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Nicaragua.",
+    "family": "img:flag:ni",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Nicaragua",
+      "Eswatini",
+      "Malawi",
+      "Senegal"
+    ],
+    "image": "/images/flags/ni.webp",
+    "imageAlt": "Flag of Nicaragua",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Niger"
+    ],
+    "kind": "place",
+    "note": "The national flag of Niger is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Niger.",
+    "family": "img:flag:ne",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Niger",
+      "Djibouti",
+      "Latvia",
+      "Russia"
+    ],
+    "image": "/images/flags/ne.webp",
+    "imageAlt": "Flag of Niger",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Nigeria"
+    ],
+    "kind": "place",
+    "note": "A simple green-white-green vertical tricolour, green for agriculture, white for peace.",
+    "family": "img:flag:ng",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Nigeria",
+      "São Tomé and Príncipe",
+      "Palestine",
+      "Denmark"
+    ],
+    "image": "/images/flags/ng.webp",
+    "imageAlt": "Flag of Nigeria",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "North Macedonia",
+      "Macedonia"
+    ],
+    "kind": "place",
+    "note": "The national flag of North Macedonia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of North Macedonia.",
+    "family": "img:flag:mk",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "North Macedonia",
+      "Tajikistan",
+      "Bhutan",
+      "Greece"
+    ],
+    "image": "/images/flags/mk.webp",
+    "imageAlt": "Flag of North Macedonia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Norway"
+    ],
+    "kind": "place",
+    "note": "A blue Nordic cross fimbriated in white on red, designed in 1821 as a Swedish-Norwegian compromise.",
+    "family": "img:flag:no",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Norway",
+      "Tanzania",
+      "Bolivia",
+      "Grenada"
+    ],
+    "image": "/images/flags/no.webp",
+    "imageAlt": "Flag of Norway",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Oman"
+    ],
+    "kind": "place",
+    "note": "The national flag of Oman is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Oman.",
+    "family": "img:flag:om",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Oman",
+      "United Arab Emirates",
+      "Central African Republic",
+      "Iraq"
+    ],
+    "image": "/images/flags/om.webp",
+    "imageAlt": "Flag of Oman",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Pakistan"
+    ],
+    "kind": "place",
+    "note": "The national flag of Pakistan is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Pakistan.",
+    "family": "img:flag:pk",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Pakistan",
+      "Grenada",
+      "Monaco",
+      "Spain"
+    ],
+    "image": "/images/flags/pk.webp",
+    "imageAlt": "Flag of Pakistan",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Palau"
+    ],
+    "kind": "place",
+    "note": "The national flag of Palau is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Palau.",
+    "family": "img:flag:pw",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Palau",
+      "Colombia",
+      "Jamaica",
+      "Oman"
+    ],
+    "image": "/images/flags/pw.webp",
+    "imageAlt": "Flag of Palau",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Panama"
+    ],
+    "kind": "place",
+    "note": "The national flag of Panama is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Panama.",
+    "family": "img:flag:pa",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Panama",
+      "North Korea",
+      "Philippines",
+      "United States"
+    ],
+    "image": "/images/flags/pa.webp",
+    "imageAlt": "Flag of Panama",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Papua New Guinea"
+    ],
+    "kind": "place",
+    "note": "The national flag of Papua New Guinea is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Papua New Guinea.",
+    "family": "img:flag:pg",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Papua New Guinea",
+      "Albania",
+      "Dominica",
+      "Lebanon"
+    ],
+    "image": "/images/flags/pg.webp",
+    "imageAlt": "Flag of Papua New Guinea",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Paraguay"
+    ],
+    "kind": "place",
+    "note": "The national flag of Paraguay is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Paraguay.",
+    "family": "img:flag:py",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Paraguay",
+      "Greece",
+      "Moldova",
+      "South Sudan"
+    ],
+    "image": "/images/flags/py.webp",
+    "imageAlt": "Flag of Paraguay",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Peru"
+    ],
+    "kind": "place",
+    "note": "The national flag of Peru is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Peru.",
+    "family": "img:flag:pe",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Peru",
+      "Honduras",
+      "Namibia",
+      "Syria"
+    ],
+    "image": "/images/flags/pe.webp",
+    "imageAlt": "Flag of Peru",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Philippines"
+    ],
+    "kind": "place",
+    "note": "The national flag of Philippines is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Philippines.",
+    "family": "img:flag:ph",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Philippines",
+      "Slovakia",
+      "Argentina",
+      "Equatorial Guinea"
+    ],
+    "image": "/images/flags/ph.webp",
+    "imageAlt": "Flag of Philippines",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Poland"
+    ],
+    "kind": "place",
+    "note": "A plain white-over-red bicolour; in heraldry the white is the eagle of the Piasts.",
+    "family": "img:flag:pl",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Poland",
+      "Seychelles",
+      "Andorra",
+      "Ecuador"
+    ],
+    "image": "/images/flags/pl.webp",
+    "imageAlt": "Flag of Poland",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Portugal"
+    ],
+    "kind": "place",
+    "note": "Green and red with an armillary sphere, a reminder of the Age of Discoveries.",
+    "family": "img:flag:pt",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Portugal",
+      "Seychelles",
+      "Andorra",
+      "Ecuador"
+    ],
+    "image": "/images/flags/pt.webp",
+    "imageAlt": "Flag of Portugal",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Qatar"
+    ],
+    "kind": "place",
+    "note": "The national flag of Qatar is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Qatar.",
+    "family": "img:flag:qa",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Qatar",
+      "Democratic Republic of the Congo",
+      "Jordan",
+      "Palau"
+    ],
+    "image": "/images/flags/qa.webp",
+    "imageAlt": "Flag of Qatar",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Romania"
+    ],
+    "kind": "place",
+    "note": "The national flag of Romania is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Romania.",
+    "family": "img:flag:ro",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Romania",
+      "Gabon",
+      "Marshall Islands",
+      "Slovakia"
+    ],
+    "image": "/images/flags/ro.webp",
+    "imageAlt": "Flag of Romania",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Russia",
+      "Russian Federation"
+    ],
+    "kind": "place",
+    "note": "The national flag of Russia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Russia.",
+    "family": "img:flag:ru",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Russia",
+      "Benin",
+      "Ghana",
+      "Micronesia"
+    ],
+    "image": "/images/flags/ru.webp",
+    "imageAlt": "Flag of Russia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Rwanda"
+    ],
+    "kind": "place",
+    "note": "The national flag of Rwanda is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Rwanda.",
+    "family": "img:flag:rw",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Rwanda",
+      "Guinea",
+      "Montenegro",
+      "Sudan"
+    ],
+    "image": "/images/flags/rw.webp",
+    "imageAlt": "Flag of Rwanda",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Saint Kitts and Nevis"
+    ],
+    "kind": "place",
+    "note": "The national flag of Saint Kitts and Nevis is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Saint Kitts and Nevis.",
+    "family": "img:flag:kn",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Saint Kitts and Nevis",
+      "Trinidad and Tobago",
+      "Bulgaria",
+      "Haiti"
+    ],
+    "image": "/images/flags/kn.webp",
+    "imageAlt": "Flag of Saint Kitts and Nevis",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Saint Lucia"
+    ],
+    "kind": "place",
+    "note": "The national flag of Saint Lucia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Saint Lucia.",
+    "family": "img:flag:lc",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Saint Lucia",
+      "Grenada",
+      "Monaco",
+      "Spain"
+    ],
+    "image": "/images/flags/lc.webp",
+    "imageAlt": "Flag of Saint Lucia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Saint Vincent and the Grenadines"
+    ],
+    "kind": "place",
+    "note": "The national flag of Saint Vincent and the Grenadines is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Saint Vincent and the Grenadines.",
+    "family": "img:flag:vc",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Saint Vincent and the Grenadines",
+      "Liechtenstein",
+      "Samoa",
+      "Taiwan"
+    ],
+    "image": "/images/flags/vc.webp",
+    "imageAlt": "Flag of Saint Vincent and the Grenadines",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Samoa"
+    ],
+    "kind": "place",
+    "note": "The national flag of Samoa is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Samoa.",
+    "family": "img:flag:ws",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Samoa",
+      "Australia",
+      "Estonia",
+      "Madagascar"
+    ],
+    "image": "/images/flags/ws.webp",
+    "imageAlt": "Flag of Samoa",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "San Marino"
+    ],
+    "kind": "place",
+    "note": "The national flag of San Marino is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of San Marino.",
+    "family": "img:flag:sm",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "San Marino",
+      "Cabo Verde",
+      "Iceland",
+      "Nepal"
+    ],
+    "image": "/images/flags/sm.webp",
+    "imageAlt": "Flag of San Marino",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "São Tomé and Príncipe",
+      "Sao Tome and Principe"
+    ],
+    "kind": "place",
+    "note": "The national flag of São Tomé and Príncipe is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of São Tomé and Príncipe.",
+    "family": "img:flag:st",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "São Tomé and Príncipe",
+      "Iran",
+      "Nicaragua",
+      "Togo"
+    ],
+    "image": "/images/flags/st.webp",
+    "imageAlt": "Flag of São Tomé and Príncipe",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Saudi Arabia"
+    ],
+    "kind": "place",
+    "note": "The national flag of Saudi Arabia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Saudi Arabia.",
+    "family": "img:flag:sa",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Saudi Arabia",
+      "Thailand",
+      "Bosnia and Herzegovina",
+      "Guatemala"
+    ],
+    "image": "/images/flags/sa.webp",
+    "imageAlt": "Flag of Saudi Arabia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Senegal"
+    ],
+    "kind": "place",
+    "note": "The national flag of Senegal is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Senegal.",
+    "family": "img:flag:sn",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Senegal",
+      "Canada",
+      "Iran",
+      "Nicaragua"
+    ],
+    "image": "/images/flags/sn.webp",
+    "imageAlt": "Flag of Senegal",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Serbia"
+    ],
+    "kind": "place",
+    "note": "The national flag of Serbia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Serbia.",
+    "family": "img:flag:rs",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Serbia",
+      "India",
+      "Netherlands",
+      "Thailand"
+    ],
+    "image": "/images/flags/rs.webp",
+    "imageAlt": "Flag of Serbia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Seychelles"
+    ],
+    "kind": "place",
+    "note": "The national flag of Seychelles is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Seychelles.",
+    "family": "img:flag:sc",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Seychelles",
+      "Turkmenistan",
+      "Cabo Verde",
+      "Iceland"
+    ],
+    "image": "/images/flags/sc.webp",
+    "imageAlt": "Flag of Seychelles",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Sierra Leone"
+    ],
+    "kind": "place",
+    "note": "The national flag of Sierra Leone is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Sierra Leone.",
+    "family": "img:flag:sl",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Sierra Leone",
+      "Moldova",
+      "South Sudan",
+      "The Bahamas"
+    ],
+    "image": "/images/flags/sl.webp",
+    "imageAlt": "Flag of Sierra Leone",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Singapore"
+    ],
+    "kind": "place",
+    "note": "The national flag of Singapore is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Singapore.",
+    "family": "img:flag:sg",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Singapore",
+      "Afghanistan",
+      "Djibouti",
+      "Latvia"
+    ],
+    "image": "/images/flags/sg.webp",
+    "imageAlt": "Flag of Singapore",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Slovakia"
+    ],
+    "kind": "place",
+    "note": "The national flag of Slovakia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Slovakia.",
+    "family": "img:flag:sk",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Slovakia",
+      "Spain",
+      "Bahrain",
+      "Finland"
+    ],
+    "image": "/images/flags/sk.webp",
+    "imageAlt": "Flag of Slovakia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Slovenia"
+    ],
+    "kind": "place",
+    "note": "The national flag of Slovenia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Slovenia.",
+    "family": "img:flag:si",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Slovenia",
+      "Panama",
+      "Ukraine",
+      "Canada"
+    ],
+    "image": "/images/flags/si.webp",
+    "imageAlt": "Flag of Slovenia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Solomon Islands"
+    ],
+    "kind": "place",
+    "note": "The national flag of Solomon Islands is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Solomon Islands.",
+    "family": "img:flag:sb",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Solomon Islands",
+      "Togo",
+      "Brazil",
+      "Guinea-Bissau"
+    ],
+    "image": "/images/flags/sb.webp",
+    "imageAlt": "Flag of Solomon Islands",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Somalia"
+    ],
+    "kind": "place",
+    "note": "The national flag of Somalia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Somalia.",
+    "family": "img:flag:so",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Somalia",
+      "The Gambia",
+      "Mauritania",
+      "Slovakia"
+    ],
+    "image": "/images/flags/so.webp",
+    "imageAlt": "Flag of Somalia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "South Africa"
+    ],
+    "kind": "place",
+    "note": "The 1994 'rainbow' flag combined ANC colours with the old red, white, and blue in a Y of convergence.",
+    "family": "img:flag:za",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "South Africa",
+      "Sierra Leone",
+      "Antigua and Barbuda",
+      "El Salvador"
+    ],
+    "image": "/images/flags/za.webp",
+    "imageAlt": "Flag of South Africa",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "South Sudan"
+    ],
+    "kind": "place",
+    "note": "The national flag of South Sudan is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of South Sudan.",
+    "family": "img:flag:ss",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "South Sudan",
+      "Palau",
+      "Uganda",
+      "Cameroon"
+    ],
+    "image": "/images/flags/ss.webp",
+    "imageAlt": "Flag of South Sudan",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Spain"
+    ],
+    "kind": "place",
+    "note": "Red-gold-red with the coat of arms; the gold band is twice the height of each red.",
+    "family": "img:flag:es",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Spain",
+      "Costa Rica",
+      "Kenya",
+      "Papua New Guinea"
+    ],
+    "image": "/images/flags/es.webp",
+    "imageAlt": "Flag of Spain",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Sri Lanka"
+    ],
+    "kind": "place",
+    "note": "The national flag of Sri Lanka is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Sri Lanka.",
+    "family": "img:flag:lk",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Sri Lanka",
+      "South Sudan",
+      "Bahrain",
+      "Finland"
+    ],
+    "image": "/images/flags/lk.webp",
+    "imageAlt": "Flag of Sri Lanka",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Sudan"
+    ],
+    "kind": "place",
+    "note": "The national flag of Sudan is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Sudan.",
+    "family": "img:flag:sd",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Sudan",
+      "Lesotho",
+      "Rwanda",
+      "Zambia"
+    ],
+    "image": "/images/flags/sd.webp",
+    "imageAlt": "Flag of Sudan",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Suriname"
+    ],
+    "kind": "place",
+    "note": "The national flag of Suriname is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Suriname.",
+    "family": "img:flag:sr",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Suriname",
+      "Cuba",
+      "South Korea",
+      "Philippines"
+    ],
+    "image": "/images/flags/sr.webp",
+    "imageAlt": "Flag of Suriname",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Sweden"
+    ],
+    "kind": "place",
+    "note": "A gold Nordic cross on blue, a design Scandinavia has been borrowing from itself since the Middle Ages.",
+    "family": "img:flag:se",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Sweden",
+      "Yemen",
+      "Costa Rica",
+      "Kenya"
+    ],
+    "image": "/images/flags/se.webp",
+    "imageAlt": "Flag of Sweden",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Switzerland"
+    ],
+    "kind": "place",
+    "note": "A white cross on a square red field, a rare square national flag, born of the Old Swiss Confederacy.",
+    "family": "img:flag:ch",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Switzerland",
+      "Nauru",
+      "Tajikistan",
+      "Bhutan"
+    ],
+    "image": "/images/flags/ch.webp",
+    "imageAlt": "Flag of Switzerland",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Syria"
+    ],
+    "kind": "place",
+    "note": "The national flag of Syria is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Syria.",
+    "family": "img:flag:sy",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Syria",
+      "Qatar",
+      "Venezuela",
+      "Democratic Republic of the Congo"
+    ],
+    "image": "/images/flags/sy.webp",
+    "imageAlt": "Flag of Syria",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Tajikistan"
+    ],
+    "kind": "place",
+    "note": "The national flag of Tajikistan is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Tajikistan.",
+    "family": "img:flag:tj",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Tajikistan",
+      "Democratic Republic of the Congo",
+      "Jordan",
+      "Palau"
+    ],
+    "image": "/images/flags/tj.webp",
+    "imageAlt": "Flag of Tajikistan",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Tanzania"
+    ],
+    "kind": "place",
+    "note": "The national flag of Tanzania is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Tanzania.",
+    "family": "img:flag:tz",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Tanzania",
+      "Cuba",
+      "South Korea",
+      "Philippines"
+    ],
+    "image": "/images/flags/tz.webp",
+    "imageAlt": "Flag of Tanzania",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Thailand"
+    ],
+    "kind": "place",
+    "note": "Red, white, blue, white, red: the blue centre was added in 1917 for the Allies of the First World War.",
+    "family": "img:flag:th",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Thailand",
+      "Norway",
+      "Turkey",
+      "Burundi"
+    ],
+    "image": "/images/flags/th.webp",
+    "imageAlt": "Flag of Thailand",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "East Timor",
+      "Timor-Leste"
+    ],
+    "kind": "place",
+    "note": "The national flag of East Timor is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of East Timor.",
+    "family": "img:flag:tl",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "East Timor",
+      "Mauritius",
+      "Slovenia",
+      "Australia"
+    ],
+    "image": "/images/flags/tl.webp",
+    "imageAlt": "Flag of East Timor",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Togo"
+    ],
+    "kind": "place",
+    "note": "The national flag of Togo is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Togo.",
+    "family": "img:flag:tg",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Togo",
+      "Norway",
+      "Turkey",
+      "Burundi"
+    ],
+    "image": "/images/flags/tg.webp",
+    "imageAlt": "Flag of Togo",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Tonga"
+    ],
+    "kind": "place",
+    "note": "The national flag of Tonga is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Tonga.",
+    "family": "img:flag:to",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Tonga",
+      "Democratic Republic of the Congo",
+      "Jordan",
+      "Palau"
+    ],
+    "image": "/images/flags/to.webp",
+    "imageAlt": "Flag of Tonga",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Trinidad and Tobago"
+    ],
+    "kind": "place",
+    "note": "The national flag of Trinidad and Tobago is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Trinidad and Tobago.",
+    "family": "img:flag:tt",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Trinidad and Tobago",
+      "Guyana",
+      "Mozambique",
+      "Suriname"
+    ],
+    "image": "/images/flags/tt.webp",
+    "imageAlt": "Flag of Trinidad and Tobago",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Tunisia"
+    ],
+    "kind": "place",
+    "note": "The national flag of Tunisia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Tunisia.",
+    "family": "img:flag:tn",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Tunisia",
+      "South Sudan",
+      "Bahrain",
+      "Finland"
+    ],
+    "image": "/images/flags/tn.webp",
+    "imageAlt": "Flag of Tunisia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Turkey",
+      "Türkiye"
+    ],
+    "kind": "place",
+    "note": "A white crescent and star on red, a design with Ottoman roots still instantly readable.",
+    "family": "img:flag:tr",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Turkey",
+      "North Macedonia",
+      "Trinidad and Tobago",
+      "Burkina Faso"
+    ],
+    "image": "/images/flags/tr.webp",
+    "imageAlt": "Flag of Turkey",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Turkmenistan"
+    ],
+    "kind": "place",
+    "note": "The national flag of Turkmenistan is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Turkmenistan.",
+    "family": "img:flag:tm",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Turkmenistan",
+      "Togo",
+      "Brunei",
+      "Guyana"
+    ],
+    "image": "/images/flags/tm.webp",
+    "imageAlt": "Flag of Turkmenistan",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Tuvalu"
+    ],
+    "kind": "place",
+    "note": "The national flag of Tuvalu is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Tuvalu.",
+    "family": "img:flag:tv",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Tuvalu",
+      "Finland",
+      "Mali",
+      "Seychelles"
+    ],
+    "image": "/images/flags/tv.webp",
+    "imageAlt": "Flag of Tuvalu",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Uganda"
+    ],
+    "kind": "place",
+    "note": "The national flag of Uganda is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Uganda.",
+    "family": "img:flag:ug",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Uganda",
+      "Kosovo",
+      "Czechia",
+      "Kyrgyzstan"
+    ],
+    "image": "/images/flags/ug.webp",
+    "imageAlt": "Flag of Uganda",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Ukraine"
+    ],
+    "kind": "place",
+    "note": "Blue over gold, sky over wheat fields, banned in Soviet years and restored in 1992.",
+    "family": "img:flag:ua",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Ukraine",
+      "South Africa",
+      "The Bahamas",
+      "Fiji"
+    ],
+    "image": "/images/flags/ua.webp",
+    "imageAlt": "Flag of Ukraine",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "United Arab Emirates",
+      "UAE"
+    ],
+    "kind": "place",
+    "note": "The national flag of United Arab Emirates is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of United Arab Emirates.",
+    "family": "img:flag:ae",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "United Arab Emirates",
+      "Democratic Republic of the Congo",
+      "Jordan",
+      "Palau"
+    ],
+    "image": "/images/flags/ae.webp",
+    "imageAlt": "Flag of United Arab Emirates",
     "imageCredit": "Flags via Flagcdn"
   },
   {
@@ -1811,9 +5651,9 @@
     "topic": "Flags",
     "choices": [
       "United Kingdom",
-      "Australia",
-      "New Zealand",
-      "Fiji"
+      "Palau",
+      "Tuvalu",
+      "Cameroon"
     ],
     "image": "/images/flags/gb.webp",
     "imageAlt": "Flag of United Kingdom",
@@ -1823,781 +5663,193 @@
     "difficulty": 1,
     "prompt": "Which country is this flag?",
     "answers": [
-      "France"
+      "United States",
+      "USA",
+      "US",
+      "America",
+      "United States of America"
     ],
     "kind": "place",
-    "note": "The tricolour of blue, white, and red dates from the Revolution and is read as liberty, equality, fraternity.",
-    "family": "img:flag:fr",
+    "note": "Fifty stars for the states and thirteen stripes for the original colonies, adopted in its current star count in 1960.",
+    "family": "img:flag:us",
     "subtype": "image-flag",
     "topic": "Flags",
     "choices": [
-      "France",
-      "Netherlands",
-      "Russia",
-      "Luxembourg"
+      "United States",
+      "Bosnia and Herzegovina",
+      "Guatemala",
+      "Mongolia"
     ],
-    "image": "/images/flags/fr.webp",
-    "imageAlt": "Flag of France",
+    "image": "/images/flags/us.webp",
+    "imageAlt": "Flag of United States",
     "imageCredit": "Flags via Flagcdn"
   },
   {
-    "difficulty": 1,
+    "difficulty": 5,
     "prompt": "Which country is this flag?",
     "answers": [
-      "Germany"
+      "Uruguay"
     ],
     "kind": "place",
-    "note": "Black, red, and gold go back to the 19th-century liberal movement and the 1848 revolutions.",
-    "family": "img:flag:de",
+    "note": "The national flag of Uruguay is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Uruguay.",
+    "family": "img:flag:uy",
     "subtype": "image-flag",
     "topic": "Flags",
     "choices": [
-      "Germany",
-      "Belgium",
-      "Armenia",
-      "Lithuania"
-    ],
-    "image": "/images/flags/de.webp",
-    "imageAlt": "Flag of Germany",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 1,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Japan"
-    ],
-    "kind": "place",
-    "note": "The Hinomaru, a red disc on white, is the rising sun; a simple banner with a long history.",
-    "family": "img:flag:jp",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Japan",
-      "Bangladesh",
-      "Palau",
-      "Greenland"
-    ],
-    "image": "/images/flags/jp.webp",
-    "imageAlt": "Flag of Japan",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 1,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Italy"
-    ],
-    "kind": "place",
-    "note": "Green, white, and red were worn by Napoleon's Cisalpine Republic and later became the Italian tricolore.",
-    "family": "img:flag:it",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Italy",
-      "Mexico",
-      "Hungary",
-      "Ireland"
-    ],
-    "image": "/images/flags/it.webp",
-    "imageAlt": "Flag of Italy",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 1,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Canada"
-    ],
-    "kind": "place",
-    "note": "The maple leaf flag of 1965 replaced the Red Ensign after a bitter debate in Parliament.",
-    "family": "img:flag:ca",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Canada",
-      "Peru",
-      "Lebanon",
-      "Switzerland"
-    ],
-    "image": "/images/flags/ca.webp",
-    "imageAlt": "Flag of Canada",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 1,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Australia"
-    ],
-    "kind": "place",
-    "note": "The Union Flag, the Commonwealth Star, and the Southern Cross mark Australia's British and southern-sky identity.",
-    "family": "img:flag:au",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Australia",
-      "New Zealand",
-      "United Kingdom",
-      "Tuvalu"
-    ],
-    "image": "/images/flags/au.webp",
-    "imageAlt": "Flag of Australia",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 2,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Brazil"
-    ],
-    "kind": "place",
-    "note": "A yellow rhombus on green, with a starry blue globe and the motto Ordem e Progresso.",
-    "family": "img:flag:br",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Brazil",
-      "Senegal",
-      "Cameroon",
-      "Jamaica"
-    ],
-    "image": "/images/flags/br.webp",
-    "imageAlt": "Flag of Brazil",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 2,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "India"
-    ],
-    "kind": "place",
-    "note": "Saffron, white, and green with Ashoka's 24-spoke dharma wheel at the centre.",
-    "family": "img:flag:in",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "India",
-      "Niger",
-      "Ireland",
-      "Côte d'Ivoire"
-    ],
-    "image": "/images/flags/in.webp",
-    "imageAlt": "Flag of India",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 2,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "China",
-      "People's Republic of China"
-    ],
-    "kind": "place",
-    "note": "A large star and four smaller ones on red, the large star standing for the Communist Party.",
-    "family": "img:flag:cn",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "China",
-      "Vietnam",
-      "North Korea",
-      "Kyrgyzstan"
-    ],
-    "image": "/images/flags/cn.webp",
-    "imageAlt": "Flag of China",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 2,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Spain"
-    ],
-    "kind": "place",
-    "note": "Red-gold-red with the coat of arms; the gold band is twice the height of each red.",
-    "family": "img:flag:es",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Spain",
-      "Andorra",
-      "Venezuela",
-      "Bolivia"
-    ],
-    "image": "/images/flags/es.webp",
-    "imageAlt": "Flag of Spain",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 2,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Mexico"
-    ],
-    "kind": "place",
-    "note": "Green, white, and red with an eagle on a cactus eating a snake, an image from the founding of Tenochtitlan.",
-    "family": "img:flag:mx",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Mexico",
-      "Italy",
-      "Iran",
-      "Tajikistan"
-    ],
-    "image": "/images/flags/mx.webp",
-    "imageAlt": "Flag of Mexico",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 2,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Ireland",
-      "Republic of Ireland"
-    ],
-    "kind": "place",
-    "note": "Green for Catholics, orange for Protestants, white for the peace hoped between them.",
-    "family": "img:flag:ie",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Ireland",
-      "Italy",
-      "Côte d'Ivoire",
-      "India"
-    ],
-    "image": "/images/flags/ie.webp",
-    "imageAlt": "Flag of Ireland",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 2,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Sweden"
-    ],
-    "kind": "place",
-    "note": "A gold Nordic cross on blue, a design Scandinavia has been borrowing from itself since the Middle Ages.",
-    "family": "img:flag:se",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Sweden",
-      "Denmark",
+      "Uruguay",
+      "Bahrain",
       "Finland",
-      "Norway"
+      "Mali"
     ],
-    "image": "/images/flags/se.webp",
-    "imageAlt": "Flag of Sweden",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 2,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "South Africa"
-    ],
-    "kind": "place",
-    "note": "The 1994 'rainbow' flag combined ANC colours with the old red, white, and blue in a Y of convergence.",
-    "family": "img:flag:za",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "South Africa",
-      "Seychelles",
-      "Namibia",
-      "Central African Republic"
-    ],
-    "image": "/images/flags/za.webp",
-    "imageAlt": "Flag of South Africa",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 5,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Greece"
-    ],
-    "kind": "place",
-    "note": "Nine stripes, said to stand for syllables of 'freedom or death', and a white cross in the canton.",
-    "family": "img:flag:gr",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Greece",
-      "Uruguay",
-      "Israel",
-      "Cuba"
-    ],
-    "image": "/images/flags/gr.webp",
-    "imageAlt": "Flag of Greece",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 5,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Turkey",
-      "Türkiye"
-    ],
-    "kind": "place",
-    "note": "A white crescent and star on red, a design with Ottoman roots still instantly readable.",
-    "family": "img:flag:tr",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Turkey",
-      "Tunisia",
-      "Algeria",
-      "Pakistan"
-    ],
-    "image": "/images/flags/tr.webp",
-    "imageAlt": "Flag of Turkey",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 5,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Argentina"
-    ],
-    "kind": "place",
-    "note": "Two pale-blue bands and the Sun of May, a face in a sunburst from the 1810 revolution.",
-    "family": "img:flag:ar",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Argentina",
-      "Uruguay",
-      "Honduras",
-      "El Salvador"
-    ],
-    "image": "/images/flags/ar.webp",
-    "imageAlt": "Flag of Argentina",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 5,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Egypt"
-    ],
-    "kind": "place",
-    "note": "Red, white, and black with Saladin's gold eagle, the Arab Liberation flag with a local charge.",
-    "family": "img:flag:eg",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Egypt",
-      "Iraq",
-      "Syria",
-      "Yemen"
-    ],
-    "image": "/images/flags/eg.webp",
-    "imageAlt": "Flag of Egypt",
+    "image": "/images/flags/uy.webp",
+    "imageAlt": "Flag of Uruguay",
     "imageCredit": "Flags via Flagcdn"
   },
   {
     "difficulty": 3,
     "prompt": "Which country is this flag?",
     "answers": [
-      "South Korea",
-      "Republic of Korea"
+      "Uzbekistan"
     ],
     "kind": "place",
-    "note": "Taegeuk red-and-blue at the centre, four trigrams at the corners, a cosmology in cloth.",
-    "family": "img:flag:kr",
+    "note": "The national flag of Uzbekistan is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Uzbekistan.",
+    "family": "img:flag:uz",
     "subtype": "image-flag",
     "topic": "Flags",
     "choices": [
-      "South Korea",
-      "North Korea",
-      "Japan",
+      "Uzbekistan",
+      "Singapore",
+      "Argentina",
+      "Equatorial Guinea"
+    ],
+    "image": "/images/flags/uz.webp",
+    "imageAlt": "Flag of Uzbekistan",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Vanuatu"
+    ],
+    "kind": "place",
+    "note": "The national flag of Vanuatu is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Vanuatu.",
+    "family": "img:flag:vu",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Vanuatu",
+      "Liechtenstein",
+      "Saint Vincent and the Grenadines",
       "Taiwan"
     ],
-    "image": "/images/flags/kr.webp",
-    "imageAlt": "Flag of South Korea",
+    "image": "/images/flags/vu.webp",
+    "imageAlt": "Flag of Vanuatu",
     "imageCredit": "Flags via Flagcdn"
   },
   {
     "difficulty": 3,
     "prompt": "Which country is this flag?",
     "answers": [
-      "Norway"
+      "Venezuela"
     ],
     "kind": "place",
-    "note": "A blue Nordic cross fimbriated in white on red, designed in 1821 as a Swedish-Norwegian compromise.",
-    "family": "img:flag:no",
+    "note": "The national flag of Venezuela is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Venezuela.",
+    "family": "img:flag:ve",
     "subtype": "image-flag",
     "topic": "Flags",
     "choices": [
-      "Norway",
-      "Iceland",
-      "Denmark",
-      "Faroe Islands"
-    ],
-    "image": "/images/flags/no.webp",
-    "imageAlt": "Flag of Norway",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 3,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Portugal"
-    ],
-    "kind": "place",
-    "note": "Green and red with an armillary sphere, a reminder of the Age of Discoveries.",
-    "family": "img:flag:pt",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Portugal",
-      "Spain",
-      "Morocco",
-      "Ghana"
-    ],
-    "image": "/images/flags/pt.webp",
-    "imageAlt": "Flag of Portugal",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 3,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Poland"
-    ],
-    "kind": "place",
-    "note": "A plain white-over-red bicolour; in heraldry the white is the eagle of the Piasts.",
-    "family": "img:flag:pl",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
+      "Venezuela",
+      "Kuwait",
       "Poland",
-      "Indonesia",
-      "Monaco",
-      "Malta"
+      "Uruguay"
     ],
-    "image": "/images/flags/pl.webp",
-    "imageAlt": "Flag of Poland",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 4,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Ukraine"
-    ],
-    "kind": "place",
-    "note": "Blue over gold, sky over wheat fields, banned in Soviet years and restored in 1992.",
-    "family": "img:flag:ua",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Ukraine",
-      "Sweden",
-      "Gabon",
-      "Rwanda"
-    ],
-    "image": "/images/flags/ua.webp",
-    "imageAlt": "Flag of Ukraine",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 4,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Switzerland"
-    ],
-    "kind": "place",
-    "note": "A white cross on a square red field, a rare square national flag, born of the Old Swiss Confederacy.",
-    "family": "img:flag:ch",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Switzerland",
-      "Denmark",
-      "Tonga",
-      "Georgia"
-    ],
-    "image": "/images/flags/ch.webp",
-    "imageAlt": "Flag of Switzerland",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 4,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Thailand"
-    ],
-    "kind": "place",
-    "note": "Red, white, blue, white, red: the blue centre was added in 1917 for the Allies of the First World War.",
-    "family": "img:flag:th",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Thailand",
-      "Costa Rica",
-      "Netherlands",
-      "Paraguay"
-    ],
-    "image": "/images/flags/th.webp",
-    "imageAlt": "Flag of Thailand",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 4,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Kenya"
-    ],
-    "kind": "place",
-    "note": "Black, red, and green with a Maasai shield and crossed spears, from the independence movement.",
-    "family": "img:flag:ke",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Kenya",
-      "South Sudan",
-      "Malawi",
-      "Eswatini"
-    ],
-    "image": "/images/flags/ke.webp",
-    "imageAlt": "Flag of Kenya",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 4,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "New Zealand"
-    ],
-    "kind": "place",
-    "note": "Like Australia's, but with four red-outlined stars of the Southern Cross and no Commonwealth Star.",
-    "family": "img:flag:nz",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "New Zealand",
-      "Australia",
-      "Cook Islands",
-      "Tuvalu"
-    ],
-    "image": "/images/flags/nz.webp",
-    "imageAlt": "Flag of New Zealand",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 4,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Nigeria"
-    ],
-    "kind": "place",
-    "note": "A simple green-white-green vertical tricolour, green for agriculture, white for peace.",
-    "family": "img:flag:ng",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Nigeria",
-      "Ireland",
-      "India",
-      "Côte d'Ivoire"
-    ],
-    "image": "/images/flags/ng.webp",
-    "imageAlt": "Flag of Nigeria",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 4,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Chile"
-    ],
-    "kind": "place",
-    "note": "A white star in a blue canton over a white-and-red field, sometimes nicknamed the Lone Star.",
-    "family": "img:flag:cl",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Chile",
-      "Texas",
-      "Puerto Rico",
-      "Cuba"
-    ],
-    "image": "/images/flags/cl.webp",
-    "imageAlt": "Flag of Chile",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 4,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Finland"
-    ],
-    "kind": "place",
-    "note": "A blue Nordic cross on white, the blue for lakes and the white for snow.",
-    "family": "img:flag:fi",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Finland",
-      "Sweden",
-      "Norway",
-      "Iceland"
-    ],
-    "image": "/images/flags/fi.webp",
-    "imageAlt": "Flag of Finland",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 5,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Bhutan"
-    ],
-    "kind": "place",
-    "note": "A dragon, the Druk, across a diagonally divided yellow and orange field.",
-    "family": "img:flag:bt",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Bhutan",
-      "Tibet",
-      "Sikkim",
-      "Nepal"
-    ],
-    "image": "/images/flags/bt.webp",
-    "imageAlt": "Flag of Bhutan",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 5,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Nepal"
-    ],
-    "kind": "place",
-    "note": "The world's only non-rectangular national flag, two stacked pennants with a sun and a moon.",
-    "family": "img:flag:np",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Nepal",
-      "Switzerland",
-      "Bhutan",
-      "Tonga"
-    ],
-    "image": "/images/flags/np.webp",
-    "imageAlt": "Flag of Nepal",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 5,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Estonia"
-    ],
-    "kind": "place",
-    "note": "Blue, black, and white, the colours of a 19th-century students' association that became a nation.",
-    "family": "img:flag:ee",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Estonia",
-      "Lithuania",
-      "Finland",
-      "Sierra Leone"
-    ],
-    "image": "/images/flags/ee.webp",
-    "imageAlt": "Flag of Estonia",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 5,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Barbados"
-    ],
-    "kind": "place",
-    "note": "Ultramarine bands and a black broken trident, Neptune's staff snapped to mark a break with the colonial past.",
-    "family": "img:flag:bb",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
-      "Barbados",
-      "Saint Lucia",
-      "Trinidad and Tobago",
-      "Bahamas"
-    ],
-    "image": "/images/flags/bb.webp",
-    "imageAlt": "Flag of Barbados",
+    "image": "/images/flags/ve.webp",
+    "imageAlt": "Flag of Venezuela",
     "imageCredit": "Flags via Flagcdn"
   },
   {
     "difficulty": 3,
     "prompt": "Which country is this flag?",
     "answers": [
-      "Jamaica"
+      "Vietnam"
     ],
     "kind": "place",
-    "note": "A gold saltire dividing green and black; it is the only national flag without red, white, or blue.",
-    "family": "img:flag:jm",
+    "note": "The national flag of Vietnam is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Vietnam.",
+    "family": "img:flag:vn",
     "subtype": "image-flag",
     "topic": "Flags",
     "choices": [
-      "Jamaica",
-      "Tanzania",
-      "Saint Kitts and Nevis",
-      "Mozambique"
-    ],
-    "image": "/images/flags/jm.webp",
-    "imageAlt": "Flag of Jamaica",
-    "imageCredit": "Flags via Flagcdn"
-  },
-  {
-    "difficulty": 3,
-    "prompt": "Which country is this flag?",
-    "answers": [
-      "Iceland"
-    ],
-    "kind": "place",
-    "note": "A red Nordic cross fimbriated in white on blue, the colours of fire, ice, and the North Atlantic.",
-    "family": "img:flag:is",
-    "subtype": "image-flag",
-    "topic": "Flags",
-    "choices": [
+      "Vietnam",
+      "Cabo Verde",
       "Iceland",
-      "Norway",
-      "Faroe Islands",
-      "Shetland"
+      "Nepal"
     ],
-    "image": "/images/flags/is.webp",
-    "imageAlt": "Flag of Iceland",
+    "image": "/images/flags/vn.webp",
+    "imageAlt": "Flag of Vietnam",
     "imageCredit": "Flags via Flagcdn"
   },
   {
-    "difficulty": 3,
+    "difficulty": 5,
     "prompt": "Which country is this flag?",
     "answers": [
-      "Croatia"
+      "Yemen"
     ],
     "kind": "place",
-    "note": "Red-white-blue with a chequerboard shield, the šahovnica, that Croats have used for centuries.",
-    "family": "img:flag:hr",
+    "note": "The national flag of Yemen is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Yemen.",
+    "family": "img:flag:ye",
     "subtype": "image-flag",
     "topic": "Flags",
     "choices": [
-      "Croatia",
-      "Slovakia",
-      "Serbia",
-      "Slovenia"
+      "Yemen",
+      "Netherlands",
+      "Tanzania",
+      "Bosnia and Herzegovina"
     ],
-    "image": "/images/flags/hr.webp",
-    "imageAlt": "Flag of Croatia",
+    "image": "/images/flags/ye.webp",
+    "imageAlt": "Flag of Yemen",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Zambia"
+    ],
+    "kind": "place",
+    "note": "The national flag of Zambia is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Zambia.",
+    "family": "img:flag:zm",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Zambia",
+      "Finland",
+      "Mali",
+      "Seychelles"
+    ],
+    "image": "/images/flags/zm.webp",
+    "imageAlt": "Flag of Zambia",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Zimbabwe"
+    ],
+    "kind": "place",
+    "note": "The national flag of Zimbabwe is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Zimbabwe.",
+    "family": "img:flag:zw",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Zimbabwe",
+      "Bolivia",
+      "Grenada",
+      "Monaco"
+    ],
+    "image": "/images/flags/zw.webp",
+    "imageAlt": "Flag of Zimbabwe",
     "imageCredit": "Flags via Flagcdn"
   },
   {
@@ -2615,12 +5867,77 @@
     "topic": "Flags",
     "choices": [
       "Vatican City",
-      "Switzerland",
-      "Monaco",
-      "San Marino"
+      "Singapore",
+      "Argentina",
+      "Equatorial Guinea"
     ],
     "image": "/images/flags/va.webp",
     "imageAlt": "Flag of Vatican City",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Taiwan",
+      "Republic of China"
+    ],
+    "kind": "place",
+    "note": "The national flag of Taiwan is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Taiwan.",
+    "family": "img:flag:tw",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Taiwan",
+      "Turkmenistan",
+      "Cambodia",
+      "India"
+    ],
+    "image": "/images/flags/tw.webp",
+    "imageAlt": "Flag of Taiwan",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Kosovo"
+    ],
+    "kind": "place",
+    "note": "The national flag of Kosovo is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Kosovo.",
+    "family": "img:flag:xk",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Kosovo",
+      "Armenia",
+      "Eritrea",
+      "Luxembourg"
+    ],
+    "image": "/images/flags/xk.webp",
+    "imageAlt": "Flag of Kosovo",
+    "imageCredit": "Flags via Flagcdn"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which country is this flag?",
+    "answers": [
+      "Palestine",
+      "State of Palestine"
+    ],
+    "kind": "place",
+    "note": "The national flag of Palestine is the banner flown at the United Nations and at international sport; atlases treat it as the standard emblem of Palestine.",
+    "family": "img:flag:ps",
+    "subtype": "image-flag",
+    "topic": "Flags",
+    "choices": [
+      "Palestine",
+      "Spain",
+      "Bangladesh",
+      "France"
+    ],
+    "image": "/images/flags/ps.webp",
+    "imageAlt": "Flag of Palestine",
     "imageCredit": "Flags via Flagcdn"
   },
   {
@@ -2769,7 +6086,7 @@
       "Swans Reflecting Elephants",
       "The Lovers"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Persistence%20of%20Memory.jpg?width=800",
+    "image": "/images/art/the-persistence-of-memory.webp",
     "imageAlt": "Painting: The Persistence of Memory",
     "imageCredit": "Wikimedia Commons"
   },
@@ -2834,7 +6151,7 @@
       "The Weeping Woman",
       "Massacre in Korea"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/PicassoGuernica.jpg?width=800",
+    "image": "/images/art/guernica.webp",
     "imageAlt": "Painting: Guernica",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3174,7 +6491,7 @@
       "Les Demoiselles de la Seine",
       "Woman with Pears"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Les%20Demoiselles%20d%27Avignon.jpg?width=800",
+    "image": "/images/art/les-demoiselles-d-avignon.webp",
     "imageAlt": "Painting: Les Demoiselles d'Avignon",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3217,7 +6534,7 @@
       "The Oath of the Horatii",
       "Napoleon Crossing the Alps"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Jacques-Louis%20David%20-%20The%20Death%20of%20Marat%20-%20Google%20Cultural%20Institute%202.jpg?width=800",
+    "image": "/images/art/the-death-of-marat.webp",
     "imageAlt": "Painting: The Death of Marat",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3238,7 +6555,7 @@
       "American Gothic",
       "Early Sunday Morning"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Christina%27s%20World.jpg?width=800",
+    "image": "/images/art/christina-s-world.webp",
     "imageAlt": "Painting: Christina's World",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3301,7 +6618,7 @@
       "The Slave Ship",
       "Snow Storm"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Fighting%20Temeraire.jpg?width=800",
+    "image": "/images/art/the-fighting-temeraire.webp",
     "imageAlt": "Painting: The Fighting Temeraire",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3347,7 +6664,7 @@
       "The Surrender of Breda",
       "Vulcan's Forge"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Las%20Hilanderas%2C%20by%20Diego%20Vel%C3%A1zquez%2C%20from%20Prado%20in%20Google%20Earth.jpg?width=800",
+    "image": "/images/art/las-hilanderas.webp",
     "imageAlt": "Painting: Las Hilanderas",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3431,7 +6748,7 @@
       "The Yellow Christ",
       "Vision After the Sermon"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul%20Gauguin-D%27ou%20venons-nous.jpg?width=800",
+    "image": "/images/art/where-do-we-come-from--what-are-we--where-are-we-going.webp",
     "imageAlt": "Painting: Where Do We Come From? What Are We? Where Are We Going?",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3452,7 +6769,7 @@
       "The Snake Charmer",
       "Tiger in a Tropical Storm"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Sleeping%20Gypsy.jpg?width=800",
+    "image": "/images/art/the-sleeping-gypsy.webp",
     "imageAlt": "Painting: The Sleeping Gypsy",
     "imageCredit": "Wikimedia Commons"
   },
@@ -3474,9 +6791,898 @@
       "Brillo Boxes",
       "Whaam!"
     ],
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Campbells%20Soup%20Cans%202.jpg?width=800",
+    "image": "/images/art/campbell-s-soup-cans.webp",
     "imageAlt": "Painting: Campbell's Soup Cans",
     "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Nike"
+    ],
+    "kind": "text",
+    "note": "The Swoosh was drawn in 1971 by a Portland student, Carolyn Davidson, who was paid thirty-five dollars.",
+    "family": "img:brand:nike",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Nike",
+      "Adidas",
+      "Puma",
+      "Reebok"
+    ],
+    "image": "/images/brands/nike.webp",
+    "imageAlt": "Icon of Nike",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:nike:13.21.0:111111"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Adidas"
+    ],
+    "kind": "text",
+    "note": "The three-bar mountain is Adi Dassler's mark; the name stitches Adi and the first letters of Dassler.",
+    "family": "img:brand:adidas",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Adidas",
+      "Nike",
+      "Puma",
+      "Umbro"
+    ],
+    "image": "/images/brands/adidas.webp",
+    "imageAlt": "Icon of Adidas",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:adidas:13.21.0:000000"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "McDonald's",
+      "McDonalds"
+    ],
+    "kind": "text",
+    "note": "The Golden Arches began as the real parabolic beams of early restaurants, then became the M.",
+    "family": "img:brand:mcdonalds",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "McDonald's",
+      "Burger King",
+      "KFC",
+      "Wendy's"
+    ],
+    "image": "/images/brands/mcdonalds.webp",
+    "imageAlt": "Icon of McDonald's",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:mcdonalds:13.21.0:FBC817"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Apple"
+    ],
+    "kind": "text",
+    "note": "The bitten apple, in use since 1977, replaced a fiddly Newton-under-the-tree illustration nobody could read at small size.",
+    "family": "img:brand:apple",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Apple",
+      "Microsoft",
+      "IBM",
+      "Dell"
+    ],
+    "image": "/images/brands/apple.webp",
+    "imageAlt": "Icon of Apple",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:apple:13.21.0:000000"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Google"
+    ],
+    "kind": "text",
+    "note": "The four-colour G is the favicon of the search giant; the old serif wordmark was retired in 2015.",
+    "family": "img:brand:google",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Google",
+      "Bing",
+      "Yahoo",
+      "DuckDuckGo"
+    ],
+    "image": "/images/brands/google.webp",
+    "imageAlt": "Icon of Google",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:google:13.21.0:4285F4"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Amazon"
+    ],
+    "kind": "text",
+    "note": "The smile-arrow from a to z is the shop's app icon, a boast that it sells everything from A to Z.",
+    "family": "img:brand:amazon",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Amazon",
+      "eBay",
+      "Alibaba",
+      "Walmart"
+    ],
+    "image": "/images/brands/amazon.webp",
+    "imageAlt": "Icon of Amazon",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:amazon:13.21.0:FF9900"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "YouTube"
+    ],
+    "kind": "text",
+    "note": "A play button on a rounded red rectangle has meant online video since Google bought the site in 2006.",
+    "family": "img:brand:youtube",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "YouTube",
+      "Vimeo",
+      "Twitch",
+      "Dailymotion"
+    ],
+    "image": "/images/brands/youtube.webp",
+    "imageAlt": "Icon of YouTube",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:youtube:13.21.0:FF0000"
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Starbucks"
+    ],
+    "kind": "text",
+    "note": "The twin-tailed siren comes from a 16th-century Norse woodcut; the green version dates from 1987.",
+    "family": "img:brand:starbucks",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Starbucks",
+      "Costa",
+      "Pret A Manger",
+      "Dunkin'"
+    ],
+    "image": "/images/brands/starbucks.webp",
+    "imageAlt": "Icon of Starbucks",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:starbucks:13.21.0:006241"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Microsoft"
+    ],
+    "kind": "text",
+    "note": "The four-square window mark has stood for Windows and the parent company since a 2012 redesign.",
+    "family": "img:brand:microsoft",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Microsoft",
+      "Apple",
+      "Google",
+      "IBM"
+    ],
+    "image": "/images/brands/microsoft.webp",
+    "imageAlt": "Icon of Microsoft",
+    "imageCredit": "Wikimedia Commons",
+    "iconSource": "commons:Windows logo - 2021.svg"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Pepsi"
+    ],
+    "kind": "text",
+    "note": "The red, white, and blue globe has been restyled for decades; it began as a patriotic nod after the Second World War.",
+    "family": "img:brand:pepsi",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Pepsi",
+      "Coca-Cola",
+      "RC Cola",
+      "Fanta"
+    ],
+    "image": "/images/brands/pepsi.webp",
+    "imageAlt": "Icon of Pepsi",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:pepsi:9.21.0:2150A0"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "BMW"
+    ],
+    "kind": "text",
+    "note": "The roundel is often said to be a spinning propeller; BMW says it is simply Bavarian blue and white.",
+    "family": "img:brand:bmw",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "BMW",
+      "Mercedes-Benz",
+      "Audi",
+      "Volkswagen"
+    ],
+    "image": "/images/brands/bmw.webp",
+    "imageAlt": "Icon of BMW",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:bmw:13.21.0:0066B1"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Mercedes-Benz",
+      "Mercedes"
+    ],
+    "kind": "text",
+    "note": "The three-pointed star was meant to show engines on land, water, and air.",
+    "family": "img:brand:mercedes",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Mercedes-Benz",
+      "BMW",
+      "Audi",
+      "Lexus"
+    ],
+    "image": "/images/brands/mercedes.webp",
+    "imageAlt": "Icon of Mercedes-Benz",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:mercedes:13.21.0:242424"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "PlayStation"
+    ],
+    "kind": "text",
+    "note": "The overlapping P and S have badged Sony's console line since the original PlayStation launched in 1994.",
+    "family": "img:brand:playstation",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "PlayStation",
+      "Xbox",
+      "Nintendo",
+      "Sega"
+    ],
+    "image": "/images/brands/playstation.webp",
+    "imageAlt": "Icon of PlayStation",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:playstation:13.21.0:0070D1"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Netflix"
+    ],
+    "kind": "text",
+    "note": "The stacked red N replaced the old scrolling-film mark when the DVD-by-post firm became a streamer.",
+    "family": "img:brand:netflix",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Netflix",
+      "Disney+",
+      "HBO",
+      "Amazon Prime"
+    ],
+    "image": "/images/brands/netflix.webp",
+    "imageAlt": "Icon of Netflix",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:netflix:13.21.0:E50914"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Spotify"
+    ],
+    "kind": "text",
+    "note": "Three curved sound waves on green are the badge of the Swedish streaming service launched in 2008.",
+    "family": "img:brand:spotify",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Spotify",
+      "Apple Music",
+      "Deezer",
+      "Tidal"
+    ],
+    "image": "/images/brands/spotify.webp",
+    "imageAlt": "Icon of Spotify",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:spotify:13.21.0:1ED760"
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Instagram"
+    ],
+    "kind": "text",
+    "note": "A rounded camera with a rainbow gradient is the app icon Facebook kept after buying the photo network.",
+    "family": "img:brand:instagram",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Instagram",
+      "TikTok",
+      "Snapchat",
+      "Facebook"
+    ],
+    "image": "/images/brands/instagram.webp",
+    "imageAlt": "Icon of Instagram",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:instagram:13.21.0:FF0069"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Facebook",
+      "Meta"
+    ],
+    "kind": "text",
+    "note": "A lowercase f on blue is still the favicon, even after the parent company renamed itself Meta.",
+    "family": "img:brand:facebook",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Facebook",
+      "Instagram",
+      "Twitter",
+      "TikTok"
+    ],
+    "image": "/images/brands/facebook.webp",
+    "imageAlt": "Icon of Facebook",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:facebook:13.21.0:0866FF"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Twitter",
+      "X"
+    ],
+    "kind": "text",
+    "note": "The blue bird was the face of the network before the 2023 rebrand to X.",
+    "family": "img:brand:twitter",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Twitter",
+      "Facebook",
+      "Instagram",
+      "Threads"
+    ],
+    "image": "/images/brands/twitter.webp",
+    "imageAlt": "Icon of Twitter",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:twitter:9.21.0:1DA1F2"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Snapchat"
+    ],
+    "kind": "text",
+    "note": "A ghost on yellow stands for photos that vanish; Evan Spiegel's app made ephemeral sharing mainstream.",
+    "family": "img:brand:snapchat",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Snapchat",
+      "Instagram",
+      "TikTok",
+      "WhatsApp"
+    ],
+    "image": "/images/brands/snapchat.webp",
+    "imageAlt": "Icon of Snapchat",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:snapchat:13.21.0:FFFC00"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "TikTok"
+    ],
+    "kind": "text",
+    "note": "A stylised musical note is the badge of ByteDance's short-video app that ate the 2020s.",
+    "family": "img:brand:tiktok",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "TikTok",
+      "Instagram",
+      "YouTube",
+      "Snapchat"
+    ],
+    "image": "/images/brands/tiktok.webp",
+    "imageAlt": "Icon of TikTok",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:tiktok:13.21.0:000000"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Target"
+    ],
+    "kind": "text",
+    "note": "A red bullseye has marked the Minneapolis discounter since the 1960s, on stores and ads alike.",
+    "family": "img:brand:target",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Target",
+      "Walmart",
+      "Kmart",
+      "Costco"
+    ],
+    "image": "/images/brands/target.webp",
+    "imageAlt": "Icon of Target",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:target:13.21.0:CC0000"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Airbnb"
+    ],
+    "kind": "text",
+    "note": "The Bélo symbol is meant to look like a heart, a location pin, and a person at once.",
+    "family": "img:brand:airbnb",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Airbnb",
+      "Booking.com",
+      "Vrbo",
+      "Expedia"
+    ],
+    "image": "/images/brands/airbnb.webp",
+    "imageAlt": "Icon of Airbnb",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:airbnb:13.21.0:FF5A5F"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Shell"
+    ],
+    "kind": "text",
+    "note": "The pecten scallop has advertised the oil company since the 1900s, redrawn into today's red-and-yellow shell.",
+    "family": "img:brand:shell",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Shell",
+      "BP",
+      "Exxon",
+      "Total"
+    ],
+    "image": "/images/brands/shell.webp",
+    "imageAlt": "Icon of Shell",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:shell:13.21.0:FFD500"
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Wikipedia"
+    ],
+    "kind": "text",
+    "note": "A globe of puzzle pieces, some still missing, stands for a free encyclopaedia anyone can edit.",
+    "family": "img:brand:wikipedia",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Wikipedia",
+      "Britannica",
+      "Wiktionary",
+      "Encarta"
+    ],
+    "image": "/images/brands/wikipedia.webp",
+    "imageAlt": "Icon of Wikipedia",
+    "imageCredit": "Wikimedia Commons",
+    "iconSource": "commons:Wikipedia-logo-v2.svg"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Android"
+    ],
+    "kind": "text",
+    "note": "A little green robot, nicknamed Bugdroid, has stood for Google's phone OS since 2007.",
+    "family": "img:brand:android",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Android",
+      "iOS",
+      "Windows",
+      "HarmonyOS"
+    ],
+    "image": "/images/brands/android.webp",
+    "imageAlt": "Icon of Android",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:android:13.21.0:34A853"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Xbox"
+    ],
+    "kind": "text",
+    "note": "A sphere with a glowing X is the badge of Microsoft's console line, launched in 2001.",
+    "family": "img:brand:xbox",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Xbox",
+      "PlayStation",
+      "Nintendo",
+      "Sega"
+    ],
+    "image": "/images/brands/xbox.webp",
+    "imageAlt": "Icon of Xbox",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:xbox:9.21.0:107C10"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Volkswagen",
+      "VW"
+    ],
+    "kind": "text",
+    "note": "A V stacked on a W in a circle has badged the Wolfsburg people's car since the 1930s.",
+    "family": "img:brand:volkswagen",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Volkswagen",
+      "Audi",
+      "BMW",
+      "Mercedes-Benz"
+    ],
+    "image": "/images/brands/volkswagen.webp",
+    "imageAlt": "Icon of Volkswagen",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:volkswagen:13.21.0:151F5D"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Audi"
+    ],
+    "kind": "text",
+    "note": "Four interlocking rings stand for the four firms that merged into Auto Union, later Audi.",
+    "family": "img:brand:audi",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Audi",
+      "BMW",
+      "Mercedes-Benz",
+      "Volkswagen"
+    ],
+    "image": "/images/brands/audi.webp",
+    "imageAlt": "Icon of Audi",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:audi:13.21.0:BB0A30"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Tesla"
+    ],
+    "kind": "text",
+    "note": "A stylised T, read as a cross-section of an electric motor, is Elon Musk's car marque.",
+    "family": "img:brand:tesla",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Tesla",
+      "Rivian",
+      "Ford",
+      "BMW"
+    ],
+    "image": "/images/brands/tesla.webp",
+    "imageAlt": "Icon of Tesla",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:tesla:13.21.0:CC0000"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "GitHub"
+    ],
+    "kind": "text",
+    "note": "The Octocat — a cat with octopus arms — is the mascot of the Git host Microsoft bought in 2018.",
+    "family": "img:brand:github",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "GitHub",
+      "GitLab",
+      "Bitbucket",
+      "SourceForge"
+    ],
+    "image": "/images/brands/github.webp",
+    "imageAlt": "Icon of GitHub",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:github:13.21.0:181717"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Reddit"
+    ],
+    "kind": "text",
+    "note": "Snoo, an alien in a red spacesuit, has been the mascot of the link-and-forum site since 2005.",
+    "family": "img:brand:reddit",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Reddit",
+      "Twitter",
+      "Tumblr",
+      "Digg"
+    ],
+    "image": "/images/brands/reddit.webp",
+    "imageAlt": "Icon of Reddit",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:reddit:13.21.0:FF4500"
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Mastercard",
+      "MasterCard"
+    ],
+    "kind": "text",
+    "note": "Two overlapping red and yellow circles have marked the card network since the 1960s.",
+    "family": "img:brand:mastercard",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Mastercard",
+      "Visa",
+      "American Express",
+      "PayPal"
+    ],
+    "image": "/images/brands/mastercard.webp",
+    "imageAlt": "Icon of Mastercard",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:mastercard:13.21.0:EB001B"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Discord"
+    ],
+    "kind": "text",
+    "note": "A game-controller face, nicknamed Clyde, is the badge of the chat app that ate online gaming.",
+    "family": "img:brand:discord",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Discord",
+      "Slack",
+      "Teams",
+      "Skype"
+    ],
+    "image": "/images/brands/discord.webp",
+    "imageAlt": "Icon of Discord",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:discord:13.21.0:5865F2"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Twitch"
+    ],
+    "kind": "text",
+    "note": "A speech-bubble with a sideways smirk, the Glitch, is the icon of Amazon's live-streaming site.",
+    "family": "img:brand:twitch",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Twitch",
+      "YouTube",
+      "Kick",
+      "Facebook Gaming"
+    ],
+    "image": "/images/brands/twitch.webp",
+    "imageAlt": "Icon of Twitch",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:twitch:13.21.0:9146FF"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "WhatsApp"
+    ],
+    "kind": "text",
+    "note": "A phone in a speech bubble on green is the favicon of the messenger Facebook bought in 2014.",
+    "family": "img:brand:whatsapp",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "WhatsApp",
+      "Telegram",
+      "Signal",
+      "Messenger"
+    ],
+    "image": "/images/brands/whatsapp.webp",
+    "imageAlt": "Icon of WhatsApp",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:whatsapp:13.21.0:25D366"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Puma"
+    ],
+    "kind": "text",
+    "note": "A leaping big cat, drawn in 1968, is the mark Rudolf Dassler chose after splitting from Adidas.",
+    "family": "img:brand:puma",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Puma",
+      "Nike",
+      "Adidas",
+      "Reebok"
+    ],
+    "image": "/images/brands/puma.webp",
+    "imageAlt": "Icon of Puma",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:puma:13.21.0:242B2F"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Ferrari"
+    ],
+    "kind": "text",
+    "note": "The prancing horse was the badge of First World War ace Francesco Baracca, given to Enzo Ferrari.",
+    "family": "img:brand:ferrari",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Ferrari",
+      "Lamborghini",
+      "Porsche",
+      "Maserati"
+    ],
+    "image": "/images/brands/ferrari.webp",
+    "imageAlt": "Icon of Ferrari",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:ferrari:13.21.0:D40000"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Olympics",
+      "Olympic Games",
+      "IOC"
+    ],
+    "kind": "text",
+    "note": "Five interlocking rings for the inhabited continents, designed by Pierre de Coubertin in 1913.",
+    "family": "img:brand:olympics",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Olympics",
+      "FIFA",
+      "UEFA",
+      "Commonwealth Games"
+    ],
+    "image": "/images/brands/olympics.webp",
+    "imageAlt": "Icon of Olympics",
+    "imageCredit": "Wikimedia Commons",
+    "iconSource": "commons:Olympic rings without rims.svg"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Toyota"
+    ],
+    "kind": "text",
+    "note": "Three overlapping ovals are said to make a T, a steering wheel, and the hearts of customer and company.",
+    "family": "img:brand:toyota",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Toyota",
+      "Honda",
+      "Nissan",
+      "Hyundai"
+    ],
+    "image": "/images/brands/toyota.webp",
+    "imageAlt": "Icon of Toyota",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:toyota:13.21.0:EB0A1E"
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which brand is this?",
+    "answers": [
+      "Chevrolet",
+      "Chevy"
+    ],
+    "kind": "text",
+    "note": "The bowtie, registered in 1913, is often told as a pattern William Durant saw on wallpaper in Paris.",
+    "family": "img:brand:chevrolet",
+    "subtype": "image-brand",
+    "topic": "Brands",
+    "choices": [
+      "Chevrolet",
+      "Ford",
+      "Dodge",
+      "GMC"
+    ],
+    "image": "/images/brands/chevrolet.webp",
+    "imageAlt": "Icon of Chevrolet",
+    "imageCredit": "Simple Icons",
+    "iconSource": "simple:chevrolet:13.21.0:CD9834"
   },
   {
     "difficulty": 1,
@@ -3500,7 +7706,7 @@
     "scriptFont": "latin",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 1,
@@ -3524,7 +7730,7 @@
     "scriptFont": "latin",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 1,
@@ -3548,7 +7754,7 @@
     "scriptFont": "latin",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 1,
@@ -3572,7 +7778,7 @@
     "scriptFont": "latin",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 1,
@@ -3596,7 +7802,7 @@
     "scriptFont": "latin",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 1,
@@ -3620,7 +7826,7 @@
     "scriptFont": "latin",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 1,
@@ -3644,7 +7850,7 @@
     "scriptFont": "latin",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 1,
@@ -3668,7 +7874,7 @@
     "scriptFont": "latin",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 2,
@@ -3692,7 +7898,7 @@
     "scriptFont": "latin",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 2,
@@ -3716,7 +7922,7 @@
     "scriptFont": "latin",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 2,
@@ -3740,7 +7946,7 @@
     "scriptFont": "latin",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 2,
@@ -3764,7 +7970,7 @@
     "scriptFont": "latin",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 2,
@@ -3788,7 +7994,7 @@
     "scriptFont": "latin",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 2,
@@ -3812,7 +8018,7 @@
     "scriptFont": "latin",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 2,
@@ -3837,7 +8043,7 @@
     "scriptFont": "latin",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 2,
@@ -3861,7 +8067,7 @@
     "scriptFont": "latin",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 3,
@@ -3885,7 +8091,7 @@
     "scriptFont": "cyrillic",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 3,
@@ -3909,7 +8115,7 @@
     "scriptFont": "cyrillic",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 3,
@@ -3933,7 +8139,7 @@
     "scriptFont": "greek",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 3,
@@ -3957,7 +8163,7 @@
     "scriptFont": "cyrillic",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 3,
@@ -3981,7 +8187,7 @@
     "scriptFont": "cyrillic",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 3,
@@ -4005,7 +8211,7 @@
     "scriptFont": "cyrillic",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 3,
@@ -4029,7 +8235,7 @@
     "scriptFont": "cyrillic",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 3,
@@ -4053,7 +8259,7 @@
     "scriptFont": "cyrillic",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 4,
@@ -4077,7 +8283,7 @@
     "scriptFont": "arabic",
     "scriptDirection": "rtl",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 4,
@@ -4101,7 +8307,7 @@
     "scriptFont": "hebrew",
     "scriptDirection": "rtl",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 4,
@@ -4125,7 +8331,7 @@
     "scriptFont": "devanagari",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 4,
@@ -4149,7 +8355,7 @@
     "scriptFont": "thai",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 4,
@@ -4173,7 +8379,7 @@
     "scriptFont": "hangul",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 4,
@@ -4197,7 +8403,7 @@
     "scriptFont": "japanese",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 4,
@@ -4222,7 +8428,7 @@
     "scriptFont": "chinese",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 4,
@@ -4246,7 +8452,7 @@
     "scriptFont": "armenian",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 5,
@@ -4270,7 +8476,7 @@
     "scriptFont": "georgian",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 5,
@@ -4294,7 +8500,7 @@
     "scriptFont": "ethiopic",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 5,
@@ -4319,7 +8525,7 @@
     "scriptFont": "myanmar",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 5,
@@ -4344,7 +8550,7 @@
     "scriptFont": "khmer",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 5,
@@ -4368,7 +8574,7 @@
     "scriptFont": "tibetan",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 5,
@@ -4392,7 +8598,7 @@
     "scriptFont": "sinhala",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 5,
@@ -4416,7 +8622,7 @@
     "scriptFont": "lao",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
     "difficulty": 5,
@@ -4440,6 +8646,6 @@
     "scriptFont": "mongolian",
     "scriptDirection": "ltr",
     "imageAlt": "",
-    "imageCredit": "Phrase rendered for The Snug"
+    "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   }
 ]

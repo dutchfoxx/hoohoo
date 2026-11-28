@@ -1,0 +1,677 @@
+[
+  {
+    "difficulty": 1,
+    "prompt": "Who is the head of state of the United Kingdom, a constitutional monarch rather than an elected president?",
+    "answers": [
+      "Charles III",
+      "King Charles III",
+      "King Charles"
+    ],
+    "kind": "name",
+    "note": "He became king in 2022 on the death of Elizabeth II, the longest-reigning British monarch.",
+    "family": "pol:charles-iii",
+    "choices": [
+      "Charles III",
+      "William",
+      "Edward VII",
+      "George VI"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is the name of the official London residence of the UK Prime Minister?",
+    "answers": [
+      "10 Downing Street",
+      "Downing Street",
+      "Number 10"
+    ],
+    "kind": "place",
+    "note": "The terraced house has been the First Lord's residence since the 1730s; the black door is a tourist magnet.",
+    "family": "pol:downing-street",
+    "choices": [
+      "10 Downing Street",
+      "Buckingham Palace",
+      "Westminster Abbey",
+      "Scotland Yard"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which Washington building is both the workplace and home of the President of the United States?",
+    "answers": [
+      "White House",
+      "the White House"
+    ],
+    "kind": "place",
+    "note": "John Adams was the first president to sleep there; the West Wing and Oval Office came later.",
+    "family": "pol:white-house",
+    "choices": [
+      "White House",
+      "Capitol",
+      "Pentagon",
+      "Lincoln Memorial"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is the name of the military alliance founded in 1949 whose article 5 treats an attack on one member as an attack on all?",
+    "answers": [
+      "NATO",
+      "North Atlantic Treaty Organization"
+    ],
+    "kind": "text",
+    "note": "It was created to bind North America to Western Europe against the Soviet Union; Finland and Sweden joined after 2022.",
+    "family": "pol:nato",
+    "choices": [
+      "NATO",
+      "Warsaw Pact",
+      "United Nations",
+      "EU"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which New York complex is the headquarters of the United Nations?",
+    "answers": [
+      "United Nations Headquarters",
+      "UN Headquarters",
+      "UNHQ"
+    ],
+    "kind": "place",
+    "note": "The site on the East River is international territory, donated largely through John D. Rockefeller Jr.",
+    "family": "pol:un-hq",
+    "choices": [
+      "United Nations Headquarters",
+      "Pentagon",
+      "Capitol",
+      "White House"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What title is given to the elected head of government in the United Kingdom?",
+    "answers": [
+      "Prime Minister",
+      "PM"
+    ],
+    "kind": "text",
+    "note": "The office grew from the First Lord of the Treasury; unlike a president, the PM sits in Parliament.",
+    "family": "pol:prime-minister",
+    "choices": [
+      "Prime Minister",
+      "President",
+      "Speaker",
+      "Chancellor"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which US document, signed in 1776, announced the thirteen colonies' break from Britain?",
+    "answers": [
+      "Declaration of Independence"
+    ],
+    "kind": "text",
+    "note": "Jefferson's draft was adopted in Philadelphia on 4 July; the signed parchment is in the National Archives.",
+    "family": "pol:declaration",
+    "choices": [
+      "Declaration of Independence",
+      "Constitution",
+      "Bill of Rights",
+      "Gettysburg Address"
+    ]
+  },
+  {
+    "difficulty": 1,
+    "prompt": "What is the lower house of the United States Congress called?",
+    "answers": [
+      "House of Representatives",
+      "the House",
+      "House"
+    ],
+    "kind": "text",
+    "note": "Seats are apportioned by population; a full count is 435 voting members, plus non-voting delegates.",
+    "family": "pol:us-house",
+    "choices": [
+      "House of Representatives",
+      "Senate",
+      "Supreme Court",
+      "Cabinet"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "How many member states currently make up the United Nations?",
+    "answers": [
+      "193"
+    ],
+    "kind": "number",
+    "note": "South Sudan joined in 2011 as the 193rd; the Holy See and Palestine sit as observer states.",
+    "family": "pol:un-members",
+    "choices": [
+      "193",
+      "180",
+      "200",
+      "150"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is the name of the European Union's 27-country single market project that began as a coal and steel community?",
+    "answers": [
+      "European Union",
+      "EU",
+      "the EU"
+    ],
+    "kind": "text",
+    "note": "Brexit cut the UK out in 2020; the euro is the currency of most but not all members.",
+    "family": "pol:eu",
+    "choices": [
+      "European Union",
+      "NATO",
+      "Council of Europe",
+      "Schengen"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Paris palace is the official residence of the President of France?",
+    "answers": [
+      "Élysée Palace",
+      "Elysee Palace",
+      "the Élysée"
+    ],
+    "kind": "place",
+    "note": "The Faubourg Saint-Honoré mansion has housed French presidents since the Third Republic.",
+    "family": "pol:elysee",
+    "choices": [
+      "Élysée Palace",
+      "Versailles",
+      "Louvre",
+      "Hôtel Matignon"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What word describes drawing electoral districts to favour one party, named after a Massachusetts governor?",
+    "answers": [
+      "Gerrymandering",
+      "gerrymander"
+    ],
+    "kind": "text",
+    "note": "Elbridge Gerry's 1812 salamander-shaped district gave the cartoonist his pun.",
+    "family": "pol:gerrymander",
+    "choices": [
+      "Gerrymandering",
+      "Filibuster",
+      "Pork barrel",
+      "Logrolling"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which house of the UK Parliament is unelected and includes life peers and remaining hereditary peers?",
+    "answers": [
+      "House of Lords",
+      "the Lords"
+    ],
+    "kind": "text",
+    "note": "Reform in 1999 removed most hereditaries; bishops of the Church of England still sit as Lords Spiritual.",
+    "family": "pol:lords",
+    "choices": [
+      "House of Lords",
+      "House of Commons",
+      "Privy Council",
+      "Scottish Parliament"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What is the name of the US Senate tactic of talking a bill to death to block a vote?",
+    "answers": [
+      "Filibuster"
+    ],
+    "kind": "text",
+    "note": "Cloture now takes sixty votes in most cases; Strom Thurmond once spoke for more than twenty-four hours.",
+    "family": "pol:filibuster",
+    "choices": [
+      "Filibuster",
+      "Veto",
+      "Impeachment",
+      "Gerrymander"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which Moscow fortress is the official residence of the Russian president?",
+    "answers": [
+      "Kremlin",
+      "the Kremlin",
+      "Moscow Kremlin"
+    ],
+    "kind": "place",
+    "note": "The red-walled citadel has been a seat of power for tsars, Soviets, and the modern presidency.",
+    "family": "pol:kremlin",
+    "choices": [
+      "Kremlin",
+      "Winter Palace",
+      "Duma",
+      "Lubyanka"
+    ]
+  },
+  {
+    "difficulty": 2,
+    "prompt": "What are the five permanent members of the UN Security Council, each with a veto?",
+    "answers": [
+      "China, France, Russia, the United Kingdom, and the United States",
+      "P5",
+      "the P5"
+    ],
+    "kind": "text",
+    "note": "They are the victors of 1945; a single veto can kill a resolution even if the other fourteen agree.",
+    "family": "pol:p5",
+    "choices": [
+      "China, France, Russia, the United Kingdom, and the United States",
+      "G7",
+      "BRICS",
+      "NATO"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is the German federal parliament that sits in the Reichstag building in Berlin called?",
+    "answers": [
+      "Bundestag"
+    ],
+    "kind": "text",
+    "note": "Members are elected by mixed-member proportional representation; the Bundesrat represents the sixteen Länder.",
+    "family": "pol:bundestag",
+    "choices": [
+      "Bundestag",
+      "Bundesrat",
+      "Volkskammer",
+      "Nationalrat"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What electoral system, used for UK general elections, awards a seat to whoever wins the most votes in a constituency?",
+    "answers": [
+      "First past the post",
+      "FPTP",
+      "plurality voting"
+    ],
+    "kind": "text",
+    "note": "It tends to produce two-party politics; New Zealand dropped it for mixed-member proportional in the 1990s.",
+    "family": "pol:fptp",
+    "choices": [
+      "First past the post",
+      "Proportional representation",
+      "Two-round system",
+      "Alternative vote"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What process can remove a US president from office after the House impeaches and the Senate convicts?",
+    "answers": [
+      "Impeachment"
+    ],
+    "kind": "text",
+    "note": "Andrew Johnson, Bill Clinton, and Donald Trump were impeached; none was convicted in the Senate.",
+    "family": "pol:impeachment",
+    "choices": [
+      "Impeachment",
+      "Recall",
+      "Vote of no confidence",
+      "Filibuster"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What is the lower house of the Irish parliament called?",
+    "answers": [
+      "Dáil Éireann",
+      "Dail",
+      "the Dáil"
+    ],
+    "kind": "text",
+    "note": "TDs sit in Leinster House; the upper house is the Seanad.",
+    "family": "pol:dail",
+    "choices": [
+      "Dáil Éireann",
+      "Seanad",
+      "Stormont",
+      "Holyrood"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What Soviet reform slogan of the 1980s meant 'openness' under Mikhail Gorbachev?",
+    "answers": [
+      "Glasnost"
+    ],
+    "kind": "text",
+    "note": "Paired with perestroika, it loosened censorship and helped unwind the USSR.",
+    "family": "pol:glasnost",
+    "choices": [
+      "Glasnost",
+      "Perestroika",
+      "Détente",
+      "Collectivisation"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which 1814–15 conference redrew Europe after Napoleon and put Austria's Metternich at the centre of the map?",
+    "answers": [
+      "Congress of Vienna"
+    ],
+    "kind": "text",
+    "note": "It restored monarchies and created a balance of power that largely held until 1914.",
+    "family": "pol:vienna-congress",
+    "choices": [
+      "Congress of Vienna",
+      "Treaty of Versailles",
+      "Congress of Berlin",
+      "Peace of Utrecht"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What name is given to the five English-speaking intelligence partners: the US, UK, Canada, Australia, and New Zealand?",
+    "answers": [
+      "Five Eyes"
+    ],
+    "kind": "text",
+    "note": "The alliance grew out of Second World War signals sharing and the UKUSA Agreement.",
+    "family": "pol:five-eyes",
+    "choices": [
+      "Five Eyes",
+      "G7",
+      "AUKUS",
+      "Quad"
+    ]
+  },
+  {
+    "difficulty": 3,
+    "prompt": "What portmanteau names the United Kingdom's 2016 vote to leave the European Union?",
+    "answers": [
+      "Brexit"
+    ],
+    "kind": "text",
+    "note": "The referendum passed 52–48; the UK left the EU on 31 January 2020 after years of negotiation.",
+    "family": "pol:brexit",
+    "choices": [
+      "Brexit",
+      "Grexit",
+      "Frexit",
+      "Irexit"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What name is given to the US president's annual address to Congress on the condition of the country?",
+    "answers": [
+      "State of the Union",
+      "State of the Union Address"
+    ],
+    "kind": "text",
+    "note": "The Constitution requires information on the state of the Union; the speech is now a televised January ritual.",
+    "family": "pol:sotu",
+    "choices": [
+      "State of the Union",
+      "Inaugural address",
+      "Oval Office address",
+      "Gettysburg Address"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What Chinese Communist retreat of 1934–35 became the founding myth of Mao's leadership?",
+    "answers": [
+      "Long March"
+    ],
+    "kind": "text",
+    "note": "The Red Army walked thousands of kilometres from Jiangxi to Yan'an, a disaster recast as legend.",
+    "family": "pol:long-march",
+    "choices": [
+      "Long March",
+      "Cultural Revolution",
+      "Great Leap Forward",
+      "May Fourth"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What 1867 compromise created the dual monarchy of Austria-Hungary?",
+    "answers": [
+      "Ausgleich",
+      "Compromise of 1867"
+    ],
+    "kind": "text",
+    "note": "Hungary got its own parliament; foreign policy and the army stayed joint under Franz Joseph.",
+    "family": "pol:ausgleich",
+    "choices": [
+      "Ausgleich",
+      "Pragmatic Sanction",
+      "Dual Alliance",
+      "Treaty of Trianon"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What Cold War grouping of states, led in spirit by Tito, Nehru, and Nasser, refused to join NATO or the Warsaw Pact?",
+    "answers": [
+      "Non-Aligned Movement",
+      "NAM"
+    ],
+    "kind": "text",
+    "note": "The 1961 Belgrade conference named the club; many members still took aid from one superpower or the other.",
+    "family": "pol:nam",
+    "choices": [
+      "Non-Aligned Movement",
+      "Warsaw Pact",
+      "SEATO",
+      "Comecon"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What American essays of 1787–88, by Hamilton, Madison, and Jay, argued for ratifying the Constitution?",
+    "answers": [
+      "Federalist Papers",
+      "The Federalist"
+    ],
+    "kind": "text",
+    "note": "They remain the most cited commentary on the US founding; Madison's Number 10 warned against factions.",
+    "family": "pol:federalist",
+    "choices": [
+      "Federalist Papers",
+      "Common Sense",
+      "Bill of Rights",
+      "Articles of Confederation"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What British working-class movement of the 1830s–40s demanded universal male suffrage in the People's Charter?",
+    "answers": [
+      "Chartism",
+      "the Chartists"
+    ],
+    "kind": "text",
+    "note": "Petitions of millions were ignored; most of the six points later became ordinary UK law.",
+    "family": "pol:chartism",
+    "choices": [
+      "Chartism",
+      "Levellers",
+      "Suffragettes",
+      "Luddites"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "What title is given to Ireland's prime minister, literally meaning 'chief' or 'leader'?",
+    "answers": [
+      "Taoiseach"
+    ],
+    "kind": "text",
+    "note": "The office sits in Government Buildings in Dublin; the deputy is the Tánaiste.",
+    "family": "pol:taoiseach",
+    "choices": [
+      "Taoiseach",
+      "Tánaiste",
+      "President of Ireland",
+      "Ceann Comhairle"
+    ]
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which building on Capitol Hill in Washington houses both chambers of the United States Congress?",
+    "answers": [
+      "United States Capitol",
+      "Capitol",
+      "the Capitol"
+    ],
+    "kind": "place",
+    "note": "The dome was finished during the Civil War; the House and Senate wings sit on either side.",
+    "family": "pol:capitol",
+    "choices": [
+      "United States Capitol",
+      "White House",
+      "Supreme Court",
+      "Pentagon"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What 1878 treaty, later revised at Berlin, briefly created a large Bulgarian state after the Russo-Turkish War?",
+    "answers": [
+      "Treaty of San Stefano"
+    ],
+    "kind": "text",
+    "note": "The Great Powers feared a Russian client in the Balkans and cut Bulgaria down weeks later.",
+    "family": "pol:san-stefano",
+    "choices": [
+      "Treaty of San Stefano",
+      "Congress of Berlin",
+      "Treaty of Bucharest",
+      "Treaty of Sèvres"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What 1815 alliance of Britain, Austria, Prussia, and Russia underwrote the Vienna settlement?",
+    "answers": [
+      "Quadruple Alliance"
+    ],
+    "kind": "text",
+    "note": "France was later admitted, turning it into a pentarchy of conservative courts.",
+    "family": "pol:quadruple",
+    "choices": [
+      "Quadruple Alliance",
+      "Holy Alliance",
+      "Triple Alliance",
+      "Concert of Europe"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What Jackson-era American practice filled federal jobs with party loyalists, summed up as 'to the victor belong the spoils'?",
+    "answers": [
+      "Spoils system"
+    ],
+    "kind": "text",
+    "note": "Pendleton Act reform after Garfield's assassination began replacing it with competitive exams.",
+    "family": "pol:spoils",
+    "choices": [
+      "Spoils system",
+      "Gerrymandering",
+      "Filibuster",
+      "Pork barrel"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What 1916 secret deal divided Ottoman Arab lands into British and French spheres, contradicting promises of Arab independence?",
+    "answers": [
+      "Sykes–Picot Agreement",
+      "Sykes-Picot"
+    ],
+    "kind": "text",
+    "note": "Its map still haunts Middle Eastern politics; the Bolsheviks published it in 1917 to embarrass London and Paris.",
+    "family": "pol:sykes-picot",
+    "choices": [
+      "Sykes–Picot Agreement",
+      "Balfour Declaration",
+      "McMahon–Hussein",
+      "Treaty of Sèvres"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What South African policy of racial separation was dismantled in the early 1990s under F. W. de Klerk and Nelson Mandela?",
+    "answers": [
+      "Apartheid"
+    ],
+    "kind": "text",
+    "note": "The word is Afrikaans for apartness; the first democratic election in 1994 ended white-minority rule.",
+    "family": "pol:apartheid",
+    "choices": [
+      "Apartheid",
+      "Bantustan",
+      "Pass laws",
+      "Jim Crow"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What 1995 peace deal, initialled in Ohio, ended the Bosnian War and created two entities inside one state?",
+    "answers": [
+      "Dayton Agreement",
+      "Dayton Accords"
+    ],
+    "kind": "text",
+    "note": "Bosnia and Herzegovina was split into a Federation and Republika Srpska under a weak central roof.",
+    "family": "pol:dayton",
+    "choices": [
+      "Dayton Agreement",
+      "Good Friday Agreement",
+      "Camp David Accords",
+      "Oslo Accords"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What title is given to the presiding officer of the United States House of Representatives?",
+    "answers": [
+      "Speaker of the House",
+      "Speaker"
+    ],
+    "kind": "text",
+    "note": "Second in the presidential line of succession after the vice president; the House elects the speaker at the start of each Congress.",
+    "family": "pol:speaker",
+    "choices": [
+      "Speaker of the House",
+      "Majority Leader",
+      "President pro tempore",
+      "Whip"
+    ]
+  },
+  {
+    "difficulty": 5,
+    "prompt": "What 1962 US–Soviet crisis over nuclear missiles in Cuba is often called the closest the Cold War came to war?",
+    "answers": [
+      "Cuban Missile Crisis"
+    ],
+    "kind": "text",
+    "note": "A naval quarantine and a secret Jupiter-missile trade with Turkey let Khrushchev climb down.",
+    "family": "pol:cuba-crisis",
+    "choices": [
+      "Cuban Missile Crisis",
+      "Berlin Crisis",
+      "U-2 incident",
+      "Able Archer"
+    ]
+  }
+]

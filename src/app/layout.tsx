@@ -13,9 +13,9 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "The Snug",
+  title: "Who’s the hoohoo?",
   description:
-    "A pub quiz you answer by typing. Pick the subjects, the length, and how hard the round should be.",
+    "A quiz you answer by typing. Try not to be the hoohoo.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

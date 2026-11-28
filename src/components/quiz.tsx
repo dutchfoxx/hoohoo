@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent } from "react";
 import {
   ArrowRight,
+  Brain,
   Image as ImageIcon,
   LayoutGrid,
   Map,
@@ -16,9 +17,9 @@ import {
 } from "lucide-react";
 import bank from "@/data/questions.json";
 import { FunFact } from "@/components/fun-fact";
-import { HomeButton } from "@/components/home-button";
 import { LanguageMenu } from "@/components/language-menu";
 import { MapFigure, MediaCredit, preloadPicture } from "@/components/map-figure";
+import { PinMap } from "@/components/pin-map";
 import { SubjectChip } from "@/components/subject-chip";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -60,7 +61,8 @@ import {
 import { CATEGORY_ICONS, IMAGE_TOPIC_ICONS, MAP_TOPIC_ICONS } from "@/lib/subject-icons";
 
 const QUESTIONS = bank as Question[];
-const STORAGE_KEY = "the-snug-v5";
+const STORAGE_KEY = "whos-the-hoohoo-v1";
+const LEGACY_STORAGE_KEYS = ["last-orders-v1", "the-snug-v5"];
 const REVEAL_AUTO_ADVANCE_SECONDS = 10;
 
 const ROUND_LENGTHS = [10, 20, 30, 40, 50] as const;
@@ -68,6 +70,8 @@ const TIMERS: { seconds: TimerSeconds; label: string }[] = [
   { seconds: 0, label: "Off" },
   { seconds: 5, label: "5s" },
   { seconds: 10, label: "10s" },
+  { seconds: 15, label: "15s" },
+  { seconds: 20, label: "20s" },
 ];
 
 function snapRoundCount(count: number): number {
@@ -101,31 +105,53 @@ const DEFAULTS: RoundSettings = {
 function parseSettings(raw: string): RoundSettings | null {
   try {
     const value = JSON.parse(raw) as Partial<RoundSettings>;
-    const categories = (value.categories ?? [])
-      .map((category) => (String(category) === "Language" ? "Linguistics" : category))
-      .filter((category): category is Category =>
-        (GENERAL_CATEGORIES as readonly string[]).includes(category),
-      );
+    const renamed: Record<string, string> = {
+      Language: "Linguistics",
+      History: "History & Treaties",
+      Treaties: "History & Treaties",
+      Science: "Science & Astronomy",
+      Astronomy: "Science & Astronomy",
+    };
+    let categories = [
+      ...new Set((value.categories ?? []).map((category) => renamed[String(category)] ?? category)),
+    ].filter((category): category is Category =>
+      (GENERAL_CATEGORIES as readonly string[]).includes(category),
+    );
+    if (categories.length >= 14) {
+      categories = [...GENERAL_CATEGORIES];
+    }
     let imageTopics = (value.imageTopics ?? [])
       .map((topic) => (String(topic) === "Art" ? "Art pieces" : topic))
       .filter((topic): topic is ImageTopic =>
         (IMAGE_TOPICS as readonly string[]).includes(topic),
       );
-    if (imageTopics.length > 0) {
-      for (const topic of IMAGE_TOPICS) {
-        if (!imageTopics.includes(topic)) imageTopics = [...imageTopics, topic];
-      }
+    if (imageTopics.length >= 5) {
+      imageTopics = [...IMAGE_TOPICS];
     } else if (value.imageTopics === undefined) {
       imageTopics = [...IMAGE_TOPICS];
     }
-    const mapTopics = (value.mapTopics ?? []).filter((topic): topic is MapTopic =>
-      (MAP_TOPICS as readonly string[]).includes(topic),
-    );
+    let mapTopics = [
+      ...new Set(
+        (value.mapTopics ?? []).map((topic) =>
+          topic === "Rivers" || topic === "Lakes" ? "Rivers & Lakes" : topic,
+        ),
+      ),
+    ].filter((topic): topic is MapTopic => (MAP_TOPICS as readonly string[]).includes(topic));
+    if (mapTopics.length >= MAP_TOPICS.length - 1) {
+      mapTopics = [...MAP_TOPICS];
+    } else if (value.mapTopics === undefined) {
+      mapTopics = [...MAP_TOPICS];
+    }
     const count = Number(value.count);
     const minDifficulty = Number(value.minDifficulty);
     const maxDifficulty = Number(value.maxDifficulty);
     const timerSeconds: TimerSeconds =
-      value.timerSeconds === 5 || value.timerSeconds === 10 ? value.timerSeconds : 0;
+      value.timerSeconds === 5 ||
+      value.timerSeconds === 10 ||
+      value.timerSeconds === 15 ||
+      value.timerSeconds === 20
+        ? value.timerSeconds
+        : 0;
     const playMode: PlayMode = value.playMode === "multi" ? "multi" : "single";
     const roundCount = snapRoundCount(count);
     if (
@@ -185,7 +211,10 @@ function serverSettings(): RoundSettings {
 function readSettings(): RoundSettings {
   if (!loaded) {
     loaded = true;
-    const saved = window.localStorage.getItem(STORAGE_KEY);
+    const saved =
+      window.localStorage.getItem(STORAGE_KEY) ??
+      LEGACY_STORAGE_KEYS.map((key) => window.localStorage.getItem(key)).find(Boolean) ??
+      null;
     memory = saved ? (parseSettings(saved) ?? DEFAULTS) : DEFAULTS;
   }
   return memory;
@@ -203,16 +232,45 @@ function pointsOf(mark: Mark): number {
   });
 }
 
-function verdictCopy(mark: Mark): string {
-  const delta = formatSignedPoints(pointsOf(mark));
-  if (mark.status === "passed") return "Passed.";
-  if (mark.status === "timed") return "Time.";
-  if (mark.status === "close") return "Close.";
-  if (mark.status === "wrong") {
-    return mark.mode === "choice" ? `No (${delta}).` : "No.";
-  }
-  if (mark.via === "typo") return `Near enough — ${delta}.`;
-  return `Yes — ${delta}.`;
+function verdictPhrase(mark: Mark): string {
+  if (mark.status === "passed") return "You bottled it.";
+  if (mark.status === "timed") return "Too slow. Hoohoo.";
+  if (mark.status === "close") return "Hoohoo-adjacent.";
+  if (mark.status === "wrong") return "Hoohoo.";
+  if (mark.via === "typo") return "Near enough.";
+  return "Not a hoohoo.";
+}
+
+function VerdictPoints({ value }: { value: number }) {
+  const [shown, setShown] = useState(0);
+
+  useEffect(() => {
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduced || value === 0) {
+      setShown(value);
+      return;
+    }
+    let frame = 0;
+    const started = performance.now();
+    const tick = (now: number) => {
+      const t = Math.min(1, (now - started) / 680);
+      const eased = 1 - (1 - t) ** 3;
+      setShown(Math.round(value * eased));
+      if (t < 1) frame = requestAnimationFrame(tick);
+      else setShown(value);
+    };
+    frame = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(frame);
+  }, [value]);
+
+  if (value === 0) return null;
+  const label = shown === 0 ? (value > 0 ? "+0" : "0") : formatSignedPoints(shown);
+  return (
+    <span className={`verdict-points tabular-nums ${value > 0 ? "is-up" : "is-down"}`}>
+      {label}
+      <span className="verdict-points-unit">pts</span>
+    </span>
+  );
 }
 
 function tone(status: Mark["status"]): string {
@@ -224,6 +282,10 @@ function tone(status: Mark["status"]): string {
 
 function ptsLabel(value: number): string {
   return `${formatPoints(value)} pts`;
+}
+
+function isPinQuestion(question: Question): boolean {
+  return question.topic === "Pin the country";
 }
 
 const JACKPOT_STAKE = stakePoints(5, "type");
@@ -379,7 +441,8 @@ export function Quiz() {
     setIndex(index + 1);
     setDraft("");
     setRevealed(null);
-    setAnswerMode("type");
+    const next = round[index + 1];
+    setAnswerMode(next && isPinQuestion(next) ? "pin" : "type");
     setChoiceOptions([]);
   }
 
@@ -488,10 +551,22 @@ export function Quiz() {
     setMarks([]);
     setDraft("");
     setRevealed(null);
-    setAnswerMode("type");
+    setAnswerMode(dealt[0] && isPinQuestion(dealt[0]) ? "pin" : "type");
     setChoiceOptions([]);
     setMissedOnly(false);
     setScreen("play");
+  }
+
+  function gradePin(code: string, name: string) {
+    if (!question || revealed) return;
+    const target = (question.pinTarget ?? "").toUpperCase();
+    setRevealed({
+      question,
+      input: name,
+      status: code.toUpperCase() === target ? "correct" : "wrong",
+      mode: "pin",
+      matched: code,
+    });
   }
 
   function switchToChoices() {
@@ -549,11 +624,15 @@ export function Quiz() {
   return (
     <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col px-4 py-5 sm:px-6 sm:py-8">
       <header className="mb-4 flex items-center justify-between gap-3 sm:mb-5">
-        <h1 className="font-display text-[1.75rem] leading-none text-chalk sm:text-[2.35rem]">The Snug</h1>
-        <div className="flex items-center gap-3">
-          <HomeButton onClick={goHome} />
-          <LanguageMenu />
+        <div className="brand-mark">
+          <button type="button" className="brand-icon" aria-label="Home" onClick={goHome}>
+            <Brain className="size-5" strokeWidth={1.9} />
+          </button>
+          <h1 className="font-display min-w-0 text-[1.35rem] leading-[1.05] tracking-tight text-chalk sm:text-[2.05rem]">
+            Who’s the hoohoo?
+          </h1>
         </div>
+        <LanguageMenu />
       </header>
 
       {screen === "start" ? (
@@ -617,8 +696,33 @@ export function Quiz() {
             <h2 className="font-display mt-3 text-[1.375rem] leading-snug text-ink sm:mt-4 sm:text-[1.5rem]">
               {question.prompt}
             </h2>
-            {question.image ? <MapFigure src={question.image} /> : null}
-            {!revealed ? (
+            {isPinQuestion(question) && question.image ? (
+              <PinMap
+                src={question.image}
+                target={question.pinTarget ?? ""}
+                pickedCode={revealed?.matched}
+                disabled={Boolean(revealed)}
+                onPick={gradePin}
+              />
+            ) : question.image ? (
+              <MapFigure src={question.image} badge={question.topic === "Brands"} />
+            ) : null}
+            {!revealed && isPinQuestion(question) ? (
+              <div className="mt-4">
+                <p className="sr-only">
+                  A correct tap scores {typedStake} points.
+                </p>
+                <Button
+                  type="button"
+                  variant="outline"
+                  className="h-10 w-full gap-2 text-sm sm:h-11 sm:text-base"
+                  onClick={() => grade(true)}
+                >
+                  <SkipForward className="size-4 sm:size-5" />
+                  Pass ({ptsLabel(0)})
+                </Button>
+              </div>
+            ) : !revealed ? (
               answerMode === "type" ? (
                 <form onSubmit={onSubmit} className="mt-5">
                   <Label htmlFor="answer" className="sr-only">
@@ -746,7 +850,7 @@ export function Quiz() {
             )}
           </div>
         </section>
-        <MediaCredit text={question.imageCredit} />
+        {question.image ? <MediaCredit text={question.imageCredit} /> : null}
         </div>
       ) : null}
 
@@ -1068,9 +1172,6 @@ function Start({
           ? "No questions in this mix"
           : `${pool.toLocaleString("en-GB")} question${pool === 1 ? "" : "s"} in this mix`}
       </p>
-      <p className="picture-credit mt-0.5 text-right text-[0.6875rem] leading-snug tracking-wide text-ink-soft">
-        Maps: Natural Earth · Pictures: Wikimedia Commons, Flagcdn
-      </p>
     </div>
   );
 }
@@ -1080,10 +1181,15 @@ function Reveal({ mark }: { mark: Mark }) {
 
   return (
     <div className="rise border-t border-paper-edge pt-4" aria-live="polite">
-      <p className={`font-display text-lg sm:text-xl ${tone(mark.status)}`}>{verdictCopy(mark)}</p>
+      <p className={`font-display text-lg sm:text-xl ${tone(mark.status)}`}>
+        {verdictPhrase(mark)}
+        <VerdictPoints value={pointsOf(mark)} />
+      </p>
       <p className="mt-1.5 text-sm leading-snug text-ink sm:text-base">{answer}</p>
       {mark.input && mark.status !== "correct" ? (
-        <p className="mt-1 text-sm text-ink-soft">You wrote “{mark.input}”.</p>
+        <p className="mt-1 text-sm text-ink-soft">
+          You {mark.mode === "pin" ? "tapped" : "wrote"} “{mark.input}”.
+        </p>
       ) : null}
       <FunFact text={mark.question.note} />
     </div>
@@ -1140,7 +1246,7 @@ function Results({
           </button>
         </div>
         {visible.length === 0 ? (
-          <p className="mt-4 text-sm text-ink-soft">Nothing missed. The bar really is buying.</p>
+          <p className="mt-4 text-sm text-ink-soft">Nothing missed. Not a hoohoo in the room.</p>
         ) : (
           <ol className="mt-4 divide-y divide-paper-edge">
             {visible.map((mark) => (
@@ -1149,26 +1255,34 @@ function Results({
                   {subjectLine(mark.question)} · {difficultyLabel(mark.question.difficulty)}
                 </p>
                 <p className="mt-1 text-ink">{mark.question.prompt}</p>
-                {mark.question.image ? (
+                {isPinQuestion(mark.question) && mark.question.image ? (
                   <>
-                    <MapFigure src={mark.question.image} compact />
+                    <PinMap
+                      src={mark.question.image}
+                      target={mark.question.pinTarget ?? ""}
+                      pickedCode={mark.matched}
+                      disabled
+                      compact
+                    />
+                    <MediaCredit text={mark.question.imageCredit} />
+                  </>
+                ) : mark.question.image ? (
+                  <>
+                    <MapFigure
+                      src={mark.question.image}
+                      compact
+                      badge={mark.question.topic === "Brands"}
+                    />
                     <MediaCredit text={mark.question.imageCredit} />
                   </>
                 ) : null}
                 <p className={`mt-1 text-sm ${tone(mark.status)}`}>
-                  {mark.status === "passed"
-                    ? "Passed"
-                    : mark.status === "timed"
-                      ? "Time"
-                      : mark.status === "correct"
-                        ? `Yes (${formatSignedPoints(pointsOf(mark))})`
-                        : mark.status === "close"
-                          ? "Close"
-                          : mark.mode === "choice"
-                            ? `No (${formatSignedPoints(pointsOf(mark))})`
-                            : "No"}
-                  . {mark.question.answers[0]}
-                  {mark.input && mark.status !== "correct" ? ` You wrote “${mark.input}”.` : ""}
+                  {verdictPhrase(mark)}
+                  {pointsOf(mark) !== 0 ? ` · ${formatSignedPoints(pointsOf(mark))} pts` : ""}.{" "}
+                  {mark.question.answers[0]}
+                  {mark.input && mark.status !== "correct"
+                    ? ` You ${mark.mode === "pin" ? "tapped" : "wrote"} “${mark.input}”.`
+                    : ""}
                 </p>
                 <FunFact text={mark.question.note} />
               </li>
