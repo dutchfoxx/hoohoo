@@ -27,6 +27,9 @@ __pycache__/
 *.pyc
 scripts/.font-cache/
 scripts/source/*.geojson
+# Fetched at build time from the maps-assets git tag when absent locally
+/scripts/maps.tar.gz
+.cache/
 # Unpacked from scripts/maps.tar.gz
 /public/maps/*.svg
 
