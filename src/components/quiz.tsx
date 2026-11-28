@@ -858,6 +858,37 @@ const SETTING_LABEL =
 const SETTING_FIELD = "min-w-0 w-full flex-1 sm:max-w-[17.5rem] sm:ml-auto";
 const SECTION_TITLE = "font-display text-lg text-ink sm:text-xl";
 
+function thumbPosition(value: number, min: number, max: number): number {
+  if (max <= min) return 0;
+  return ((value - min) / (max - min)) * 100;
+}
+
+function SliderThumbLabels({
+  values,
+  min,
+  max,
+}: {
+  values: number[];
+  min: number;
+  max: number;
+}) {
+  const distinct =
+    values.length === 2 && values[0] === values[1] ? [values[0]] : values;
+  return (
+    <div className="pointer-events-none relative mt-1 h-4 w-full" aria-hidden>
+      {distinct.map((value, index) => (
+        <span
+          key={`${index}-${value}`}
+          className="absolute -translate-x-1/2 text-[0.6875rem] font-medium tabular-nums text-ink"
+          style={{ left: `${thumbPosition(value, min, max)}%` }}
+        >
+          {value}
+        </span>
+      ))}
+    </div>
+  );
+}
+
 function Start({
   settings,
   pool,
@@ -909,15 +940,9 @@ function Start({
                 }
               }}
               className="w-full"
-              aria-label="Difficulty range"
+              aria-label={`Difficulty ${low} to ${high}`}
             />
-            <div className="pointer-events-none flex justify-between px-0.5 text-[0.6875rem] tabular-nums text-ink-soft">
-              {Array.from({ length: MAX_DIFFICULTY }, (_, index) => (
-                <span key={index + 1} className="w-0 text-center">
-                  <span className="relative left-1/2 -translate-x-1/2">{index + 1}</span>
-                </span>
-              ))}
-            </div>
+            <SliderThumbLabels values={[low, high]} min={1} max={MAX_DIFFICULTY} />
           </div>
         </div>
 
@@ -934,15 +959,13 @@ function Start({
                 if (count) onSettings((current) => ({ ...current, count: snapRoundCount(count) }));
               }}
               className="w-full"
-              aria-label="Questions per round"
+              aria-label={`${snapRoundCount(settings.count)} questions per round`}
             />
-            <div className="pointer-events-none flex justify-between px-0.5 text-[0.6875rem] tabular-nums text-ink-soft">
-              {ROUND_LENGTHS.map((count) => (
-                <span key={count} className="w-0 text-center">
-                  <span className="relative left-1/2 -translate-x-1/2">{count}</span>
-                </span>
-              ))}
-            </div>
+            <SliderThumbLabels
+              values={[snapRoundCount(settings.count)]}
+              min={10}
+              max={50}
+            />
           </div>
         </div>
 
