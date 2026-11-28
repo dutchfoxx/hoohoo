@@ -9,7 +9,9 @@ from pathlib import Path
 from urllib.parse import quote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from brand_more import EXTRA as EXTRA_BRANDS, RECALIBRATE
 from flag_set import flag_rows
+from image_more import extra_art, extra_landmarks, extra_people
 
 BANK = Path(__file__).resolve().parent / "bank" / "images.json"
 WIKI = "Wikimedia Commons"
@@ -86,7 +88,7 @@ def people() -> list[dict]:
         (4, "Ibn Sina", ["Ibn Sina", "Avicenna"], ["Ibn Sina", "Al-Farabi", "Averroes", "Al-Kindi"], "Portrait of Avicenna on a silver vase.jpg", "Known in Latin as Avicenna, the Persian polymath's Canon of Medicine was a European textbook for centuries."),
         (4, "Hedy Lamarr", ["Hedy Lamarr", "Lamarr"], ["Hedy Lamarr", "Ingrid Bergman", "Greta Garbo", "Marlene Dietrich"], "Hedy Lamarr Publicity Photo for The Heavenly Body 1944.jpg", "The Hollywood star co-patented frequency-hopping spread spectrum, a cousin of the idea behind Wi-Fi."),
         (4, "James Baldwin", ["James Baldwin", "Baldwin"], ["James Baldwin", "Richard Wright", "Langston Hughes", "Ralph Ellison"], "James Baldwin 37 Allan Warren.jpg", "The Harlem essayist of The Fire Next Time wrote about race and sexuality from Paris as much as New York."),
-        (4, "Emmy Noether", ["Emmy Noether", "Noether"], ["Emmy Noether", "Sophie Germain", "Sofia Kovalevskaya", "Amalie Emmy"], "Emmy Noether (1882-1935).jpg", "Her theorem linking symmetries to conservation laws is a pillar of modern physics; Göttingen long refused her a proper post."),
+        (4, "Emmy Noether", ["Emmy Noether", "Noether"], ["Emmy Noether", "Sophie Germain", "Sofia Kovalevskaya", "Maryam Mirzakhani"], "Emmy Noether (1882-1935).jpg", "Her theorem linking symmetries to conservation laws is a pillar of modern physics; Göttingen long refused her a proper post."),
         (4, "Frederick Douglass", ["Frederick Douglass", "Douglass"], ["Frederick Douglass", "Booker T. Washington", "W. E. B. Du Bois", "Sojourner Truth"], "Frederick Douglass (circa 1879).jpg", "The escaped slave became the 19th century's most photographed American and a fierce abolitionist orator."),
         (5, "Søren Kierkegaard", ["Søren Kierkegaard", "Kierkegaard"], ["Søren Kierkegaard", "Friedrich Nietzsche", "Arthur Schopenhauer", "G. W. F. Hegel"], "Kierkegaard.jpg", "The Danish thinker of Either/Or and Fear and Trembling is often called the first existentialist."),
         (5, "Sei Shōnagon", ["Sei Shōnagon", "Shōnagon", "Sei Shonagon"], ["Sei Shōnagon", "Murasaki Shikibu", "Izumi Shikibu", "Ono no Komachi"], "Sei Shonagon.jpg", "A Heian court lady, she wrote The Pillow Book, a miscellany of lists, gossip, and razor observation."),
@@ -237,7 +239,7 @@ def art() -> list[dict]:
         (4, "Whistler's Mother", ["Whistler's Mother", "Arrangement in Grey and Black No. 1"], ["Whistler's Mother", "American Gothic", "Portrait of Madame X", "Arrangement in Grey and Black No. 2"], "Whistlers Mother high res.jpg", "Whistler insisted it was an arrangement in grey and black; the world insisted on calling it his mother."),
         (4, "The Death of Marat", ["The Death of Marat"], ["The Death of Marat", "The Death of Socrates", "The Oath of the Horatii", "Napoleon Crossing the Alps"], "Jacques-Louis David - The Death of Marat - Google Cultural Institute 2.jpg", "David painted the murdered revolutionary in his bath as a Jacobin Pietà, the letter from Charlotte Corday still in his hand."),
         (4, "Christina's World", ["Christina's World"], ["Christina's World", "Nighthawks", "American Gothic", "Early Sunday Morning"], "Christina's World.jpg", "Wyeth's neighbour Anna Christina Olson crawls through a Maine field toward a grey house; she had a degenerative disease."),
-        (4, "The Arnolfini? skip", ["The Tower of Babel"], ["The Tower of Babel", "The Hunters in the Snow", "Netherlandish Proverbs", "The Census at Bethlehem"], "Pieter Bruegel the Elder - The Tower of Babel (Vienna) - Google Art Project - edited.jpg", "Bruegel's unfinished ziggurat is Rome's Colosseum recast as Genesis pride, busy with tiny labourers."),
+        (4, "The Tower of Babel", ["The Tower of Babel"], ["The Tower of Babel", "The Hunters in the Snow", "Netherlandish Proverbs", "The Census at Bethlehem"], "Pieter Bruegel the Elder - The Tower of Babel (Vienna) - Google Art Project - edited.jpg", "Bruegel's unfinished ziggurat is Rome's Colosseum recast as Genesis pride, busy with tiny labourers."),
         (4, "Olympia", ["Olympia"], ["Olympia", "Venus of Urbino", "The Birth of Venus", "Grande Odalisque"], "Edouard Manet - Olympia - Google Art Project.jpg", "Manet's 1863 nude stares back; the black cat and orchid made a Titian pose into a Paris scandal."),
         (4, "The Fighting Temeraire", ["The Fighting Temeraire"], ["The Fighting Temeraire", "Rain, Steam and Speed", "The Slave Ship", "Snow Storm"], "The Fighting Temeraire.jpg", "Turner towed the veteran of Trafalgar to the breaker's yard in a blaze of sunset, sail giving way to steam."),
         (5, "The Ghent Altarpiece", ["Ghent Altarpiece", "The Adoration of the Mystic Lamb", "Het Lam Gods"], ["Ghent Altarpiece", "Isenheim Altarpiece", "Portinari Altarpiece", "Beaune Altarpiece"], "Lamgods open.jpg", "Van Eyck's polyptych has been stolen, split, and copied more than almost any work; the Just Judges panel is still missing."),
@@ -272,6 +274,7 @@ def art() -> list[dict]:
 
 
 SIMPLE_ICONS = "Simple Icons"
+CREDIT = SIMPLE_ICONS
 
 
 def brands() -> list[dict]:
@@ -333,6 +336,27 @@ def brands() -> list[dict]:
             f"/images/brands/{slug}.webp",
             f"Icon of {answers[0]}",
             credit,
+            "image-brand",
+        )
+        item["iconSource"] = icon_source
+        out.append(item)
+    for item in out:
+        slug = str(item["family"]).rsplit(":", 1)[-1]
+        if slug in RECALIBRATE:
+            item["difficulty"] = RECALIBRATE[slug]
+    for difficulty, answers, choices, slug, icon_source, note in EXTRA_BRANDS:
+        item = card(
+            difficulty,
+            "Brands",
+            "Which brand is this?",
+            answers,
+            "text",
+            note,
+            f"img:brand:{slug}",
+            choices,
+            f"/images/brands/{slug}.webp",
+            f"Icon of {answers[0]}",
+            CREDIT,
             "image-brand",
         )
         item["iconSource"] = icon_source
@@ -443,7 +467,17 @@ def keep_local_image(item: dict) -> None:
 
 
 def main() -> None:
-    items = people() + landmarks() + flags() + art() + brands() + languages()
+    items = (
+        people()
+        + extra_people()
+        + landmarks()
+        + extra_landmarks()
+        + flags()
+        + art()
+        + extra_art()
+        + brands()
+        + languages()
+    )
     for item in items:
         keep_local_image(item)
     BANK.write_text(json.dumps(items, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

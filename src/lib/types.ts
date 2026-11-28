@@ -35,11 +35,12 @@ export const MAP_TOPICS = [
   "Rivers & Lakes",
   "Pin the country",
   "Pin the capital",
+  "Geographic features",
 ] as const;
 
 export const MAP_TOPIC_ROWS: readonly (readonly (typeof MAP_TOPICS)[number][])[] = [
   ["Countries", "Outlines", "Capitals", "Rivers & Lakes"],
-  ["Pin the country", "Pin the capital"],
+  ["Pin the country", "Pin the capital", "Geographic features"],
 ];
 
 export const CATEGORIES = [...GENERAL_CATEGORIES, "Images", "Maps"] as const;

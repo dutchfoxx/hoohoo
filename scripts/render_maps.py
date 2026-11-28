@@ -31,6 +31,14 @@ FILES = {
         "ne_50m_populated_places.geojson",
         "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_populated_places.geojson",
     ),
+    "regions": (
+        "ne_10m_geography_regions_polys.geojson",
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_geography_regions_polys.geojson",
+    ),
+    "marine": (
+        "ne_10m_geography_marine_polys.geojson",
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_geography_marine_polys.geojson",
+    ),
 }
 
 # Lon/lat boxes that read as a continent, not a tight country crop.
@@ -79,6 +87,8 @@ RIVER = "#8d3542"
 LAKE = "#8a6a32"
 MARKER = "#8d3542"
 INK = "#1d1a15"
+SEA = "#3d6b8a"
+SEA_EDGE = "#1d3d52"
 
 
 def load_layer(key: str) -> list[dict]:
@@ -742,6 +752,33 @@ def render_pin(countries: list[dict], continent: str) -> str:
     return svg("".join(body) + "".join(hits), PIN_WIDTH, PIN_HEIGHT)
 
 
+def render_feature(countries: list[dict], hits: list[dict], marine: bool) -> str:
+    boxes = [box for box in (feature_bbox(feature) for feature in hits) if box]
+    if not boxes:
+        raise SystemExit("Geographical feature has no extent")
+    raw = union_bbox(boxes)
+    if raw[2] - raw[0] > 200:
+        raise SystemExit("Geographical feature crosses the antimeridian")
+    box = context_box(expand(raw, 1.5), 12)
+    proj = Projector(box)
+    body = land_path(countries, box, proj)
+    polys: list[list[list[list[float]]]] = []
+    for feature in hits:
+        polys.extend(polygons(feature["geometry"]))
+    drawing = path_polygons(polys, proj, clip=expand(box, 1))
+    if not drawing:
+        raise SystemExit("Geographical feature drew nothing")
+    if marine:
+        fill, stroke, width = SEA, SEA_EDGE, "1.6"
+    else:
+        fill, stroke, width = FOCUS, FOCUS_EDGE, "2.2"
+    body += (
+        f'<path fill="{fill}" stroke="{stroke}" stroke-width="{width}" stroke-linejoin="round" '
+        f'fill-rule="evenodd" d="{drawing}"/>'
+    )
+    return svg(body)
+
+
 def render_spec(spec: dict, layers: dict[str, list[dict]]) -> str:
     kind = spec["type"]
     if kind == "silhouette":
@@ -769,6 +806,15 @@ def render_spec(spec: dict, layers: dict[str, list[dict]]) -> str:
             spec["country"],
             spec.get("also") or [],
         )
+    if kind == "feature":
+        from geo_features import index_features
+
+        layer = spec["layer"]
+        source = layers["marine"] if layer == "marine" else layers["regions"]
+        hits = index_features(source, layer).get(str(spec["name"]).casefold())
+        if not hits:
+            raise SystemExit(f"No geometry for feature {spec['name']!r}")
+        return render_feature(layers["countries"], hits, layer == "marine")
     raise SystemExit(f"Unknown map type {kind}")
 
 

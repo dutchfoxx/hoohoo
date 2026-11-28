@@ -11,6 +11,7 @@ import urllib.request
 
 USER_AGENT = "whos-the-hoohoo/1.0 (quiz image fetch)"
 API = "https://commons.wikimedia.org/w/api.php"
+WIKI_API = "https://en.wikipedia.org/w/api.php"
 TIMEOUT = 60
 _LAST_CALL = 0.0
 MIN_GAP_S = 1.0
@@ -25,11 +26,11 @@ def _throttle() -> None:
     _LAST_CALL = time.monotonic()
 
 
-def _api(params: dict) -> dict:
+def _api(params: dict, endpoint: str = API) -> dict:
     last_error: Exception | None = None
     for attempt in range(6):
         _throttle()
-        url = API + "?" + urllib.parse.urlencode({**params, "format": "json"})
+        url = endpoint + "?" + urllib.parse.urlencode({**params, "format": "json"})
         request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
         try:
             with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
@@ -94,6 +95,47 @@ def download_bytes(filename: str, *, max_width: int = 800) -> bytes:
     if not direct:
         raise RuntimeError(f"No download URL for {filename}")
 
+    _throttle()
+    request = urllib.request.Request(direct, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
+        return response.read()
+
+
+def _summary_image(title: str) -> str:
+    slug = urllib.parse.quote(title.replace(" ", "_"), safe="()_%")
+    url = f"https://en.wikipedia.org/api/rest_v1/page/summary/{slug}"
+    _throttle()
+    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    try:
+        with urllib.request.urlopen(request, timeout=TIMEOUT) as response:
+            data = json.loads(response.read().decode("utf-8"))
+    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, json.JSONDecodeError):
+        return ""
+    image = data.get("originalimage") or data.get("thumbnail") or {}
+    return str(image.get("source") or "")
+
+
+def wiki_lead_bytes(title: str, *, max_width: int = 800) -> bytes:
+    """Lead picture of an English Wikipedia article, via the page thumbnail."""
+    data = _api(
+        {
+            "action": "query",
+            "titles": title,
+            "redirects": "1",
+            "prop": "pageimages",
+            "piprop": "thumbnail",
+            "pithumbsize": str(max_width),
+        },
+        WIKI_API,
+    )
+    page = next(iter(data["query"]["pages"].values()))
+    direct = ""
+    if "missing" not in page and "thumbnail" in page:
+        direct = page["thumbnail"]["source"]
+    if not direct:
+        direct = _summary_image(title)
+    if not direct:
+        raise FileNotFoundError(f"Wikipedia article has no lead image: {title}")
     _throttle()
     request = urllib.request.Request(direct, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(request, timeout=TIMEOUT) as response:

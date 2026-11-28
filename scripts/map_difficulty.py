@@ -177,12 +177,7 @@ COUNTRY = {
     "SUR": 4,
     "TLS": 4,
     "BRN": 4,
-    "MNG": 3,
     "MUS": 4,
-    "LBY": 3,
-    "JOR": 3,
-    "ARM": 3,
-    "GEO": 3,
     "AND": 5,
     "MCO": 5,
     "LIE": 5,
@@ -210,7 +205,6 @@ COUNTRY = {
     "DMA": 5,
     "BRB": 5,
     "BHS": 4,
-    "BLZ": 4,
     "IOT": 5,
     "FLK": 5,
 }
@@ -541,7 +535,6 @@ LAKE = {
     "Hongze Lake": 4,
     "Lake Poyang": 4,
     "Lake Tai": 4,
-    "Lake Geneva": 2,
 }
 
 

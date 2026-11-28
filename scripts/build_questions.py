@@ -48,6 +48,7 @@ MAP_TOPICS = {
     "Rivers & Lakes",
     "Pin the country",
     "Pin the capital",
+    "Geographic features",
 }
 MAX_DIFFICULTY = 5
 GENERAL_MINIMUM = 500

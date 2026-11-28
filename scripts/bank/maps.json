@@ -26365,5 +26365,2619 @@
       "type": "lake",
       "name": "Lake Assal"
     }
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Sahara",
+      "Sahara Desert",
+      "The Sahara"
+    ],
+    "kind": "place",
+    "note": "The Sahara is the largest hot desert on Earth, stretching from the Atlantic to the Red Sea across North Africa.",
+    "family": "maps:feature:sahara",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Sahara",
+      "Taklamakan",
+      "Syrian Desert",
+      "Thar Desert"
+    ],
+    "image": "/maps/feature-sahara.svg",
+    "imageAlt": "Map with Sahara highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Sahara"
+    }
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Alps",
+      "The Alps",
+      "Alpes",
+      "Alpen"
+    ],
+    "kind": "place",
+    "note": "The Alps arc from France to Slovenia; Mont Blanc is the highest summit, on the French-Italian border.",
+    "family": "maps:feature:alps",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Alps",
+      "Caucasus Mountains",
+      "Pamir Mountains",
+      "Zagros Mountains"
+    ],
+    "image": "/maps/feature-alps.svg",
+    "imageAlt": "Map with Alps highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Alps"
+    }
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Himalayas",
+      "Himalaya",
+      "The Himalayas"
+    ],
+    "kind": "place",
+    "note": "The Himalayas hold Everest and the rest of the world's highest peaks, between the Tibetan Plateau and the Indian plains.",
+    "family": "maps:feature:himalayas",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Himalayas",
+      "Altai Mountains",
+      "Ural Mountains",
+      "Atlas Mountains"
+    ],
+    "image": "/maps/feature-himalayas.svg",
+    "imageAlt": "Map with Himalayas highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Himalayas"
+    }
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Andes",
+      "The Andes"
+    ],
+    "kind": "place",
+    "note": "The Andes run the length of western South America and are the longest continental mountain chain on Earth.",
+    "family": "maps:feature:andes",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Andes",
+      "Harz",
+      "Pamir Mountains",
+      "Caucasus Mountains"
+    ],
+    "image": "/maps/feature-andes.svg",
+    "imageAlt": "Map with Andes highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Andes"
+    }
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Rocky Mountains",
+      "Rockies",
+      "The Rockies"
+    ],
+    "kind": "place",
+    "note": "The Rockies form the eastern edge of the American Cordillera, from New Mexico up into Canada.",
+    "family": "maps:feature:rocky-mountains",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Rocky Mountains",
+      "Pamir Mountains",
+      "Karakoram",
+      "Hindu Kush"
+    ],
+    "image": "/maps/feature-rocky-mountains.svg",
+    "imageAlt": "Map with Rocky Mountains highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Rocky Mountains"
+    }
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Mediterranean Sea",
+      "Mediterranean",
+      "The Mediterranean",
+      "Méditerranée",
+      "Mittelmeer"
+    ],
+    "kind": "place",
+    "note": "The Mediterranean sits between Europe, Africa, and Asia and has been a highway of empires since antiquity.",
+    "family": "maps:feature:mediterranean-sea",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Mediterranean Sea",
+      "Black Sea",
+      "South China Sea",
+      "Baltic Sea"
+    ],
+    "image": "/maps/feature-mediterranean-sea.svg",
+    "imageAlt": "Map with Mediterranean Sea highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Mediterranean Sea"
+    }
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Amazon Basin",
+      "Amazon",
+      "The Amazon",
+      "Amazon rainforest"
+    ],
+    "kind": "place",
+    "note": "The Amazon Basin drains the world's largest rainforest, mostly in Brazil but shared with eight other countries.",
+    "family": "maps:feature:amazon-basin",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Amazon Basin",
+      "Atacama Desert",
+      "Yucatán Peninsula",
+      "Appalachian Mountains"
+    ],
+    "image": "/maps/feature-amazon-basin.svg",
+    "imageAlt": "Map with Amazon Basin highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Amazon basin"
+    }
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Arabian Peninsula",
+      "Arabia"
+    ],
+    "kind": "place",
+    "note": "The Arabian Peninsula holds the Empty Quarter and is bordered by the Red Sea, the Persian Gulf, and the Arabian Sea.",
+    "family": "maps:feature:arabian-peninsula",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Arabian Peninsula",
+      "Crimean Peninsula",
+      "Florida",
+      "Scandinavia"
+    ],
+    "image": "/maps/feature-arabian-peninsula.svg",
+    "imageAlt": "Map with Arabian Peninsula highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Arabian Peninsula"
+    }
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Iberian Peninsula",
+      "Iberia",
+      "Péninsule Ibérique"
+    ],
+    "kind": "place",
+    "note": "Spain and Portugal share the Iberian Peninsula, cut off from the rest of Europe by the Pyrenees.",
+    "family": "maps:feature:iberian-peninsula",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Iberian Peninsula",
+      "Yucatán Peninsula",
+      "Korean Peninsula",
+      "Baja California"
+    ],
+    "image": "/maps/feature-iberian-peninsula.svg",
+    "imageAlt": "Map with Iberian Peninsula highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Iberian Peninsula"
+    }
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "English Channel",
+      "The Channel",
+      "La Manche",
+      "Ärmelkanal"
+    ],
+    "kind": "place",
+    "note": "The English Channel is the narrow sea between southern England and northern France, and the route of countless invasions and swims.",
+    "family": "maps:feature:english-channel",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "English Channel",
+      "Strait of Malacca",
+      "Strait of Gibraltar",
+      "Bosporus"
+    ],
+    "image": "/maps/feature-english-channel.svg",
+    "imageAlt": "Map with English Channel highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "English Channel"
+    }
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Strait of Gibraltar",
+      "Gibraltar",
+      "Straits of Gibraltar"
+    ],
+    "kind": "place",
+    "note": "The Strait of Gibraltar is the gate between the Atlantic and the Mediterranean, only about fourteen kilometres wide at its narrowest.",
+    "family": "maps:feature:strait-of-gibraltar",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Strait of Gibraltar",
+      "Strait of Magellan",
+      "Strait of Malacca",
+      "Davis Strait"
+    ],
+    "image": "/maps/feature-strait-of-gibraltar.svg",
+    "imageAlt": "Map with Strait of Gibraltar highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Strait of Gibraltar"
+    }
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Scandinavia",
+      "Scandinavian Peninsula"
+    ],
+    "kind": "place",
+    "note": "The Scandinavian Peninsula is Norway and Sweden, with the mountains of the Scandes along its spine.",
+    "family": "maps:feature:scandinavia",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Scandinavia",
+      "Arabian Peninsula",
+      "Balkans",
+      "Malay Peninsula"
+    ],
+    "image": "/maps/feature-scandinavia.svg",
+    "imageAlt": "Map with Scandinavia highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Scandinavia"
+    }
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "North Sea",
+      "Mer du Nord",
+      "Nordsee"
+    ],
+    "kind": "place",
+    "note": "The North Sea sits between Britain, Scandinavia, and the Low Countries and has been an oil and fishing ground for generations.",
+    "family": "maps:feature:north-sea",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "North Sea",
+      "Irish Sea",
+      "Red Sea",
+      "Adriatic Sea"
+    ],
+    "image": "/maps/feature-north-sea.svg",
+    "imageAlt": "Map with North Sea highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "North Sea"
+    }
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Red Sea",
+      "Mer Rouge"
+    ],
+    "kind": "place",
+    "note": "The Red Sea is a long rift between Africa and Arabia, linked to the Mediterranean by the Suez Canal.",
+    "family": "maps:feature:red-sea",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Red Sea",
+      "Black Sea",
+      "North Sea",
+      "Mediterranean Sea"
+    ],
+    "image": "/maps/feature-red-sea.svg",
+    "imageAlt": "Map with Red Sea highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Red Sea"
+    }
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Black Sea",
+      "Mer Noire",
+      "Schwarzes Meer"
+    ],
+    "kind": "place",
+    "note": "The Black Sea is nearly enclosed, with the Bosporus as its narrow outlet toward the Mediterranean.",
+    "family": "maps:feature:black-sea",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Black Sea",
+      "Adriatic Sea",
+      "Aegean Sea",
+      "Sea of Okhotsk"
+    ],
+    "image": "/maps/feature-black-sea.svg",
+    "imageAlt": "Map with Black Sea highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Black Sea"
+    }
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Gulf of Mexico",
+      "Golfo de México"
+    ],
+    "kind": "place",
+    "note": "The Gulf of Mexico is the Atlantic's great pocket between the United States, Mexico, and Cuba.",
+    "family": "maps:feature:gulf-of-mexico",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Gulf of Mexico",
+      "Gulf of Guinea",
+      "Bay of Bengal",
+      "Persian Gulf"
+    ],
+    "image": "/maps/feature-gulf-of-mexico.svg",
+    "imageAlt": "Map with Gulf of Mexico highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Gulf of Mexico"
+    }
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Florida",
+      "Florida Peninsula"
+    ],
+    "kind": "place",
+    "note": "Florida is a low limestone peninsula between the Gulf of Mexico and the Atlantic, famous for the Everglades at its southern tip.",
+    "family": "maps:feature:florida",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Florida",
+      "Korean Peninsula",
+      "Arabian Peninsula",
+      "Balkans"
+    ],
+    "image": "/maps/feature-florida.svg",
+    "imageAlt": "Map with Florida highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Florida"
+    }
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Hawaiian Islands",
+      "Hawaii"
+    ],
+    "kind": "place",
+    "note": "The Hawaiian Islands are a volcanic chain in the middle of the Pacific, formed as the plate slid over a hotspot.",
+    "family": "maps:feature:hawaiian-islands",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Hawaiian Islands",
+      "Bab-el-Mandeb",
+      "Sea of Okhotsk",
+      "Florida"
+    ],
+    "image": "/maps/feature-hawaiian-islands.svg",
+    "imageAlt": "Map with Hawaiian Islands highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Hawaiian Islands"
+    }
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Ural Mountains",
+      "Urals",
+      "The Urals"
+    ],
+    "kind": "place",
+    "note": "The Urals are the conventional line between Europe and Asia, running from the Arctic down toward Kazakhstan.",
+    "family": "maps:feature:ural-mountains",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Ural Mountains",
+      "Zagros Mountains",
+      "Tian Shan",
+      "Vosges"
+    ],
+    "image": "/maps/feature-ural-mountains.svg",
+    "imageAlt": "Map with Ural Mountains highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Ural Mountains"
+    }
+  },
+  {
+    "difficulty": 1,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Pyrenees",
+      "Pyrénées",
+      "The Pyrenees"
+    ],
+    "kind": "place",
+    "note": "The Pyrenees wall off the Iberian Peninsula from France, with Andorra tucked in a high valley.",
+    "family": "maps:feature:pyrenees",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Pyrenees",
+      "Great Dividing Range",
+      "Harz",
+      "Dinaric Alps"
+    ],
+    "image": "/maps/feature-pyrenees.svg",
+    "imageAlt": "Map with Pyrenees highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Pyrenees"
+    }
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Baltic Sea",
+      "Baltic",
+      "Mer Baltique",
+      "Ostsee"
+    ],
+    "kind": "place",
+    "note": "The Baltic is a brackish inland sea of northern Europe, fresher in the Gulf of Bothnia where rivers dilute it.",
+    "family": "maps:feature:baltic-sea",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Baltic Sea",
+      "Caribbean Sea",
+      "Irish Sea",
+      "Caspian Sea"
+    ],
+    "image": "/maps/feature-baltic-sea.svg",
+    "imageAlt": "Map with Baltic Sea highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Baltic Sea"
+    }
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Nile Delta",
+      "The Nile Delta"
+    ],
+    "kind": "place",
+    "note": "The Nile Delta is the fertile fan where the river meets the Mediterranean, and the historic breadbasket of Egypt.",
+    "family": "maps:feature:nile-delta",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Nile Delta",
+      "Great Rift Valley",
+      "Persian Gulf",
+      "Davis Strait"
+    ],
+    "image": "/maps/feature-nile-delta.svg",
+    "imageAlt": "Map with Nile Delta highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Nile Delta"
+    }
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Atlas Mountains",
+      "Atlas",
+      "The Atlas"
+    ],
+    "kind": "place",
+    "note": "The Atlas Mountains run through Morocco, Algeria, and Tunisia, separating the Mediterranean coast from the Sahara.",
+    "family": "maps:feature:atlas-mountains",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Atlas Mountains",
+      "Scandinavian Mountains",
+      "Pyrenees",
+      "Harz"
+    ],
+    "image": "/maps/feature-atlas-mountains.svg",
+    "imageAlt": "Map with Atlas Mountains highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Atlas Mountains"
+    }
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Caribbean Sea",
+      "Caribbean"
+    ],
+    "kind": "place",
+    "note": "The Caribbean Sea lies between the Antilles, Central America, and the north coast of South America.",
+    "family": "maps:feature:caribbean-sea",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Caribbean Sea",
+      "Mediterranean Sea",
+      "Black Sea",
+      "North Sea"
+    ],
+    "image": "/maps/feature-caribbean-sea.svg",
+    "imageAlt": "Map with Caribbean Sea highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Caribbean Sea"
+    }
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Persian Gulf",
+      "The Gulf",
+      "Arabian Gulf"
+    ],
+    "kind": "place",
+    "note": "The Persian Gulf is the shallow oil-rich sea between Iran and the Arabian Peninsula, exiting through the Strait of Hormuz.",
+    "family": "maps:feature:persian-gulf",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Persian Gulf",
+      "Bay of Biscay",
+      "Hudson Bay",
+      "Gulf of Carpentaria"
+    ],
+    "image": "/maps/feature-persian-gulf.svg",
+    "imageAlt": "Map with Persian Gulf highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Persian Gulf"
+    }
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "South China Sea"
+    ],
+    "kind": "place",
+    "note": "The South China Sea is the busy, disputed water between China, the Philippines, Vietnam, and Borneo.",
+    "family": "maps:feature:south-china-sea",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "South China Sea",
+      "Black Sea",
+      "Caspian Sea",
+      "Irish Sea"
+    ],
+    "image": "/maps/feature-south-china-sea.svg",
+    "imageAlt": "Map with South China Sea highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "South China Sea"
+    }
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Bay of Bengal"
+    ],
+    "kind": "place",
+    "note": "The Bay of Bengal is the huge northeastern arm of the Indian Ocean, fed by the Ganges and the Brahmaputra.",
+    "family": "maps:feature:bay-of-bengal",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Bay of Bengal",
+      "Gulf of Guinea",
+      "Bay of Biscay",
+      "Gulf of Mexico"
+    ],
+    "image": "/maps/feature-bay-of-bengal.svg",
+    "imageAlt": "Map with Bay of Bengal highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Bay of Bengal"
+    }
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Caucasus Mountains",
+      "Caucasus",
+      "The Caucasus"
+    ],
+    "kind": "place",
+    "note": "The Caucasus runs between the Black Sea and the Caspian and is often taken as a border of Europe and Asia.",
+    "family": "maps:feature:caucasus-mountains",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Caucasus Mountains",
+      "Tatra Mountains",
+      "Tibesti Mountains",
+      "Himalayas"
+    ],
+    "image": "/maps/feature-caucasus-mountains.svg",
+    "imageAlt": "Map with Caucasus Mountains highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Caucasus Mountains"
+    }
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Appalachian Mountains",
+      "Appalachians",
+      "The Appalachians"
+    ],
+    "kind": "place",
+    "note": "The Appalachians are an old, worn range in eastern North America, much lower than the Rockies.",
+    "family": "maps:feature:appalachian-mountains",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Appalachian Mountains",
+      "Ethiopian Highlands",
+      "Rocky Mountains",
+      "Tian Shan"
+    ],
+    "image": "/maps/feature-appalachian-mountains.svg",
+    "imageAlt": "Map with Appalachian Mountains highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Appalachian Mountains"
+    }
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Gobi Desert",
+      "Gobi",
+      "The Gobi"
+    ],
+    "kind": "place",
+    "note": "The Gobi is a cold desert of gravel and rock across southern Mongolia and northern China, not a sea of dunes.",
+    "family": "maps:feature:gobi-desert",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Gobi Desert",
+      "Thar Desert",
+      "Syrian Desert",
+      "Rub' al Khali"
+    ],
+    "image": "/maps/feature-gobi-desert.svg",
+    "imageAlt": "Map with Gobi Desert highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Gobi Desert"
+    }
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Kalahari Desert",
+      "Kalahari",
+      "The Kalahari"
+    ],
+    "kind": "place",
+    "note": "The Kalahari covers much of Botswana and spills into Namibia and South Africa; parts of it still support seasonal grass.",
+    "family": "maps:feature:kalahari-desert",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Kalahari Desert",
+      "Karakum Desert",
+      "Sahara",
+      "Gobi Desert"
+    ],
+    "image": "/maps/feature-kalahari-desert.svg",
+    "imageAlt": "Map with Kalahari Desert highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Kalahari Desert"
+    }
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Tibetan Plateau",
+      "Tibet",
+      "Roof of the World"
+    ],
+    "kind": "place",
+    "note": "The Tibetan Plateau is the highest and largest plateau on Earth, often called the roof of the world.",
+    "family": "maps:feature:tibetan-plateau",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Tibetan Plateau",
+      "Massif Central",
+      "Altiplano",
+      "Deccan Plateau"
+    ],
+    "image": "/maps/feature-tibetan-plateau.svg",
+    "imageAlt": "Map with Tibetan Plateau highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Tibetan Plateau"
+    }
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "British Isles"
+    ],
+    "kind": "place",
+    "note": "The British Isles are the archipelago of Great Britain, Ireland, and the smaller islands around them.",
+    "family": "maps:feature:british-isles",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "British Isles",
+      "Bay of Biscay",
+      "Appalachian Mountains",
+      "Drake Passage"
+    ],
+    "image": "/maps/feature-british-isles.svg",
+    "imageAlt": "Map with British Isles highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "British Isles"
+    }
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Canary Islands",
+      "Canaries"
+    ],
+    "kind": "place",
+    "note": "The Canary Islands are Spanish volcanic islands off northwest Africa, named for dogs rather than the birds.",
+    "family": "maps:feature:canary-islands",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Canary Islands",
+      "Iberian Peninsula",
+      "Vosges",
+      "Bay of Biscay"
+    ],
+    "image": "/maps/feature-canary-islands.svg",
+    "imageAlt": "Map with Canary Islands highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Canary Islands"
+    }
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Balkans",
+      "Balkan Peninsula"
+    ],
+    "kind": "place",
+    "note": "The Balkan Peninsula is the mountainous southeast of Europe, from the Adriatic across to the Black Sea.",
+    "family": "maps:feature:balkans",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Balkans",
+      "Iberian Peninsula",
+      "Malay Peninsula",
+      "Baja California"
+    ],
+    "image": "/maps/feature-balkans.svg",
+    "imageAlt": "Map with Balkans highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Balkans"
+    }
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Korean Peninsula"
+    ],
+    "kind": "place",
+    "note": "The Korean Peninsula juts south from China toward Japan, divided since the mid-twentieth century.",
+    "family": "maps:feature:korean-peninsula",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Korean Peninsula",
+      "Horn of Africa",
+      "Iberian Peninsula",
+      "Florida"
+    ],
+    "image": "/maps/feature-korean-peninsula.svg",
+    "imageAlt": "Map with Korean Peninsula highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Korean Peninsula"
+    }
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Ardennes"
+    ],
+    "kind": "place",
+    "note": "The Ardennes are the forested hills shared by Belgium, Luxembourg, France, and a corner of Germany.",
+    "family": "maps:feature:ardennes",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Ardennes",
+      "Vosges",
+      "Tian Shan",
+      "Rocky Mountains"
+    ],
+    "image": "/maps/feature-ardennes.svg",
+    "imageAlt": "Map with Ardennes highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Ardennes"
+    }
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Crimean Peninsula",
+      "Crimea"
+    ],
+    "kind": "place",
+    "note": "Crimea hangs into the Black Sea from Ukraine, linked to the mainland by the narrow Isthmus of Perekop.",
+    "family": "maps:feature:crimean-peninsula",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Crimean Peninsula",
+      "Horn of Africa",
+      "Florida",
+      "Iberian Peninsula"
+    ],
+    "image": "/maps/feature-crimean-peninsula.svg",
+    "imageAlt": "Map with Crimean Peninsula highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Crimean Peninsula"
+    }
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Isthmus of Panama",
+      "Panama Isthmus"
+    ],
+    "kind": "place",
+    "note": "The Isthmus of Panama is the thin land bridge between the Americas, cut by the canal that joins the oceans.",
+    "family": "maps:feature:isthmus-of-panama",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Isthmus of Panama",
+      "Crimean Peninsula",
+      "Hawaiian Islands",
+      "Deccan Plateau"
+    ],
+    "image": "/maps/feature-isthmus-of-panama.svg",
+    "imageAlt": "Map with Isthmus of Panama highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Isthmus of Panama"
+    }
+  },
+  {
+    "difficulty": 2,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Aegean Sea",
+      "Aegean"
+    ],
+    "kind": "place",
+    "note": "The Aegean is the island-scattered sea between Greece and Turkey, the setting of much of classical myth.",
+    "family": "maps:feature:aegean-sea",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Aegean Sea",
+      "Red Sea",
+      "North Sea",
+      "Black Sea"
+    ],
+    "image": "/maps/feature-aegean-sea.svg",
+    "imageAlt": "Map with Aegean Sea highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Aegean Sea"
+    }
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Strait of Malacca",
+      "Malacca Strait"
+    ],
+    "kind": "place",
+    "note": "The Strait of Malacca is the shipping bottleneck between the Malay Peninsula and Sumatra, on the way from Europe to East Asia.",
+    "family": "maps:feature:strait-of-malacca",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Strait of Malacca",
+      "Bosporus",
+      "English Channel",
+      "Davis Strait"
+    ],
+    "image": "/maps/feature-strait-of-malacca.svg",
+    "imageAlt": "Map with Strait of Malacca highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Strait of Malacca"
+    }
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Bosporus",
+      "Bosphorus",
+      "Bosphore"
+    ],
+    "kind": "place",
+    "note": "The Bosporus is the narrow strait through Istanbul that joins the Black Sea to the Sea of Marmara.",
+    "family": "maps:feature:bosporus",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Bosporus",
+      "Bab-el-Mandeb",
+      "Davis Strait",
+      "English Channel"
+    ],
+    "image": "/maps/feature-bosporus.svg",
+    "imageAlt": "Map with Bosporus highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Bosporus"
+    }
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Strait of Magellan",
+      "Magellan Strait"
+    ],
+    "kind": "place",
+    "note": "The Strait of Magellan threads between mainland South America and Tierra del Fuego, a stormy alternative to Cape Horn.",
+    "family": "maps:feature:strait-of-magellan",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Strait of Magellan",
+      "Strait of Gibraltar",
+      "Davis Strait",
+      "Strait of Malacca"
+    ],
+    "image": "/maps/feature-strait-of-magellan.svg",
+    "imageAlt": "Map with Strait of Magellan highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Strait of Magellan"
+    }
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Drake Passage"
+    ],
+    "kind": "place",
+    "note": "The Drake Passage is the violent stretch of ocean between Cape Horn and Antarctica, named for the Elizabethan sailor.",
+    "family": "maps:feature:drake-passage",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Drake Passage",
+      "Strait of Gibraltar",
+      "Bosporus",
+      "English Channel"
+    ],
+    "image": "/maps/feature-drake-passage.svg",
+    "imageAlt": "Map with Drake Passage highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Drake Passage"
+    }
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Adriatic Sea",
+      "Adriatic"
+    ],
+    "kind": "place",
+    "note": "The Adriatic is the long arm of the Mediterranean between Italy and the Balkans, with Venice at its northern end.",
+    "family": "maps:feature:adriatic-sea",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Adriatic Sea",
+      "North Sea",
+      "Aegean Sea",
+      "Mediterranean Sea"
+    ],
+    "image": "/maps/feature-adriatic-sea.svg",
+    "imageAlt": "Map with Adriatic Sea highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Adriatic Sea"
+    }
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Irish Sea"
+    ],
+    "kind": "place",
+    "note": "The Irish Sea separates Ireland from Great Britain, with the Isle of Man in the middle.",
+    "family": "maps:feature:irish-sea",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Irish Sea",
+      "North Sea",
+      "Adriatic Sea",
+      "Caspian Sea"
+    ],
+    "image": "/maps/feature-irish-sea.svg",
+    "imageAlt": "Map with Irish Sea highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Irish Sea"
+    }
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Bay of Biscay",
+      "Golfe de Gascogne"
+    ],
+    "kind": "place",
+    "note": "The Bay of Biscay is the Atlantic bite between western France and northern Spain, notorious for its storms.",
+    "family": "maps:feature:bay-of-biscay",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Bay of Biscay",
+      "Bay of Bengal",
+      "Gulf of Guinea",
+      "Hudson Bay"
+    ],
+    "image": "/maps/feature-bay-of-biscay.svg",
+    "imageAlt": "Map with Bay of Biscay highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Bay of Biscay"
+    }
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Gulf of Guinea"
+    ],
+    "kind": "place",
+    "note": "The Gulf of Guinea is the great inward curve of West Africa, from Côte d'Ivoire around to Gabon.",
+    "family": "maps:feature:gulf-of-guinea",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Gulf of Guinea",
+      "Bay of Bengal",
+      "Gulf of Carpentaria",
+      "Gulf of Mexico"
+    ],
+    "image": "/maps/feature-gulf-of-guinea.svg",
+    "imageAlt": "Map with Gulf of Guinea highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Gulf of Guinea"
+    }
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Hudson Bay"
+    ],
+    "kind": "place",
+    "note": "Hudson Bay is the huge inland sea of northern Canada, ice-covered for much of the year.",
+    "family": "maps:feature:hudson-bay",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Hudson Bay",
+      "Gulf of Guinea",
+      "Bay of Bengal",
+      "Persian Gulf"
+    ],
+    "image": "/maps/feature-hudson-bay.svg",
+    "imageAlt": "Map with Hudson Bay highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Hudson Bay"
+    }
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Caspian Sea",
+      "Caspian"
+    ],
+    "kind": "place",
+    "note": "The Caspian is the world's largest inland body of water, a salty lake between Europe and Asia despite the name.",
+    "family": "maps:feature:caspian-sea",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Caspian Sea",
+      "Aegean Sea",
+      "Sea of Okhotsk",
+      "North Sea"
+    ],
+    "image": "/maps/feature-caspian-sea.svg",
+    "imageAlt": "Map with Caspian Sea highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Caspian Sea"
+    }
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Deccan Plateau",
+      "Deccan"
+    ],
+    "kind": "place",
+    "note": "The Deccan is the great lava plateau of peninsular India, south of the Narmada river.",
+    "family": "maps:feature:deccan-plateau",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Deccan Plateau",
+      "Altiplano",
+      "Tibetan Plateau",
+      "Massif Central"
+    ],
+    "image": "/maps/feature-deccan-plateau.svg",
+    "imageAlt": "Map with Deccan Plateau highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Deccan Plateau"
+    }
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Ethiopian Highlands"
+    ],
+    "kind": "place",
+    "note": "The Ethiopian Highlands are a rugged volcanic massif split by the Rift, and the source of the Blue Nile.",
+    "family": "maps:feature:ethiopian-highlands",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Ethiopian Highlands",
+      "Pamir Mountains",
+      "Vosges",
+      "Appalachian Mountains"
+    ],
+    "image": "/maps/feature-ethiopian-highlands.svg",
+    "imageAlt": "Map with Ethiopian Highlands highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Ethiopian Highlands"
+    }
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Hindu Kush"
+    ],
+    "kind": "place",
+    "note": "The Hindu Kush runs through Afghanistan and northern Pakistan, a western neighbour of the Himalayas.",
+    "family": "maps:feature:hindu-kush",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Hindu Kush",
+      "Rif",
+      "Scandinavian Mountains",
+      "Pamir Mountains"
+    ],
+    "image": "/maps/feature-hindu-kush.svg",
+    "imageAlt": "Map with Hindu Kush highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Hindu Kush"
+    }
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Kamchatka Peninsula",
+      "Kamchatka"
+    ],
+    "kind": "place",
+    "note": "Kamchatka is Russia's far-eastern peninsula of volcanoes, sticking into the Pacific opposite Alaska.",
+    "family": "maps:feature:kamchatka-peninsula",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Kamchatka Peninsula",
+      "Iberian Peninsula",
+      "Korean Peninsula",
+      "Florida"
+    ],
+    "image": "/maps/feature-kamchatka-peninsula.svg",
+    "imageAlt": "Map with Kamchatka Peninsula highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Kamchatka Peninsula"
+    }
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Malay Peninsula"
+    ],
+    "kind": "place",
+    "note": "The Malay Peninsula runs from Thailand down to Singapore, with the Strait of Malacca on its western side.",
+    "family": "maps:feature:malay-peninsula",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Malay Peninsula",
+      "Yucatán Peninsula",
+      "Crimean Peninsula",
+      "Arabian Peninsula"
+    ],
+    "image": "/maps/feature-malay-peninsula.svg",
+    "imageAlt": "Map with Malay Peninsula highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Malay Peninsula"
+    }
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Horn of Africa",
+      "The Horn of Africa"
+    ],
+    "kind": "place",
+    "note": "The Horn of Africa is the Somali peninsula that juts into the Arabian Sea, opposite Yemen.",
+    "family": "maps:feature:horn-of-africa",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Horn of Africa",
+      "Balkans",
+      "Yucatán Peninsula",
+      "Iberian Peninsula"
+    ],
+    "image": "/maps/feature-horn-of-africa.svg",
+    "imageAlt": "Map with Horn of Africa highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "horn of Africa"
+    }
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Baja California",
+      "Baja California Peninsula"
+    ],
+    "kind": "place",
+    "note": "Baja California is the long Mexican peninsula west of the Gulf of California, arid and mountainous.",
+    "family": "maps:feature:baja-california",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Baja California",
+      "Malay Peninsula",
+      "Yucatán Peninsula",
+      "Iberian Peninsula"
+    ],
+    "image": "/maps/feature-baja-california.svg",
+    "imageAlt": "Map with Baja California highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Baja California Peninsula"
+    }
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Yucatán Peninsula",
+      "Yucatán",
+      "Yucatan"
+    ],
+    "kind": "place",
+    "note": "The Yucatán is the flat limestone shelf of southeastern Mexico, pitted with cenotes and Maya cities.",
+    "family": "maps:feature:yucatan-peninsula",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Yucatán Peninsula",
+      "Arabian Peninsula",
+      "Kamchatka Peninsula",
+      "Iberian Peninsula"
+    ],
+    "image": "/maps/feature-yucatan-peninsula.svg",
+    "imageAlt": "Map with Yucatán Peninsula highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Yucatan Peninsula"
+    }
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Serengeti"
+    ],
+    "kind": "place",
+    "note": "The Serengeti is the East African plain of the great migration, mostly in Tanzania and spilling into Kenya's Maasai Mara.",
+    "family": "maps:feature:serengeti",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Serengeti",
+      "Sahel",
+      "Pampas",
+      "West Siberian Plain"
+    ],
+    "image": "/maps/feature-serengeti.svg",
+    "imageAlt": "Map with Serengeti highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Serengeti"
+    }
+  },
+  {
+    "difficulty": 3,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Great Rift Valley",
+      "Rift Valley",
+      "East African Rift"
+    ],
+    "kind": "place",
+    "note": "The Great Rift Valley is the long tear in the Earth's crust from the Middle East down through East Africa.",
+    "family": "maps:feature:great-rift-valley",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Great Rift Valley",
+      "British Isles",
+      "Yucatán Peninsula",
+      "Tian Shan"
+    ],
+    "image": "/maps/feature-great-rift-valley.svg",
+    "imageAlt": "Map with Great Rift Valley highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Great Rift Valley"
+    }
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Carpathian Mountains",
+      "Carpathians",
+      "The Carpathians"
+    ],
+    "kind": "place",
+    "note": "The Carpathians hook through Central and Eastern Europe, a forested arc around the Hungarian plain.",
+    "family": "maps:feature:carpathian-mountains",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Carpathian Mountains",
+      "Jura Mountains",
+      "Rif",
+      "Appalachian Mountains"
+    ],
+    "image": "/maps/feature-carpathian-mountains.svg",
+    "imageAlt": "Map with Carpathian Mountains highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Carpathian Mountains"
+    }
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Zagros Mountains",
+      "Zagros"
+    ],
+    "kind": "place",
+    "note": "The Zagros run down western Iran, a folded range that has shaped Persian history and oil geology.",
+    "family": "maps:feature:zagros-mountains",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Zagros Mountains",
+      "Kunlun Mountains",
+      "Appalachian Mountains",
+      "Rocky Mountains"
+    ],
+    "image": "/maps/feature-zagros-mountains.svg",
+    "imageAlt": "Map with Zagros Mountains highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Zagros Mountains"
+    }
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Karakoram",
+      "Karakoram Range"
+    ],
+    "kind": "place",
+    "note": "The Karakoram holds K2 and a knot of the world's highest peaks where Pakistan, India, and China meet.",
+    "family": "maps:feature:karakoram",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Karakoram",
+      "Caucasus Mountains",
+      "Tian Shan",
+      "Pindus"
+    ],
+    "image": "/maps/feature-karakoram.svg",
+    "imageAlt": "Map with Karakoram highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Karakoram"
+    }
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Pamir Mountains",
+      "Pamirs",
+      "The Pamirs"
+    ],
+    "kind": "place",
+    "note": "The Pamirs are the high knot of Central Asia, sometimes called the roof of the world alongside Tibet.",
+    "family": "maps:feature:pamir-mountains",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Pamir Mountains",
+      "Rocky Mountains",
+      "Great Dividing Range",
+      "Appalachian Mountains"
+    ],
+    "image": "/maps/feature-pamir-mountains.svg",
+    "imageAlt": "Map with Pamir Mountains highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Pamir mountains"
+    }
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Altai Mountains",
+      "Altai"
+    ],
+    "kind": "place",
+    "note": "The Altai rise where Russia, China, Mongolia, and Kazakhstan meet, a range of gold, steppe, and Scythian graves.",
+    "family": "maps:feature:altai-mountains",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Altai Mountains",
+      "Great Dividing Range",
+      "Scandinavian Mountains",
+      "Ethiopian Highlands"
+    ],
+    "image": "/maps/feature-altai-mountains.svg",
+    "imageAlt": "Map with Altai Mountains highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Altai Mountains"
+    }
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Drakensberg"
+    ],
+    "kind": "place",
+    "note": "The Drakensberg is the high escarpment of South Africa and Lesotho, named for a dragon's ridge in Afrikaans and Dutch.",
+    "family": "maps:feature:drakensberg",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Drakensberg",
+      "Kunlun Mountains",
+      "Alps",
+      "Caucasus Mountains"
+    ],
+    "image": "/maps/feature-drakensberg.svg",
+    "imageAlt": "Map with Drakensberg highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Drakensberg"
+    }
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Great Dividing Range"
+    ],
+    "kind": "place",
+    "note": "The Great Dividing Range is Australia's eastern highland, separating the wet coast from the dry interior.",
+    "family": "maps:feature:great-dividing-range",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Great Dividing Range",
+      "Caucasus Mountains",
+      "Altai Mountains",
+      "Dinaric Alps"
+    ],
+    "image": "/maps/feature-great-dividing-range.svg",
+    "imageAlt": "Map with Great Dividing Range highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Great Dividing Range"
+    }
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Scandinavian Mountains",
+      "Scandes"
+    ],
+    "kind": "place",
+    "note": "The Scandinavian Mountains, or Scandes, are the spine of Norway and the Swedish border, older than the Alps.",
+    "family": "maps:feature:scandinavian-mountains",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Scandinavian Mountains",
+      "Karakoram",
+      "Drakensberg",
+      "Zagros Mountains"
+    ],
+    "image": "/maps/feature-scandinavian-mountains.svg",
+    "imageAlt": "Map with Scandinavian Mountains highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Scandinavian Mountains"
+    }
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Vosges",
+      "Vosges Mountains"
+    ],
+    "kind": "place",
+    "note": "The Vosges are the rounded, forested mountains of Alsace and Lorraine, facing the Black Forest across the Rhine.",
+    "family": "maps:feature:vosges",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Vosges",
+      "Rif",
+      "Atlas Mountains",
+      "Karakoram"
+    ],
+    "image": "/maps/feature-vosges.svg",
+    "imageAlt": "Map with Vosges highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Vosges Mountains"
+    }
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Jura Mountains",
+      "Jura"
+    ],
+    "kind": "place",
+    "note": "The Jura Mountains give their name to the Jurassic and form the border hills between France and Switzerland.",
+    "family": "maps:feature:jura-mountains",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Jura Mountains",
+      "Dinaric Alps",
+      "Tatra Mountains",
+      "Ardennes"
+    ],
+    "image": "/maps/feature-jura-mountains.svg",
+    "imageAlt": "Map with Jura Mountains highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Jura Mountains"
+    }
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Massif Central"
+    ],
+    "kind": "place",
+    "note": "The Massif Central is the volcanic upland of southern France, older and lower than the Alps.",
+    "family": "maps:feature:massif-central",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Massif Central",
+      "Deccan Plateau",
+      "Tibetan Plateau",
+      "Altiplano"
+    ],
+    "image": "/maps/feature-massif-central.svg",
+    "imageAlt": "Map with Massif Central highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Massif Central"
+    }
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Brittany",
+      "Bretagne"
+    ],
+    "kind": "place",
+    "note": "Brittany is the rocky peninsula of northwest France, a Celtic country with a coast of capes and tides.",
+    "family": "maps:feature:brittany",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Brittany",
+      "Jutland",
+      "Mesopotamia",
+      "Anatolia"
+    ],
+    "image": "/maps/feature-brittany.svg",
+    "imageAlt": "Map with Brittany highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Brittany"
+    }
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Jutland",
+      "Jylland"
+    ],
+    "kind": "place",
+    "note": "Jutland is the peninsula Denmark shares with a strip of northern Germany, between the North Sea and the Baltic.",
+    "family": "maps:feature:jutland",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Jutland",
+      "Mesopotamia",
+      "Anatolia",
+      "Brittany"
+    ],
+    "image": "/maps/feature-jutland.svg",
+    "imageAlt": "Map with Jutland highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Jutland"
+    }
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Anatolia",
+      "Asia Minor"
+    ],
+    "kind": "place",
+    "note": "Anatolia is the great peninsula of Asian Turkey, between the Black Sea, the Mediterranean, and the Aegean.",
+    "family": "maps:feature:anatolia",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Anatolia",
+      "Mesopotamia",
+      "Brittany",
+      "Jutland"
+    ],
+    "image": "/maps/feature-anatolia.svg",
+    "imageAlt": "Map with Anatolia highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Anatolia"
+    }
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Mesopotamia"
+    ],
+    "kind": "place",
+    "note": "Mesopotamia is the land between the Tigris and the Euphrates, the river plain where Sumerian cities first rose.",
+    "family": "maps:feature:mesopotamia",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Mesopotamia",
+      "Brittany",
+      "Anatolia",
+      "Jutland"
+    ],
+    "image": "/maps/feature-mesopotamia.svg",
+    "imageAlt": "Map with Mesopotamia highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Mesopotamia"
+    }
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Sahel"
+    ],
+    "kind": "place",
+    "note": "The Sahel is the semi-arid belt along the southern edge of the Sahara, from Senegal across to Sudan.",
+    "family": "maps:feature:sahel",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Sahel",
+      "Serengeti",
+      "West Siberian Plain",
+      "Pampas"
+    ],
+    "image": "/maps/feature-sahel.svg",
+    "imageAlt": "Map with Sahel highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Sahel"
+    }
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Pampas",
+      "The Pampas"
+    ],
+    "kind": "place",
+    "note": "The Pampas are the fertile grasslands of Argentina and Uruguay, the historic country of gauchos and cattle.",
+    "family": "maps:feature:pampas",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Pampas",
+      "Sahel",
+      "Serengeti",
+      "West Siberian Plain"
+    ],
+    "image": "/maps/feature-pampas.svg",
+    "imageAlt": "Map with Pampas highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Pampas"
+    }
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Great Plains"
+    ],
+    "kind": "place",
+    "note": "The Great Plains are the broad grassland east of the Rockies, from Texas up into the Canadian prairies.",
+    "family": "maps:feature:great-plains",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Great Plains",
+      "West Siberian Plain",
+      "Serengeti",
+      "Sahel"
+    ],
+    "image": "/maps/feature-great-plains.svg",
+    "imageAlt": "Map with Great Plains highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Great Plains"
+    }
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Atacama Desert",
+      "Atacama"
+    ],
+    "kind": "place",
+    "note": "The Atacama, along the Pacific coast of Chile, is among the driest deserts on Earth; some weather stations have never recorded rain.",
+    "family": "maps:feature:atacama-desert",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Atacama Desert",
+      "Sahara",
+      "Syrian Desert",
+      "Taklamakan"
+    ],
+    "image": "/maps/feature-atacama-desert.svg",
+    "imageAlt": "Map with Atacama Desert highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Atacama Desert"
+    }
+  },
+  {
+    "difficulty": 4,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Namib",
+      "Namib Desert"
+    ],
+    "kind": "place",
+    "note": "The Namib is the ancient coastal desert of Namibia, famous for its red dunes meeting the Atlantic fog.",
+    "family": "maps:feature:namib",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Namib",
+      "Gobi Desert",
+      "Taklamakan",
+      "Syrian Desert"
+    ],
+    "image": "/maps/feature-namib.svg",
+    "imageAlt": "Map with Namib highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Namib"
+    }
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Taklamakan",
+      "Takla Makan",
+      "Taklamakan Desert"
+    ],
+    "kind": "place",
+    "note": "The Taklamakan fills the Tarim Basin in Xinjiang; its name is often glossed as 'you go in and never come out'.",
+    "family": "maps:feature:taklamakan",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Taklamakan",
+      "Atacama Desert",
+      "Rub' al Khali",
+      "Karakum Desert"
+    ],
+    "image": "/maps/feature-taklamakan.svg",
+    "imageAlt": "Map with Taklamakan highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Taklamakan"
+    }
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Rub' al Khali",
+      "Empty Quarter",
+      "The Empty Quarter"
+    ],
+    "kind": "place",
+    "note": "The Rub' al Khali, the Empty Quarter, is the vast sand sea of southern Arabia, larger than France.",
+    "family": "maps:feature:rub-al-khali",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Rub' al Khali",
+      "Sahara",
+      "Taklamakan",
+      "Gobi Desert"
+    ],
+    "image": "/maps/feature-rub-al-khali.svg",
+    "imageAlt": "Map with Rub' al Khali highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Rub' al Khali"
+    }
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Thar Desert",
+      "Thar",
+      "Great Indian Desert"
+    ],
+    "kind": "place",
+    "note": "The Thar is the desert along the India-Pakistan border, east of the Indus, with dunes and seasonal salt flats.",
+    "family": "maps:feature:thar-desert",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Thar Desert",
+      "Kalahari Desert",
+      "Taklamakan",
+      "Rub' al Khali"
+    ],
+    "image": "/maps/feature-thar-desert.svg",
+    "imageAlt": "Map with Thar Desert highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Thar Desert"
+    }
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Syrian Desert"
+    ],
+    "kind": "place",
+    "note": "The Syrian Desert is the stony steppe-desert between the Euphrates and the Mediterranean hinterland.",
+    "family": "maps:feature:syrian-desert",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Syrian Desert",
+      "Namib",
+      "Rub' al Khali",
+      "Gobi Desert"
+    ],
+    "image": "/maps/feature-syrian-desert.svg",
+    "imageAlt": "Map with Syrian Desert highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Syrian Desert"
+    }
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Karakum Desert",
+      "Karakum",
+      "Kara-Kum"
+    ],
+    "kind": "place",
+    "note": "The Karakum, the black sand, covers most of Turkmenistan, north of the mountains of Iran.",
+    "family": "maps:feature:karakum-desert",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Karakum Desert",
+      "Gobi Desert",
+      "Kalahari Desert",
+      "Taklamakan"
+    ],
+    "image": "/maps/feature-karakum-desert.svg",
+    "imageAlt": "Map with Karakum Desert highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Karakum Desert"
+    }
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Tibesti Mountains",
+      "Tibesti"
+    ],
+    "kind": "place",
+    "note": "The Tibesti are a volcanic massif in the central Sahara, mostly in Chad, and the desert's highest ground.",
+    "family": "maps:feature:tibesti-mountains",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Tibesti Mountains",
+      "Vosges",
+      "Andes",
+      "Carpathian Mountains"
+    ],
+    "image": "/maps/feature-tibesti-mountains.svg",
+    "imageAlt": "Map with Tibesti Mountains highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Tibesti Mountains"
+    }
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Dinaric Alps",
+      "Dinarides"
+    ],
+    "kind": "place",
+    "note": "The Dinaric Alps run down the eastern Adriatic from Slovenia through Croatia, Bosnia, and Montenegro.",
+    "family": "maps:feature:dinaric-alps",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Dinaric Alps",
+      "Vosges",
+      "Hindu Kush",
+      "Caucasus Mountains"
+    ],
+    "image": "/maps/feature-dinaric-alps.svg",
+    "imageAlt": "Map with Dinaric Alps highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Dinaric Alps"
+    }
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Pindus",
+      "Pindus Mountains"
+    ],
+    "kind": "place",
+    "note": "The Pindus is the mountain backbone of mainland Greece, from the Albanian border down toward the Gulf of Corinth.",
+    "family": "maps:feature:pindus",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Pindus",
+      "Caucasus Mountains",
+      "Kunlun Mountains",
+      "Vosges"
+    ],
+    "image": "/maps/feature-pindus.svg",
+    "imageAlt": "Map with Pindus highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Pindus"
+    }
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Harz",
+      "Harz Mountains"
+    ],
+    "kind": "place",
+    "note": "The Harz is an isolated, forested massif in northern Germany, the source of the Brocken and of Goethe's Walpurgis Night.",
+    "family": "maps:feature:harz",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Harz",
+      "Tatra Mountains",
+      "Kunlun Mountains",
+      "Ardennes"
+    ],
+    "image": "/maps/feature-harz.svg",
+    "imageAlt": "Map with Harz highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Harz"
+    }
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Rif",
+      "Rif Mountains"
+    ],
+    "kind": "place",
+    "note": "The Rif is the coastal mountain arc of northern Morocco, facing Spain across the Strait of Gibraltar.",
+    "family": "maps:feature:rif",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Rif",
+      "Zagros Mountains",
+      "Himalayas",
+      "Rocky Mountains"
+    ],
+    "image": "/maps/feature-rif.svg",
+    "imageAlt": "Map with Rif highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Rif"
+    }
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Tatra Mountains",
+      "Tatras",
+      "The Tatras"
+    ],
+    "kind": "place",
+    "note": "The Tatras are the highest knot of the Carpathians, shared by Poland and Slovakia, and a classic Alpine landscape in miniature.",
+    "family": "maps:feature:tatra-mountains",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Tatra Mountains",
+      "Rif",
+      "Pamir Mountains",
+      "Pyrenees"
+    ],
+    "image": "/maps/feature-tatra-mountains.svg",
+    "imageAlt": "Map with Tatra Mountains highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Tatra Mountains"
+    }
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Altiplano",
+      "Andean Altiplano"
+    ],
+    "kind": "place",
+    "note": "The Altiplano is the high plateau of the central Andes, shared by Bolivia, Peru, and Chile, and home to Lake Titicaca.",
+    "family": "maps:feature:altiplano",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Altiplano",
+      "Deccan Plateau",
+      "Massif Central",
+      "Tibetan Plateau"
+    ],
+    "image": "/maps/feature-altiplano.svg",
+    "imageAlt": "Map with Altiplano highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Altiplano"
+    }
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Pantanal"
+    ],
+    "kind": "place",
+    "note": "The Pantanal is the enormous seasonal wetland of Brazil, Bolivia, and Paraguay, the largest tropical wetland on Earth.",
+    "family": "maps:feature:pantanal",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Pantanal",
+      "Gulf of Guinea",
+      "Black Sea",
+      "North Sea"
+    ],
+    "image": "/maps/feature-pantanal.svg",
+    "imageAlt": "Map with Pantanal highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Pantanal"
+    }
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Bab-el-Mandeb",
+      "Bab el Mandeb"
+    ],
+    "kind": "place",
+    "note": "Bab-el-Mandeb, the Gate of Tears, is the strait between Yemen and Djibouti where the Red Sea meets the Gulf of Aden.",
+    "family": "maps:feature:bab-el-mandeb",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Bab-el-Mandeb",
+      "Strait of Gibraltar",
+      "English Channel",
+      "Drake Passage"
+    ],
+    "image": "/maps/feature-bab-el-mandeb.svg",
+    "imageAlt": "Map with Bab-el-Mandeb highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Bab-el-Mandeb"
+    }
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Davis Strait"
+    ],
+    "kind": "place",
+    "note": "The Davis Strait lies between Greenland and Baffin Island, the cold gateway from the Atlantic into Baffin Bay.",
+    "family": "maps:feature:davis-strait",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Davis Strait",
+      "Strait of Malacca",
+      "Bab-el-Mandeb",
+      "Bosporus"
+    ],
+    "image": "/maps/feature-davis-strait.svg",
+    "imageAlt": "Map with Davis Strait highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Davis Strait"
+    }
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Gulf of Carpentaria"
+    ],
+    "kind": "place",
+    "note": "The Gulf of Carpentaria is the broad shallow bite in northern Australia, between Cape York and Arnhem Land.",
+    "family": "maps:feature:gulf-of-carpentaria",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Gulf of Carpentaria",
+      "Hudson Bay",
+      "Bay of Bengal",
+      "Bay of Biscay"
+    ],
+    "image": "/maps/feature-gulf-of-carpentaria.svg",
+    "imageAlt": "Map with Gulf of Carpentaria highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Gulf of Carpentaria"
+    }
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Sea of Okhotsk",
+      "Okhotsk"
+    ],
+    "kind": "place",
+    "note": "The Sea of Okhotsk is the icy Pacific gulf between the Russian mainland, Kamchatka, and the Kuril Islands.",
+    "family": "maps:feature:sea-of-okhotsk",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Sea of Okhotsk",
+      "Mediterranean Sea",
+      "South China Sea",
+      "Black Sea"
+    ],
+    "image": "/maps/feature-sea-of-okhotsk.svg",
+    "imageAlt": "Map with Sea of Okhotsk highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "marine",
+      "name": "Sea of Okhotsk"
+    }
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "West Siberian Plain"
+    ],
+    "kind": "place",
+    "note": "The West Siberian Plain is one of the largest flatlands on Earth, a swampy expanse between the Urals and the Yenisei.",
+    "family": "maps:feature:west-siberian-plain",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "West Siberian Plain",
+      "Sahel",
+      "Serengeti",
+      "Great Plains"
+    ],
+    "image": "/maps/feature-west-siberian-plain.svg",
+    "imageAlt": "Map with West Siberian Plain highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "West Siberian Plain"
+    }
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Kunlun Mountains",
+      "Kunlun"
+    ],
+    "kind": "place",
+    "note": "The Kunlun form the northern rim of the Tibetan Plateau, a long barrier between Tibet and the Tarim Basin.",
+    "family": "maps:feature:kunlun-mountains",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Kunlun Mountains",
+      "Pindus",
+      "Himalayas",
+      "Atlas Mountains"
+    ],
+    "image": "/maps/feature-kunlun-mountains.svg",
+    "imageAlt": "Map with Kunlun Mountains highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Kunlun Mountains"
+    }
+  },
+  {
+    "difficulty": 5,
+    "prompt": "Which geographical feature is highlighted?",
+    "answers": [
+      "Tian Shan",
+      "Tien Shan",
+      "Celestial Mountains"
+    ],
+    "kind": "place",
+    "note": "The Tian Shan, the celestial mountains, run across Xinjiang and Kyrgyzstan, north of the Tarim Basin.",
+    "family": "maps:feature:tian-shan",
+    "subtype": "map-feature",
+    "topic": "Geographic features",
+    "choices": [
+      "Tian Shan",
+      "Ural Mountains",
+      "Drakensberg",
+      "Kunlun Mountains"
+    ],
+    "image": "/maps/feature-tian-shan.svg",
+    "imageAlt": "Map with Tian Shan highlighted",
+    "map": {
+      "type": "feature",
+      "layer": "land",
+      "name": "Tian Shan"
+    }
   }
 ]

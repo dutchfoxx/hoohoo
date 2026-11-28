@@ -117,6 +117,12 @@ describe("question bank", () => {
       assert.ok(question.pinTarget, `pin capital missing target: ${question.family}`);
       assert.ok(question.image?.startsWith("/maps/pincap-"), question.family);
     }
+    const features = maps.filter((question) => question.topic === "Geographic features");
+    assert.ok(features.length >= 90, `Geographic features has only ${features.length}`);
+    for (const level of [1, 2, 3, 4, 5]) {
+      const atLevel = features.filter((question) => question.difficulty === level).length;
+      assert.ok(atLevel >= 12, `Geographic features level ${level} has only ${atLevel}`);
+    }
     const water = maps.filter((question) => question.topic === "Rivers & Lakes");
     assert.ok(water.length >= 80, `Rivers & Lakes has only ${water.length} questions`);
     const obscureLakes = ["Nettilling", "Kuyto", "Wholdaia", "Yathkyed", "Akkajaure"];
@@ -140,8 +146,30 @@ describe("question bank", () => {
       flags.length,
       "Flags families must be unique",
     );
+    for (const topic of ["People", "Landmarks", "Art pieces"] as const) {
+      const cards = images.filter((question) => question.topic === topic);
+      assert.ok(cards.length >= 90, `${topic} has only ${cards.length} questions`);
+      for (const level of [1, 2, 3, 4, 5]) {
+        const atLevel = cards.filter((question) => question.difficulty === level).length;
+        assert.ok(atLevel >= 12, `${topic} level ${level} has only ${atLevel}`);
+      }
+    }
     const brands = images.filter((question) => question.topic === "Brands");
-    assert.ok(brands.length >= 32, `Brands has only ${brands.length} questions`);
+    assert.ok(brands.length >= 90, `Brands has only ${brands.length} questions`);
+    for (const level of [1, 2, 3, 4, 5]) {
+      const atLevel = brands.filter((question) => question.difficulty === level).length;
+      assert.ok(atLevel >= 10, `Brands level ${level} has only ${atLevel}`);
+    }
+    const chile = images.find((question) => question.family === "img:flag:cl");
+    assert.ok(chile, "Chile flag missing");
+    assert.ok(!chile.choices.includes("Texas"), "Chile foil is still a US state");
+    const noether = images.find((question) => question.answers[0] === "Emmy Noether");
+    assert.ok(noether, "Emmy Noether missing");
+    assert.ok(!noether.choices.includes("Amalie Emmy"), "Noether foil is her own given names");
+    assert.ok(
+      !images.some((question) => JSON.stringify(question).includes("Arnolfini? skip")),
+      "debug art title still in the bank",
+    );
     const wordmarkFamilies = [
       "img:brand:coca-cola",
       "img:brand:fedex",
@@ -197,6 +225,14 @@ describe("question bank", () => {
     atMost("maps:outline:ita", 1);
     atMost("maps:lake:lake-baikal", 1);
     atMost("maps:river:nile", 1);
+    atMost("img:brand:nike", 1);
+    atMost("img:brand:apple", 1);
+    atMost("img:brand:whatsapp", 2);
+    atMost("img:brand:olympics", 2);
+    atMost("img:brand:toyota", 2);
+    atMost("img:brand:ferrari", 2);
+    atMost("maps:feature:sahara", 1);
+    atMost("maps:feature:alps", 1);
 
     atLeast("geo:bir-tawil", 5);
     atLeast("lang:hapax", 5);
@@ -209,6 +245,9 @@ describe("question bank", () => {
     atLeast("maps:outline:btn", 4);
     atLeast("maps:lake:lake-balkhash", 4);
     atLeast("maps:river:kolyma", 5);
+    atLeast("img:brand:bugatti", 5);
+    atLeast("maps:feature:bab-el-mandeb", 5);
+    atLeast("maps:feature:tian-shan", 5);
 
     const levels12 = questions.filter((q) => q.difficulty >= 1 && q.difficulty <= 2);
     const levels23 = questions.filter((q) => q.difficulty >= 2 && q.difficulty <= 3);
@@ -292,7 +331,11 @@ describe("question bank", () => {
     }) => {
       const repeats: string[] = [];
       for (let seed = 1; seed <= 40; seed++) {
-        const round = dealRound(questions, settings, rng(seed));
+        const round = dealRound(
+          questions,
+          { imageTopics: [], mapTopics: [], ...settings },
+          rng(seed),
+        );
         assert.equal(round.length, settings.count);
         const seen = new Map<string, number>();
         for (const question of round) {
