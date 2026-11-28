@@ -60,12 +60,18 @@ import { CATEGORY_ICONS, IMAGE_TOPIC_ICONS, MAP_TOPIC_ICONS } from "@/lib/subjec
 const QUESTIONS = bank as Question[];
 const STORAGE_KEY = "the-snug-v5";
 
-const COUNTS = [5, 10, 15, 20, 30];
+const ROUND_LENGTHS = [10, 20, 30, 40, 50] as const;
 const TIMERS: { seconds: TimerSeconds; label: string }[] = [
   { seconds: 0, label: "Off" },
-  { seconds: 5, label: "5 seconds" },
-  { seconds: 10, label: "10 seconds" },
+  { seconds: 5, label: "5s" },
+  { seconds: 10, label: "10s" },
 ];
+
+function snapRoundCount(count: number): number {
+  return ROUND_LENGTHS.reduce((best, step) =>
+    Math.abs(step - count) < Math.abs(best - count) ? step : best,
+  );
+}
 
 type Screen = "start" | "play" | "results";
 
@@ -107,10 +113,10 @@ function parseSettings(raw: string): RoundSettings | null {
     const timerSeconds: TimerSeconds =
       value.timerSeconds === 5 || value.timerSeconds === 10 ? value.timerSeconds : 0;
     const playMode: PlayMode = value.playMode === "multi" ? "multi" : "single";
+    const roundCount = snapRoundCount(count);
     if (
       !Number.isInteger(count) ||
-      count < 1 ||
-      count > 50 ||
+      !ROUND_LENGTHS.includes(roundCount as (typeof ROUND_LENGTHS)[number]) ||
       !Number.isInteger(minDifficulty) ||
       !Number.isInteger(maxDifficulty) ||
       minDifficulty < 1 ||
@@ -122,7 +128,7 @@ function parseSettings(raw: string): RoundSettings | null {
       categories,
       imageTopics,
       mapTopics,
-      count,
+      count: roundCount,
       minDifficulty,
       maxDifficulty,
       timerSeconds,
@@ -712,6 +718,43 @@ function chipClass(on: boolean): string {
   }`;
 }
 
+function SegmentedSelector<T extends string | number>({
+  value,
+  options,
+  onChange,
+  ariaLabel,
+}: {
+  value: T;
+  options: { value: T; label: string }[];
+  onChange: (value: T) => void;
+  ariaLabel: string;
+}) {
+  const segment = (on: boolean) =>
+    `inline-flex min-h-10 flex-1 items-center justify-center rounded-full px-2 text-sm transition-colors ${
+      on ? "bg-ink text-paper shadow-sm" : "text-ink-soft hover:text-ink"
+    }`;
+
+  return (
+    <div
+      className="inline-flex w-full rounded-full border border-paper-edge bg-white/40 p-1"
+      role="group"
+      aria-label={ariaLabel}
+    >
+      {options.map((option) => (
+        <button
+          key={String(option.value)}
+          type="button"
+          aria-pressed={value === option.value}
+          className={segment(value === option.value)}
+          onClick={() => onChange(option.value)}
+        >
+          {option.label}
+        </button>
+      ))}
+    </div>
+  );
+}
+
 function PlayModeToggle({
   playMode,
   onChange,
@@ -820,31 +863,25 @@ function Start({
         </div>
 
         <div className="mt-6 flex flex-wrap items-start justify-between gap-4">
-          <Label className="font-display shrink-0 text-2xl text-ink">How many</Label>
+          <Label className="font-display shrink-0 text-2xl text-ink">Questions</Label>
           <div className={START_CONTROL_COLUMN}>
             <Slider
-              min={1}
+              min={10}
               max={50}
-              step={1}
-              value={[settings.count]}
+              step={10}
+              value={[snapRoundCount(settings.count)]}
               onValueChange={(value) => {
                 const [count] = numbers(value);
-                if (count) onSettings((current) => ({ ...current, count }));
+                if (count) onSettings((current) => ({ ...current, count: snapRoundCount(count) }));
               }}
               className="w-full"
-              aria-label="Number of questions"
+              aria-label="Questions per round"
             />
-            <div className="mt-3 flex flex-wrap gap-2">
-              {COUNTS.map((count) => (
-                <button
-                  key={count}
-                  type="button"
-                  aria-pressed={settings.count === count}
-                  onClick={() => onSettings((current) => ({ ...current, count }))}
-                  className={chipClass(settings.count === count)}
-                >
-                  {count}
-                </button>
+            <div className="pointer-events-none flex justify-between px-0.5 text-[0.6875rem] tabular-nums text-ink-soft">
+              {ROUND_LENGTHS.map((count) => (
+                <span key={count} className="w-0 text-center">
+                  <span className="relative left-1/2 -translate-x-1/2">{count}</span>
+                </span>
               ))}
             </div>
           </div>
@@ -852,27 +889,22 @@ function Start({
 
         <div className="mt-6 flex flex-wrap items-center justify-between gap-4">
           <Label className="font-display shrink-0 text-2xl text-ink">Timer</Label>
-          <div className={`${START_CONTROL_COLUMN} flex flex-wrap gap-2`}>
-            {TIMERS.map((choice) => (
-              <button
-                key={choice.seconds}
-                type="button"
-                aria-pressed={timer === choice.seconds}
-                onClick={() =>
-                  onSettings((current) => ({ ...current, timerSeconds: choice.seconds }))
-                }
-                className={`${chipClass(timer === choice.seconds)} min-h-10 flex-1`}
-              >
-                {choice.label}
-              </button>
-            ))}
+          <div className={START_CONTROL_COLUMN}>
+            <SegmentedSelector
+              value={timer}
+              ariaLabel="Round timer"
+              options={TIMERS.map((choice) => ({ value: choice.seconds, label: choice.label }))}
+              onChange={(seconds) =>
+                onSettings((current) => ({ ...current, timerSeconds: seconds }))
+              }
+            />
           </div>
         </div>
 
         <hr className="mt-8 border-paper-edge" />
 
         <div className="mt-8 flex items-baseline justify-between gap-3">
-          <h2 className="font-display text-2xl text-ink">Questions</h2>
+          <h2 className="font-display text-2xl text-ink">Subjects</h2>
           <div className="flex gap-3 text-sm">
             <button
               type="button"
