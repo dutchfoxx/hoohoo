@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start --hostname 0.0.0.0 --port 4721",
     "lint": "eslint",
-    "test": "node --experimental-strip-types --test src/lib/match.test.ts src/lib/questions.test.ts src/lib/browse.test.ts src/lib/choices.test.ts src/lib/scoring.test.ts",
+    "test": "node --experimental-strip-types --test src/lib/match.test.ts src/lib/questions.test.ts src/lib/choices.test.ts src/lib/scoring.test.ts",
     "maps": "python3 scripts/build_maps.py && python3 scripts/render_maps.py",
     "questions": "python3 scripts/build_maps.py && python3 scripts/render_maps.py && python3 scripts/build_questions.py"
   },

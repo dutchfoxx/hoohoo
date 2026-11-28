@@ -32,6 +32,20 @@ describe("typed answers", () => {
     accepted("Where is the seat of government of the Netherlands?", ["The Hague"], "Hague");
     accepted("What is the capital of Russia?", ["Saint Petersburg"], "St. Petersburg", "place");
     accepted("Who wrote Frankenstein?", ["Mary Shelley"], "mary shelley", "name");
+    accepted(
+      "Which capital is marked on this map?",
+      ["Copenhagen", "København", "Kobenhavn"],
+      "Copenhagen",
+      "place",
+    );
+    accepted(
+      "Which capital is marked on this map?",
+      ["Copenhagen", "København", "Kobenhavn"],
+      "København",
+      "place",
+    );
+    accepted("Which capital is marked on this map?", ["Vienna", "Wien"], "Wien", "place");
+    accepted("Which country is highlighted on this map?", ["Germany", "Deutschland"], "Deutschland", "place");
   });
 
   it("allows a typo but not a different country", () => {

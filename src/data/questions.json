@@ -14644,6 +14644,9 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Switzerland",
+      "Schweiz",
+      "Suisse",
+      "Svizzera",
       "Swiss Confederation"
     ],
     "choices": [
@@ -14667,6 +14670,9 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Switzerland",
+      "Schweiz",
+      "Suisse",
+      "Svizzera",
       "Swiss Confederation"
     ],
     "choices": [
@@ -14690,6 +14696,7 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Sweden",
+      "Sverige",
       "Kingdom of Sweden"
     ],
     "choices": [
@@ -14713,6 +14720,7 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Sweden",
+      "Sverige",
       "Kingdom of Sweden"
     ],
     "choices": [
@@ -14968,6 +14976,8 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Spain",
+      "España",
+      "Espana",
       "Kingdom of Spain"
     ],
     "choices": [
@@ -14991,6 +15001,8 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Spain",
+      "España",
+      "Espana",
       "Kingdom of Spain"
     ],
     "choices": [
@@ -16076,6 +16088,7 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Poland",
+      "Polska",
       "Republic of Poland"
     ],
     "choices": [
@@ -16099,6 +16112,7 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Poland",
+      "Polska",
       "Republic of Poland"
     ],
     "choices": [
@@ -16492,6 +16506,7 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Norway",
+      "Norge",
       "Kingdom of Norway"
     ],
     "choices": [
@@ -16515,6 +16530,7 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Norway",
+      "Norge",
       "Kingdom of Norway"
     ],
     "choices": [
@@ -16773,6 +16789,7 @@
     "answers": [
       "Netherlands",
       "Holland",
+      "Nederland",
       "Kingdom of the Netherlands"
     ],
     "choices": [
@@ -16797,6 +16814,7 @@
     "answers": [
       "Netherlands",
       "Holland",
+      "Nederland",
       "Kingdom of the Netherlands"
     ],
     "choices": [
@@ -18423,7 +18441,9 @@
     "difficulty": 1,
     "prompt": "Which country is highlighted on this map?",
     "answers": [
-      "Japan"
+      "Japan",
+      "Nihon",
+      "Nippon"
     ],
     "choices": [
       "Japan",
@@ -18445,7 +18465,9 @@
     "difficulty": 1,
     "prompt": "Which country's outline is this?",
     "answers": [
-      "Japan"
+      "Japan",
+      "Nihon",
+      "Nippon"
     ],
     "choices": [
       "Japan",
@@ -18512,6 +18534,7 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Italy",
+      "Italia",
       "Italian Republic"
     ],
     "choices": [
@@ -18535,6 +18558,7 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Italy",
+      "Italia",
       "Italian Republic"
     ],
     "choices": [
@@ -18926,6 +18950,8 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Hungary",
+      "Magyarország",
+      "Magyarorszag",
       "Republic of Hungary"
     ],
     "choices": [
@@ -18949,6 +18975,8 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Hungary",
+      "Magyarország",
+      "Magyarorszag",
       "Republic of Hungary"
     ],
     "choices": [
@@ -19292,6 +19320,8 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Greece",
+      "Hellas",
+      "Ellada",
       "Hellenic Republic"
     ],
     "choices": [
@@ -19315,6 +19345,8 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Greece",
+      "Hellas",
+      "Ellada",
       "Hellenic Republic"
     ],
     "choices": [
@@ -19384,6 +19416,7 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Germany",
+      "Deutschland",
       "Federal Republic of Germany"
     ],
     "choices": [
@@ -19407,6 +19440,7 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Germany",
+      "Deutschland",
       "Federal Republic of Germany"
     ],
     "choices": [
@@ -19614,6 +19648,7 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Finland",
+      "Suomi",
       "Republic of Finland"
     ],
     "choices": [
@@ -19637,6 +19672,7 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Finland",
+      "Suomi",
       "Republic of Finland"
     ],
     "choices": [
@@ -19936,6 +19972,7 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Egypt",
+      "Misr",
       "Arab Republic of Egypt"
     ],
     "choices": [
@@ -19959,6 +19996,7 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Egypt",
+      "Misr",
       "Arab Republic of Egypt"
     ],
     "choices": [
@@ -20168,6 +20206,7 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Denmark",
+      "Danmark",
       "Kingdom of Denmark"
     ],
     "choices": [
@@ -20191,6 +20230,7 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Denmark",
+      "Danmark",
       "Kingdom of Denmark"
     ],
     "choices": [
@@ -20214,7 +20254,9 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Czechia",
-      "Czech Republic"
+      "Czech Republic",
+      "Česko",
+      "Cesko"
     ],
     "choices": [
       "Czechia",
@@ -20237,7 +20279,9 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Czechia",
-      "Czech Republic"
+      "Czech Republic",
+      "Česko",
+      "Cesko"
     ],
     "choices": [
       "Czechia",
@@ -21928,6 +21972,8 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Austria",
+      "Österreich",
+      "Osterreich",
       "Republic of Austria"
     ],
     "choices": [
@@ -21951,6 +21997,8 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Austria",
+      "Österreich",
+      "Osterreich",
       "Republic of Austria"
     ],
     "choices": [
@@ -22473,7 +22521,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Sanaa"
+      "Sanaa",
+      "Sana'a'"
     ],
     "choices": [
       "Sanaa",
@@ -22495,7 +22544,8 @@
     "difficulty": 3,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Hanoi"
+      "Hanoi",
+      "H"
     ],
     "choices": [
       "Hanoi",
@@ -22522,7 +22572,7 @@
     "choices": [
       "Caracas",
       "Asunción",
-      "Bogota",
+      "Bogotá",
       "Georgetown"
     ],
     "kind": "place",
@@ -22563,11 +22613,14 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Port Vila"
+      "Port Vila",
+      "Port-Vila",
+      "Port",
+      "Vila"
     ],
     "choices": [
       "Port Vila",
-      "Tarawa",
+      "South Tarawa",
       "Apia",
       "Melekeok"
     ],
@@ -22682,7 +22735,7 @@
     ],
     "choices": [
       "Washington, D.C.",
-      "Saint George's",
+      "St. George's",
       "Belmopan",
       "Kingstown"
     ],
@@ -22705,7 +22758,7 @@
     "choices": [
       "Stanley",
       "Caracas",
-      "Bogota",
+      "Bogotá",
       "Brasília"
     ],
     "kind": "place",
@@ -22722,13 +22775,14 @@
     "difficulty": 1,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "London"
+      "London",
+      "London2"
     ],
     "choices": [
       "London",
       "Rome",
       "Vilnius",
-      "København"
+      "Copenhagen"
     ],
     "kind": "place",
     "note": "London was Londinium to the Romans; it is a capital of a country and, still, of a language.",
@@ -22877,10 +22931,11 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
+      "Port of Spain",
       "Port-of-Spain"
     ],
     "choices": [
-      "Port-of-Spain",
+      "Port of Spain",
       "Roseau",
       "Ottawa",
       "Nassau"
@@ -22899,7 +22954,8 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Nuku'alofa"
+      "Nuku'alofa",
+      "Nukualofa"
     ],
     "choices": [
       "Nuku'alofa",
@@ -22921,7 +22977,8 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Lomé"
+      "Lomé",
+      "Lome"
     ],
     "choices": [
       "Lomé",
@@ -22965,7 +23022,8 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Bangkok"
+      "Bangkok",
+      "Krung Thep"
     ],
     "choices": [
       "Bangkok",
@@ -23054,7 +23112,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Damascus"
+      "Damascus",
+      "Dimashq"
     ],
     "choices": [
       "Damascus",
@@ -23082,7 +23141,7 @@
       "Bern",
       "Prague",
       "Vilnius",
-      "Andorra"
+      "Andorra la Vella"
     ],
     "kind": "place",
     "note": "Bern was a compromise capital; the name is popularly linked to a bear, which still lives on the coat of arms.",
@@ -23186,7 +23245,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Khartoum"
+      "Khartoum",
+      "Al-Khartum"
     ],
     "choices": [
       "Khartoum",
@@ -23278,8 +23338,8 @@
     "prompt": "Which capital is marked on this map?",
     "answers": [
       "Pretoria",
-      "Bloemfontein",
-      "Cape Town"
+      "Cape Town",
+      "Bloemfontein"
     ],
     "choices": [
       "Pretoria",
@@ -23301,7 +23361,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Mogadishu"
+      "Mogadishu",
+      "Muqdisho"
     ],
     "choices": [
       "Mogadishu",
@@ -23328,7 +23389,7 @@
     "choices": [
       "Honiara",
       "Nuku'alofa",
-      "Tarawa",
+      "South Tarawa",
       "Melekeok"
     ],
     "kind": "place",
@@ -23433,7 +23494,8 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Victoria"
+      "Victoria",
+      "Victoria4"
     ],
     "choices": [
       "Victoria",
@@ -23455,7 +23517,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Belgrade"
+      "Belgrade",
+      "Beograd"
     ],
     "choices": [
       "Belgrade",
@@ -23499,7 +23562,8 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Riyadh"
+      "Riyadh",
+      "Ar-Riyadh"
     ],
     "choices": [
       "Riyadh",
@@ -23521,7 +23585,8 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "São Tomé"
+      "São Tomé",
+      "Sao Tome"
     ],
     "choices": [
       "São Tomé",
@@ -23570,7 +23635,7 @@
     "choices": [
       "Apia",
       "Nuku'alofa",
-      "Tarawa",
+      "South Tarawa",
       "Canberra"
     ],
     "kind": "place",
@@ -23615,7 +23680,7 @@
       "Castries",
       "Managua",
       "Saint John's",
-      "Saint George's"
+      "St. George's"
     ],
     "kind": "place",
     "note": "Castries has been burned and rebuilt so often that most of the capital dates from after a 1948 fire.",
@@ -23675,7 +23740,8 @@
     "difficulty": 1,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Moscow"
+      "Moscow",
+      "Moskva"
     ],
     "choices": [
       "Moscow",
@@ -23697,7 +23763,8 @@
     "difficulty": 3,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Bucharest"
+      "Bucharest",
+      "Bucuresti"
     ],
     "choices": [
       "Bucharest",
@@ -23741,7 +23808,8 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Lisbon"
+      "Lisbon",
+      "Lisboa"
     ],
     "choices": [
       "Lisbon",
@@ -23763,7 +23831,8 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Warsaw"
+      "Warsaw",
+      "Warszawa"
     ],
     "choices": [
       "Warsaw",
@@ -23807,7 +23876,8 @@
     "difficulty": 3,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Lima"
+      "Lima",
+      "Lima2"
     ],
     "choices": [
       "Lima",
@@ -23829,11 +23899,12 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Asunción"
+      "Asunción",
+      "Asuncion"
     ],
     "choices": [
       "Asunción",
-      "Bogota",
+      "Bogotá",
       "Sucre",
       "Quito"
     ],
@@ -23873,7 +23944,10 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Panama City"
+      "Panama City",
+      "Ciudad de Panam",
+      "Panama",
+      "Panama City1"
     ],
     "choices": [
       "Panama City",
@@ -23983,7 +24057,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Pyongyang"
+      "Pyongyang",
+      "P'yongyang"
     ],
     "choices": [
       "Pyongyang",
@@ -24249,7 +24324,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Chișinău"
+      "Chișinău",
+      "Chisinau"
     ],
     "choices": [
       "Chișinău",
@@ -24295,7 +24371,8 @@
     "answers": [
       "Mexico City",
       "Ciudad de México",
-      "CDMX"
+      "CDMX",
+      "Ciudad de M"
     ],
     "choices": [
       "Mexico City",
@@ -24405,7 +24482,8 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Malé"
+      "Malé",
+      "Male"
     ],
     "choices": [
       "Malé",
@@ -24498,7 +24576,7 @@
     "choices": [
       "Skopje",
       "Podgorica",
-      "København",
+      "Copenhagen",
       "Bucharest"
     ],
     "kind": "place",
@@ -24581,7 +24659,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Tripoli"
+      "Tripoli",
+      "Tripoli1"
     ],
     "choices": [
       "Tripoli",
@@ -24647,7 +24726,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Beirut"
+      "Beirut",
+      "Bayrut"
     ],
     "choices": [
       "Beirut",
@@ -24735,7 +24815,9 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Kuwait City"
+      "Kuwait City",
+      "Al Kuwayt",
+      "Kuwait"
     ],
     "choices": [
       "Kuwait City",
@@ -24779,10 +24861,11 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
+      "South Tarawa",
       "Tarawa"
     ],
     "choices": [
-      "Tarawa",
+      "South Tarawa",
       "Canberra",
       "Palikir",
       "Melekeok"
@@ -24890,7 +24973,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Kingston"
+      "Kingston",
+      "Kingston1"
     ],
     "choices": [
       "Kingston",
@@ -24978,7 +25062,8 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Dublin"
+      "Dublin",
+      "Dublin2"
     ],
     "choices": [
       "Dublin",
@@ -25089,7 +25174,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Reykjavík"
+      "Reykjavík",
+      "Reykjavik"
     ],
     "choices": [
       "Reykjavík",
@@ -25137,7 +25223,7 @@
     ],
     "choices": [
       "Tegucigalpa",
-      "Port-of-Spain",
+      "Port of Spain",
       "Basseterre",
       "Havana"
     ],
@@ -25159,7 +25245,7 @@
     ],
     "choices": [
       "Port-au-Prince",
-      "Saint George's",
+      "St. George's",
       "Panama City",
       "Basseterre"
     ],
@@ -25177,7 +25263,8 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Georgetown"
+      "Georgetown",
+      "Georgetown1"
     ],
     "choices": [
       "Georgetown",
@@ -25243,7 +25330,9 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Guatemala City"
+      "Guatemala City",
+      "Guatemala",
+      "Ciudad de Guatemala (Guatemala City)"
     ],
     "choices": [
       "Guatemala City",
@@ -25265,11 +25354,13 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Saint George's"
+      "St. George's",
+      "Saint George's",
+      "Saint Georgee۪s"
     ],
     "choices": [
-      "Saint George's",
-      "Port-of-Spain",
+      "St. George's",
+      "Port of Spain",
       "Havana",
       "Belmopan"
     ],
@@ -25287,7 +25378,10 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Athens"
+      "Athens",
+      "Athenai",
+      "Athinai",
+      "Athens2"
     ],
     "choices": [
       "Athens",
@@ -25353,7 +25447,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Tbilisi"
+      "Tbilisi",
+      "T'Bilisi"
     ],
     "choices": [
       "Tbilisi",
@@ -25469,7 +25564,7 @@
       "Suva",
       "Majuro",
       "Palikir",
-      "Tarawa"
+      "South Tarawa"
     ],
     "kind": "place",
     "note": "Suva is a rainy harbour capital on Viti Levu, far wetter than the tourist islands to the west.",
@@ -25595,7 +25690,8 @@
     "difficulty": 1,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Cairo"
+      "Cairo",
+      "Al-Qahirah"
     ],
     "choices": [
       "Cairo",
@@ -25705,10 +25801,12 @@
     "difficulty": 3,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "København"
+      "Copenhagen",
+      "København",
+      "Kobenhavn"
     ],
     "choices": [
-      "København",
+      "Copenhagen",
       "Prague",
       "Zagreb",
       "Kyiv"
@@ -25727,7 +25825,8 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Prague"
+      "Prague",
+      "Praha"
     ],
     "choices": [
       "Prague",
@@ -25771,13 +25870,14 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Havana"
+      "Havana",
+      "La Habana"
     ],
     "choices": [
       "Havana",
       "Basseterre",
       "Nassau",
-      "Port-of-Spain"
+      "Port of Spain"
     ],
     "kind": "place",
     "note": "Havana's harbour was the assembly point for Spanish treasure fleets, which is why the Morro castle still watches the channel.",
@@ -25838,7 +25938,9 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "San José"
+      "San José",
+      "San Jose",
+      "San Jose1"
     ],
     "choices": [
       "San José",
@@ -25926,10 +26028,11 @@
     "difficulty": 3,
     "prompt": "Which capital is marked on this map?",
     "answers": [
+      "Bogotá",
       "Bogota"
     ],
     "choices": [
-      "Bogota",
+      "Bogotá",
       "Santiago",
       "Stanley",
       "Paramaribo"
@@ -25971,12 +26074,13 @@
     "difficulty": 3,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Santiago"
+      "Santiago",
+      "Santiago3"
     ],
     "choices": [
       "Santiago",
       "Stanley",
-      "Bogota",
+      "Bogotá",
       "Asunción"
     ],
     "kind": "place",
@@ -25993,7 +26097,9 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "N'Djamena"
+      "N'Djamena",
+      "Ndjamena",
+      "N'Djamnna"
     ],
     "choices": [
       "N'Djamena",
@@ -26059,7 +26165,9 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Ottawa"
+      "Ottawa",
+      "Ottawa-Gatineau",
+      "Gatineau"
     ],
     "choices": [
       "Ottawa",
@@ -26081,7 +26189,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Yaoundé"
+      "Yaoundé",
+      "Yaounde"
     ],
     "choices": [
       "Yaoundé",
@@ -26103,7 +26212,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Phnom Penh"
+      "Phnom Penh",
+      "Phnum Penh"
     ],
     "choices": [
       "Phnom Penh",
@@ -26394,7 +26504,10 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Brussels"
+      "Brussels",
+      "Bruxelles-Brussel",
+      "Bruxelles",
+      "Brussel"
     ],
     "choices": [
       "Brussels",
@@ -26548,7 +26661,8 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Vienna"
+      "Vienna",
+      "Wien"
     ],
     "choices": [
       "Vienna",
@@ -26680,11 +26794,12 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
+      "Andorra la Vella",
       "Andorra"
     ],
     "choices": [
-      "Andorra",
-      "København",
+      "Andorra la Vella",
+      "Copenhagen",
       "Bratislava",
       "Oslo"
     ],
@@ -26702,7 +26817,8 @@
     "difficulty": 3,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Algiers"
+      "Algiers",
+      "El Djazacr"
     ],
     "choices": [
       "Algiers",

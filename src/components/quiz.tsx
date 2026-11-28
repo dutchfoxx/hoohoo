@@ -2,10 +2,18 @@
 
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent } from "react";
 import { Popover } from "@base-ui/react/popover";
-import { Ellipsis } from "lucide-react";
+import {
+  ArrowRight,
+  Ellipsis,
+  LayoutGrid,
+  Map,
+  SendHorizontal,
+  SkipForward,
+  Trophy,
+  type LucideIcon,
+} from "lucide-react";
 import bank from "@/data/questions.json";
 import { FunFact } from "@/components/fun-fact";
-import { Library } from "@/components/library";
 import { MapFigure } from "@/components/map-figure";
 import { SubjectChip } from "@/components/subject-chip";
 import { Button } from "@/components/ui/button";
@@ -61,7 +69,7 @@ const TIMERS: { seconds: TimerSeconds; label: string }[] = [
   { seconds: 10, label: "10 seconds" },
 ];
 
-type Screen = "start" | "play" | "results" | "library";
+type Screen = "start" | "play" | "results";
 
 type Mark = {
   question: Question;
@@ -188,43 +196,90 @@ function tone(status: Mark["status"]): string {
   return "text-claret";
 }
 
-function headerButton(current: boolean): string {
-  return `inline-flex min-h-10 items-center rounded-full border px-3.5 text-sm ${
-    current
-      ? "border-brass bg-brass/15 text-brass"
-      : "border-chalk/25 text-chalk/85 hover:border-brass hover:text-chalk"
-  }`;
+function ptsLabel(value: number): string {
+  return `${formatPoints(value)} pts`;
 }
 
-function stakeLook(level: number): { wrap: string; text: string } {
-  if (level <= 1) {
-    return {
-      wrap: "mt-3 inline-flex items-center",
-      text: "text-sm font-medium tracking-[0.22em] text-ink-soft uppercase",
-    };
+function stakePillClass(level: number): string {
+  const clamped = Math.min(5, Math.max(1, Math.round(level)));
+  return `stake-pill stake-pill-${clamped}`;
+}
+
+function subjectIcon(question: Question): LucideIcon {
+  if (question.category === "Maps") {
+    return question.topic ? MAP_TOPIC_ICONS[question.topic] : Map;
   }
-  if (level === 2) {
-    return {
-      wrap: "mt-3 inline-flex items-center",
-      text: "text-base font-medium tracking-[0.18em] text-moss uppercase",
-    };
-  }
-  if (level === 3) {
-    return {
-      wrap: "mt-3 inline-flex items-center rounded-full border border-brass-deep/35 bg-brass/20 px-3 py-1",
-      text: "font-display text-lg tracking-[0.12em] text-brass-deep",
-    };
-  }
-  if (level === 4) {
-    return {
-      wrap: "mt-3 inline-flex items-center rounded-full border border-brass-deep bg-brass/40 px-3.5 py-1.5",
-      text: "font-display text-xl tracking-[0.1em] text-brass-deep",
-    };
-  }
-  return {
-    wrap: "mt-3 inline-flex items-center rounded-full border-2 border-claret bg-claret/15 px-4 py-1.5 shadow-[0_0_28px_rgba(141,53,66,0.28)]",
-    text: "font-display text-2xl tracking-[0.08em] text-claret sm:text-3xl",
-  };
+  return CATEGORY_ICONS[question.category];
+}
+
+function ScoreHud({ score }: { score: number }) {
+  const [shown, setShown] = useState(score);
+  const [flash, setFlash] = useState<"up" | "down" | null>(null);
+  const [pop, setPop] = useState<number | null>(null);
+  const shownRef = useRef(score);
+
+  useEffect(() => {
+    const from = shownRef.current;
+    const to = score;
+    if (from === to) return;
+    const change = to - from;
+    setFlash(change > 0 ? "up" : "down");
+    setPop(change);
+    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduced) {
+      shownRef.current = to;
+      setShown(to);
+    } else {
+      let frame = 0;
+      const started = performance.now();
+      const tick = (now: number) => {
+        const t = Math.min(1, (now - started) / 700);
+        const eased = 1 - (1 - t) ** 3;
+        const value = Math.round(from + (to - from) * eased);
+        shownRef.current = value;
+        setShown(value);
+        if (t < 1) frame = requestAnimationFrame(tick);
+        else {
+          shownRef.current = to;
+          setShown(to);
+        }
+      };
+      frame = requestAnimationFrame(tick);
+      const idle = window.setTimeout(() => {
+        setFlash(null);
+        setPop(null);
+      }, 1100);
+      return () => {
+        cancelAnimationFrame(frame);
+        window.clearTimeout(idle);
+      };
+    }
+    const idle = window.setTimeout(() => {
+      setFlash(null);
+      setPop(null);
+    }, 1100);
+    return () => window.clearTimeout(idle);
+  }, [score]);
+
+  const color = flash === "up" ? "text-moss" : flash === "down" ? "text-claret" : "text-chalk";
+
+  return (
+    <div className="relative min-w-24 text-right" aria-live="polite">
+      <p className={`font-display text-4xl leading-none tabular-nums transition-colors duration-300 ${color}`}>
+        {formatPoints(shown)}
+        <span className="ml-1.5 align-middle font-sans text-sm tracking-normal text-chalk/55">pts</span>
+      </p>
+      {pop !== null && pop !== 0 ? (
+        <p
+          className={`score-delta pointer-events-none absolute -top-4 right-0 font-display text-xl ${
+            pop > 0 ? "text-moss" : "text-claret"
+          }`}
+        >
+          {formatSignedPoints(pop)}
+        </p>
+      ) : null}
+    </div>
+  );
 }
 
 export function Quiz() {
@@ -244,7 +299,6 @@ export function Quiz() {
   const answerModeRef = useRef(answerMode);
   const question = round[index];
   const stake = question ? stakePoints(question.difficulty, answerMode) : 0;
-  const stakeStyle = stakeLook(question?.difficulty ?? 1);
 
   useEffect(() => {
     answerModeRef.current = answerMode;
@@ -314,7 +368,6 @@ export function Quiz() {
   const pool = useMemo(() => poolFor(QUESTIONS, settings), [settings]);
   const settled = revealed ? [...marks, revealed] : marks;
   const scoreSoFar = settled.reduce((sum, mark) => sum + pointsOf(mark), 0);
-  const maxSoFar = settled.reduce((sum, mark) => sum + maxPointsFor(mark.question.difficulty), 0);
   const streak = streakOf(settled);
   const remainingSeconds =
     timer && question && timer.id === question.id && screen === "play" && !revealed
@@ -423,10 +476,12 @@ export function Quiz() {
     window.scrollTo({ top: 0 });
   }
 
-  function openLibrary() {
-    setScreen("library");
-    window.scrollTo({ top: 0 });
-  }
+  const hudScore =
+    screen === "results" ? marks.reduce((sum, mark) => sum + pointsOf(mark), 0) : scoreSoFar;
+  const typedStake = question ? stakePoints(question.difficulty, "type") : 0;
+  const mcqStake = question ? stakePoints(question.difficulty, "choice") : 0;
+  const lastQuestion = index + 1 >= round.length;
+  const SubjectIcon = question ? subjectIcon(question) : Map;
 
   return (
     <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col px-4 py-6 sm:px-6 sm:py-10">
@@ -442,24 +497,9 @@ export function Quiz() {
             The Snug
           </button>
         )}
-        <nav aria-label="Sections" className="flex flex-wrap justify-end gap-2">
-          <button
-            type="button"
-            onClick={goHome}
-            aria-current={screen === "start" ? "page" : undefined}
-            className={headerButton(screen === "start")}
-          >
-            Home
-          </button>
-          <button
-            type="button"
-            onClick={openLibrary}
-            aria-current={screen === "library" ? "page" : undefined}
-            className={headerButton(screen === "library")}
-          >
-            All questions
-          </button>
-        </nav>
+        {screen === "play" || screen === "results" ? (
+          <ScoreHud key={round[0]?.id ?? "score"} score={hudScore} />
+        ) : null}
       </header>
 
       {screen === "start" ? (
@@ -473,123 +513,135 @@ export function Quiz() {
         />
       ) : null}
 
-      {screen === "library" ? <Library questions={QUESTIONS} /> : null}
-
       {screen === "play" && question ? (
-        <section className="paper rise rounded-2xl p-5 sm:p-8">
-          <div className="mb-5 flex items-center justify-between gap-3 text-sm text-ink-soft">
-            <p>
-              {index + 1} of {round.length}
-              {streak >= 2 ? <span className="text-moss"> · {streak} in a row</span> : null}
-            </p>
-            <p>
-              {remainingSeconds !== null ? (
-                <span className={remainingSeconds <= 3 ? "text-claret" : undefined}>
-                  {remainingSeconds}s ·{" "}
-                </span>
-              ) : null}
-              {formatPoints(scoreSoFar)} / {formatPoints(maxSoFar)} pts
-            </p>
-          </div>
-          <div className="mb-6 h-1.5 overflow-hidden rounded-full bg-paper-edge">
+        <section className="paper rise overflow-hidden rounded-2xl">
+          <div className="h-1.5 bg-paper-edge" aria-hidden>
             <div
-              className="h-full rounded-full bg-brass-deep"
+              className="h-full bg-brass-deep transition-[width] duration-300 ease-out"
               style={{ width: `${((index + (revealed ? 1 : 0)) / round.length) * 100}%` }}
             />
           </div>
-          <p className="text-xs tracking-[0.18em] text-brass-deep uppercase">
-            {subjectLine(question)} · {difficultyLabel(question.difficulty)}
-          </p>
-          <p className={stakeStyle.wrap}>
-            <span className={stakeStyle.text}>For {stake} points</span>
-          </p>
-          <h2 className="font-display mt-2 text-3xl leading-tight text-ink sm:text-4xl">
-            {question.prompt}
-          </h2>
-          {question.image ? <MapFigure src={question.image} alt={question.imageAlt} /> : null}
-          {answerMode === "type" ? (
-            <form onSubmit={onSubmit} className="mt-6">
-              <Label htmlFor="answer" className="sr-only">
-                Your answer
-              </Label>
-              <Input
-                ref={inputRef}
-                id="answer"
-                value={draft}
-                autoComplete="off"
-                autoCapitalize="off"
-                spellCheck={false}
-                enterKeyHint={revealed ? "next" : draft.trim() ? "done" : "go"}
-                placeholder="Type the answer · Enter to pass"
-                readOnly={revealed !== null}
-                onChange={(event) => setDraft(event.target.value)}
-                className="h-20! min-h-20 bg-white/50 px-5 py-4 text-xl! md:text-xl!"
-              />
-              <div className="mt-3 flex flex-col gap-2 sm:flex-row">
-                {revealed ? (
-                  <Button ref={nextRef} type="submit" className="h-12 flex-1 text-base">
-                    {index + 1 >= round.length ? "See the scores" : "Next"}
-                  </Button>
-                ) : (
-                  <>
-                    <Button type="submit" className="h-12 flex-1 text-base">
-                      {draft.trim() ? "Answer" : "Pass"}
+          <div className="p-5 sm:p-8">
+            <div className="flex flex-wrap items-center gap-x-2 gap-y-2 text-xs tracking-[0.16em] text-brass-deep uppercase">
+              <span>Q{index + 1}</span>
+              <span aria-hidden>-</span>
+              <span className="inline-flex items-center gap-1.5">
+                <SubjectIcon aria-hidden className="size-4 shrink-0" strokeWidth={1.85} />
+                {subjectLine(question)}
+              </span>
+              <span aria-hidden>-</span>
+              <span>{difficultyLabel(question.difficulty)}</span>
+              <span aria-hidden>-</span>
+              <span className={stakePillClass(question.difficulty)}>
+                For <span className="font-bold">{stake}</span> points
+              </span>
+              {remainingSeconds !== null ? (
+                <span
+                  className={`ml-auto font-sans tracking-normal ${
+                    remainingSeconds <= 3 ? "text-claret" : "text-ink-soft"
+                  }`}
+                >
+                  {remainingSeconds}s
+                </span>
+              ) : streak >= 2 ? (
+                <span className="ml-auto font-sans tracking-normal text-moss">
+                  {streak} in a row
+                </span>
+              ) : null}
+            </div>
+            <h2 className="font-display mt-3 text-3xl leading-tight text-ink sm:text-4xl">
+              {question.prompt}
+            </h2>
+            {question.image ? <MapFigure src={question.image} alt={question.imageAlt} /> : null}
+            {answerMode === "type" ? (
+              <form onSubmit={onSubmit} className="mt-6">
+                <Label htmlFor="answer" className="sr-only">
+                  Your answer
+                </Label>
+                <Input
+                  ref={inputRef}
+                  id="answer"
+                  value={draft}
+                  autoComplete="off"
+                  autoCapitalize="off"
+                  spellCheck={false}
+                  enterKeyHint={revealed ? "next" : draft.trim() ? "done" : "go"}
+                  placeholder="Type the answer · Enter to pass"
+                  readOnly={revealed !== null}
+                  onChange={(event) => setDraft(event.target.value)}
+                  className="h-20! min-h-20 bg-white/50 px-5 py-4 text-xl! md:text-xl!"
+                />
+                <div className="mt-3 flex flex-col gap-2 sm:flex-row">
+                  {revealed ? (
+                    <Button ref={nextRef} type="submit" className="h-12 flex-1 gap-2 text-base">
+                      {lastQuestion ? <Trophy className="size-5" /> : <ArrowRight className="size-5" />}
+                      {lastQuestion ? "See the scores" : "Next"}
                     </Button>
+                  ) : (
+                    <>
+                      <Button type="submit" className="h-12 flex-1 gap-2 text-base">
+                        {draft.trim() ? (
+                          <SendHorizontal className="size-5" />
+                        ) : (
+                          <SkipForward className="size-5" />
+                        )}
+                        {draft.trim() ? `Answer (${ptsLabel(typedStake)})` : `Pass (${ptsLabel(0)})`}
+                      </Button>
+                      <Button
+                        type="button"
+                        variant="outline"
+                        className="h-12 flex-1 gap-2 text-base sm:max-w-56"
+                        title={`Four answers · ${formatSignedPoints(tierScore(question.difficulty).mcqCorrect)} if you are right, ${formatSignedPoints(tierScore(question.difficulty).mcqWrong)} if not`}
+                        onClick={switchToChoices}
+                      >
+                        <LayoutGrid className="size-5" />
+                        Multichoice ({ptsLabel(mcqStake)})
+                      </Button>
+                    </>
+                  )}
+                </div>
+              </form>
+            ) : (
+              <div className="mt-6">
+                <div className="grid gap-2 sm:grid-cols-2">
+                  {choiceOptions.map((option) => (
                     <Button
+                      key={option}
                       type="button"
                       variant="outline"
-                      className="h-12 text-base sm:w-40"
-                      title={`Four answers · ${formatSignedPoints(tierScore(question.difficulty).mcqCorrect)} if you are right, ${formatSignedPoints(tierScore(question.difficulty).mcqWrong)} if not`}
-                      onClick={switchToChoices}
+                      disabled={revealed !== null}
+                      className="h-auto min-h-12 whitespace-normal px-4 py-3 text-left text-base"
+                      onClick={() => gradeChoice(option)}
                     >
-                      Multichoice
+                      {option}
                     </Button>
-                  </>
-                )}
-              </div>
-            </form>
-          ) : (
-            <div className="mt-6">
-              <p className="text-sm text-ink-soft">
-                Pick one — {formatSignedPoints(tierScore(question.difficulty).mcqCorrect)} if you
-                are right, {formatSignedPoints(tierScore(question.difficulty).mcqWrong)} if not.
-              </p>
-              <div className="mt-3 grid gap-2 sm:grid-cols-2">
-                {choiceOptions.map((option) => (
+                  ))}
+                </div>
+                {revealed ? (
                   <Button
-                    key={option}
+                    ref={nextRef}
+                    type="button"
+                    className="mt-3 h-12 w-full gap-2 text-base"
+                    onClick={advance}
+                  >
+                    {lastQuestion ? <Trophy className="size-5" /> : <ArrowRight className="size-5" />}
+                    {lastQuestion ? "See the scores" : "Next"}
+                  </Button>
+                ) : (
+                  <Button
                     type="button"
                     variant="outline"
-                    disabled={revealed !== null}
-                    className="h-auto min-h-12 whitespace-normal px-4 py-3 text-left text-base"
-                    onClick={() => gradeChoice(option)}
+                    className="mt-3 h-12 w-full gap-2 text-base"
+                    onClick={() => grade(true)}
                   >
-                    {option}
+                    <SkipForward className="size-5" />
+                    Pass ({ptsLabel(0)})
                   </Button>
-                ))}
+                )}
               </div>
-              {revealed ? (
-                <Button
-                  ref={nextRef}
-                  type="button"
-                  className="mt-3 h-12 w-full text-base"
-                  onClick={advance}
-                >
-                  {index + 1 >= round.length ? "See the scores" : "Next"}
-                </Button>
-              ) : (
-                <Button
-                  type="button"
-                  variant="outline"
-                  className="mt-3 h-12 w-full text-base"
-                  onClick={() => grade(true)}
-                >
-                  Pass
-                </Button>
-              )}
-            </div>
-          )}
-          {revealed ? <Reveal mark={revealed} /> : null}
+            )}
+            {revealed ? <Reveal mark={revealed} /> : null}
+          </div>
         </section>
       ) : null}
 

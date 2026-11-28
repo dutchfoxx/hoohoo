@@ -1582,6 +1582,9 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Switzerland",
+      "Schweiz",
+      "Suisse",
+      "Svizzera",
       "Swiss Confederation"
     ],
     "kind": "place",
@@ -1608,6 +1611,9 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Switzerland",
+      "Schweiz",
+      "Suisse",
+      "Svizzera",
       "Swiss Confederation"
     ],
     "kind": "place",
@@ -1634,6 +1640,7 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Sweden",
+      "Sverige",
       "Kingdom of Sweden"
     ],
     "kind": "place",
@@ -1660,6 +1667,7 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Sweden",
+      "Sverige",
       "Kingdom of Sweden"
     ],
     "kind": "place",
@@ -1948,6 +1956,8 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Spain",
+      "España",
+      "Espana",
       "Kingdom of Spain"
     ],
     "kind": "place",
@@ -1974,6 +1984,8 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Spain",
+      "España",
+      "Espana",
       "Kingdom of Spain"
     ],
     "kind": "place",
@@ -3200,6 +3212,7 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Poland",
+      "Polska",
       "Republic of Poland"
     ],
     "kind": "place",
@@ -3226,6 +3239,7 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Poland",
+      "Polska",
       "Republic of Poland"
     ],
     "kind": "place",
@@ -3670,6 +3684,7 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Norway",
+      "Norge",
       "Kingdom of Norway"
     ],
     "kind": "place",
@@ -3696,6 +3711,7 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Norway",
+      "Norge",
       "Kingdom of Norway"
     ],
     "kind": "place",
@@ -3987,6 +4003,7 @@
     "answers": [
       "Netherlands",
       "Holland",
+      "Nederland",
       "Kingdom of the Netherlands"
     ],
     "kind": "place",
@@ -4014,6 +4031,7 @@
     "answers": [
       "Netherlands",
       "Holland",
+      "Nederland",
       "Kingdom of the Netherlands"
     ],
     "kind": "place",
@@ -5853,7 +5871,9 @@
     "difficulty": 1,
     "prompt": "Which country is highlighted on this map?",
     "answers": [
-      "Japan"
+      "Japan",
+      "Nihon",
+      "Nippon"
     ],
     "kind": "place",
     "note": "Japan is an island arc of more than 6,800 islands; Fuji last erupted in 1707 and still watches over Tokyo.",
@@ -5878,7 +5898,9 @@
     "difficulty": 1,
     "prompt": "Which country's outline is this?",
     "answers": [
-      "Japan"
+      "Japan",
+      "Nihon",
+      "Nippon"
     ],
     "kind": "place",
     "note": "Japan is an island arc of more than 6,800 islands; Fuji last erupted in 1707 and still watches over Tokyo.",
@@ -5954,6 +5976,7 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Italy",
+      "Italia",
       "Italian Republic"
     ],
     "kind": "place",
@@ -5980,6 +6003,7 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Italy",
+      "Italia",
       "Italian Republic"
     ],
     "kind": "place",
@@ -6422,6 +6446,8 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Hungary",
+      "Magyarország",
+      "Magyarorszag",
       "Republic of Hungary"
     ],
     "kind": "place",
@@ -6448,6 +6474,8 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Hungary",
+      "Magyarország",
+      "Magyarorszag",
       "Republic of Hungary"
     ],
     "kind": "place",
@@ -6836,6 +6864,8 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Greece",
+      "Hellas",
+      "Ellada",
       "Hellenic Republic"
     ],
     "kind": "place",
@@ -6862,6 +6892,8 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Greece",
+      "Hellas",
+      "Ellada",
       "Hellenic Republic"
     ],
     "kind": "place",
@@ -6940,6 +6972,7 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Germany",
+      "Deutschland",
       "Federal Republic of Germany"
     ],
     "kind": "place",
@@ -6966,6 +6999,7 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Germany",
+      "Deutschland",
       "Federal Republic of Germany"
     ],
     "kind": "place",
@@ -7200,6 +7234,7 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Finland",
+      "Suomi",
       "Republic of Finland"
     ],
     "kind": "place",
@@ -7226,6 +7261,7 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Finland",
+      "Suomi",
       "Republic of Finland"
     ],
     "kind": "place",
@@ -7564,6 +7600,7 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Egypt",
+      "Misr",
       "Arab Republic of Egypt"
     ],
     "kind": "place",
@@ -7590,6 +7627,7 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Egypt",
+      "Misr",
       "Arab Republic of Egypt"
     ],
     "kind": "place",
@@ -7826,6 +7864,7 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Denmark",
+      "Danmark",
       "Kingdom of Denmark"
     ],
     "kind": "place",
@@ -7852,6 +7891,7 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Denmark",
+      "Danmark",
       "Kingdom of Denmark"
     ],
     "kind": "place",
@@ -7878,7 +7918,9 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Czechia",
-      "Czech Republic"
+      "Czech Republic",
+      "Česko",
+      "Cesko"
     ],
     "kind": "place",
     "note": "Czechia was the industrial heart of Austria-Hungary; Prague's castle complex is often called the largest in the world.",
@@ -7904,7 +7946,9 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Czechia",
-      "Czech Republic"
+      "Czech Republic",
+      "Česko",
+      "Cesko"
     ],
     "kind": "place",
     "note": "Czechia was the industrial heart of Austria-Hungary; Prague's castle complex is often called the largest in the world.",
@@ -9814,6 +9858,8 @@
     "prompt": "Which country is highlighted on this map?",
     "answers": [
       "Austria",
+      "Österreich",
+      "Osterreich",
       "Republic of Austria"
     ],
     "kind": "place",
@@ -9840,6 +9886,8 @@
     "prompt": "Which country's outline is this?",
     "answers": [
       "Austria",
+      "Österreich",
+      "Osterreich",
       "Republic of Austria"
     ],
     "kind": "place",
@@ -10429,7 +10477,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Sanaa"
+      "Sanaa",
+      "Sana'a'"
     ],
     "kind": "place",
     "note": "Sana'a sits at 2,200 metres, a gingerbread old city of tower-houses that is one of the world's highest capitals.",
@@ -10453,7 +10502,8 @@
     "difficulty": 3,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Hanoi"
+      "Hanoi",
+      "H"
     ],
     "kind": "place",
     "note": "Hanoi means 'inside the river'; it has been a capital for most of a thousand years, with a pause when Huế and Saigon took turns.",
@@ -10487,7 +10537,7 @@
     "choices": [
       "Caracas",
       "Asunción",
-      "Bogota",
+      "Bogotá",
       "Georgetown"
     ],
     "image": "/maps/capital-ven.svg",
@@ -10527,7 +10577,10 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Port Vila"
+      "Port Vila",
+      "Port-Vila",
+      "Port",
+      "Vila"
     ],
     "kind": "place",
     "note": "Port Vila sits on Efate's harbour; the name is French, a leftover of the Anglo-French Condominium.",
@@ -10536,7 +10589,7 @@
     "topic": "Capitals",
     "choices": [
       "Port Vila",
-      "Tarawa",
+      "South Tarawa",
       "Apia",
       "Melekeok"
     ],
@@ -10661,7 +10714,7 @@
     "topic": "Capitals",
     "choices": [
       "Washington, D.C.",
-      "Saint George's",
+      "St. George's",
       "Belmopan",
       "Kingstown"
     ],
@@ -10686,7 +10739,7 @@
     "choices": [
       "Stanley",
       "Caracas",
-      "Bogota",
+      "Bogotá",
       "Brasília"
     ],
     "image": "/maps/capital-flk.svg",
@@ -10700,7 +10753,8 @@
     "difficulty": 1,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "London"
+      "London",
+      "London2"
     ],
     "kind": "place",
     "note": "London was Londinium to the Romans; it is a capital of a country and, still, of a language.",
@@ -10711,7 +10765,7 @@
       "London",
       "Rome",
       "Vilnius",
-      "København"
+      "Copenhagen"
     ],
     "image": "/maps/capital-gbr.svg",
     "imageAlt": "Map with a capital city marked",
@@ -10869,6 +10923,7 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
+      "Port of Spain",
       "Port-of-Spain"
     ],
     "kind": "place",
@@ -10877,7 +10932,7 @@
     "subtype": "map-capital",
     "topic": "Capitals",
     "choices": [
-      "Port-of-Spain",
+      "Port of Spain",
       "Roseau",
       "Ottawa",
       "Nassau"
@@ -10893,7 +10948,8 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Nuku'alofa"
+      "Nuku'alofa",
+      "Nukualofa"
     ],
     "kind": "place",
     "note": "Nuku'alofa means 'abode of love'; the royal palace sits on the waterfront of Tongatapu.",
@@ -10917,7 +10973,8 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Lomé"
+      "Lomé",
+      "Lome"
     ],
     "kind": "place",
     "note": "Lomé sits on a sandbar between lagoon and ocean, a long, low capital with no natural harbour.",
@@ -10965,7 +11022,8 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Bangkok"
+      "Bangkok",
+      "Krung Thep"
     ],
     "kind": "place",
     "note": "Bangkok's ceremonial name is a 43-syllable poem; locals call the city Krung Thep, the city of angels.",
@@ -10989,8 +11047,6 @@
     "difficulty": 3,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Dodoma",
-      "Dar es Salaam",
       "Dodoma",
       "Dar es Salaam"
     ],
@@ -11064,7 +11120,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Damascus"
+      "Damascus",
+      "Dimashq"
     ],
     "kind": "place",
     "note": "Damascus claims occupation for thousands of years; the Umayyad Mosque stands on a site that has been temple and church.",
@@ -11099,7 +11156,7 @@
       "Bern",
       "Prague",
       "Vilnius",
-      "Andorra"
+      "Andorra la Vella"
     ],
     "image": "/maps/capital-che.svg",
     "imageAlt": "Map with a capital city marked",
@@ -11211,7 +11268,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Khartoum"
+      "Khartoum",
+      "Al-Khartum"
     ],
     "kind": "place",
     "note": "Khartoum sits at the confluence of the Blue and White Nile, a triangular city whose name may mean 'elephant's trunk'.",
@@ -11238,8 +11296,7 @@
       "Colombo",
       "Sri Jayawardenepura Kotte",
       "Sri Jayawardenepura",
-      "Kotte",
-      "Colombo"
+      "Kotte"
     ],
     "kind": "place",
     "note": "Sri Jayawardenepura Kotte is the official capital; most people still treat nearby Colombo as the real one.",
@@ -11312,9 +11369,8 @@
     "prompt": "Which capital is marked on this map?",
     "answers": [
       "Pretoria",
-      "Bloemfontein",
-      "Pretoria",
-      "Cape Town"
+      "Cape Town",
+      "Bloemfontein"
     ],
     "kind": "place",
     "note": "Pretoria, or Tshwane, is the executive capital; the Union Buildings look over a city of jacarandas.",
@@ -11338,7 +11394,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Mogadishu"
+      "Mogadishu",
+      "Muqdisho"
     ],
     "kind": "place",
     "note": "Mogadishu is a medieval Indian Ocean port; coral-stone old town quarters still face the Benadir coast.",
@@ -11372,7 +11429,7 @@
     "choices": [
       "Honiara",
       "Nuku'alofa",
-      "Tarawa",
+      "South Tarawa",
       "Melekeok"
     ],
     "image": "/maps/capital-slb.svg",
@@ -11482,7 +11539,8 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Victoria"
+      "Victoria",
+      "Victoria4"
     ],
     "kind": "place",
     "note": "Victoria is one of the world's smallest capitals, a harbour town under Morne Seychellois on Mahé.",
@@ -11506,7 +11564,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Belgrade"
+      "Belgrade",
+      "Beograd"
     ],
     "kind": "place",
     "note": "Belgrade means 'white city'; it sits at the confluence of the Sava and Danube, a prize fought over in 115 recorded battles.",
@@ -11554,7 +11613,8 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Riyadh"
+      "Riyadh",
+      "Ar-Riyadh"
     ],
     "kind": "place",
     "note": "Riyadh means 'gardens'; it was a small walled oasis until oil and Ibn Saud made it the kingdom's capital.",
@@ -11578,7 +11638,8 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "São Tomé"
+      "São Tomé",
+      "Sao Tome"
     ],
     "kind": "place",
     "note": "São Tomé town was a Portuguese plantation capital, still clustered around a cathedral and a pink presidential palace.",
@@ -11636,7 +11697,7 @@
     "choices": [
       "Apia",
       "Nuku'alofa",
-      "Tarawa",
+      "South Tarawa",
       "Canberra"
     ],
     "image": "/maps/capital-wsm.svg",
@@ -11685,7 +11746,7 @@
       "Castries",
       "Managua",
       "Saint John's",
-      "Saint George's"
+      "St. George's"
     ],
     "image": "/maps/capital-lca.svg",
     "imageAlt": "Map with a capital city marked",
@@ -11746,7 +11807,8 @@
     "difficulty": 1,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Moscow"
+      "Moscow",
+      "Moskva"
     ],
     "kind": "place",
     "note": "Moscow grew around a Kremlin on the Moskva; it has been Russia's capital except for a Petersburg interlude.",
@@ -11770,7 +11832,8 @@
     "difficulty": 3,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Bucharest"
+      "Bucharest",
+      "Bucuresti"
     ],
     "kind": "place",
     "note": "Bucharest was nicknamed Little Paris; Ceaușescu later punched a huge boulevard through the old city for his palace.",
@@ -11818,7 +11881,8 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Lisbon"
+      "Lisbon",
+      "Lisboa"
     ],
     "kind": "place",
     "note": "Lisbon was a Moorish then maritime capital; the 1755 earthquake flattened it and Voltaire put the disaster in Candide.",
@@ -11842,7 +11906,8 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Warsaw"
+      "Warsaw",
+      "Warszawa"
     ],
     "kind": "place",
     "note": "Warsaw was systematically destroyed in 1944 and then rebuilt, including a painstaking replica of the old town.",
@@ -11890,7 +11955,8 @@
     "difficulty": 3,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Lima"
+      "Lima",
+      "Lima2"
     ],
     "kind": "place",
     "note": "Lima was the City of Kings, Pizarro's coastal capital, far from Inca Cusco but closer to Spain's ships.",
@@ -11914,7 +11980,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Asunción"
+      "Asunción",
+      "Asuncion"
     ],
     "kind": "place",
     "note": "Asunción is one of the Americas' oldest capitals, founded in 1537 on a bay of the Paraguay River.",
@@ -11923,7 +11990,7 @@
     "topic": "Capitals",
     "choices": [
       "Asunción",
-      "Bogota",
+      "Bogotá",
       "Sucre",
       "Quito"
     ],
@@ -11962,7 +12029,10 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Panama City"
+      "Panama City",
+      "Ciudad de Panam",
+      "Panama",
+      "Panama City1"
     ],
     "kind": "place",
     "note": "Panama City watches the Pacific entrance to the canal; the old Casco Viejo was rebuilt after the pirate Henry Morgan burned it.",
@@ -12082,7 +12152,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Pyongyang"
+      "Pyongyang",
+      "P'yongyang"
     ],
     "kind": "place",
     "note": "Pyongyang was flattened in the Korean War and rebuilt as a showcase of wide avenues and monuments.",
@@ -12204,8 +12275,7 @@
     "answers": [
       "Amsterdam",
       "The Hague",
-      "Den Haag",
-      "Amsterdam"
+      "Den Haag"
     ],
     "kind": "place",
     "note": "Amsterdam is the constitutional capital; the government actually sits in The Hague, a split that confuses everyone.",
@@ -12373,7 +12443,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Chișinău"
+      "Chișinău",
+      "Chisinau"
     ],
     "kind": "place",
     "note": "Chișinău was rebuilt in a Soviet grid after the Second World War; wine and limestone cellars sit under the city.",
@@ -12423,7 +12494,8 @@
     "answers": [
       "Mexico City",
       "Ciudad de México",
-      "CDMX"
+      "CDMX",
+      "Ciudad de M"
     ],
     "kind": "place",
     "note": "Mexico City is built on the drained lake of Tenochtitlan, which is why some neighbourhoods are still sinking.",
@@ -12543,7 +12615,8 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Malé"
+      "Malé",
+      "Male"
     ],
     "kind": "place",
     "note": "Malé is one of the most densely packed capitals on Earth, an island city walled against the sea.",
@@ -12649,7 +12722,7 @@
     "choices": [
       "Skopje",
       "Podgorica",
-      "København",
+      "Copenhagen",
       "Bucharest"
     ],
     "image": "/maps/capital-mkd.svg",
@@ -12735,7 +12808,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Tripoli"
+      "Tripoli",
+      "Tripoli1"
     ],
     "kind": "place",
     "note": "Tripoli means 'three towns' in Greek; it has been a Phoenician trading post, a Roman city, and an Italian colonial capital.",
@@ -12807,7 +12881,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Beirut"
+      "Beirut",
+      "Bayrut"
     ],
     "kind": "place",
     "note": "Beirut was so often rebuilt after wars and earthquakes that Romans nicknamed it the city that wouldn't die.",
@@ -12903,7 +12978,9 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Kuwait City"
+      "Kuwait City",
+      "Al Kuwayt",
+      "Kuwait"
     ],
     "kind": "place",
     "note": "Kuwait City hugged a dhow harbour before oil; today glass towers sit on land that was desert a lifetime ago.",
@@ -12951,6 +13028,7 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
+      "South Tarawa",
       "Tarawa"
     ],
     "kind": "place",
@@ -12959,7 +13037,7 @@
     "subtype": "map-capital",
     "topic": "Capitals",
     "choices": [
-      "Tarawa",
+      "South Tarawa",
       "Canberra",
       "Palikir",
       "Melekeok"
@@ -12999,8 +13077,6 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Astana",
-      "Nur-Sultan",
       "Astana",
       "Nur-Sultan"
     ],
@@ -13074,7 +13150,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Kingston"
+      "Kingston",
+      "Kingston1"
     ],
     "kind": "place",
     "note": "Kingston sits on a huge natural harbour; it replaced Spanish Town as capital after an earthquake wrecked Port Royal.",
@@ -13173,7 +13250,8 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Dublin"
+      "Dublin",
+      "Dublin2"
     ],
     "kind": "place",
     "note": "Dublin comes from Dubh Linn, 'black pool'; the official Irish name is Baile Átha Cliath, the town of the hurdled ford.",
@@ -13294,7 +13372,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Reykjavík"
+      "Reykjavík",
+      "Reykjavik"
     ],
     "kind": "place",
     "note": "Reykjavík means 'smoky bay', named for steam from hot springs; it is the world's northernmost capital of a sovereign state.",
@@ -13351,7 +13430,7 @@
     "topic": "Capitals",
     "choices": [
       "Tegucigalpa",
-      "Port-of-Spain",
+      "Port of Spain",
       "Basseterre",
       "Havana"
     ],
@@ -13375,7 +13454,7 @@
     "topic": "Capitals",
     "choices": [
       "Port-au-Prince",
-      "Saint George's",
+      "St. George's",
       "Panama City",
       "Basseterre"
     ],
@@ -13390,7 +13469,8 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Georgetown"
+      "Georgetown",
+      "Georgetown1"
     ],
     "kind": "place",
     "note": "Georgetown sits below sea level behind a seawall, a wooden Victorian city on the Atlantic mudflats.",
@@ -13462,7 +13542,9 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Guatemala City"
+      "Guatemala City",
+      "Guatemala",
+      "Ciudad de Guatemala (Guatemala City)"
     ],
     "kind": "place",
     "note": "Guatemala City replaced Antigua after a 1773 earthquake; the old capital's ruins became a tourist jewel.",
@@ -13486,7 +13568,9 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Saint George's"
+      "St. George's",
+      "Saint George's",
+      "Saint Georgee۪s"
     ],
     "kind": "place",
     "note": "Saint George's wraps around a drowned volcanic crater, one of the Caribbean's prettiest harbours.",
@@ -13494,8 +13578,8 @@
     "subtype": "map-capital",
     "topic": "Capitals",
     "choices": [
-      "Saint George's",
-      "Port-of-Spain",
+      "St. George's",
+      "Port of Spain",
       "Havana",
       "Belmopan"
     ],
@@ -13510,7 +13594,10 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Athens"
+      "Athens",
+      "Athenai",
+      "Athinai",
+      "Athens2"
     ],
     "kind": "place",
     "note": "Athens kept its name through millennia; the Acropolis still looks down on a capital of more than three million.",
@@ -13582,7 +13669,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Tbilisi"
+      "Tbilisi",
+      "T'Bilisi"
     ],
     "kind": "place",
     "note": "Tbilisi means 'warm place', named for its sulphur baths; the old town still clings to the Kura's gorge.",
@@ -13713,7 +13801,7 @@
       "Suva",
       "Majuro",
       "Palikir",
-      "Tarawa"
+      "South Tarawa"
     ],
     "image": "/maps/capital-fji.svg",
     "imageAlt": "Map with a capital city marked",
@@ -13846,7 +13934,8 @@
     "difficulty": 1,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Cairo"
+      "Cairo",
+      "Al-Qahirah"
     ],
     "kind": "place",
     "note": "Cairo is Africa's largest city, a megacity in the Nile valley whose name in Arabic, al-Qāhira, means 'the victorious'.",
@@ -13966,7 +14055,9 @@
     "difficulty": 3,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "København"
+      "Copenhagen",
+      "København",
+      "Kobenhavn"
     ],
     "kind": "place",
     "note": "Copenhagen's name means 'merchants' harbour'; the Little Mermaid statue is smaller than most visitors expect.",
@@ -13974,7 +14065,7 @@
     "subtype": "map-capital",
     "topic": "Capitals",
     "choices": [
-      "København",
+      "Copenhagen",
       "Prague",
       "Zagreb",
       "Kyiv"
@@ -13990,7 +14081,8 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Prague"
+      "Prague",
+      "Praha"
     ],
     "kind": "place",
     "note": "Prague was barely bombed in the Second World War, which is why its medieval core looks almost unfairly intact.",
@@ -14038,7 +14130,8 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Havana"
+      "Havana",
+      "La Habana"
     ],
     "kind": "place",
     "note": "Havana's harbour was the assembly point for Spanish treasure fleets, which is why the Morro castle still watches the channel.",
@@ -14049,7 +14142,7 @@
       "Havana",
       "Basseterre",
       "Nassau",
-      "Port-of-Spain"
+      "Port of Spain"
     ],
     "image": "/maps/capital-cub.svg",
     "imageAlt": "Map with a capital city marked",
@@ -14087,7 +14180,6 @@
     "prompt": "Which capital is marked on this map?",
     "answers": [
       "Yamoussoukro",
-      "Yamoussoukro",
       "Abidjan"
     ],
     "kind": "place",
@@ -14112,7 +14204,9 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "San José"
+      "San José",
+      "San Jose",
+      "San Jose1"
     ],
     "kind": "place",
     "note": "San José sits in the Central Valley, a spring-like basin that holds most of Costa Rica's people.",
@@ -14208,6 +14302,7 @@
     "difficulty": 3,
     "prompt": "Which capital is marked on this map?",
     "answers": [
+      "Bogotá",
       "Bogota"
     ],
     "kind": "place",
@@ -14216,7 +14311,7 @@
     "subtype": "map-capital",
     "topic": "Capitals",
     "choices": [
-      "Bogota",
+      "Bogotá",
       "Santiago",
       "Stanley",
       "Paramaribo"
@@ -14257,7 +14352,8 @@
     "difficulty": 3,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Santiago"
+      "Santiago",
+      "Santiago3"
     ],
     "kind": "place",
     "note": "Santiago sits in a smoggy Andean basin; the Pacific is only about 100 kilometres west, over the coastal range.",
@@ -14267,7 +14363,7 @@
     "choices": [
       "Santiago",
       "Stanley",
-      "Bogota",
+      "Bogotá",
       "Asunción"
     ],
     "image": "/maps/capital-chl.svg",
@@ -14281,7 +14377,9 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "N'Djamena"
+      "N'Djamena",
+      "Ndjamena",
+      "N'Djamnna"
     ],
     "kind": "place",
     "note": "N'Djamena was Fort-Lamy under the French, a garrison town where the Logone meets the Chari.",
@@ -14353,7 +14451,9 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Ottawa"
+      "Ottawa",
+      "Ottawa-Gatineau",
+      "Gatineau"
     ],
     "kind": "place",
     "note": "Ottawa was a lumber town Queen Victoria picked in 1857 as a compromise between English and French Canada.",
@@ -14377,7 +14477,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Yaoundé"
+      "Yaoundé",
+      "Yaounde"
     ],
     "kind": "place",
     "note": "Yaoundé is a hilly inland capital; the Germans chose it to escape the sticky heat of the coast.",
@@ -14401,7 +14502,8 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Phnom Penh"
+      "Phnom Penh",
+      "Phnum Penh"
     ],
     "kind": "place",
     "note": "Phnom Penh sits where the Mekong meets the Tonlé Sap River, a confluence Cambodians call the Four Faces.",
@@ -14425,7 +14527,6 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Naypyidaw",
       "Naypyidaw",
       "Nay Pyi Taw",
       "Rangoon",
@@ -14623,7 +14724,6 @@
     "prompt": "Which capital is marked on this map?",
     "answers": [
       "Sucre",
-      "Sucre",
       "La Paz"
     ],
     "kind": "place",
@@ -14720,7 +14820,10 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Brussels"
+      "Brussels",
+      "Bruxelles-Brussel",
+      "Bruxelles",
+      "Brussel"
     ],
     "kind": "place",
     "note": "Brussels is Belgium's capital and the de facto capital of the European Union, a bilingual city in a three-language country.",
@@ -14744,7 +14847,6 @@
     "difficulty": 4,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Minsk",
       "Minsk"
     ],
     "kind": "place",
@@ -14889,7 +14991,8 @@
     "difficulty": 2,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Vienna"
+      "Vienna",
+      "Wien"
     ],
     "kind": "place",
     "note": "Vienna was the Habsburg seat for centuries and is the only capital of a large empire that kept its opera-house skyline intact.",
@@ -15033,6 +15136,7 @@
     "difficulty": 5,
     "prompt": "Which capital is marked on this map?",
     "answers": [
+      "Andorra la Vella",
       "Andorra"
     ],
     "kind": "place",
@@ -15041,8 +15145,8 @@
     "subtype": "map-capital",
     "topic": "Capitals",
     "choices": [
-      "Andorra",
-      "København",
+      "Andorra la Vella",
+      "Copenhagen",
       "Bratislava",
       "Oslo"
     ],
@@ -15057,7 +15161,8 @@
     "difficulty": 3,
     "prompt": "Which capital is marked on this map?",
     "answers": [
-      "Algiers"
+      "Algiers",
+      "El Djazacr"
     ],
     "kind": "place",
     "note": "Algiers is the 'white city' on the Mediterranean, climbing a steep hillside above a harbour the Ottomans once used for corsairs.",

@@ -67,9 +67,22 @@ COUNTRY_NAMES = {
 COUNTRY_ALIASES: dict[str, list[str]] = {
     "USA": ["USA", "US", "America", "United States of America"],
     "GBR": ["UK", "Great Britain", "Britain"],
-    "NLD": ["Holland"],
-    "CZE": ["Czech Republic"],
-    "CHE": [],
+    "NLD": ["Holland", "Nederland"],
+    "DEU": ["Deutschland"],
+    "ESP": ["España", "Espana"],
+    "ITA": ["Italia"],
+    "GRC": ["Hellas", "Ellada"],
+    "FIN": ["Suomi"],
+    "SWE": ["Sverige"],
+    "NOR": ["Norge"],
+    "DNK": ["Danmark"],
+    "AUT": ["Österreich", "Osterreich"],
+    "POL": ["Polska"],
+    "HUN": ["Magyarország", "Magyarorszag"],
+    "JPN": ["Nihon", "Nippon"],
+    "EGY": ["Misr"],
+    "CZE": ["Czech Republic", "Česko", "Cesko"],
+    "CHE": ["Schweiz", "Suisse", "Svizzera"],
     "CIV": ["Côte d'Ivoire", "Cote d'Ivoire"],
     "COD": ["DRC", "DR Congo", "Congo-Kinshasa"],
     "COG": ["Congo", "Congo-Brazzaville"],
@@ -334,6 +347,38 @@ FAMOUS_LAKES = {
     "Garda",
     "Nyasa",
 }
+
+
+def unique_names(*values: str) -> list[str]:
+    seen: set[str] = set()
+    out: list[str] = []
+    for value in values:
+        text = " ".join(value.replace("  ", " ").split()).strip()
+        if not text:
+            continue
+        key = text.casefold()
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append(text)
+    return out
+
+
+def place_names(props: dict) -> list[str]:
+    chunks: list[str] = []
+    for key in ("NAME_EN", "NAME", "NAMEASCII", "NAMEPAR", "NAMEALT", "LS_NAME"):
+        raw = str(props.get(key) or "")
+        for chunk in raw.replace("|", "/").replace(";", "/").split("/"):
+            chunk = chunk.strip()
+            if not chunk:
+                continue
+            chunks.append(chunk)
+            if "-" in chunk:
+                left, right = chunk.split("-", 1)
+                if left.isalpha() and right.isalpha() and len(left) >= 4 and len(right) >= 4:
+                    chunks.append(left)
+                    chunks.append(right)
+    return unique_names(*chunks)
 
 
 def slug(value: str) -> str:
@@ -608,11 +653,14 @@ def main() -> None:
                 break
         if place is None:
             continue
-        raw_name = str(place["properties"].get("NAME") or "").replace("  ", " ").strip()
-        capital = CAPITAL_CANONICAL.get(code, raw_name)
-        aliases = list(CAPITAL_ALIASES.get(code, []))
-        if raw_name and raw_name.casefold() != capital.casefold():
-            aliases.insert(0, raw_name)
+        names = place_names(place["properties"])
+        english = str(place["properties"].get("NAME_EN") or "").replace("  ", " ").strip()
+        capital = CAPITAL_CANONICAL.get(code, english or (names[0] if names else ""))
+        aliases = [
+            name
+            for name in unique_names(*CAPITAL_ALIASES.get(code, []), *names)
+            if name.casefold() != capital.casefold()
+        ]
         capital_rows.append((code, capital, aliases, difficulty, continent, also))
         capital_pool.append((code, capital, continent))
 

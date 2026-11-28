@@ -11,10 +11,8 @@ import {
   Handshake,
   Landmark,
   Languages,
-  LayoutGrid,
   Leaf,
   Lightbulb,
-  Map,
   Palette,
   SquareDashed,
   ScrollText,
@@ -52,6 +50,3 @@ export const CATEGORY_ICONS: Record<GeneralCategory, LucideIcon> = {
   Mathematics: Calculator,
   Miscellaneous: Lightbulb,
 };
-
-export const ALL_MAPS_ICON = Map;
-export const ALL_SUBJECTS_ICON = LayoutGrid;

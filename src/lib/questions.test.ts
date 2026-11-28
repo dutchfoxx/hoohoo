@@ -109,6 +109,22 @@ describe("question bank", () => {
     assert.ok(fiendish.length >= 150, `fiendish pool too small: ${fiendish.length}`);
   });
 
+  it("accepts English and native names for mapped capitals and countries", () => {
+    const copenhagen = questions.find((question) => question.family === "maps:capital:dnk");
+    assert.ok(copenhagen, "Denmark capital card is missing");
+    assert.equal(copenhagen.answers[0], "Copenhagen");
+    assert.equal(matchAnswer("Copenhagen", copenhagen).status, "correct");
+    assert.equal(matchAnswer("København", copenhagen).status, "correct");
+    const vienna = questions.find((question) => question.family === "maps:capital:aut");
+    assert.ok(vienna, "Austria capital card is missing");
+    assert.equal(matchAnswer("Vienna", vienna).status, "correct");
+    assert.equal(matchAnswer("Wien", vienna).status, "correct");
+    const germany = questions.find((question) => question.family === "maps:country:deu");
+    assert.ok(germany, "Germany country card is missing");
+    assert.equal(matchAnswer("Germany", germany).status, "correct");
+    assert.equal(matchAnswer("Deutschland", germany).status, "correct");
+  });
+
   it("accepts every canonical answer and stored alternative", () => {
     const failures: string[] = [];
     for (const question of questions) {
