@@ -874,7 +874,7 @@ function Start({
         <hr className="mt-8 border-paper-edge" />
 
         <div className="mt-8 flex items-baseline justify-between gap-3">
-          <h2 className="font-display text-2xl text-ink">General</h2>
+          <h2 className="font-display text-2xl text-ink">Questions</h2>
           <div className="flex gap-3 text-sm">
             <button
               type="button"
