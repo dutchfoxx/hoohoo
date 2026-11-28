@@ -24,13 +24,21 @@ OUT = ROOT / "public" / "images"
 TOPIC_DIR = {
     "People": "people",
     "Landmarks": "landmarks",
+    "Animals": "animals",
     "Flags": "flags",
     "Art pieces": "art",
     "Brands": "brands",
     "Languages": "languages",
 }
 
-MAX_WIDTH = {"Flags": 320, "People": 800, "Landmarks": 800, "Art pieces": 800, "Brands": 256}
+MAX_WIDTH = {
+    "Flags": 320,
+    "People": 800,
+    "Landmarks": 800,
+    "Animals": 800,
+    "Art pieces": 800,
+    "Brands": 256,
+}
 WEBP_QUALITY = 82
 BRAND_ICON_SIZE = 256
 BRAND_ICON_PAD = 0.18

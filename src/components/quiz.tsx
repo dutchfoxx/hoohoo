@@ -133,7 +133,7 @@ function parseSettings(raw: string): RoundSettings | null {
       .filter((topic): topic is ImageTopic =>
         (IMAGE_TOPICS as readonly string[]).includes(topic),
       );
-    if (imageTopics.length >= 5) {
+    if (imageTopics.length >= IMAGE_TOPICS.length - 1) {
       imageTopics = [...IMAGE_TOPICS];
     } else if (value.imageTopics === undefined) {
       imageTopics = [...IMAGE_TOPICS];

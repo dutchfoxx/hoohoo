@@ -47524,6 +47524,1150 @@
     "imageCredit": "Phrase rendered for Who’s the hoohoo?"
   },
   {
+    "id": "5c2f856bfa04",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Lion",
+      "African lion"
+    ],
+    "choices": [
+      "Lion",
+      "Tiger",
+      "Leopard",
+      "Cheetah"
+    ],
+    "kind": "text",
+    "note": "The only truly social big cat, a pride's roar can carry eight kilometres across open savanna.",
+    "family": "img:animal:lion",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/lion.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "6445ca38fddc",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Elephant",
+      "African elephant",
+      "African bush elephant"
+    ],
+    "choices": [
+      "Elephant",
+      "Rhinoceros",
+      "Hippopotamus",
+      "Tapir"
+    ],
+    "kind": "text",
+    "note": "The largest land animal; those ears dump heat, and the trunk is a fused nose and upper lip with tens of thousands of muscles.",
+    "family": "img:animal:elephant",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/elephant.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "1392fcdf28cc",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Giraffe"
+    ],
+    "choices": [
+      "Giraffe",
+      "Okapi",
+      "Camel",
+      "Llama"
+    ],
+    "kind": "text",
+    "note": "The tallest living land mammal; a blue-black tongue of up to 45 centimetres strips acacia thorns that would stop most mouths.",
+    "family": "img:animal:giraffe",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/giraffe.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "94e1c7d418ea",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Panda",
+      "Giant panda"
+    ],
+    "choices": [
+      "Panda",
+      "Red panda",
+      "Spectacled bear",
+      "Sloth bear"
+    ],
+    "kind": "text",
+    "note": "A bear that lives almost entirely on bamboo, with a wrist bone that works like a thumb to grip stalks.",
+    "family": "img:animal:panda",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/panda.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "9af5e4e33479",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Penguin",
+      "Emperor penguin"
+    ],
+    "choices": [
+      "Penguin",
+      "Puffin",
+      "Auk",
+      "Albatross"
+    ],
+    "kind": "text",
+    "note": "The largest penguin, it breeds on Antarctic ice and takes turns incubating a single egg on its feet through the polar night.",
+    "family": "img:animal:penguin",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/penguin.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "466ced327db6",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Tiger",
+      "Bengal tiger"
+    ],
+    "choices": [
+      "Tiger",
+      "Lion",
+      "Jaguar",
+      "Leopard"
+    ],
+    "kind": "text",
+    "note": "The largest living cat; each stripe pattern is unique, and a roar can freeze deer at a hundred metres.",
+    "family": "img:animal:tiger",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/tiger.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "8a3fa159422e",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Dolphin",
+      "Bottlenose dolphin"
+    ],
+    "choices": [
+      "Dolphin",
+      "Porpoise",
+      "Orca",
+      "Manatee"
+    ],
+    "kind": "text",
+    "note": "It sleeps with one brain hemisphere at a time so it can keep swimming and surfacing to breathe.",
+    "family": "img:animal:dolphin",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/dolphin.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "fd054534cd9b",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Horse",
+      "Domestic horse"
+    ],
+    "choices": [
+      "Horse",
+      "Donkey",
+      "Zebra",
+      "Onager"
+    ],
+    "kind": "text",
+    "note": "Domesticated on the steppe some 5,500 years ago; a horse can sleep standing thanks to a stay apparatus in its legs.",
+    "family": "img:animal:horse",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/horse.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "af24dee84b2d",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Kangaroo",
+      "Red kangaroo"
+    ],
+    "choices": [
+      "Kangaroo",
+      "Wallaby",
+      "Wallaroo",
+      "Quokka"
+    ],
+    "kind": "text",
+    "note": "Australia's largest marsupial cannot walk backwards; a red kangaroo can bound nine metres in a single hop.",
+    "family": "img:animal:kangaroo",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/kangaroo.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "6ec1fad9f5c7",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Eagle",
+      "Bald eagle"
+    ],
+    "choices": [
+      "Eagle",
+      "Hawk",
+      "Falcon",
+      "Osprey"
+    ],
+    "kind": "text",
+    "note": "The bald eagle is a sea eagle, not bald: the name is old English for white-headed, and it snatches fish with yellow talons.",
+    "family": "img:animal:eagle",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/eagle.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "1011cff7b4fe",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Zebra",
+      "Plains zebra"
+    ],
+    "choices": [
+      "Zebra",
+      "Horse",
+      "Onager",
+      "Okapi"
+    ],
+    "kind": "text",
+    "note": "No two stripe patterns are the same; the dazzle may confuse biting flies more than lions.",
+    "family": "img:animal:zebra",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/zebra.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "6152332b8700",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Hippopotamus",
+      "Hippo"
+    ],
+    "choices": [
+      "Hippopotamus",
+      "Rhinoceros",
+      "Tapir",
+      "Elephant"
+    ],
+    "kind": "text",
+    "note": "The name means river horse, but its closest living relatives are whales; a red oily sweat acts as sunscreen.",
+    "family": "img:animal:hippopotamus",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/hippopotamus.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "a07ccd3ad13d",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Gorilla",
+      "Western gorilla",
+      "Mountain gorilla"
+    ],
+    "choices": [
+      "Gorilla",
+      "Chimpanzee",
+      "Orangutan",
+      "Bonobo"
+    ],
+    "kind": "text",
+    "note": "The largest living primate; silverbacks are named for the saddle of grey hair that marks a mature male.",
+    "family": "img:animal:gorilla",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/gorilla.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "53b26e855b3b",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Flamingo",
+      "American flamingo",
+      "Greater flamingo"
+    ],
+    "choices": [
+      "Flamingo",
+      "Ibis",
+      "Spoonbill",
+      "Crane"
+    ],
+    "kind": "text",
+    "note": "The pink comes from brine-shrimp pigments; a flamingo feeds with its bill upside-down, filtering mud through lamellae.",
+    "family": "img:animal:flamingo",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/flamingo.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "b3a1fb78dd75",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Koala",
+      "Koala bear"
+    ],
+    "choices": [
+      "Koala",
+      "Wombat",
+      "Slow loris",
+      "Sloth"
+    ],
+    "kind": "text",
+    "note": "Not a bear: a marsupial that sleeps up to twenty hours a day on a diet of toxic eucalyptus leaves.",
+    "family": "img:animal:koala",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/koala.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "327c9e391675",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Crocodile",
+      "Nile crocodile"
+    ],
+    "choices": [
+      "Crocodile",
+      "Alligator",
+      "Gharial",
+      "Caiman"
+    ],
+    "kind": "text",
+    "note": "Unlike an alligator, a crocodile shows its fourth lower tooth when the jaws close; the Nile species is Africa's largest reptile.",
+    "family": "img:animal:crocodile",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/crocodile.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "fb6f18642742",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Owl",
+      "Barn owl"
+    ],
+    "choices": [
+      "Owl",
+      "Hawk",
+      "Nightjar",
+      "Falcon"
+    ],
+    "kind": "text",
+    "note": "A heart-shaped face funnels sound to offset ears, so a barn owl can strike in total darkness by hearing alone.",
+    "family": "img:animal:owl",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/owl.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "d8ee8fa85beb",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Cheetah"
+    ],
+    "choices": [
+      "Cheetah",
+      "Leopard",
+      "Cougar",
+      "Lion"
+    ],
+    "kind": "text",
+    "note": "The fastest land animal, it can hit roughly 100 kilometres an hour, but only in a short sprint before it overheats.",
+    "family": "img:animal:cheetah",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/cheetah.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "ec4830cd731f",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Polar bear"
+    ],
+    "choices": [
+      "Polar bear",
+      "Brown bear",
+      "Kodiak bear",
+      "Panda"
+    ],
+    "kind": "text",
+    "note": "The world's largest land carnivore; the fur is translucent over black skin, which is why it photographs white.",
+    "family": "img:animal:polar-bear",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/polar-bear.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "49c45eafd98e",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Peacock",
+      "Indian peafowl",
+      "Peafowl"
+    ],
+    "choices": [
+      "Peacock",
+      "Pheasant",
+      "Lyrebird",
+      "Bird of paradise"
+    ],
+    "kind": "text",
+    "note": "The train is not the tail but elongated coverts; each male's eye-spots are unique, like a fingerprint in iridescence.",
+    "family": "img:animal:peacock",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/peacock.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "1e8ab5cd9625",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Red panda"
+    ],
+    "choices": [
+      "Red panda",
+      "Raccoon",
+      "Giant panda",
+      "Coati"
+    ],
+    "kind": "text",
+    "note": "Not a bear and only a distant cousin of the giant panda; it lives in Himalayan bamboo and was the original 'panda' in English.",
+    "family": "img:animal:red-panda",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/red-panda.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "37ad4d090f65",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Sloth",
+      "Three-toed sloth",
+      "Brown-throated sloth"
+    ],
+    "choices": [
+      "Sloth",
+      "Koala",
+      "Slow loris",
+      "Wombat"
+    ],
+    "kind": "text",
+    "note": "Algae grow in its coat, and it descends about once a week to defecate; three-toed sloths are the world's slowest mammals.",
+    "family": "img:animal:sloth",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/sloth.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "22be951a94bd",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Platypus",
+      "Duck-billed platypus"
+    ],
+    "choices": [
+      "Platypus",
+      "Echidna",
+      "Otter",
+      "Beaver"
+    ],
+    "kind": "text",
+    "note": "A venomous, egg-laying mammal that hunts with electroreception in its bill; early zoologists thought the skin was a hoax.",
+    "family": "img:animal:platypus",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/platypus.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "a4eb798e19b5",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Axolotl"
+    ],
+    "choices": [
+      "Axolotl",
+      "Newt",
+      "Salamander",
+      "Mudpuppy"
+    ],
+    "kind": "text",
+    "note": "A Mexican salamander that keeps its larval gills for life and can regenerate whole limbs, which is why labs keep it.",
+    "family": "img:animal:axolotl",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/axolotl.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "88e1bea045b4",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Meerkat",
+      "Suricate"
+    ],
+    "choices": [
+      "Meerkat",
+      "Prairie dog",
+      "Mongoose",
+      "Ground squirrel"
+    ],
+    "kind": "text",
+    "note": "A Kalahari mongoose that posts sentries; a standing meerkat is watching for eagles, not posing for a postcard.",
+    "family": "img:animal:meerkat",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/meerkat.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "a0f4b9003952",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Toucan",
+      "Toco toucan"
+    ],
+    "choices": [
+      "Toucan",
+      "Hornbill",
+      "Macaw",
+      "Toucanet"
+    ],
+    "kind": "text",
+    "note": "The oversized bill is a radiator as much as a tool; toco toucans toss fruit with a flick of that colourful keel.",
+    "family": "img:animal:toucan",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/toucan.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "24d8682fc78e",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Chameleon",
+      "Veiled chameleon"
+    ],
+    "choices": [
+      "Chameleon",
+      "Iguana",
+      "Gecko",
+      "Anole"
+    ],
+    "kind": "text",
+    "note": "It does not change colour only for camouflage: mood, light, and temperature all shift the skin, and each eye aims separately.",
+    "family": "img:animal:chameleon",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/chameleon.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "2549b95663a1",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Lemur",
+      "Ring-tailed lemur"
+    ],
+    "choices": [
+      "Lemur",
+      "Meerkat",
+      "Coati",
+      "Mongoose"
+    ],
+    "kind": "text",
+    "note": "Madagascar's most photographed primate; troops 'stink-fight' by wiping scent on their striped tails and waving them.",
+    "family": "img:animal:lemur",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/lemur.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "881f2e5b8140",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Narwhal"
+    ],
+    "choices": [
+      "Narwhal",
+      "Beluga",
+      "Orca",
+      "Sperm whale"
+    ],
+    "kind": "text",
+    "note": "The tusk is a spiralled left tooth packed with nerves; Arctic hunters called it the sea unicorn long before zoologists agreed.",
+    "family": "img:animal:narwhal",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/narwhal.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "86814b6fc53d",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Okapi"
+    ],
+    "choices": [
+      "Okapi",
+      "Zebra",
+      "Kudu",
+      "Giraffe"
+    ],
+    "kind": "text",
+    "note": "The giraffe's only living close relative, striped at the rump; Western science did not describe it until 1901.",
+    "family": "img:animal:okapi",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/okapi.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "8681c043af30",
+    "category": "Images",
+    "difficulty": 4,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Capybara"
+    ],
+    "choices": [
+      "Capybara",
+      "Guinea pig",
+      "Nutria",
+      "Mara"
+    ],
+    "kind": "text",
+    "note": "The world's largest rodent, a water-loving cousin of the guinea pig that grazes in herds on South American riverbanks.",
+    "family": "img:animal:capybara",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/capybara.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "dd8c6217342f",
+    "category": "Images",
+    "difficulty": 4,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Quokka"
+    ],
+    "choices": [
+      "Quokka",
+      "Pademelon",
+      "Potoroo",
+      "Wallaby"
+    ],
+    "kind": "text",
+    "note": "A small wallaby of Rottnest Island whose resting face looks like a grin; feeding them is illegal in Western Australia.",
+    "family": "img:animal:quokka",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/quokka.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "bbada3539c69",
+    "category": "Images",
+    "difficulty": 4,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Fennec fox",
+      "Fennec"
+    ],
+    "choices": [
+      "Fennec fox",
+      "Arctic fox",
+      "Bat-eared fox",
+      "Kit fox"
+    ],
+    "kind": "text",
+    "note": "The Sahara's smallest fox; those huge ears dump heat and catch the scratch of insects under sand.",
+    "family": "img:animal:fennec-fox",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/fennec-fox.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "0fd41520ae95",
+    "category": "Images",
+    "difficulty": 4,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Pangolin",
+      "Ground pangolin",
+      "Cape pangolin"
+    ],
+    "choices": [
+      "Pangolin",
+      "Armadillo",
+      "Aardvark",
+      "Anteater"
+    ],
+    "kind": "text",
+    "note": "The only mammal with keratin scales; it rolls into a ball and is, grimly, the most trafficked mammal on Earth.",
+    "family": "img:animal:pangolin",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/pangolin.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "2e365905d439",
+    "category": "Images",
+    "difficulty": 4,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Cassowary",
+      "Southern cassowary"
+    ],
+    "choices": [
+      "Cassowary",
+      "Emu",
+      "Ostrich",
+      "Rhea"
+    ],
+    "kind": "text",
+    "note": "A flightless New Guinea bird with a casque and a dagger inner claw; cassowaries have killed people who blocked a path.",
+    "family": "img:animal:cassowary",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/cassowary.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "0d0682e90453",
+    "category": "Images",
+    "difficulty": 4,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Tapir",
+      "Malayan tapir"
+    ],
+    "choices": [
+      "Tapir",
+      "Peccary",
+      "Capybara",
+      "Pygmy hippo"
+    ],
+    "kind": "text",
+    "note": "An odd-toed ungulate related to horses and rhinos; the Malayan species wears a black-and-white saddle that breaks up its outline.",
+    "family": "img:animal:tapir",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/tapir.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "befbab01df51",
+    "category": "Images",
+    "difficulty": 4,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Mandrill"
+    ],
+    "choices": [
+      "Mandrill",
+      "Baboon",
+      "Gelada",
+      "Drill"
+    ],
+    "kind": "text",
+    "note": "The largest monkey; a male's blue-and-red face gets brighter with rank, and the rump matches for good measure.",
+    "family": "img:animal:mandrill",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/mandrill.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "9405fbb3c115",
+    "category": "Images",
+    "difficulty": 4,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Kiwi",
+      "North Island brown kiwi"
+    ],
+    "choices": [
+      "Kiwi",
+      "Emu",
+      "Kakapo",
+      "Takahe"
+    ],
+    "kind": "text",
+    "note": "A flightless New Zealand bird with nostrils at the tip of its bill; it sniffs out worms like a mammal and lays a huge egg.",
+    "family": "img:animal:kiwi",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/kiwi.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "ded35963dd3f",
+    "category": "Images",
+    "difficulty": 4,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Shoebill",
+      "Shoebill stork",
+      "Whale-headed stork"
+    ],
+    "choices": [
+      "Shoebill",
+      "Marabou stork",
+      "Pelican",
+      "Secretarybird"
+    ],
+    "kind": "text",
+    "note": "A still-hunting East African marsh bird whose bill looks like a wooden shoe and can decapitate a lungfish.",
+    "family": "img:animal:shoebill",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/shoebill.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "f5e8b25d52ee",
+    "category": "Images",
+    "difficulty": 4,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Maned wolf"
+    ],
+    "choices": [
+      "Maned wolf",
+      "Red fox",
+      "Grey wolf",
+      "Bush dog"
+    ],
+    "kind": "text",
+    "note": "Not a wolf: a long-legged South American canid that hunts alone in grassland and smells, unkindly, of cannabis.",
+    "family": "img:animal:maned-wolf",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/maned-wolf.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "55587223431c",
+    "category": "Images",
+    "difficulty": 5,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Aye-aye"
+    ],
+    "choices": [
+      "Aye-aye",
+      "Tarsier",
+      "Slow loris",
+      "Bushbaby"
+    ],
+    "kind": "text",
+    "note": "A nocturnal Madagascan lemur that taps on wood and fishes grubs with a skeletal middle finger, like a woodpecker in fur.",
+    "family": "img:animal:aye-aye",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/aye-aye.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "3ea74770ee4e",
+    "category": "Images",
+    "difficulty": 5,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Kakapo",
+      "Kākāpō",
+      "Owl parrot"
+    ],
+    "choices": [
+      "Kakapo",
+      "Kea",
+      "Kaka",
+      "Takahe"
+    ],
+    "kind": "text",
+    "note": "The world's only flightless parrot; males boom from hilltop leks in Fiordland, and the surviving birds all have names.",
+    "family": "img:animal:kakapo",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/kakapo.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "b4a273b08ec3",
+    "category": "Images",
+    "difficulty": 5,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Saiga",
+      "Saiga antelope"
+    ],
+    "choices": [
+      "Saiga",
+      "Takin",
+      "Markhor",
+      "Chiru"
+    ],
+    "kind": "text",
+    "note": "A steppe antelope whose swollen nose filters dust and warms freezing air; mass die-offs still hammer the remaining herds.",
+    "family": "img:animal:saiga",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/saiga.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "8b873846e913",
+    "category": "Images",
+    "difficulty": 5,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Markhor"
+    ],
+    "choices": [
+      "Markhor",
+      "Ibex",
+      "Tur",
+      "Tahr"
+    ],
+    "kind": "text",
+    "note": "Pakistan's national animal, a wild goat with corkscrew horns that can exceed 1.5 metres on an old male.",
+    "family": "img:animal:markhor",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/markhor.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "f64ac4589305",
+    "category": "Images",
+    "difficulty": 5,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Gharial",
+      "Gavial"
+    ],
+    "choices": [
+      "Gharial",
+      "Crocodile",
+      "Alligator",
+      "Tomistoma"
+    ],
+    "kind": "text",
+    "note": "A fish-eating crocodilian of Indian rivers; the male's bulbous snout-boss is a ghara, a pot, and it is critically endangered.",
+    "family": "img:animal:gharial",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/gharial.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "9598b069520a",
+    "category": "Images",
+    "difficulty": 5,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Tarsier",
+      "Philippine tarsier"
+    ],
+    "choices": [
+      "Tarsier",
+      "Aye-aye",
+      "Slow loris",
+      "Galago"
+    ],
+    "kind": "text",
+    "note": "Each eyeball is as large as its brain; a tarsier cannot move those eyes, so it rotates its head like an owl to hunt insects.",
+    "family": "img:animal:tarsier",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/tarsier.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "7fbdd9dd21db",
+    "category": "Images",
+    "difficulty": 5,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Tuatara"
+    ],
+    "choices": [
+      "Tuatara",
+      "Iguana",
+      "Gecko",
+      "Bearded dragon"
+    ],
+    "kind": "text",
+    "note": "Not a lizard: the last rhynchocephalian, a living fossil of New Zealand that can live well past a century.",
+    "family": "img:animal:tuatara",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/tuatara.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "44a2e093c29e",
+    "category": "Images",
+    "difficulty": 5,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Fossa"
+    ],
+    "choices": [
+      "Fossa",
+      "Civet",
+      "Mongoose",
+      "Jaguarundi"
+    ],
+    "kind": "text",
+    "note": "Madagascar's top predator, a mongoose relative that looks like a small cougar and hunts lemurs through the canopy.",
+    "family": "img:animal:fossa",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/fossa.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "fa8173882454",
+    "category": "Images",
+    "difficulty": 5,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Leafy seadragon",
+      "Leafy sea dragon",
+      "Glauert's seadragon"
+    ],
+    "choices": [
+      "Leafy seadragon",
+      "Weedy seadragon",
+      "Seahorse",
+      "Pipefish"
+    ],
+    "kind": "text",
+    "note": "An Australian seahorse cousin whose leaf-like fins drift like seaweed; males brood the eggs on a tail patch.",
+    "family": "img:animal:leafy-seadragon",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/leafy-seadragon.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "fdef7748c8ef",
+    "category": "Images",
+    "difficulty": 5,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Pink fairy armadillo",
+      "Pichiciego"
+    ],
+    "choices": [
+      "Pink fairy armadillo",
+      "Pangolin",
+      "Mole",
+      "Nine-banded armadillo"
+    ],
+    "kind": "text",
+    "note": "The smallest armadillo, a pink-plated sand-swimmer of Argentina that is almost never seen above ground in daylight.",
+    "family": "img:animal:pink-fairy-armadillo",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/pink-fairy-armadillo.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
     "id": "8e71330b6514",
     "category": "Maps",
     "difficulty": 3,

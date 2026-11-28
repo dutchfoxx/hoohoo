@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the Images bank: People, Landmarks, Flags, Art, and Languages picture cards."""
+"""Write the Images bank: People, Landmarks, Animals, Flags, Art, and Languages picture cards."""
 
 from __future__ import annotations
 
@@ -11,6 +11,7 @@ from urllib.parse import quote
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from brand_more import EXTRA as EXTRA_BRANDS, RECALIBRATE
 from flag_set import flag_rows
+from image_animals import animals
 from image_more import extra_art, extra_landmarks, extra_people
 
 BANK = Path(__file__).resolve().parent / "bank" / "images.json"
@@ -446,6 +447,7 @@ def languages() -> list[dict]:
 TOPIC_DIR = {
     "People": "people",
     "Landmarks": "landmarks",
+    "Animals": "animals",
     "Flags": "flags",
     "Art pieces": "art",
     "Brands": "brands",
@@ -472,6 +474,7 @@ def main() -> None:
         + extra_people()
         + landmarks()
         + extra_landmarks()
+        + animals()
         + flags()
         + art()
         + extra_art()

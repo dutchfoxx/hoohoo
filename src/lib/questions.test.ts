@@ -154,6 +154,19 @@ describe("question bank", () => {
         assert.ok(atLevel >= 12, `${topic} level ${level} has only ${atLevel}`);
       }
     }
+    const animals = images.filter((question) => question.topic === "Animals");
+    assert.ok(animals.length >= 48, `Animals has only ${animals.length} questions`);
+    for (const level of [1, 2, 3, 4, 5]) {
+      const atLevel = animals.filter((question) => question.difficulty === level).length;
+      assert.ok(atLevel >= 8, `Animals level ${level} has only ${atLevel}`);
+    }
+    for (const question of animals) {
+      assert.equal(question.prompt, "Which animal is this?");
+      assert.ok(
+        question.image?.startsWith("/images/animals/"),
+        `animal image path: ${question.family}`,
+      );
+    }
     const brands = images.filter((question) => question.topic === "Brands");
     assert.ok(brands.length >= 90, `Brands has only ${brands.length} questions`);
     for (const level of [1, 2, 3, 4, 5]) {

@@ -40,7 +40,7 @@ CATEGORY_FILES: list[tuple[str, str]] = [
 ]
 
 KINDS = {"text", "name", "place", "year", "number", "formula", "short"}
-IMAGE_TOPICS = {"People", "Landmarks", "Flags", "Art pieces", "Brands", "Languages"}
+IMAGE_TOPICS = {"People", "Landmarks", "Animals", "Flags", "Art pieces", "Brands", "Languages"}
 MAP_TOPICS = {
     "Countries",
     "Outlines",

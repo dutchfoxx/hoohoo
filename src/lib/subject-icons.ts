@@ -17,6 +17,7 @@ import {
   Leaf,
   Lightbulb,
   Palette,
+  PawPrint,
   SquareDashed,
   Tag,
   ScrollText,
@@ -53,6 +54,7 @@ const CapitalPin = createLucideIcon("capital-pin", [
 export const IMAGE_TOPIC_ICONS: Record<ImageTopic, LucideIcon> = {
   People: UserRound,
   Landmarks: Landmark,
+  Animals: PawPrint,
   Flags: Flag,
   "Art pieces": Palette,
   Brands: Tag,

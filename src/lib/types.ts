@@ -26,7 +26,15 @@ export const SUBJECT_ROWS: readonly (readonly (typeof GENERAL_CATEGORIES)[number
   ["Sports", "Gaming", "Food & Drink", "Mythology", "Miscellaneous"],
 ];
 
-export const IMAGE_TOPICS = ["People", "Landmarks", "Flags", "Art pieces", "Brands", "Languages"] as const;
+export const IMAGE_TOPICS = [
+  "People",
+  "Landmarks",
+  "Animals",
+  "Flags",
+  "Art pieces",
+  "Brands",
+  "Languages",
+] as const;
 
 export const MAP_TOPICS = [
   "Countries",
