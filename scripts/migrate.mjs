@@ -9,7 +9,8 @@ if (url === "" || files.length === 0) {
   console.log("migrate: nothing to do");
   process.exit(0);
 }
-const client = new pg.Client({ connectionString: process.env.DATABASE_URL_UNPOOLED?.trim() || url });
+// Use DATABASE_URL only — the host injects it for cursor-app.json database apps.
+const client = new pg.Client({ connectionString: url });
 await client.connect();
 try {
   await client.query("set lock_timeout = '60s'");
