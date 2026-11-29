@@ -10,6 +10,7 @@ import {
   normalizeRoomCode,
   randomId,
   randomRoomCode,
+  sanitizeClientQuestion,
   sanitizeFace,
 } from "./protocol.ts";
 
@@ -132,7 +133,7 @@ export function snapshot(room: RoomRecord): Extract<WireMessage, { type: "STATE_
     type: "STATE_SYNC",
     phase: room.phase,
     players: ranks(room.players),
-    question: room.question,
+    question: sanitizeClientQuestion(room.question),
     reveal: room.reveal,
     standings: room.standings,
     hostPlays: room.hostPlays,
@@ -282,11 +283,12 @@ export async function startQuestion(
   question: ClientQuestion,
 ): Promise<boolean> {
   const room = await getRoom(code);
-  if (!room || room.hostSecret !== hostSecret) return false;
+  const safe = sanitizeClientQuestion(question);
+  if (!room || room.hostSecret !== hostSecret || !safe) return false;
   await sql(
     `update rooms set phase = 'question', question = $1::jsonb, reveal = null,
       round_index = $2, round_total = $3, updated_at = now() where code = $4`,
-    [JSON.stringify(question), question.index, question.total, room.code],
+    [JSON.stringify(safe), safe.index, safe.total, room.code],
   );
   await sql(
     "update players set locked = false, input = '', mode = 'type' where code = $1",

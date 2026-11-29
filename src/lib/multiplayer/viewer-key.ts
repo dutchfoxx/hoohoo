@@ -1,28 +1,15 @@
 import { createHash } from "node:crypto";
 import { getIdentity } from "../../../cursor/identity.ts";
 
-function singleHop(value: string | null): string {
-  const ip = value?.trim() ?? "";
-  if (!ip || ip.includes(",")) return "";
-  return ip;
-}
-
-/** Address the reverse proxy added, never a client-supplied X-Forwarded-For prefix. */
+/** Last hop the reverse proxy appended. Ignore client-supplied x-real-ip / CF headers. */
 export function trustedClientIp(request: Request): string {
-  const real = singleHop(request.headers.get("x-real-ip"));
-  if (real) return real;
-  const cloudflare = singleHop(request.headers.get("cf-connecting-ip"));
-  if (cloudflare) return cloudflare;
   const forwarded = request.headers.get("x-forwarded-for");
-  if (forwarded) {
-    const hops = forwarded
-      .split(",")
-      .map((hop) => hop.trim())
-      .filter(Boolean);
-    const last = hops[hops.length - 1];
-    if (last) return last;
-  }
-  return "";
+  if (!forwarded) return "";
+  const hops = forwarded
+    .split(",")
+    .map((hop) => hop.trim())
+    .filter(Boolean);
+  return hops[hops.length - 1] ?? "";
 }
 
 function hashedIpKey(ip: string): string {

@@ -119,6 +119,35 @@ export function randomId(): string {
 export const FACE_DATA_PREFIX = "data:image/jpeg;base64,";
 export const FACE_MAX_CHARS = 48_000;
 
+/** Same-origin quiz assets only — no remote, data, or javascript URLs. */
+export function sanitizeMediaSrc(raw: unknown, kind: "image" | "audio"): string | undefined {
+  if (typeof raw !== "string") return undefined;
+  const value = raw.trim();
+  if (!value.startsWith("/") || value.startsWith("//")) return undefined;
+  if (value.includes("\\") || value.includes("..") || value.includes(":") || value.includes("?") || value.includes("#")) {
+    return undefined;
+  }
+  if (/\s/.test(value)) return undefined;
+  if (kind === "audio" && !value.startsWith("/audio/")) return undefined;
+  if (kind === "image" && !value.startsWith("/images/") && !value.startsWith("/maps/")) return undefined;
+  if (!/\.[a-zA-Z0-9]{2,5}$/.test(value)) return undefined;
+  return value;
+}
+
+export function sanitizeClientQuestion(raw: ClientQuestion | undefined): ClientQuestion | undefined {
+  if (!raw) return undefined;
+  const image = sanitizeMediaSrc(raw.image, "image");
+  const audio = sanitizeMediaSrc(raw.audio, "audio");
+  const imageAlt =
+    typeof raw.imageAlt === "string" ? raw.imageAlt.replace(/[<>]/g, "").trim().slice(0, 160) : undefined;
+  return {
+    ...raw,
+    image,
+    audio,
+    imageAlt: imageAlt || undefined,
+  };
+}
+
 export function sanitizeFace(raw: unknown): string | null {
   if (typeof raw !== "string") return null;
   if (!raw.startsWith(FACE_DATA_PREFIX)) return null;

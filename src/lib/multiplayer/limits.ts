@@ -1,7 +1,9 @@
 export const MAX_ACTIVE_ROOMS_PER_VIEWER = 3;
 export const MAX_PLAYERS_PER_ROOM = 20;
 export const MAX_SSE_PER_VIEWER = 3;
-export const MAX_SSE_GLOBAL = 64;
+export const MAX_SSE_PER_ROOM = 24;
+export const MAX_SSE_GLOBAL = 48;
+export const MAX_SSE_MS = 8 * 60 * 1000;
 export const MAX_ROOM_CREATES_PER_MINUTE = 6;
 export const MAX_ROOM_PROBES_PER_MINUTE = 20;
 export const MAX_JOINS_PER_MINUTE = 8;

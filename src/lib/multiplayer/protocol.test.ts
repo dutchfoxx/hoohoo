@@ -8,6 +8,7 @@ import {
   redactTableIdentities,
   ROOM_CODE_ALPHABET,
   sanitizeFace,
+  sanitizeMediaSrc,
   type TableSync,
 } from "./protocol.ts";
 
@@ -25,6 +26,23 @@ describe("room codes", () => {
     assert.equal(normalizeRoomCode(" hopp "), "HOPP");
     assert.equal(normalizeRoomCode("AB"), null);
     assert.equal(normalizeRoomCode(""), null);
+  });
+});
+
+describe("quiz media URLs", () => {
+  it("keeps same-origin image and audio paths", () => {
+    assert.equal(sanitizeMediaSrc("/images/people/charlie-chaplin.webp", "image"), "/images/people/charlie-chaplin.webp");
+    assert.equal(sanitizeMediaSrc("/images/people/pelé.webp", "image"), "/images/people/pelé.webp");
+    assert.equal(sanitizeMediaSrc("/maps/pincap-fr.svg", "image"), "/maps/pincap-fr.svg");
+    assert.equal(sanitizeMediaSrc("/audio/clip.mp3", "audio"), "/audio/clip.mp3");
+  });
+
+  it("drops remote, data, and traversal URLs", () => {
+    assert.equal(sanitizeMediaSrc("https://evil.example/x.webp", "image"), undefined);
+    assert.equal(sanitizeMediaSrc("javascript:alert(1)", "image"), undefined);
+    assert.equal(sanitizeMediaSrc("/images/../maps/x.svg", "image"), undefined);
+    assert.equal(sanitizeMediaSrc("/audio/clip.mp3", "image"), undefined);
+    assert.equal(sanitizeMediaSrc("/images/face.webp", "audio"), undefined);
   });
 });
 

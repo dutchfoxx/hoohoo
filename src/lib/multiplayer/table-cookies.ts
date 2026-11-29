@@ -24,7 +24,20 @@ export function readCookie(request: Request, name: string): string | null {
   return null;
 }
 
+function cookieHost(request: Request): string {
+  const forwarded = request.headers.get("x-forwarded-host")?.split(",")[0]?.trim() ?? "";
+  return (forwarded || new URL(request.url).hostname).split(":")[0]?.toLowerCase() ?? "";
+}
+
+function cookieIsSecure(request: Request): boolean {
+  if (new URL(request.url).protocol === "https:") return true;
+  const proto = request.headers.get("x-forwarded-proto")?.split(",")[0]?.trim().toLowerCase();
+  if (proto === "https") return true;
+  const host = cookieHost(request);
+  return host !== "localhost" && host !== "127.0.0.1" && host !== "::1" && host !== "0.0.0.0";
+}
+
 export function serializeAuthCookie(request: Request, name: string, value: string): string {
-  const secure = new URL(request.url).protocol === "https:" ? "; Secure" : "";
+  const secure = cookieIsSecure(request) ? "; Secure" : "";
   return `${name}=${encodeURIComponent(value)}; Path=/; HttpOnly; SameSite=Lax; Max-Age=${MAX_AGE}${secure}`;
 }

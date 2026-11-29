@@ -23,4 +23,19 @@ describe("table cookies", () => {
     assert.match(cookie, /HttpOnly/);
     assert.match(cookie, /Secure/);
   });
+
+  it("sets Secure when TLS ended at the proxy", () => {
+    const request = new Request("http://127.0.0.1/api/room", {
+      headers: {
+        "x-forwarded-proto": "https",
+        "x-forwarded-host": "hoohoo.apps.grok.bot",
+      },
+    });
+    assert.match(serializeAuthCookie(request, "snug-host-HOPP", "x"), /Secure/);
+  });
+
+  it("keeps Secure off on local http", () => {
+    const request = new Request("http://localhost:4721/api/room");
+    assert.doesNotMatch(serializeAuthCookie(request, "snug-host-HOPP", "x"), /Secure/);
+  });
 });
