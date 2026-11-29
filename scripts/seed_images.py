@@ -12,6 +12,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from brand_more import EXTRA as EXTRA_BRANDS, RECALIBRATE
 from flag_set import flag_rows
 from image_animals import animals
+from art_double import attach_art_fields
 from image_more import extra_art, extra_landmarks, extra_people
 
 BANK = Path(__file__).resolve().parent / "bank" / "images.json"
@@ -483,6 +484,8 @@ def main() -> None:
     )
     for item in items:
         keep_local_image(item)
+        if item.get("topic") == "Art pieces":
+            attach_art_fields(item)
     BANK.write_text(json.dumps(items, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     from collections import Counter
 

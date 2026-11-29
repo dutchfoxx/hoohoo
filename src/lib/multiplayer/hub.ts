@@ -294,7 +294,7 @@ export async function submitAnswer(
   const safeMode = mode === "choice" || mode === "pin" ? mode : "type";
   const updated = await sql<{ id: string }>(
     "update players set input = $1, mode = $2, locked = true where id = $3 and code = $4 and locked = false and session_token = $5 returning id",
-    [input.slice(0, 200), safeMode, playerId, room.code, token],
+    [input.slice(0, 800), safeMode, playerId, room.code, token],
   );
   return updated.length > 0;
 }

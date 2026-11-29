@@ -184,6 +184,14 @@ describe("question bank", () => {
         assert.ok(atLevel >= 12, `${topic} level ${level} has only ${atLevel}`);
       }
     }
+    const artPieces = images.filter((question) => question.topic === "Art pieces");
+    for (const card of artPieces) {
+      const artist = card.fields?.find((field) => field.key === "artist");
+      assert.ok(artist, `Art piece missing artist: ${card.answers[0]}`);
+      assert.equal(artist.choices.length, 4, card.answers[0]);
+      assert.equal(artist.choices[0], artist.answers[0], card.answers[0]);
+      assert.ok(artist.answers[0], card.answers[0]);
+    }
     const animals = images.filter((question) => question.topic === "Animals");
     assert.ok(animals.length >= 48, `Animals has only ${animals.length} questions`);
     for (const level of [1, 2, 3, 4, 5]) {

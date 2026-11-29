@@ -2,7 +2,7 @@
 
 import { FormEvent, useEffect, useState, type ReactNode } from "react";
 import Link from "next/link";
-import { AnswerControls } from "@/components/answer-controls";
+import { AnswerControls, DoubleAnswerControls, lockDualAnswer } from "@/components/answer-controls";
 import { CategoryPill } from "@/components/subject-chip";
 import { subjectLine } from "@/lib/quiz";
 import { subjectIcon } from "@/lib/subject-icons";
@@ -257,6 +257,22 @@ export function JoinController({ code: rawCode }: { code: string }) {
         ) : null}
         {me?.locked ? (
           <p className="mt-4 text-sm text-moss">Locked in. Eyes on the telly.</p>
+        ) : question.fields && question.fields.length > 0 ? (
+          <DoubleAnswerControls
+            key={questionKey}
+            difficulty={question.difficulty}
+            fields={question.fields.map((field) => ({
+              key: field.key,
+              label: field.label,
+              icon: field.icon,
+              choices: field.choicesShuffled,
+            }))}
+            onComplete={(locks) => {
+              const payload = lockDualAnswer(locks);
+              void lock(payload.input, payload.mode);
+            }}
+            disabled={busy}
+          />
         ) : (
           <AnswerControls
             difficulty={question.difficulty}

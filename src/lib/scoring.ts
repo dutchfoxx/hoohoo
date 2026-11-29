@@ -73,6 +73,20 @@ export function stakePoints(difficulty: number, mode: AnswerMode): number {
   return mode === "choice" ? tier.mcqCorrect : tier.typedCorrect;
 }
 
+/** One field on a double-answer card is worth half the full stake, rounded. */
+export function fieldStakePoints(difficulty: number, mode: AnswerMode, fieldCount = 2): number {
+  if (fieldCount <= 1) return stakePoints(difficulty, mode);
+  return Math.round(stakePoints(difficulty, mode) / fieldCount);
+}
+
+export function fieldMarkPoints(
+  mark: RoundMark,
+  fieldCount = 2,
+): number {
+  if (fieldCount <= 1) return markPoints(mark);
+  return Math.round(markPoints(mark) / fieldCount);
+}
+
 export function markPoints(mark: RoundMark): number {
   const tier = tierScore(mark.difficulty);
   if (mark.status === "passed" || mark.status === "timed" || mark.status === "close") return 0;

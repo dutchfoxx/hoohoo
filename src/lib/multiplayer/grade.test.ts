@@ -22,6 +22,35 @@ describe("multiplayer grading", () => {
     assert.equal(gradeLockedAnswer(question, "", "type").status, "passed");
   });
 
+  it("splits a dual art lock across title and artist", () => {
+    const art = {
+      ...question,
+      topic: "Art pieces",
+      answers: ["The Starry Night"],
+      choices: ["The Starry Night", "Sunflowers", "Irises", "The Bedroom"],
+      fields: [
+        {
+          key: "artist",
+          label: "Artist",
+          icon: "artist",
+          answers: ["Vincent van Gogh", "Van Gogh"],
+          choices: ["Vincent van Gogh", "Picasso", "Monet", "Matisse"],
+          kind: "name",
+        },
+      ],
+    } as Question;
+    const payload = JSON.stringify({
+      parts: [
+        { k: "title", i: "Starry Night", m: "t" },
+        { k: "artist", i: "Picasso", m: "c" },
+      ],
+    });
+    const graded = gradeLockedAnswer(art, payload, "type");
+    assert.equal(graded.status, "close");
+    assert.ok(graded.delta > 0);
+    assert.equal(graded.summary, "Starry Night · Picasso");
+  });
+
   it("ranks standings by score", () => {
     const standings = standingsFromResults(
       [

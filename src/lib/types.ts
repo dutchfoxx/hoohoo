@@ -61,6 +61,19 @@ export type AnswerKind =
   | "formula"
   | "short";
 
+export type AnswerFieldIcon = "frame" | "artist";
+
+/** Extra typed/choice fields on a card (artist on Art pieces; later, composer on music). */
+export type AnswerField = {
+  key: string;
+  label: string;
+  icon?: AnswerFieldIcon;
+  answers: string[];
+  choices: string[];
+  kind?: AnswerKind;
+  surname?: boolean;
+};
+
 export type Question = {
   id: string;
   category: Category;
@@ -69,6 +82,8 @@ export type Question = {
   answers: string[];
   /** Four options for multiple-choice: the canonical answer plus three same-kind foils. */
   choices: string[];
+  /** Extra fields after the primary answers — Art pieces add the artist. */
+  fields?: AnswerField[];
   kind: AnswerKind;
   note?: string;
   family?: string;

@@ -1,25 +1,33 @@
 "use client";
 
-import { type FormEvent, type Ref } from "react";
-import { CircleSlash, LayoutGrid, SendHorizontal } from "lucide-react";
+import { useState, type FormEvent, type Ref } from "react";
+import { Check, CircleSlash, LayoutGrid, Palette, SendHorizontal, User } from "lucide-react";
 import { Label } from "@/components/ui/label";
 import {
+  encodeDualLock,
+  overallLockMode,
+  shuffleFieldChoices,
+  type FieldLock,
+} from "@/lib/answers";
+import {
+  fieldStakePoints,
   formatPoints,
   formatSignedPoints,
   stakeColorTier,
   stakePoints,
   tierScore,
 } from "@/lib/scoring";
+import type { AnswerFieldIcon } from "@/lib/types";
 
-const JACKPOT_STAKE = stakePoints(5, "type");
+const FULL_JACKPOT = stakePoints(5, "type");
 
 function ptsLabel(value: number): string {
   return `${formatPoints(value)} pts`;
 }
 
-function stakePillClass(points: number): string {
+function stakePillClass(points: number, jackpotPoints: number): string {
   const tier = stakeColorTier(points);
-  const jackpot = points === JACKPOT_STAKE ? " stake-pill-jackpot" : "";
+  const jackpot = points === jackpotPoints ? " stake-pill-jackpot" : "";
   return `stake-pill stake-pill-compact stake-pill-${tier}${jackpot}`;
 }
 
@@ -28,23 +36,34 @@ export function StakePill({
   level,
   stacked = false,
   className = "",
+  jackpotPoints = FULL_JACKPOT,
 }: {
   points: number;
   level?: number;
   stacked?: boolean;
   className?: string;
+  jackpotPoints?: number;
 }) {
   const label = points > 0 ? `${formatSignedPoints(points)} pts` : "0 pts";
   if (stacked && level != null) {
     return (
-      <span className={`${stakePillClass(points)} stake-pill-stack tabular-nums ${className}`}>
+      <span className={`${stakePillClass(points, jackpotPoints)} stake-pill-stack tabular-nums ${className}`}>
         <span className="stake-pill-level">Level {level}</span>
         <span className="stake-pill-points">{label}</span>
       </span>
     );
   }
-  return <span className={`${stakePillClass(points)} tabular-nums ${className}`}>{label}</span>;
+  return (
+    <span className={`${stakePillClass(points, jackpotPoints)} tabular-nums ${className}`}>{label}</span>
+  );
 }
+
+export type DualFieldView = {
+  key: string;
+  label: string;
+  icon?: AnswerFieldIcon;
+  choices: string[];
+};
 
 export function AnswerControls({
   difficulty,
@@ -59,6 +78,12 @@ export function AnswerControls({
   disabled = false,
   inputRef,
   inputId = "answer",
+  fieldCount = 1,
+  placeholder = "Type the answer · Enter to pass",
+  locked = false,
+  lockedText = "",
+  icon,
+  fieldLabel,
 }: {
   difficulty: number;
   draft: string;
@@ -72,31 +97,71 @@ export function AnswerControls({
   disabled?: boolean;
   inputRef?: Ref<HTMLInputElement>;
   inputId?: string;
+  fieldCount?: number;
+  placeholder?: string;
+  locked?: boolean;
+  lockedText?: string;
+  icon?: AnswerFieldIcon;
+  fieldLabel?: string;
 }) {
   const typed = answerMode !== "choice";
   const hasDraft = Boolean(draft.trim());
-  const typedStake = stakePoints(difficulty, "type");
-  const mcqStake = stakePoints(difficulty, "choice");
-  const mcqWrong = tierScore(difficulty).mcqWrong;
+  const count = Math.max(1, fieldCount);
+  const typedStake = fieldStakePoints(difficulty, "type", count);
+  const mcqStake = fieldStakePoints(difficulty, "choice", count);
+  const mcqWrong = Math.round(tierScore(difficulty).mcqWrong / count);
+  const jackpotPoints = fieldStakePoints(5, "type", count);
   const stake = typed ? typedStake : mcqStake;
 
   function onSubmit(event: FormEvent) {
     event.preventDefault();
-    if (disabled || !typed) return;
+    if (disabled || locked || !typed) return;
     if (hasDraft) onType();
     else onPass();
   }
 
+  if (locked) {
+    return (
+      <div className={`answer-shell is-type is-locked${icon ? " has-field-icon" : ""}`}>
+        <div className="answer-shell-stage">
+          <StakePill
+            points={stake}
+            level={difficulty}
+            stacked
+            jackpotPoints={jackpotPoints}
+            className="answer-shell-stake pointer-events-none select-none"
+          />
+          <div className="answer-shell-typed">
+            <FieldIcon icon={icon} />
+            <p className="answer-shell-input">{lockedText.trim() ? lockedText : "Passed"}</p>
+          </div>
+        </div>
+        <div className="answer-shell-bar">
+          <button type="button" disabled>
+            <Check aria-hidden className="size-4" strokeWidth={1.85} />
+            Locked
+          </button>
+        </div>
+      </div>
+    );
+  }
+
   return (
-    <form className={`answer-shell${typed ? " is-type" : " is-choice"}`} onSubmit={onSubmit}>
+    <form
+      className={`answer-shell${typed ? " is-type" : " is-choice"}${icon ? " has-field-icon" : ""}`}
+      onSubmit={onSubmit}
+    >
       <Label htmlFor={inputId} className="sr-only">
-        Your answer — {typedStake} points if typed, {mcqStake} if you pick from four
+        {fieldLabel ? `${fieldLabel}. ` : ""}Your answer — {typedStake} points if typed, {mcqStake} if
+        you pick from four
       </Label>
       <div className="answer-shell-stage">
+        {typed ? null : <FieldIcon icon={icon} />}
         <StakePill
           points={stake}
           level={difficulty}
           stacked
+          jackpotPoints={jackpotPoints}
           className="answer-shell-stake pointer-events-none select-none"
         />
         <div
@@ -106,20 +171,23 @@ export function AnswerControls({
         >
           <div className="answer-pane-clip">
             <div className="answer-pane-inner">
-              <input
-                ref={inputRef}
-                id={inputId}
-                value={draft}
-                disabled={disabled || !typed}
-                autoComplete="off"
-                autoCapitalize="off"
-                spellCheck={false}
-                enterKeyHint={hasDraft ? "done" : "go"}
-                placeholder="Type the answer · Enter to pass"
-                onChange={(event) => onDraft(event.target.value)}
-                aria-describedby={`${inputId}-stake`}
-                className="answer-shell-input"
-              />
+              <div className="answer-shell-typed">
+                <FieldIcon icon={icon} />
+                <input
+                  ref={inputRef}
+                  id={inputId}
+                  value={draft}
+                  disabled={disabled || !typed}
+                  autoComplete="off"
+                  autoCapitalize="off"
+                  spellCheck={false}
+                  enterKeyHint={hasDraft ? "done" : "go"}
+                  placeholder={placeholder}
+                  onChange={(event) => onDraft(event.target.value)}
+                  aria-describedby={`${inputId}-stake`}
+                  className="answer-shell-input"
+                />
+              </div>
             </div>
           </div>
         </div>
@@ -185,4 +253,117 @@ export function AnswerControls({
       </div>
     </form>
   );
+}
+
+function fieldIconHint(icon?: AnswerFieldIcon): string | undefined {
+  if (icon === "artist") return "Artist";
+  if (icon === "frame") return "Art piece";
+  return undefined;
+}
+
+function FieldIcon({ icon }: { icon?: AnswerFieldIcon }) {
+  if (!icon) return null;
+  const hint = fieldIconHint(icon);
+  const mark =
+    icon === "artist" ? (
+      <User aria-hidden className="size-4" strokeWidth={1.85} />
+    ) : (
+      <Palette aria-hidden className="size-4" strokeWidth={1.85} />
+    );
+  return (
+    <span className="answer-shell-field-mark pointer-events-none select-none">
+      {hint ? <span className="answer-shell-field-hint">{hint}</span> : null}
+      <span className="answer-shell-field-icon">{mark}</span>
+    </span>
+  );
+}
+
+function fieldPlaceholder(field: DualFieldView): string {
+  if (field.key === "title") return "Type the art piece · Enter to pass";
+  if (field.key === "artist") return "Type the artist · Enter to pass";
+  return `Type ${field.label.toLowerCase()} · Enter to pass`;
+}
+
+export function DoubleAnswerControls({
+  difficulty,
+  fields,
+  disabled = false,
+  onComplete,
+}: {
+  difficulty: number;
+  fields: DualFieldView[];
+  disabled?: boolean;
+  onComplete: (locks: FieldLock[]) => void;
+}) {
+  const [drafts, setDrafts] = useState<Record<string, string>>({});
+  const [modes, setModes] = useState<Record<string, "type" | "choice">>({});
+  const [options, setOptions] = useState<Record<string, string[]>>({});
+  const [locks, setLocks] = useState<FieldLock[]>([]);
+
+  function lockedFor(key: string): FieldLock | undefined {
+    return locks.find((lock) => lock.key === key);
+  }
+
+  function commit(lock: FieldLock) {
+    if (disabled || lockedFor(lock.key)) return;
+    const next = [...locks.filter((entry) => entry.key !== lock.key), lock];
+    setLocks(next);
+    if (fields.every((field) => next.some((entry) => entry.key === field.key))) {
+      const ordered = fields.map((field) => next.find((entry) => entry.key === field.key)!);
+      onComplete(ordered);
+      return;
+    }
+    const remaining = fields.find((field) => !next.some((entry) => entry.key === field.key));
+    if (remaining) {
+      queueMicrotask(() => document.getElementById(`answer-${remaining.key}`)?.focus());
+    }
+  }
+
+  return (
+    <div className="answer-fields">
+      {fields.map((field) => {
+        const lock = lockedFor(field.key);
+        const mode = modes[field.key] === "choice" ? "choice" : "type";
+        return (
+          <AnswerControls
+            key={field.key}
+            difficulty={difficulty}
+            fieldCount={fields.length}
+            draft={drafts[field.key] ?? ""}
+            onDraft={(value) => setDrafts((current) => ({ ...current, [field.key]: value }))}
+            answerMode={mode}
+            choiceOptions={options[field.key] ?? field.choices}
+            onSwitchToChoices={() => {
+              setModes((current) => ({ ...current, [field.key]: "choice" }));
+              setOptions((current) => ({
+                ...current,
+                [field.key]: current[field.key] ?? shuffleFieldChoices(field),
+              }));
+              setDrafts((current) => ({ ...current, [field.key]: "" }));
+            }}
+            onType={() =>
+              commit({ key: field.key, input: (drafts[field.key] ?? "").trim(), mode: "type" })
+            }
+            onChoice={(option) => commit({ key: field.key, input: option, mode: "choice" })}
+            onPass={() => commit({ key: field.key, input: "", mode: mode === "choice" ? "choice" : "type" })}
+            disabled={disabled}
+            inputId={`answer-${field.key}`}
+            placeholder={fieldPlaceholder(field)}
+            locked={Boolean(lock)}
+            lockedText={lock?.input ?? ""}
+            icon={field.key === "artist" ? "artist" : "frame"}
+            fieldLabel={field.label}
+          />
+        );
+      })}
+    </div>
+  );
+}
+
+export function lockDualAnswer(locks: FieldLock[]): { input: string; mode: "type" | "choice" } {
+  const mode = overallLockMode(locks);
+  return {
+    input: encodeDualLock(locks),
+    mode: mode === "choice" ? "choice" : "type",
+  };
 }

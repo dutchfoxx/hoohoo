@@ -42233,7 +42233,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/mona-lisa.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Leonardo da Vinci",
+          "Leonardo",
+          "da Vinci"
+        ],
+        "choices": [
+          "Leonardo da Vinci",
+          "J. M. W. Turner",
+          "Frida Kahlo",
+          "Jean-Honoré Fragonard"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "0e807dab6774",
@@ -42256,7 +42275,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-starry-night.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Vincent van Gogh",
+          "Van Gogh"
+        ],
+        "choices": [
+          "Vincent van Gogh",
+          "Raphael",
+          "Édouard Manet",
+          "John Everett Millais"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "2942989e2d4f",
@@ -42278,7 +42315,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-scream.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Edvard Munch",
+          "Munch"
+        ],
+        "choices": [
+          "Edvard Munch",
+          "Gustav Klimt",
+          "Frida Kahlo",
+          "Paul Cézanne"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "644f5b3352c9",
@@ -42300,7 +42355,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/girl-with-a-pearl-earring.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Johannes Vermeer",
+          "Vermeer",
+          "Jan Vermeer"
+        ],
+        "choices": [
+          "Johannes Vermeer",
+          "Francisco Goya",
+          "Piet Mondrian",
+          "Henri Matisse"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "55a169987285",
@@ -42322,7 +42396,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-birth-of-venus.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Sandro Botticelli",
+          "Botticelli"
+        ],
+        "choices": [
+          "Sandro Botticelli",
+          "Johannes Vermeer",
+          "Édouard Manet",
+          "Henri Rousseau"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "00bca7bc9692",
@@ -42344,7 +42436,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/american-gothic.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Grant Wood",
+          "Wood"
+        ],
+        "choices": [
+          "Grant Wood",
+          "Hieronymus Bosch",
+          "Michelangelo",
+          "El Greco"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "9756f2cfb466",
@@ -42366,7 +42476,27 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-persistence-of-memory.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Salvador Dalí",
+          "Salvador Dali",
+          "Dalí",
+          "Dali"
+        ],
+        "choices": [
+          "Salvador Dalí",
+          "Francisco Goya",
+          "Edward Hopper",
+          "Unknown"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "ef149059e0c3",
@@ -42388,7 +42518,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-night-watch.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Rembrandt",
+          "Rembrandt van Rijn",
+          "Rembrandt van Ryn"
+        ],
+        "choices": [
+          "Rembrandt",
+          "Caspar David Friedrich",
+          "Vincent van Gogh",
+          "Georges Seurat"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "841d91e5e977",
@@ -42412,7 +42561,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-great-wave-off-kanagawa.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Hokusai",
+          "Katsushika Hokusai"
+        ],
+        "choices": [
+          "Hokusai",
+          "Sandro Botticelli",
+          "Henri Rousseau",
+          "Eugène Delacroix"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "4d3c7f27b45d",
@@ -42434,7 +42601,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/guernica.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Pablo Picasso",
+          "Picasso"
+        ],
+        "choices": [
+          "Pablo Picasso",
+          "Johannes Vermeer",
+          "James McNeill Whistler",
+          "Jean-François Millet"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "8f178b32709e",
@@ -42456,7 +42641,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-kiss.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Gustav Klimt",
+          "Klimt"
+        ],
+        "choices": [
+          "Gustav Klimt",
+          "Henri Rousseau",
+          "Salvador Dalí",
+          "Sandro Botticelli"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "ae4cc2b2efad",
@@ -42479,7 +42682,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/water-lilies.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Claude Monet",
+          "Monet"
+        ],
+        "choices": [
+          "Claude Monet",
+          "Jean-François Millet",
+          "Sandro Botticelli",
+          "Édouard Manet"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "a7f8d6c21342",
@@ -42501,7 +42722,27 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/las-meninas.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Diego Velázquez",
+          "Diego Velazquez",
+          "Velázquez",
+          "Velazquez"
+        ],
+        "choices": [
+          "Diego Velázquez",
+          "Eugène Delacroix",
+          "Salvador Dalí",
+          "Edward Hopper"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "6bc007ac8c6f",
@@ -42523,7 +42764,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-creation-of-adam.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Michelangelo",
+          "Michelangelo Buonarroti"
+        ],
+        "choices": [
+          "Michelangelo",
+          "Eugène Delacroix",
+          "John Constable",
+          "Leonardo da Vinci"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "f3a70bb5ab6a",
@@ -42545,7 +42804,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/nighthawks.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Edward Hopper",
+          "Hopper"
+        ],
+        "choices": [
+          "Edward Hopper",
+          "Gustav Klimt",
+          "Leonardo da Vinci",
+          "Caspar David Friedrich"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "f845b6324e70",
@@ -42567,7 +42844,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/impression--sunrise.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Claude Monet",
+          "Monet"
+        ],
+        "choices": [
+          "Claude Monet",
+          "Jean-François Millet",
+          "Sandro Botticelli",
+          "Édouard Manet"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "2febd1df7636",
@@ -42591,7 +42886,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/arnolfini-portrait.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Jan van Eyck",
+          "Van Eyck"
+        ],
+        "choices": [
+          "Jan van Eyck",
+          "Pierre-Auguste Renoir",
+          "Henri Matisse",
+          "Michelangelo"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "8318f30a83b3",
@@ -42613,7 +42926,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-school-of-athens.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Raphael",
+          "Raffaello",
+          "Raffaello Sanzio"
+        ],
+        "choices": [
+          "Raphael",
+          "René Magritte",
+          "Hokusai",
+          "Théodore Géricault"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "667ce9171e14",
@@ -42635,7 +42967,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/liberty-leading-the-people.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Eugène Delacroix",
+          "Eugene Delacroix",
+          "Delacroix"
+        ],
+        "choices": [
+          "Eugène Delacroix",
+          "Henri Matisse",
+          "Edvard Munch",
+          "Vincent van Gogh"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "05648286345c",
@@ -42658,7 +43009,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/a-sunday-afternoon-on-the-island-of-la-grande-jatte.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Georges Seurat",
+          "Seurat"
+        ],
+        "choices": [
+          "Georges Seurat",
+          "Théodore Géricault",
+          "Edvard Munch",
+          "Hans Holbein the Younger"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "145174815b19",
@@ -42680,7 +43049,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-ambassadors.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Hans Holbein the Younger",
+          "Hans Holbein",
+          "Holbein"
+        ],
+        "choices": [
+          "Hans Holbein the Younger",
+          "Raphael",
+          "Henri Matisse",
+          "Jacques-Louis David"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "396235710244",
@@ -42702,7 +43090,27 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-raft-of-the-medusa.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Théodore Géricault",
+          "Theodore Gericault",
+          "Géricault",
+          "Gericault"
+        ],
+        "choices": [
+          "Théodore Géricault",
+          "John Singer Sargent",
+          "Frida Kahlo",
+          "Sandro Botticelli"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "3edf6ef552bf",
@@ -42724,7 +43132,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/composition-with-red--blue-and-yellow.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Piet Mondrian",
+          "Mondrian"
+        ],
+        "choices": [
+          "Piet Mondrian",
+          "Henri Matisse",
+          "John Constable",
+          "Edvard Munch"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "3d3964fc2226",
@@ -42746,7 +43172,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-son-of-man.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "René Magritte",
+          "Rene Magritte",
+          "Magritte"
+        ],
+        "choices": [
+          "René Magritte",
+          "Jacques-Louis David",
+          "Titian",
+          "Caspar David Friedrich"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "33d5e6f7a88e",
@@ -42768,7 +43213,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-garden-of-earthly-delights.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Hieronymus Bosch",
+          "Bosch"
+        ],
+        "choices": [
+          "Hieronymus Bosch",
+          "Matthias Grünewald",
+          "Jacques-Louis David",
+          "Caravaggio"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "8f42b9966465",
@@ -42790,7 +43253,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/les-demoiselles-d-avignon.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Pablo Picasso",
+          "Picasso"
+        ],
+        "choices": [
+          "Pablo Picasso",
+          "Johannes Vermeer",
+          "James McNeill Whistler",
+          "Jean-François Millet"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "f7a2166caed1",
@@ -42813,7 +43294,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/whistler-s-mother.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "James McNeill Whistler",
+          "Whistler",
+          "James Whistler"
+        ],
+        "choices": [
+          "James McNeill Whistler",
+          "Edward Hopper",
+          "Jan van Eyck",
+          "Hans Holbein the Younger"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "2dc1aeb39888",
@@ -42835,7 +43335,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-death-of-marat.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Jacques-Louis David",
+          "Jacques Louis David"
+        ],
+        "choices": [
+          "Jacques-Louis David",
+          "Pierre-Auguste Renoir",
+          "Henri Rousseau",
+          "El Greco"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "f4f58d89aa35",
@@ -42857,7 +43375,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/christina-s-world.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Andrew Wyeth",
+          "Wyeth"
+        ],
+        "choices": [
+          "Andrew Wyeth",
+          "John Constable",
+          "Piet Mondrian",
+          "Michelangelo"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "9d131f75a7ce",
@@ -42879,7 +43415,27 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-tower-of-babel.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Pieter Bruegel the Elder",
+          "Pieter Bruegel",
+          "Bruegel",
+          "Brueghel"
+        ],
+        "choices": [
+          "Pieter Bruegel the Elder",
+          "Titian",
+          "John Everett Millais",
+          "J. M. W. Turner"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "7b09b75bf060",
@@ -42901,7 +43457,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/olympia.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Édouard Manet",
+          "Edouard Manet",
+          "Manet"
+        ],
+        "choices": [
+          "Édouard Manet",
+          "Caravaggio",
+          "John Singer Sargent",
+          "Caspar David Friedrich"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "3d125be401ea",
@@ -42923,7 +43498,27 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-fighting-temeraire.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "J. M. W. Turner",
+          "JMW Turner",
+          "Turner",
+          "Joseph Mallord William Turner"
+        ],
+        "choices": [
+          "J. M. W. Turner",
+          "Piet Mondrian",
+          "Titian",
+          "Pablo Picasso"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "5b6705a0603b",
@@ -42947,7 +43542,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/ghent-altarpiece.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Jan van Eyck",
+          "Van Eyck",
+          "Hubert van Eyck"
+        ],
+        "choices": [
+          "Jan van Eyck",
+          "Pierre-Auguste Renoir",
+          "Henri Matisse",
+          "Michelangelo"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "b7da0a6fd07d",
@@ -42971,7 +43585,27 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/las-hilanderas.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Diego Velázquez",
+          "Diego Velazquez",
+          "Velázquez",
+          "Velazquez"
+        ],
+        "choices": [
+          "Diego Velázquez",
+          "Eugène Delacroix",
+          "Salvador Dalí",
+          "Edward Hopper"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "ee7d7636cc70",
@@ -42993,7 +43627,27 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/isenheim-altarpiece.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Matthias Grünewald",
+          "Matthias Grunewald",
+          "Grünewald",
+          "Grunewald"
+        ],
+        "choices": [
+          "Matthias Grünewald",
+          "Gustav Klimt",
+          "Michelangelo",
+          "Diego Velázquez"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "ff030bb50f59",
@@ -43015,7 +43669,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/black-square.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Kazimir Malevich",
+          "Malevich"
+        ],
+        "choices": [
+          "Kazimir Malevich",
+          "Vincent van Gogh",
+          "Artemisia Gentileschi",
+          "El Greco"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "957ec7916a3d",
@@ -43037,7 +43709,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-hay-wain.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "John Constable",
+          "Constable"
+        ],
+        "choices": [
+          "John Constable",
+          "Vincent van Gogh",
+          "John Singer Sargent",
+          "Andy Warhol"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "4a1e138b6875",
@@ -43059,7 +43749,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/where-do-we-come-from--what-are-we--where-are-we-going.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Paul Gauguin",
+          "Gauguin"
+        ],
+        "choices": [
+          "Paul Gauguin",
+          "Henri Matisse",
+          "René Magritte",
+          "Pablo Picasso"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "e5b5241ea5ea",
@@ -43081,7 +43789,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-sleeping-gypsy.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Henri Rousseau",
+          "Rousseau",
+          "Le Douanier Rousseau"
+        ],
+        "choices": [
+          "Henri Rousseau",
+          "Pablo Picasso",
+          "Hokusai",
+          "Jean-Honoré Fragonard"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "077c51ccb02b",
@@ -43104,7 +43831,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/campbell-s-soup-cans.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Andy Warhol",
+          "Warhol"
+        ],
+        "choices": [
+          "Andy Warhol",
+          "John Singer Sargent",
+          "Jacques-Louis David",
+          "Jan van Eyck"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "5d4ca8f3a6b8",
@@ -43126,7 +43871,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-last-supper.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Leonardo da Vinci",
+          "Leonardo",
+          "da Vinci"
+        ],
+        "choices": [
+          "Leonardo da Vinci",
+          "J. M. W. Turner",
+          "Frida Kahlo",
+          "Jean-Honoré Fragonard"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "8f2b09c75f39",
@@ -43149,7 +43913,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/sunflowers.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Vincent van Gogh",
+          "Van Gogh"
+        ],
+        "choices": [
+          "Vincent van Gogh",
+          "Raphael",
+          "Édouard Manet",
+          "John Everett Millais"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "c302f43d2066",
@@ -43172,7 +43954,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/café-terrace-at-night.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Vincent van Gogh",
+          "Van Gogh"
+        ],
+        "choices": [
+          "Vincent van Gogh",
+          "Raphael",
+          "Édouard Manet",
+          "John Everett Millais"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "c43047454ccf",
@@ -43194,7 +43994,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/napoleon-crossing-the-alps.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Jacques-Louis David",
+          "Jacques Louis David"
+        ],
+        "choices": [
+          "Jacques-Louis David",
+          "Pierre-Auguste Renoir",
+          "Henri Rousseau",
+          "El Greco"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "7f4b3ec49b2c",
@@ -43217,7 +44035,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/wanderer-above-the-sea-of-fog.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Caspar David Friedrich",
+          "Friedrich",
+          "Caspar Friedrich"
+        ],
+        "choices": [
+          "Caspar David Friedrich",
+          "Matthias Grünewald",
+          "Edvard Munch",
+          "Michelangelo"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "acb3d9c5ed2a",
@@ -43241,7 +44078,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/bal-du-moulin-de-la-galette.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Pierre-Auguste Renoir",
+          "Renoir",
+          "Auguste Renoir"
+        ],
+        "choices": [
+          "Pierre-Auguste Renoir",
+          "Andrew Wyeth",
+          "Jean-François Millet",
+          "Leonardo da Vinci"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "e138498c7087",
@@ -43263,7 +44119,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/primavera.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Sandro Botticelli",
+          "Botticelli"
+        ],
+        "choices": [
+          "Sandro Botticelli",
+          "Johannes Vermeer",
+          "Édouard Manet",
+          "Henri Rousseau"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "624720664b95",
@@ -43285,7 +44159,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/irises.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Vincent van Gogh",
+          "Van Gogh"
+        ],
+        "choices": [
+          "Vincent van Gogh",
+          "Raphael",
+          "Édouard Manet",
+          "John Everett Millais"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "42136f06d9c4",
@@ -43308,7 +44200,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/almond-blossom.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Vincent van Gogh",
+          "Van Gogh"
+        ],
+        "choices": [
+          "Vincent van Gogh",
+          "Raphael",
+          "Édouard Manet",
+          "John Everett Millais"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "27d315f6c940",
@@ -43331,7 +44241,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-night-café.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Vincent van Gogh",
+          "Van Gogh"
+        ],
+        "choices": [
+          "Vincent van Gogh",
+          "Raphael",
+          "Édouard Manet",
+          "John Everett Millais"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "5dde54545445",
@@ -43353,7 +44281,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/venus-of-urbino.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Titian",
+          "Tiziano",
+          "Tiziano Vecellio"
+        ],
+        "choices": [
+          "Titian",
+          "Hieronymus Bosch",
+          "Francisco Goya",
+          "Paul Cézanne"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "a834e45bfda0",
@@ -43376,7 +44323,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-bedroom.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Vincent van Gogh",
+          "Van Gogh"
+        ],
+        "choices": [
+          "Vincent van Gogh",
+          "Raphael",
+          "Édouard Manet",
+          "John Everett Millais"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "4e82ea480cf9",
@@ -43398,7 +44363,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-swing.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Jean-Honoré Fragonard",
+          "Jean-Honore Fragonard",
+          "Fragonard"
+        ],
+        "choices": [
+          "Jean-Honoré Fragonard",
+          "Eugène Delacroix",
+          "Unknown",
+          "Rembrandt"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "a14ba2a76a7a",
@@ -43420,7 +44404,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-milkmaid.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Johannes Vermeer",
+          "Vermeer",
+          "Jan Vermeer"
+        ],
+        "choices": [
+          "Johannes Vermeer",
+          "Francisco Goya",
+          "Piet Mondrian",
+          "Henri Matisse"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "2f91011c7daa",
@@ -43442,7 +44445,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-gleaners.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Jean-François Millet",
+          "Jean-Francois Millet",
+          "Millet"
+        ],
+        "choices": [
+          "Jean-François Millet",
+          "Kazimir Malevich",
+          "Henri Rousseau",
+          "Andy Warhol"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "f2ca27b30688",
@@ -43465,7 +44487,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-third-of-may-1808.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Francisco Goya",
+          "Goya",
+          "Francisco de Goya"
+        ],
+        "choices": [
+          "Francisco Goya",
+          "Gustav Klimt",
+          "Théodore Géricault",
+          "John Singer Sargent"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "5f70aaf5e901",
@@ -43487,7 +44528,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/saturn-devouring-his-son.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Francisco Goya",
+          "Goya",
+          "Francisco de Goya"
+        ],
+        "choices": [
+          "Francisco Goya",
+          "Gustav Klimt",
+          "Théodore Géricault",
+          "John Singer Sargent"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "feca5f4bdad8",
@@ -43510,7 +44570,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/haystacks.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Claude Monet",
+          "Monet"
+        ],
+        "choices": [
+          "Claude Monet",
+          "Jean-François Millet",
+          "Sandro Botticelli",
+          "Édouard Manet"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "47b947730bc4",
@@ -43532,7 +44610,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/woman-with-a-parasol.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Claude Monet",
+          "Monet"
+        ],
+        "choices": [
+          "Claude Monet",
+          "Jean-François Millet",
+          "Sandro Botticelli",
+          "Édouard Manet"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "6ca4dd0edfae",
@@ -43554,7 +44650,27 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-card-players.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Paul Cézanne",
+          "Paul Cezanne",
+          "Cézanne",
+          "Cezanne"
+        ],
+        "choices": [
+          "Paul Cézanne",
+          "John Singer Sargent",
+          "Salvador Dalí",
+          "Théodore Géricault"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "16d1f914d626",
@@ -43577,7 +44693,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/dance.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Henri Matisse",
+          "Matisse"
+        ],
+        "choices": [
+          "Henri Matisse",
+          "Andrew Wyeth",
+          "Paul Gauguin",
+          "Caspar David Friedrich"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "cf7ce61deb27",
@@ -43600,7 +44734,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-japanese-footbridge.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Claude Monet",
+          "Monet"
+        ],
+        "choices": [
+          "Claude Monet",
+          "Jean-François Millet",
+          "Sandro Botticelli",
+          "Édouard Manet"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "1e910ae7a715",
@@ -43623,7 +44775,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/wheatfield-with-crows.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Vincent van Gogh",
+          "Van Gogh"
+        ],
+        "choices": [
+          "Vincent van Gogh",
+          "Raphael",
+          "Édouard Manet",
+          "John Everett Millais"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "35a192fb304e",
@@ -43646,7 +44816,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/starry-night-over-the-rhône.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Vincent van Gogh",
+          "Van Gogh"
+        ],
+        "choices": [
+          "Vincent van Gogh",
+          "Raphael",
+          "Édouard Manet",
+          "John Everett Millais"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "87dc94e50802",
@@ -43668,7 +44856,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-two-fridas.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Frida Kahlo",
+          "Kahlo"
+        ],
+        "choices": [
+          "Frida Kahlo",
+          "Andy Warhol",
+          "René Magritte",
+          "Hans Holbein the Younger"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "ba7633edba00",
@@ -43690,7 +44896,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/marilyn-diptych.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Andy Warhol",
+          "Warhol"
+        ],
+        "choices": [
+          "Andy Warhol",
+          "John Singer Sargent",
+          "Jacques-Louis David",
+          "Jan van Eyck"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "dcb87ccab1e1",
@@ -43713,7 +44937,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-treachery-of-images.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "René Magritte",
+          "Rene Magritte",
+          "Magritte"
+        ],
+        "choices": [
+          "René Magritte",
+          "Jacques-Louis David",
+          "Titian",
+          "Caspar David Friedrich"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "589e9b845cfe",
@@ -43735,7 +44978,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/golconda.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "René Magritte",
+          "Rene Magritte",
+          "Magritte"
+        ],
+        "choices": [
+          "René Magritte",
+          "Jacques-Louis David",
+          "Titian",
+          "Caspar David Friedrich"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "a1dcc967200a",
@@ -43757,7 +45019,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-death-of-socrates.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Jacques-Louis David",
+          "Jacques Louis David"
+        ],
+        "choices": [
+          "Jacques-Louis David",
+          "Pierre-Auguste Renoir",
+          "Henri Rousseau",
+          "El Greco"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "45c5f28b560a",
@@ -43780,7 +45060,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-oath-of-the-horatii.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Jacques-Louis David",
+          "Jacques Louis David"
+        ],
+        "choices": [
+          "Jacques-Louis David",
+          "Pierre-Auguste Renoir",
+          "Henri Rousseau",
+          "El Greco"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "c661d5165c6e",
@@ -43802,7 +45100,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-coronation-of-napoleon.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Jacques-Louis David",
+          "Jacques Louis David"
+        ],
+        "choices": [
+          "Jacques-Louis David",
+          "Pierre-Auguste Renoir",
+          "Henri Rousseau",
+          "El Greco"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "aef3bc10ee2b",
@@ -43824,7 +45140,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/grande-odalisque.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Jean-Auguste-Dominique Ingres",
+          "Ingres",
+          "Jean Auguste Dominique Ingres"
+        ],
+        "choices": [
+          "Jean-Auguste-Dominique Ingres",
+          "Salvador Dalí",
+          "John Constable",
+          "Piet Mondrian"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "645585d11744",
@@ -43846,7 +45181,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-lovers.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "René Magritte",
+          "Rene Magritte",
+          "Magritte"
+        ],
+        "choices": [
+          "René Magritte",
+          "Jacques-Louis David",
+          "Titian",
+          "Caspar David Friedrich"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "26eb6b1ef2ed",
@@ -43868,7 +45222,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/automat.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Edward Hopper",
+          "Hopper"
+        ],
+        "choices": [
+          "Edward Hopper",
+          "Gustav Klimt",
+          "Leonardo da Vinci",
+          "Caspar David Friedrich"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "389a8a669ff5",
@@ -43890,7 +45262,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/early-sunday-morning.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Edward Hopper",
+          "Hopper"
+        ],
+        "choices": [
+          "Edward Hopper",
+          "Gustav Klimt",
+          "Leonardo da Vinci",
+          "Caspar David Friedrich"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "bff21c6bcfbc",
@@ -43912,7 +45302,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-potato-eaters.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Vincent van Gogh",
+          "Van Gogh"
+        ],
+        "choices": [
+          "Vincent van Gogh",
+          "Raphael",
+          "Édouard Manet",
+          "John Everett Millais"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "391b33393273",
@@ -43934,7 +45342,27 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-hunters-in-the-snow.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Pieter Bruegel the Elder",
+          "Pieter Bruegel",
+          "Bruegel",
+          "Brueghel"
+        ],
+        "choices": [
+          "Pieter Bruegel the Elder",
+          "Titian",
+          "John Everett Millais",
+          "J. M. W. Turner"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "060cbfa4e932",
@@ -43956,7 +45384,27 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/netherlandish-proverbs.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Pieter Bruegel the Elder",
+          "Pieter Bruegel",
+          "Bruegel",
+          "Brueghel"
+        ],
+        "choices": [
+          "Pieter Bruegel the Elder",
+          "Titian",
+          "John Everett Millais",
+          "J. M. W. Turner"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "30acdde7f44e",
@@ -43979,7 +45427,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/portrait-of-madame-x.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "John Singer Sargent",
+          "Sargent",
+          "John Sargent"
+        ],
+        "choices": [
+          "John Singer Sargent",
+          "John Constable",
+          "Hans Holbein the Younger",
+          "Edvard Munch"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "cb06e2f13f3a",
@@ -44002,7 +45469,27 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/rain-steam-and-speed.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "J. M. W. Turner",
+          "JMW Turner",
+          "Turner",
+          "Joseph Mallord William Turner"
+        ],
+        "choices": [
+          "J. M. W. Turner",
+          "Piet Mondrian",
+          "Titian",
+          "Pablo Picasso"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "b0c4fcf34ef4",
@@ -44024,7 +45511,27 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-slave-ship.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "J. M. W. Turner",
+          "JMW Turner",
+          "Turner",
+          "Joseph Mallord William Turner"
+        ],
+        "choices": [
+          "J. M. W. Turner",
+          "Piet Mondrian",
+          "Titian",
+          "Pablo Picasso"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "d444519a380d",
@@ -44046,7 +45553,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/salisbury-cathedral-from-the-meadows.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "John Constable",
+          "Constable"
+        ],
+        "choices": [
+          "John Constable",
+          "Vincent van Gogh",
+          "John Singer Sargent",
+          "Andy Warhol"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "683af5fcf28a",
@@ -44069,7 +45594,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/le-déjeuner-sur-l-herbe.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Édouard Manet",
+          "Edouard Manet",
+          "Manet"
+        ],
+        "choices": [
+          "Édouard Manet",
+          "Caravaggio",
+          "John Singer Sargent",
+          "Caspar David Friedrich"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "8c55fe1d2cdf",
@@ -44092,7 +45636,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/a-bar-at-the-folies-bergère.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Édouard Manet",
+          "Edouard Manet",
+          "Manet"
+        ],
+        "choices": [
+          "Édouard Manet",
+          "Caravaggio",
+          "John Singer Sargent",
+          "Caspar David Friedrich"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "69cc73198bf3",
@@ -44115,7 +45678,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/bathers-at-asnières.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Georges Seurat",
+          "Seurat"
+        ],
+        "choices": [
+          "Georges Seurat",
+          "Théodore Géricault",
+          "Edvard Munch",
+          "Hans Holbein the Younger"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "21006f5d59cc",
@@ -44137,7 +45718,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-yellow-christ.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Paul Gauguin",
+          "Gauguin"
+        ],
+        "choices": [
+          "Paul Gauguin",
+          "Henri Matisse",
+          "René Magritte",
+          "Pablo Picasso"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "501280b40681",
@@ -44159,7 +45758,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-cornfield.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "John Constable",
+          "Constable"
+        ],
+        "choices": [
+          "John Constable",
+          "Vincent van Gogh",
+          "John Singer Sargent",
+          "Andy Warhol"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "9e5c0af5703c",
@@ -44181,7 +45798,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/ophelia.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "John Everett Millais",
+          "Millais",
+          "John Millais"
+        ],
+        "choices": [
+          "John Everett Millais",
+          "Théodore Géricault",
+          "Hugo van der Goes",
+          "John Constable"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "7785ae061529",
@@ -44203,7 +45839,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-burial-of-the-count-of-orgaz.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "El Greco",
+          "Greco",
+          "Domenikos Theotokopoulos"
+        ],
+        "choices": [
+          "El Greco",
+          "John Singer Sargent",
+          "Frida Kahlo",
+          "J. M. W. Turner"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "ac2f1c44fdb3",
@@ -44225,7 +45880,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/view-of-toledo.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "El Greco",
+          "Greco",
+          "Domenikos Theotokopoulos"
+        ],
+        "choices": [
+          "El Greco",
+          "John Singer Sargent",
+          "Frida Kahlo",
+          "J. M. W. Turner"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "4fd25ee05149",
@@ -44247,7 +45921,27 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-surrender-of-breda.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Diego Velázquez",
+          "Diego Velazquez",
+          "Velázquez",
+          "Velazquez"
+        ],
+        "choices": [
+          "Diego Velázquez",
+          "Eugène Delacroix",
+          "Salvador Dalí",
+          "Edward Hopper"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "8dd1fc222376",
@@ -44270,7 +45964,25 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/portinari-altarpiece.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Hugo van der Goes",
+          "van der Goes"
+        ],
+        "choices": [
+          "Hugo van der Goes",
+          "Hokusai",
+          "Pablo Picasso",
+          "Henri Matisse"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "06c84621fe03",
@@ -44292,7 +46004,27 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/wilton-diptych.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Unknown",
+          "Anonymous",
+          "Unknown artist"
+        ],
+        "choices": [
+          "Unknown",
+          "Théodore Géricault",
+          "James McNeill Whistler",
+          "Henri Matisse"
+        ],
+        "kind": "text",
+        "surname": false
+      }
+    ]
   },
   {
     "id": "cd706d753510",
@@ -44315,7 +46047,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/judith-slaying-holofernes.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Artemisia Gentileschi",
+          "Gentileschi",
+          "Artemisia"
+        ],
+        "choices": [
+          "Artemisia Gentileschi",
+          "Unknown",
+          "Andrew Wyeth",
+          "John Constable"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "b72917af685e",
@@ -44337,7 +46088,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-calling-of-saint-matthew.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Caravaggio",
+          "Michelangelo Merisi",
+          "Michelangelo Merisi da Caravaggio"
+        ],
+        "choices": [
+          "Caravaggio",
+          "Sandro Botticelli",
+          "Jacques-Louis David",
+          "Claude Monet"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "46cd3b1febb9",
@@ -44359,7 +46129,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/supper-at-emmaus.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Caravaggio",
+          "Michelangelo Merisi",
+          "Michelangelo Merisi da Caravaggio"
+        ],
+        "choices": [
+          "Caravaggio",
+          "Sandro Botticelli",
+          "Jacques-Louis David",
+          "Claude Monet"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "196d0ddc36a7",
@@ -44382,7 +46171,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-anatomy-lesson-of-dr-nicolaes-tulp.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Rembrandt",
+          "Rembrandt van Rijn",
+          "Rembrandt van Ryn"
+        ],
+        "choices": [
+          "Rembrandt",
+          "Caspar David Friedrich",
+          "Vincent van Gogh",
+          "Georges Seurat"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "9fd5e3521898",
@@ -44404,7 +46212,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/the-jewish-bride.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Rembrandt",
+          "Rembrandt van Rijn",
+          "Rembrandt van Ryn"
+        ],
+        "choices": [
+          "Rembrandt",
+          "Caspar David Friedrich",
+          "Vincent van Gogh",
+          "Georges Seurat"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "0719c6ad2fb3",
@@ -44427,7 +46254,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/syndics-of-the-drapers-guild.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Rembrandt",
+          "Rembrandt van Rijn",
+          "Rembrandt van Ryn"
+        ],
+        "choices": [
+          "Rembrandt",
+          "Caspar David Friedrich",
+          "Vincent van Gogh",
+          "Georges Seurat"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "fea111e707da",
@@ -44449,7 +46295,26 @@
     "subtype": "image-art",
     "topic": "Art pieces",
     "image": "/images/art/self-portrait-with-two-circles.webp",
-    "imageCredit": "Wikimedia Commons"
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Rembrandt",
+          "Rembrandt van Rijn",
+          "Rembrandt van Ryn"
+        ],
+        "choices": [
+          "Rembrandt",
+          "Caspar David Friedrich",
+          "Vincent van Gogh",
+          "Georges Seurat"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "a8c9b6f0b900",

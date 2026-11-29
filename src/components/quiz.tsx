@@ -11,7 +11,7 @@ import {
   Users,
   type LucideIcon,
 } from "lucide-react";
-import { AnswerControls } from "@/components/answer-controls";
+import { AnswerControls, DoubleAnswerControls } from "@/components/answer-controls";
 import { BrandTitle } from "@/components/brand-title";
 import { AnswerPopup } from "@/components/answer-popup";
 import { FunFact } from "@/components/fun-fact";
@@ -25,6 +25,15 @@ import { PubTable } from "@/components/pub-table";
 import { CategoryPill, SubjectChip } from "@/components/subject-chip";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
+import {
+  answerFields,
+  encodeDualLock,
+  gradeDoubleAnswer,
+  isDoubleAnswer,
+  revealAnswer,
+  shuffleFieldChoices,
+  type FieldLock,
+} from "@/lib/answers";
 import { buildFourChoices, isChoiceCorrect } from "@/lib/choices";
 import { dealQuestions } from "@/lib/deal-round";
 import { matchAnswer } from "@/lib/match";
@@ -116,6 +125,8 @@ type Mark = {
   matched?: string;
   pinPoints?: number;
   pinGuess?: { x: number; y: number };
+  delta?: number;
+  summary?: string;
 };
 
 const DEFAULTS: RoundSettings = {
@@ -259,6 +270,7 @@ function readSettings(): RoundSettings {
 
 function pointsOf(mark: Mark): number {
   if (typeof mark.pinPoints === "number") return mark.pinPoints;
+  if (typeof mark.delta === "number") return mark.delta;
   return markPoints({
     status: mark.status,
     mode: mark.mode,
@@ -277,7 +289,10 @@ function verdictPhrase(mark: Mark): string {
     return "Not a hoohoo.";
   }
   if (mark.status === "wrong") return "Hoohoo.";
-  if (mark.status === "close") return "Close — no points.";
+  if (mark.status === "close") {
+    if ((mark.delta ?? 0) > 0) return "Half right.";
+    return "Close — no points.";
+  }
   if (mark.via === "typo") return "We'll accept it!";
   return "Not a hoohoo.";
 }
@@ -301,6 +316,13 @@ function isPinPlay(question: Question): boolean {
   return isCountryPin(question) || isCapitalPin(question);
 }
 
+function wroteNote(mark: Mark): string {
+  if (mark.status === "correct" || isCapitalPin(mark.question)) return "";
+  const wrote = mark.summary || (mark.input.startsWith("{") ? "" : mark.input);
+  if (!wrote) return "";
+  return ` You ${mark.mode === "pin" ? "tapped" : "wrote"} “${wrote}”.`;
+}
+
 function toClientQuestion(
   question: Question,
   index: number,
@@ -320,6 +342,14 @@ function toClientQuestion(
     imageAlt: question.imageAlt,
     audio: question.audio,
     choicesShuffled: buildFourChoices(question),
+    fields: isDoubleAnswer(question)
+      ? answerFields(question).map((field) => ({
+          key: field.key,
+          label: field.label,
+          icon: field.icon,
+          choicesShuffled: shuffleFieldChoices(field),
+        }))
+      : undefined,
     timerSeconds: timerSeconds > 0 ? timerSeconds : undefined,
     timerEndsAt:
       timerSeconds > 0 && !question.audio ? Date.now() + timerSeconds * 1000 : null,
@@ -598,15 +628,26 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
             typedPoints: answer.typedPoints,
           })),
           answers.map((answer) => {
-            const grade = grades.get(answer.id) ?? { status: "passed" as const, delta: 0 };
-            return { id: answer.id, status: grade.status, delta: grade.delta, mode: answer.mode };
+            const grade = grades.get(answer.id) ?? {
+              status: "passed" as const,
+              delta: 0,
+              typedDelta: 0,
+              mode: answer.mode,
+            };
+            return {
+              id: answer.id,
+              status: grade.status,
+              delta: grade.delta,
+              mode: grade.mode ?? answer.mode,
+              typedDelta: grade.typedDelta,
+            };
           }),
         );
         const results = toPlayerResults(answers, grades, standings);
         await postRoom(open.code, {
           type: "QUESTION_REVEAL",
           hostSecret: open.hostSecret,
-          answer: card.answers[0] ?? "",
+          answer: revealAnswer(card),
           note: card.note,
           results,
           standings,
@@ -636,6 +677,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
     if (screen !== "play") return;
     if (!revealed && answerMode === "type") {
       inputRef.current?.focus();
+      document.getElementById("answer-title")?.focus();
       return;
     }
     if (!revealed) return;
@@ -939,14 +981,29 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
     setRevealed(mark);
   }
 
+  function gradeDouble(locks: FieldLock[]) {
+    if (!question || revealed) return;
+    const graded = gradeDoubleAnswer(question, locks);
+    setRevealed({
+      question,
+      input: encodeDualLock(locks),
+      status: graded.status,
+      mode: graded.mode,
+      delta: graded.delta,
+      summary: graded.summary,
+    });
+  }
+
   function revealTable() {
     if (!question || revealed) return;
     if (hostPlays) {
       if (isPinPlay(question)) grade(true);
-      else grade(!draft.trim());
+      else if (isDoubleAnswer(question)) {
+        setRevealed({ question, input: "", status: "passed", mode: "type", delta: 0, summary: "" });
+      } else grade(!draft.trim());
       return;
     }
-    setRevealed({ question, input: "", status: "passed", mode: "type" });
+    setRevealed({ question, input: "", status: "passed", mode: "type", delta: 0 });
   }
 
   function goHome() {
@@ -1121,6 +1178,13 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
                   Pass (0 pts)
                 </Button>
               </div>
+            ) : !revealed && isDoubleAnswer(question) ? (
+              <DoubleAnswerControls
+                key={`dual-${question.id}`}
+                difficulty={question.difficulty}
+                fields={answerFields(question)}
+                onComplete={gradeDouble}
+              />
             ) : !revealed ? (
               <AnswerControls
                 difficulty={question.difficulty}
@@ -1177,11 +1241,15 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
 
       {screen === "play" && revealed && revealView === "answer" ? (
         <AnswerPopup
-          answer={revealed.question.answers[0] ?? ""}
+          answer={revealAnswer(revealed.question)}
           verdict={verdictPhrase(revealed)}
           points={pointsOf(revealed)}
           status={revealed.status}
-          written={revealed.input && revealed.status !== "correct" && !isCapitalPin(revealed.question) ? revealed.input : undefined}
+          written={
+            revealed.status === "correct" || isCapitalPin(revealed.question)
+              ? undefined
+              : revealed.summary || (revealed.input.startsWith("{") ? undefined : revealed.input || undefined)
+          }
           writtenVerb={revealed.mode === "pin" ? "tapped" : "wrote"}
           note={revealed.question.note}
           question={revealed.question}
@@ -1674,10 +1742,8 @@ function Results({
                 <p className={`mt-1 text-sm ${tone(mark.status)}`}>
                   {verdictPhrase(mark)}
                   {` · ${formatSignedPoints(pointsOf(mark))} pts`}.{" "}
-                  {mark.question.answers[0]}
-                  {mark.input && mark.status !== "correct" && !isCapitalPin(mark.question)
-                    ? ` You ${mark.mode === "pin" ? "tapped" : "wrote"} “${mark.input}”.`
-                    : ""}
+                  {revealAnswer(mark.question)}
+                  {wroteNote(mark)}
                 </p>
                 <FunFact text={mark.question.note} />
                 <div className="mt-2">

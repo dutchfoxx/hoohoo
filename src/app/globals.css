@@ -901,12 +901,32 @@
   }
 }
 
+.answer-fields {
+  --answer-field-mark: 2.7rem;
+  margin-top: 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.answer-fields .answer-shell {
+  margin-top: 0;
+}
+
 .answer-shell {
   margin-top: 0.85rem;
   overflow: hidden;
   border: 1px solid var(--color-paper-edge);
   border-radius: 0.95rem;
   background: color-mix(in srgb, white 52%, transparent);
+}
+
+.answer-shell.is-locked {
+  background: color-mix(in srgb, white 36%, transparent);
+}
+
+.answer-shell.is-locked .answer-shell-input {
+  color: var(--color-ink-soft);
 }
 
 .answer-shell-stage {
@@ -925,6 +945,86 @@
   bottom: 0;
   height: fit-content;
   margin-block: auto;
+}
+
+.answer-shell-typed {
+  display: flex;
+  align-items: center;
+}
+
+.answer-shell-typed .answer-shell-field-mark {
+  position: static;
+  flex: 0 0 var(--answer-field-mark, 2.7rem);
+  display: flex;
+  width: var(--answer-field-mark, 2.7rem);
+  min-width: var(--answer-field-mark, 2.7rem);
+  max-width: var(--answer-field-mark, 2.7rem);
+  margin: 0 0.35rem 0 0.7rem;
+}
+
+.answer-shell-typed .answer-shell-field-icon {
+  position: static;
+  left: auto;
+  top: auto;
+}
+
+.answer-shell-field-hint {
+  display: block;
+  width: 100%;
+  font-family: inherit;
+  font-size: 0.625rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1;
+  text-align: center;
+  white-space: nowrap;
+  opacity: 0.78;
+}
+
+.answer-shell-typed .answer-shell-input {
+  flex: 1;
+  min-width: 0;
+}
+
+.answer-shell.has-field-icon {
+  --answer-field-mark: 2.7rem;
+}
+
+.answer-shell.has-field-icon .answer-shell-typed .answer-shell-input {
+  padding-left: 0.45rem;
+}
+
+.answer-shell.is-choice .answer-shell-field-mark {
+  position: absolute;
+  z-index: 2;
+  left: 0.65rem;
+  top: 0.38rem;
+  width: var(--answer-field-mark, 2.7rem);
+  min-width: var(--answer-field-mark, 2.7rem);
+}
+
+.answer-shell-field-mark {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.14rem;
+  color: var(--color-ink-soft);
+}
+
+.answer-shell-field-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+}
+
+.answer-shell-field-icon svg {
+  display: block;
+}
+
+.answer-shell.has-field-icon.is-choice .answer-shell-choices button:first-child {
+  padding-left: calc(0.65rem + var(--answer-field-mark) + 0.45rem);
 }
 
 .answer-pane {

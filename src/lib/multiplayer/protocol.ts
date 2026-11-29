@@ -13,6 +13,13 @@ export type ClientQuestion = {
   imageAlt?: string;
   audio?: string;
   choicesShuffled: string[];
+  /** Present when the card has two lock-ins (art piece + artist). */
+  fields?: {
+    key: string;
+    label: string;
+    icon?: "frame" | "artist";
+    choicesShuffled: string[];
+  }[];
   timerEndsAt: number | null;
   /** Seconds on the clock; guests start this after the first audio playthrough. */
   timerSeconds?: number;

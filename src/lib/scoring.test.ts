@@ -10,6 +10,7 @@ import {
   pinCapitalStatus,
   stakeColorTier,
   stakePoints,
+  fieldStakePoints,
   tierScore,
 } from "./scoring.ts";
 
@@ -65,6 +66,12 @@ describe("scoring matrix", () => {
     assert.equal(stakePoints(5, "type"), 100);
     assert.equal(stakePoints(1, "choice"), 10);
     assert.equal(stakePoints(5, "choice"), 40);
+  });
+
+  it("halves the stake on a two-field card", () => {
+    assert.equal(fieldStakePoints(3, "type", 2), 25);
+    assert.equal(fieldStakePoints(3, "choice", 2), 10);
+    assert.equal(fieldStakePoints(1, "choice", 2), 5);
   });
 
   it("scores pin-the-capital by distance with a 100-to-0 scale and no negatives", () => {

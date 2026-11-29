@@ -215,6 +215,49 @@ def validate_entry(category: str, index: int, entry: dict) -> dict:
         item["imageCredit"] = credit or "Natural Earth, public domain"
     elif category in {"Maps", "Images"}:
         raise SystemExit(f"{category}[{index}]: {category} questions need an image for {prompt!r}")
+    fields = entry.get("fields")
+    if isinstance(fields, list) and fields:
+        item["fields"] = [validate_field(category, index, prompt, field) for field in fields]
+    return item
+
+
+def validate_field(category: str, index: int, prompt: str, field: object) -> dict:
+    if not isinstance(field, dict):
+        raise SystemExit(f"{category}[{index}]: field must be an object for {prompt!r}")
+    key = str(field.get("key", "")).strip()
+    label = str(field.get("label", "")).strip()
+    if not key or not label:
+        raise SystemExit(f"{category}[{index}]: field needs key and label for {prompt!r}")
+    answers = clean_answers(field.get("answers", []))
+    if not answers:
+        raise SystemExit(f"{category}[{index}]: field {key} missing answers for {prompt!r}")
+    choices = clean_answers(field.get("choices", []))
+    if len(choices) != 4:
+        raise SystemExit(f"{category}[{index}]: field {key} needs 4 choices for {prompt!r}")
+    if choices[0].casefold() != answers[0].casefold():
+        raise SystemExit(
+            f"{category}[{index}]: field {key} choices[0] must be {answers[0]!r}, got {choices[0]!r}"
+        )
+    accepted = {answer.casefold() for answer in answers}
+    for foil in choices[1:]:
+        if foil.casefold() in accepted:
+            raise SystemExit(f"{category}[{index}]: field {key} distractor {foil!r} is an accepted answer")
+    item: dict = {
+        "key": key,
+        "label": label,
+        "answers": answers,
+        "choices": choices,
+    }
+    icon = str(field.get("icon", "")).strip()
+    if icon:
+        item["icon"] = icon
+    kind = field.get("kind")
+    if kind:
+        if kind not in KINDS:
+            raise SystemExit(f"{category}[{index}]: field {key} bad kind {kind!r}")
+        item["kind"] = kind
+    if field.get("surname") is False:
+        item["surname"] = False
     return item
 
 
