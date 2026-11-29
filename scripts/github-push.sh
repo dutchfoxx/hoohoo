@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# Create xavier-bertrandias/hoohoo on GitHub, push main (+ maps-assets tag), remove old GitHub mirror.
+# Create dutchfoxx/hoohoo on GitHub, push main (+ maps-assets tag), remove old GitHub mirror.
 # Requires: GITHUB_TOKEN (repo scope) in env, or run: gh auth login
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-NEW_REPO="${GITHUB_NEW_REPO:-xavier-bertrandias/hoohoo}"
-OLD_REPO="${GITHUB_OLD_REPO:-xavier-bertrandias/the-snug}"
+NEW_REPO="${GITHUB_NEW_REPO:-dutchfoxx/hoohoo}"
+OLD_REPO="${GITHUB_OLD_REPO:-dutchfoxx/the-snug}"
 
 auth_github() {
   if [[ -n "${GITHUB_TOKEN:-}" ]]; then

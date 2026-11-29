@@ -15,7 +15,7 @@ npm run dev
 
 Then open http://127.0.0.1:4721.
 
-Source: [github.com/xavier-bertrandias/hoohoo](https://github.com/xavier-bertrandias/hoohoo)
+Source: [github.com/dutchfoxx/hoohoo](https://github.com/dutchfoxx/hoohoo)
 
 ```bash
 npm test

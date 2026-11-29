@@ -4,7 +4,7 @@
   "private": true,
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/xavier-bertrandias/hoohoo.git"
+    "url": "git+https://github.com/dutchfoxx/hoohoo.git"
   },
   "homepage": "https://hoohoo.apps.grok.bot",
   "scripts": {
