@@ -1,19 +1,32 @@
-const MAX_STREAMS_PER_INSTANCE = 64;
+import { MAX_SSE_GLOBAL, MAX_SSE_PER_VIEWER } from "./limits.ts";
 
 type GlobalSse = typeof globalThis & {
-  __snugSseStreams?: number;
+  __snugSseGlobal?: number;
+  __snugSseByViewer?: Map<string, number>;
 };
 
 const glob = globalThis as GlobalSse;
 
-export function tryAcquireEventStream(): boolean {
-  const n = glob.__snugSseStreams ?? 0;
-  if (n >= MAX_STREAMS_PER_INSTANCE) return false;
-  glob.__snugSseStreams = n + 1;
+function map(): Map<string, number> {
+  glob.__snugSseByViewer ??= new Map();
+  return glob.__snugSseByViewer;
+}
+
+export function tryAcquireEventStream(viewerKey: string): boolean {
+  const global = glob.__snugSseGlobal ?? 0;
+  const byViewer = map();
+  const perViewer = byViewer.get(viewerKey) ?? 0;
+  if (global >= MAX_SSE_GLOBAL || perViewer >= MAX_SSE_PER_VIEWER) return false;
+  glob.__snugSseGlobal = global + 1;
+  byViewer.set(viewerKey, perViewer + 1);
   return true;
 }
 
-export function releaseEventStream(): void {
-  const n = glob.__snugSseStreams ?? 0;
-  glob.__snugSseStreams = Math.max(0, n - 1);
+export function releaseEventStream(viewerKey: string): void {
+  const global = glob.__snugSseGlobal ?? 0;
+  glob.__snugSseGlobal = Math.max(0, global - 1);
+  const byViewer = map();
+  const perViewer = byViewer.get(viewerKey) ?? 0;
+  if (perViewer <= 1) byViewer.delete(viewerKey);
+  else byViewer.set(viewerKey, perViewer - 1);
 }

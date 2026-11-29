@@ -1,4 +1,5 @@
 import { sql } from "../db.ts";
+import { MAX_ACTIVE_ROOMS_PER_VIEWER, MAX_PLAYERS_PER_ROOM } from "./limits.ts";
 import {
   type ClientQuestion,
   type PublicPlayer,
@@ -144,15 +145,23 @@ export async function getRoom(code: string): Promise<RoomRecord | undefined> {
   return mapRoom(row, players.map(mapPlayer));
 }
 
-export async function createRoom(): Promise<{ code: string; hostSecret: string }> {
+export async function createRoom(hostViewer: string): Promise<{ code: string; hostSecret: string }> {
   await sql("delete from rooms where created_at < now() - interval '12 hours'");
+  const [{ count }] = await sql<{ count: string }>(
+    `select count(*)::text as count from rooms
+     where host_viewer = $1 and created_at > now() - interval '12 hours'`,
+    [hostViewer],
+  );
+  if (Number(count) >= MAX_ACTIVE_ROOMS_PER_VIEWER) {
+    throw new Error("too_many_tables");
+  }
   for (let attempt = 0; attempt < 12; attempt++) {
     const code = randomRoomCode();
     const hostSecret = randomId();
     try {
       await sql(
-        "insert into rooms (code, host_secret, phase, host_plays) values ($1, $2, 'lobby', true)",
-        [code, hostSecret],
+        "insert into rooms (code, host_secret, phase, host_plays, host_viewer) values ($1, $2, 'lobby', true, $3)",
+        [code, hostSecret, hostViewer],
       );
       return { code, hostSecret };
     } catch {
@@ -180,6 +189,7 @@ export async function joinRoom(
   if (!room) return null;
   const name = playerName.trim().slice(0, 14);
   if (!name) return null;
+  if (room.players.length >= MAX_PLAYERS_PER_ROOM) return null;
   if (playerId) {
     const existing = room.players.find((player) => player.id === playerId);
     if (!existing) return null;

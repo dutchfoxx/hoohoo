@@ -1,5 +1,5 @@
 import { connection } from "next/server";
-import { requireSignedIn } from "@/lib/multiplayer/identity-gate";
+import { resolveViewerKey } from "@/lib/multiplayer/identity-gate";
 import { getRoom, snapshot } from "@/lib/multiplayer/hub";
 import { normalizeRoomCode } from "@/lib/multiplayer/protocol";
 import { releaseEventStream, tryAcquireEventStream } from "@/lib/multiplayer/sse-limit";
@@ -10,22 +10,22 @@ export async function GET(
   request: Request,
   { params }: { params: Promise<{ code: string }> },
 ) {
-  const identity = await requireSignedIn(request);
-  if (identity instanceof Response) return identity;
+  const viewer = await resolveViewerKey(request);
+  if (viewer instanceof Response) return viewer;
   await connection();
-  if (!tryAcquireEventStream()) {
+  if (!tryAcquireEventStream(viewer)) {
     return new Response("Too many listeners at this table.", { status: 503 });
   }
 
   const { code: raw } = await params;
   const code = normalizeRoomCode(raw);
   if (!code) {
-    releaseEventStream();
+    releaseEventStream(viewer);
     return new Response("No table with that code.", { status: 404 });
   }
   const room = await getRoom(code);
   if (!room) {
-    releaseEventStream();
+    releaseEventStream(viewer);
     return new Response("No table with that code.", { status: 404 });
   }
 
@@ -78,7 +78,7 @@ export async function GET(
         if (closed) return;
         closed = true;
         clearInterval(poll);
-        releaseEventStream();
+        releaseEventStream(viewer);
         request.signal.removeEventListener("abort", cleanup);
       };
       request.signal.addEventListener("abort", cleanup);
@@ -86,7 +86,7 @@ export async function GET(
     },
     cancel() {
       closed = true;
-      releaseEventStream();
+      releaseEventStream(viewer);
     },
   });
 

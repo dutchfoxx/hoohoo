@@ -110,7 +110,7 @@ export function JoinController({ code: rawCode }: { code: string }) {
       <JoinShell>
         <p className="text-[0.65rem] font-semibold tracking-[0.22em] text-brass-deep uppercase">Table {code}</p>
         <h1 className="font-display mt-1 text-3xl text-ink">What do they call you?</h1>
-        <p className="mt-2 text-sm text-ink-soft">Open this page signed in to Cursor, then pick a nickname.</p>
+        <p className="mt-2 text-sm text-ink-soft">Nickname only — no account needed.</p>
         <form onSubmit={join} className="mt-4">
           <Input
             value={name}

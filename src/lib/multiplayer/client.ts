@@ -9,11 +9,8 @@ export type Table = {
 };
 
 function friendlyApiError(response: Response, error?: string): string {
-  if (error === "sign_in_required") {
-    return "Sign in to Cursor to host a multiplayer table.";
-  }
   if (error) return error;
-  if (response.status === 401) return "Sign in to Cursor to host a multiplayer table.";
+  if (response.status === 401) return "Could not reach the table.";
   return "The table did not answer.";
 }
 

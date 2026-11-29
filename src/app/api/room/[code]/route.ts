@@ -1,6 +1,7 @@
 import { connection } from "next/server";
 import { readHostSecret } from "@/lib/multiplayer/host-secret";
-import { requireSignedIn } from "@/lib/multiplayer/identity-gate";
+import { resolveViewerKey } from "@/lib/multiplayer/identity-gate";
+import { MAX_PLAYERS_PER_ROOM } from "@/lib/multiplayer/limits";
 import {
   finishRound,
   getRoom,
@@ -22,8 +23,8 @@ export async function GET(
   request: Request,
   { params }: { params: Promise<{ code: string }> },
 ) {
-  const identity = await requireSignedIn(request);
-  if (identity instanceof Response) return identity;
+  const viewer = await resolveViewerKey(request);
+  if (viewer instanceof Response) return viewer;
   await connection();
   const { code: raw } = await params;
   const code = normalizeRoomCode(raw);
@@ -50,8 +51,8 @@ export async function POST(
   request: Request,
   { params }: { params: Promise<{ code: string }> },
 ) {
-  const identity = await requireSignedIn(request);
-  if (identity instanceof Response) return identity;
+  const viewer = await resolveViewerKey(request);
+  if (viewer instanceof Response) return viewer;
   await connection();
   const { code: raw } = await params;
   const code = normalizeRoomCode(raw);
@@ -62,6 +63,9 @@ export async function POST(
   const body = (await request.json()) as Body;
   switch (body.type) {
     case "JOIN": {
+      if (room.players.length >= MAX_PLAYERS_PER_ROOM) {
+        return Response.json({ error: "This table is full." }, { status: 429 });
+      }
       const joined = await joinRoom(code, body.playerName, body.playerId, body.playerToken);
       if (!joined) return Response.json({ error: "Need a pub name." }, { status: 400 });
       return Response.json({
