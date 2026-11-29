@@ -1,7 +1,12 @@
 {
-  "name": "the-snug",
+  "name": "hoohoo",
   "version": "0.1.0",
   "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xavier-bertrandias/hoohoo.git"
+  },
+  "homepage": "https://hoohoo.apps.grok.bot",
   "scripts": {
     "dev": "next dev --hostname 0.0.0.0 --port 4721",
     "predev": "node scripts/unpack-maps.mjs",
