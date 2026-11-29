@@ -50124,6 +50124,28 @@
     "imageCredit": "Wikimedia Commons"
   },
   {
+    "id": "ee44cc54e40c",
+    "category": "Images",
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Pont du Gard"
+    ],
+    "choices": [
+      "Pont du Gard",
+      "Colosseum",
+      "Niagara Falls",
+      "Notre-Dame"
+    ],
+    "kind": "place",
+    "note": "The three-tier Roman aqueduct over the Gardon in Provence is the best-preserved stretch of the Nîmes water supply.",
+    "family": "img:landmark:pont-du-gard",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "image": "/images/landmarks/pont-du-gard.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
     "id": "5c2f856bfa04",
     "category": "Images",
     "difficulty": 1,
@@ -51456,26 +51478,851 @@
     "imageCredit": "Wikimedia Commons"
   },
   {
-    "id": "ee44cc54e40c",
+    "id": "6f8089578d1a",
     "category": "Images",
-    "difficulty": 5,
-    "prompt": "What is this landmark?",
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
     "answers": [
-      "Pont du Gard"
+      "Washington Crossing the Delaware"
     ],
     "choices": [
-      "Pont du Gard",
-      "Colosseum",
-      "Niagara Falls",
-      "Notre-Dame"
+      "Washington Crossing the Delaware",
+      "Judith Slaying Holofernes",
+      "Primavera",
+      "View of Toledo"
     ],
-    "kind": "place",
-    "note": "The three-tier Roman aqueduct over the Gardon in Provence is the best-preserved stretch of the Nîmes water supply.",
-    "family": "img:landmark:pont-du-gard",
-    "subtype": "image-landmark",
-    "topic": "Landmarks",
-    "image": "/images/landmarks/pont-du-gard.webp",
-    "imageCredit": "Wikimedia Commons"
+    "kind": "text",
+    "note": "Leutze painted Washington standing in the boat on Christmas night 1776; the flag is a later design and the river is the Rhine.",
+    "family": "img:art:washington-crossing-the-delaware",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "image": "/images/art/washington-crossing-the-delaware.webp",
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Emanuel Leutze",
+          "Leutze",
+          "Emanuel Gottlieb Leutze"
+        ],
+        "choices": [
+          "Emanuel Leutze",
+          "Kazimir Malevich",
+          "Hieronymus Bosch",
+          "James McNeill Whistler"
+        ],
+        "kind": "name"
+      }
+    ]
+  },
+  {
+    "id": "3a4be7880559",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Self-Portrait with Bandaged Ear",
+      "Self Portrait with Bandaged Ear"
+    ],
+    "choices": [
+      "Self-Portrait with Bandaged Ear",
+      "American Gothic",
+      "Almond Blossom",
+      "The Persistence of Memory"
+    ],
+    "kind": "text",
+    "note": "Van Gogh painted himself after the ear incident, fur cap on, with a Japanese print on the wall of the Yellow House studio.",
+    "family": "img:art:self-portrait-with-bandaged-ear",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "image": "/images/art/self-portrait-with-bandaged-ear.webp",
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Vincent van Gogh",
+          "Van Gogh"
+        ],
+        "choices": [
+          "Vincent van Gogh",
+          "Frans Hals",
+          "John William Waterhouse",
+          "Raphael"
+        ],
+        "kind": "name"
+      }
+    ]
+  },
+  {
+    "id": "58f8190aedd7",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Vitruvian Man",
+      "The Vitruvian Man"
+    ],
+    "choices": [
+      "Vitruvian Man",
+      "Early Sunday Morning",
+      "The Laughing Cavalier",
+      "The Gleaners"
+    ],
+    "kind": "text",
+    "note": "Leonardo's ink study of a man in two superimposed poses, square and circle, is the most famous drawing of the Renaissance.",
+    "family": "img:art:vitruvian-man",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "image": "/images/art/vitruvian-man.webp",
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Leonardo da Vinci",
+          "Leonardo",
+          "da Vinci"
+        ],
+        "choices": [
+          "Leonardo da Vinci",
+          "J. M. W. Turner",
+          "Frida Kahlo",
+          "Jean-Honoré Fragonard"
+        ],
+        "kind": "name"
+      }
+    ]
+  },
+  {
+    "id": "4b82a22d9852",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Lady of Shalott",
+      "Lady of Shalott"
+    ],
+    "choices": [
+      "The Lady of Shalott",
+      "The Third of May 1808",
+      "Luncheon of the Boating Party",
+      "Wheatfield with Crows"
+    ],
+    "kind": "text",
+    "note": "Waterhouse's 1888 canvas sends Tennyson's cursed woman downstream in a boat, tapestry trailing, toward Camelot and her death.",
+    "family": "img:art:the-lady-of-shalott",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "image": "/images/art/the-lady-of-shalott.webp",
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "John William Waterhouse",
+          "Waterhouse",
+          "J. W. Waterhouse"
+        ],
+        "choices": [
+          "John William Waterhouse",
+          "Hieronymus Bosch",
+          "Georges Seurat",
+          "Paul Cézanne"
+        ],
+        "kind": "name"
+      }
+    ]
+  },
+  {
+    "id": "1c1738cbaa7e",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Angelus",
+      "L'Angélus",
+      "L'Angelus"
+    ],
+    "choices": [
+      "The Angelus",
+      "Almond Blossom",
+      "Whaam!",
+      "Vitruvian Man"
+    ],
+    "kind": "text",
+    "note": "Millet's two peasants bow in a potato field as the evening bell sounds; Van Gogh later copied it in his own dark early years.",
+    "family": "img:art:the-angelus",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "image": "/images/art/the-angelus.webp",
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Jean-François Millet",
+          "Jean-Francois Millet",
+          "Millet"
+        ],
+        "choices": [
+          "Jean-François Millet",
+          "Kazimir Malevich",
+          "Henri Rousseau",
+          "Andy Warhol"
+        ],
+        "kind": "name"
+      }
+    ]
+  },
+  {
+    "id": "0a490a55f692",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Flaming June"
+    ],
+    "choices": [
+      "Flaming June",
+      "The Persistence of Memory",
+      "The Milkmaid",
+      "Golconda"
+    ],
+    "kind": "text",
+    "note": "Leighton's sleeping woman in a molten orange dress was unsold in his lifetime and is now the postcard of Victorian classicism.",
+    "family": "img:art:flaming-june",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "image": "/images/art/flaming-june.webp",
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Frederic Leighton",
+          "Leighton",
+          "Lord Leighton",
+          "Frederic Lord Leighton"
+        ],
+        "choices": [
+          "Frederic Leighton",
+          "Matthias Grünewald",
+          "Raphael",
+          "Andy Warhol"
+        ],
+        "kind": "name"
+      }
+    ]
+  },
+  {
+    "id": "125c77514fb2",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Blue Boy",
+      "Blue Boy"
+    ],
+    "choices": [
+      "The Blue Boy",
+      "Dance",
+      "Guernica",
+      "Landscape with the Fall of Icarus"
+    ],
+    "kind": "text",
+    "note": "Gainsborough dressed a youth in Van Dyck satin as a retort to the claim that blue could not carry a painting.",
+    "family": "img:art:the-blue-boy",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "image": "/images/art/the-blue-boy.webp",
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Thomas Gainsborough",
+          "Gainsborough"
+        ],
+        "choices": [
+          "Thomas Gainsborough",
+          "Kazimir Malevich",
+          "Jean-Auguste-Dominique Ingres",
+          "Hugo van der Goes"
+        ],
+        "kind": "name"
+      }
+    ]
+  },
+  {
+    "id": "cf846078c8cc",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Laughing Cavalier",
+      "Laughing Cavalier"
+    ],
+    "choices": [
+      "The Laughing Cavalier",
+      "Guernica",
+      "The Birth of Venus",
+      "The Night Watch"
+    ],
+    "kind": "text",
+    "note": "Hals's 1624 officer is not quite laughing; the upturned moustache and the title stuck in the nineteenth century.",
+    "family": "img:art:the-laughing-cavalier",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "image": "/images/art/the-laughing-cavalier.webp",
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Frans Hals",
+          "Hals"
+        ],
+        "choices": [
+          "Frans Hals",
+          "Hieronymus Bosch",
+          "Jean-Auguste-Dominique Ingres",
+          "Leonardo da Vinci"
+        ],
+        "kind": "name"
+      }
+    ]
+  },
+  {
+    "id": "00a2c5b419fd",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Portrait of Adele Bloch-Bauer I",
+      "Woman in Gold",
+      "The Woman in Gold",
+      "Adele Bloch-Bauer I"
+    ],
+    "choices": [
+      "Portrait of Adele Bloch-Bauer I",
+      "Automat",
+      "Napoleon Crossing the Alps",
+      "Guernica"
+    ],
+    "kind": "text",
+    "note": "Klimt's gold-leaf portrait of a Viennese sugar heiress was restituted after a long court fight and is now in New York.",
+    "family": "img:art:portrait-of-adele-bloch-bauer-i",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "image": "/images/art/portrait-of-adele-bloch-bauer-i.webp",
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Gustav Klimt",
+          "Klimt"
+        ],
+        "choices": [
+          "Gustav Klimt",
+          "Henri Rousseau",
+          "Salvador Dalí",
+          "Sandro Botticelli"
+        ],
+        "kind": "name"
+      }
+    ]
+  },
+  {
+    "id": "c15be122e7f5",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Luncheon of the Boating Party",
+      "The Luncheon of the Boating Party",
+      "Le Déjeuner des canotiers"
+    ],
+    "choices": [
+      "Luncheon of the Boating Party",
+      "The Two Fridas",
+      "Sunflowers",
+      "The Japanese Footbridge"
+    ],
+    "kind": "text",
+    "note": "Renoir packed friends, straw hats, and leftover wine onto a balcony at the Maison Fournaise on the Seine.",
+    "family": "img:art:luncheon-of-the-boating-party",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "image": "/images/art/luncheon-of-the-boating-party.webp",
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Pierre-Auguste Renoir",
+          "Renoir",
+          "Auguste Renoir"
+        ],
+        "choices": [
+          "Pierre-Auguste Renoir",
+          "Andrew Wyeth",
+          "Jean-François Millet",
+          "Leonardo da Vinci"
+        ],
+        "kind": "name"
+      }
+    ]
+  },
+  {
+    "id": "b037f9981183",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Last Judgement",
+      "The Last Judgment",
+      "Last Judgement",
+      "Last Judgment",
+      "Sistine Last Judgement"
+    ],
+    "choices": [
+      "The Last Judgement",
+      "Portrait of Madame X",
+      "The Gleaners",
+      "American Gothic"
+    ],
+    "kind": "text",
+    "note": "Michelangelo's altar wall of the Sistine Chapel, painted twenty-five years after the ceiling, wraps Christ in a swirl of saved and damned.",
+    "family": "img:art:the-last-judgement",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "image": "/images/art/the-last-judgement.webp",
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Michelangelo",
+          "Michelangelo Buonarroti"
+        ],
+        "choices": [
+          "Michelangelo",
+          "Eugène Delacroix",
+          "Frederic Leighton",
+          "John Constable"
+        ],
+        "kind": "name"
+      }
+    ]
+  },
+  {
+    "id": "d8b10fe2e7bc",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "The Weeping Woman",
+      "Weeping Woman"
+    ],
+    "choices": [
+      "The Weeping Woman",
+      "The Starry Night",
+      "The Slave Ship",
+      "Vitruvian Man"
+    ],
+    "kind": "text",
+    "note": "Picasso's 1937 portrait of Dora Maar in tears is a close-up of the grief he had already spread across Guernica.",
+    "family": "img:art:the-weeping-woman",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "image": "/images/art/the-weeping-woman.webp",
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Pablo Picasso",
+          "Picasso"
+        ],
+        "choices": [
+          "Pablo Picasso",
+          "Johannes Vermeer",
+          "James McNeill Whistler",
+          "Jean-François Millet"
+        ],
+        "kind": "name"
+      }
+    ]
+  },
+  {
+    "id": "85ce76e4329c",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Lady with an Ermine",
+      "The Lady with an Ermine",
+      "Lady with the Ermine"
+    ],
+    "choices": [
+      "Lady with an Ermine",
+      "The Death of Socrates",
+      "Las Meninas",
+      "View of Delft"
+    ],
+    "kind": "text",
+    "note": "Leonardo's portrait of Cecilia Gallerani, mistress of Ludovico Sforza, turns both woman and ermine as if something has just entered the room.",
+    "family": "img:art:lady-with-an-ermine",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "image": "/images/art/lady-with-an-ermine.webp",
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Leonardo da Vinci",
+          "Leonardo",
+          "da Vinci"
+        ],
+        "choices": [
+          "Leonardo da Vinci",
+          "J. M. W. Turner",
+          "Frida Kahlo",
+          "Jean-Honoré Fragonard"
+        ],
+        "kind": "name"
+      }
+    ]
+  },
+  {
+    "id": "cbb4dd4bafd5",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Rokeby Venus",
+      "The Rokeby Venus",
+      "Venus at her Mirror",
+      "The Toilet of Venus"
+    ],
+    "choices": [
+      "Rokeby Venus",
+      "Primavera",
+      "The Potato Eaters",
+      "Supper at Emmaus"
+    ],
+    "kind": "text",
+    "note": "Velázquez's only surviving nude looks into a mirror held by Cupid; a suffragette slashed it in 1914.",
+    "family": "img:art:rokeby-venus",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "image": "/images/art/rokeby-venus.webp",
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Diego Velázquez",
+          "Diego Velazquez",
+          "Velázquez",
+          "Velazquez"
+        ],
+        "choices": [
+          "Diego Velázquez",
+          "Eugène Delacroix",
+          "John William Waterhouse",
+          "Salvador Dalí"
+        ],
+        "kind": "name"
+      }
+    ]
+  },
+  {
+    "id": "b709b0ec99fe",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Tiger in a Tropical Storm",
+      "Surprised!",
+      "Surprised"
+    ],
+    "choices": [
+      "Tiger in a Tropical Storm",
+      "Grande Odalisque",
+      "Woman with a Parasol",
+      "Wheatfield with Crows"
+    ],
+    "kind": "text",
+    "note": "Rousseau's tiger, tail low, hunts in a lightning-struck jungle he never visited; the National Gallery also calls it Surprised!",
+    "family": "img:art:tiger-in-a-tropical-storm",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "image": "/images/art/tiger-in-a-tropical-storm.webp",
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Henri Rousseau",
+          "Rousseau",
+          "Le Douanier Rousseau"
+        ],
+        "choices": [
+          "Henri Rousseau",
+          "Pablo Picasso",
+          "Hokusai",
+          "Jean-Honoré Fragonard"
+        ],
+        "kind": "name"
+      }
+    ]
+  },
+  {
+    "id": "1bfb29674979",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Christ of Saint John of the Cross",
+      "Christ of St John of the Cross"
+    ],
+    "choices": [
+      "Christ of Saint John of the Cross",
+      "Marilyn Diptych",
+      "Whaam!",
+      "The Angelus"
+    ],
+    "kind": "text",
+    "note": "Dalí painted the crucifixion from above, over a dark bay, from a drawing by the sixteenth-century mystic John of the Cross.",
+    "family": "img:art:christ-of-saint-john-of-the-cross",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "image": "/images/art/christ-of-saint-john-of-the-cross.webp",
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Salvador Dalí",
+          "Salvador Dali",
+          "Dalí",
+          "Dali"
+        ],
+        "choices": [
+          "Salvador Dalí",
+          "Francisco Goya",
+          "Edward Hopper",
+          "Unknown"
+        ],
+        "kind": "name"
+      }
+    ]
+  },
+  {
+    "id": "51de38bf6e90",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Whaam!",
+      "Whaam"
+    ],
+    "choices": [
+      "Whaam!",
+      "Automat",
+      "Portrait of Madame X",
+      "The Third of May 1808"
+    ],
+    "kind": "text",
+    "note": "Lichtenstein blew a comic-book fighter into two huge panels, Ben-Day dots and all, and hung the onomatopoeia across the sky.",
+    "family": "img:art:whaam",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "image": "/images/art/whaam.webp",
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Roy Lichtenstein",
+          "Lichtenstein"
+        ],
+        "choices": [
+          "Roy Lichtenstein",
+          "Andy Warhol",
+          "Caspar David Friedrich",
+          "Edward Hopper"
+        ],
+        "kind": "name"
+      }
+    ]
+  },
+  {
+    "id": "e38ef6f9ab81",
+    "category": "Images",
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Sistine Madonna",
+      "The Sistine Madonna",
+      "Madonna di San Sisto"
+    ],
+    "choices": [
+      "Sistine Madonna",
+      "The Gleaners",
+      "Whaam!",
+      "Las Meninas"
+    ],
+    "kind": "text",
+    "note": "Raphael's Madonna floats on clouds; the two bored cherubs at the bottom became more famous than the rest of the altarpiece.",
+    "family": "img:art:sistine-madonna",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "image": "/images/art/sistine-madonna.webp",
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Raphael",
+          "Raffaello",
+          "Raffaello Sanzio"
+        ],
+        "choices": [
+          "Raphael",
+          "René Magritte",
+          "Hokusai",
+          "Théodore Géricault"
+        ],
+        "kind": "name"
+      }
+    ]
+  },
+  {
+    "id": "26e60d12f0ed",
+    "category": "Images",
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "View of Delft"
+    ],
+    "choices": [
+      "View of Delft",
+      "Irises",
+      "Saturn Devouring His Son",
+      "The Milkmaid"
+    ],
+    "kind": "text",
+    "note": "Vermeer's hometown under a break in the clouds, the New Church tower catching the light, is the cityscape Proust's narrator fainted for.",
+    "family": "img:art:view-of-delft",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "image": "/images/art/view-of-delft.webp",
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Johannes Vermeer",
+          "Vermeer",
+          "Jan Vermeer"
+        ],
+        "choices": [
+          "Johannes Vermeer",
+          "Francisco Goya",
+          "Piet Mondrian",
+          "Henri Matisse"
+        ],
+        "kind": "name"
+      }
+    ]
+  },
+  {
+    "id": "c0ebd4cc0d9d",
+    "category": "Images",
+    "difficulty": 4,
+    "prompt": "Which painting is this?",
+    "answers": [
+      "Landscape with the Fall of Icarus",
+      "The Fall of Icarus",
+      "Landscape with Fall of Icarus"
+    ],
+    "choices": [
+      "Landscape with the Fall of Icarus",
+      "The Hunters in the Snow",
+      "Water Lilies",
+      "The Anatomy Lesson of Dr. Nicolaes Tulp"
+    ],
+    "kind": "text",
+    "note": "Bruegel hides Icarus as a pair of legs in the sea while a ploughman keeps working; Auden wrote that about suffering they were never wrong.",
+    "family": "img:art:landscape-with-the-fall-of-icarus",
+    "subtype": "image-art",
+    "topic": "Art pieces",
+    "image": "/images/art/landscape-with-the-fall-of-icarus.webp",
+    "imageCredit": "Wikimedia Commons",
+    "fields": [
+      {
+        "key": "artist",
+        "label": "Artist",
+        "icon": "artist",
+        "answers": [
+          "Pieter Bruegel the Elder",
+          "Pieter Bruegel",
+          "Bruegel",
+          "Brueghel"
+        ],
+        "choices": [
+          "Pieter Bruegel the Elder",
+          "John William Waterhouse",
+          "Titian",
+          "John Everett Millais"
+        ],
+        "kind": "name"
+      }
+    ]
   },
   {
     "id": "8e71330b6514",

@@ -228,6 +228,26 @@ ART: list[tuple[int, str, list[str], str, str]] = [
     (5, "The Jewish Bride", ["The Jewish Bride"], "The Jewish Bride", "Rembrandt's couple, his hand on her breast and hers over his, is less a portrait of a known pair than a painting about touch."),
     (5, "Syndics of the Drapers' Guild", ["Syndics of the Drapers' Guild", "The Syndics"], "Syndics of the Drapers' Guild", "Rembrandt's sampling officials of the cloth guild look up as if the viewer has just walked in on their meeting."),
     (5, "Self-Portrait with Two Circles", ["Self-Portrait with Two Circles"], "Self-Portrait with Two Circles", "Rembrandt, late and unflattered, stands before two arcs on the wall, a geometry nobody has fully explained."),
+    (1, "Washington Crossing the Delaware", ["Washington Crossing the Delaware"], "Washington Crossing the Delaware (1851 painting)", "Leutze painted Washington standing in the boat on Christmas night 1776; the flag is a later design and the river is the Rhine."),
+    (1, "Self-Portrait with Bandaged Ear", ["Self-Portrait with Bandaged Ear", "Self Portrait with Bandaged Ear"], "Self-Portrait with Bandaged Ear", "Van Gogh painted himself after the ear incident, fur cap on, with a Japanese print on the wall of the Yellow House studio."),
+    (1, "Vitruvian Man", ["Vitruvian Man", "The Vitruvian Man"], "Vitruvian Man", "Leonardo's ink study of a man in two superimposed poses, square and circle, is the most famous drawing of the Renaissance."),
+    (2, "The Lady of Shalott", ["The Lady of Shalott", "Lady of Shalott"], "The Lady of Shalott (Waterhouse)", "Waterhouse's 1888 canvas sends Tennyson's cursed woman downstream in a boat, tapestry trailing, toward Camelot and her death."),
+    (2, "The Angelus", ["The Angelus", "L'Angélus", "L'Angelus"], "The Angelus (painting)", "Millet's two peasants bow in a potato field as the evening bell sounds; Van Gogh later copied it in his own dark early years."),
+    (2, "Flaming June", ["Flaming June"], "Flaming June", "Leighton's sleeping woman in a molten orange dress was unsold in his lifetime and is now the postcard of Victorian classicism."),
+    (2, "The Blue Boy", ["The Blue Boy", "Blue Boy"], "The Blue Boy", "Gainsborough dressed a youth in Van Dyck satin as a retort to the claim that blue could not carry a painting."),
+    (2, "The Laughing Cavalier", ["The Laughing Cavalier", "Laughing Cavalier"], "The Laughing Cavalier", "Hals's 1624 officer is not quite laughing; the upturned moustache and the title stuck in the nineteenth century."),
+    (2, "Portrait of Adele Bloch-Bauer I", ["Portrait of Adele Bloch-Bauer I", "Woman in Gold", "The Woman in Gold", "Adele Bloch-Bauer I"], "Portrait of Adele Bloch-Bauer I", "Klimt's gold-leaf portrait of a Viennese sugar heiress was restituted after a long court fight and is now in New York."),
+    (2, "Luncheon of the Boating Party", ["Luncheon of the Boating Party", "The Luncheon of the Boating Party", "Le Déjeuner des canotiers"], "Luncheon of the Boating Party", "Renoir packed friends, straw hats, and leftover wine onto a balcony at the Maison Fournaise on the Seine."),
+    (2, "The Last Judgement", ["The Last Judgement", "The Last Judgment", "Last Judgement", "Last Judgment", "Sistine Last Judgement"], "The Last Judgment (Michelangelo)", "Michelangelo's altar wall of the Sistine Chapel, painted twenty-five years after the ceiling, wraps Christ in a swirl of saved and damned."),
+    (3, "The Weeping Woman", ["The Weeping Woman", "Weeping Woman"], "The Weeping Woman", "Picasso's 1937 portrait of Dora Maar in tears is a close-up of the grief he had already spread across Guernica."),
+    (3, "Lady with an Ermine", ["Lady with an Ermine", "The Lady with an Ermine", "Lady with the Ermine"], "Lady with an Ermine", "Leonardo's portrait of Cecilia Gallerani, mistress of Ludovico Sforza, turns both woman and ermine as if something has just entered the room."),
+    (3, "Rokeby Venus", ["Rokeby Venus", "The Rokeby Venus", "Venus at her Mirror", "The Toilet of Venus"], "Rokeby Venus", "Velázquez's only surviving nude looks into a mirror held by Cupid; a suffragette slashed it in 1914."),
+    (3, "Tiger in a Tropical Storm", ["Tiger in a Tropical Storm", "Surprised!", "Surprised"], "Tiger in a Tropical Storm", "Rousseau's tiger, tail low, hunts in a lightning-struck jungle he never visited; the National Gallery also calls it Surprised!"),
+    (3, "Christ of Saint John of the Cross", ["Christ of Saint John of the Cross", "Christ of St John of the Cross"], "Christ of Saint John of the Cross", "Dalí painted the crucifixion from above, over a dark bay, from a drawing by the sixteenth-century mystic John of the Cross."),
+    (3, "Whaam!", ["Whaam!", "Whaam"], "Whaam!", "Lichtenstein blew a comic-book fighter into two huge panels, Ben-Day dots and all, and hung the onomatopoeia across the sky."),
+    (4, "Sistine Madonna", ["Sistine Madonna", "The Sistine Madonna", "Madonna di San Sisto"], "Sistine Madonna", "Raphael's Madonna floats on clouds; the two bored cherubs at the bottom became more famous than the rest of the altarpiece."),
+    (4, "View of Delft", ["View of Delft"], "View of Delft", "Vermeer's hometown under a break in the clouds, the New Church tower catching the light, is the cityscape Proust's narrator fainted for."),
+    (4, "Landscape with the Fall of Icarus", ["Landscape with the Fall of Icarus", "The Fall of Icarus", "Landscape with Fall of Icarus"], "Landscape with the Fall of Icarus", "Bruegel hides Icarus as a pair of legs in the sea while a ploughman keeps working; Auden wrote that about suffering they were never wrong."),
 ]
 
 
@@ -339,6 +359,14 @@ def extra_art() -> list[dict]:
         "Guernica",
         "The Kiss",
         "Water Lilies",
+        "Girl with a Pearl Earring",
+        "The Night Watch",
+        "American Gothic",
+        "Nighthawks",
+        "The Birth of Venus",
+        "The Creation of Adam",
+        "Las Meninas",
+        "The Persistence of Memory",
     ]
     return _cards("Art pieces", "Which painting is this?", "text", "img:art", "image-art", ART, pool)
 

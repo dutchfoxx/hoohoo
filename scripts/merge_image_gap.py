@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch new People, Landmarks, and Animals pictures and merge them into questions.json."""
+"""Fetch new People, Landmarks, Animals, and Art pieces pictures and merge them into questions.json."""
 
 from __future__ import annotations
 
@@ -11,9 +11,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+from art_double import attach_art_fields  # noqa: E402
 from fetch_images import process_item  # noqa: E402
 from image_animals import animals  # noqa: E402
-from image_more import extra_landmarks, extra_people  # noqa: E402
+from image_more import extra_art, extra_landmarks, extra_people  # noqa: E402
 
 OUT = ROOT / "src" / "data" / "questions.json"
 DROP = {
@@ -29,13 +30,14 @@ def compiled(item: dict) -> dict:
         "People": "people",
         "Landmarks": "landmarks",
         "Animals": "animals",
+        "Art pieces": "art",
     }[item["topic"]]
     if not image.startswith(f"/images/{folder}/"):
         raise SystemExit(f"{family}: expected local {folder} image, got {image!r}")
     dest = ROOT / "public" / image.lstrip("/")
     if not dest.is_file():
         raise SystemExit(f"{family}: missing file {dest}")
-    return {
+    card = {
         "id": hashlib.sha1(family.encode("utf-8")).hexdigest()[:12],
         "category": "Images",
         "difficulty": item["difficulty"],
@@ -50,6 +52,9 @@ def compiled(item: dict) -> dict:
         "image": image,
         "imageCredit": item.get("imageCredit") or "Wikimedia Commons",
     }
+    if card["topic"] == "Art pieces":
+        attach_art_fields(card)
+    return card
 
 
 def fetch(items: list[dict]) -> None:
@@ -74,12 +79,14 @@ def main() -> None:
     people = [item for item in extra_people() if item["family"] not in have]
     landmarks = [item for item in extra_landmarks() if item["family"] not in have]
     animal_items = animals()
-    pending = people + landmarks + [
+    art = [item for item in extra_art() if item["family"] not in have]
+    pending = people + landmarks + art + [
         item for item in animal_items if item["family"] not in have
     ]
     print(
         f"Fetching {len(people)} people, {len(landmarks)} landmarks, "
-        f"{sum(1 for item in animal_items if item['family'] not in have)} new animals"
+        f"{sum(1 for item in animal_items if item['family'] not in have)} new animals, "
+        f"{len(art)} art"
     )
     fetch(pending)
     # Refresh local paths on animals that already existed.
@@ -87,7 +94,7 @@ def main() -> None:
         if item["family"] in have:
             process_item(item, force=False)
 
-    new_cards = [compiled(item) for item in people + landmarks + animal_items]
+    new_cards = [compiled(item) for item in people + landmarks + animal_items + art]
     keep = [
         question
         for question in bank

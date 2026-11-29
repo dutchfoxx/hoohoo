@@ -112,6 +112,26 @@ ARTISTS: dict[str, tuple[str, list[str]]] = {
     "The Jewish Bride": ("Rembrandt", ["Rembrandt van Rijn", "Rembrandt van Ryn"]),
     "Syndics of the Drapers' Guild": ("Rembrandt", ["Rembrandt van Rijn", "Rembrandt van Ryn"]),
     "Self-Portrait with Two Circles": ("Rembrandt", ["Rembrandt van Rijn", "Rembrandt van Ryn"]),
+    "Washington Crossing the Delaware": ("Emanuel Leutze", ["Leutze", "Emanuel Gottlieb Leutze"]),
+    "Self-Portrait with Bandaged Ear": ("Vincent van Gogh", ["Van Gogh", "Vincent Van Gogh"]),
+    "Vitruvian Man": ("Leonardo da Vinci", ["Leonardo", "da Vinci"]),
+    "The Lady of Shalott": ("John William Waterhouse", ["Waterhouse", "J. W. Waterhouse"]),
+    "The Angelus": ("Jean-François Millet", ["Jean-Francois Millet", "Millet"]),
+    "Flaming June": ("Frederic Leighton", ["Leighton", "Lord Leighton", "Frederic Lord Leighton"]),
+    "The Blue Boy": ("Thomas Gainsborough", ["Gainsborough"]),
+    "The Laughing Cavalier": ("Frans Hals", ["Hals"]),
+    "Portrait of Adele Bloch-Bauer I": ("Gustav Klimt", ["Klimt"]),
+    "Luncheon of the Boating Party": ("Pierre-Auguste Renoir", ["Renoir", "Auguste Renoir"]),
+    "The Last Judgement": ("Michelangelo", ["Michelangelo Buonarroti"]),
+    "The Weeping Woman": ("Pablo Picasso", ["Picasso"]),
+    "Lady with an Ermine": ("Leonardo da Vinci", ["Leonardo", "da Vinci"]),
+    "Rokeby Venus": ("Diego Velázquez", ["Diego Velazquez", "Velázquez", "Velazquez"]),
+    "Tiger in a Tropical Storm": ("Henri Rousseau", ["Rousseau", "Le Douanier Rousseau"]),
+    "Christ of Saint John of the Cross": ("Salvador Dalí", ["Salvador Dali", "Dalí", "Dali"]),
+    "Whaam!": ("Roy Lichtenstein", ["Lichtenstein"]),
+    "Sistine Madonna": ("Raphael", ["Raffaello", "Raffaello Sanzio"]),
+    "View of Delft": ("Johannes Vermeer", ["Vermeer", "Jan Vermeer"]),
+    "Landscape with the Fall of Icarus": ("Pieter Bruegel the Elder", ["Pieter Bruegel", "Bruegel", "Brueghel"]),
 }
 
 
@@ -199,6 +219,6 @@ def patch_questions(path: Path = QUESTIONS) -> int:
 
 if __name__ == "__main__":
     n = patch_questions()
-    if n != 100:
-        raise SystemExit(f"expected 100 art pieces, patched {n}")
+    if n < 100:
+        raise SystemExit(f"expected at least 100 art pieces, patched {n}")
     print(f"attached artist fields to {n} art pieces")
