@@ -10,6 +10,7 @@ import {
   normalizeRoomCode,
   randomId,
   randomRoomCode,
+  sanitizeFace,
 } from "./protocol.ts";
 
 export type HubPlayer = {
@@ -21,6 +22,7 @@ export type HubPlayer = {
   typedPoints: number;
   input: string;
   mode: "type" | "choice" | "pin";
+  face?: string;
 };
 
 export type RoomRecord = {
@@ -58,6 +60,7 @@ type PlayerRow = {
   typed_points: number | string;
   input: string;
   mode: string;
+  face: string | null;
 };
 
 function asBool(value: boolean | string | number): boolean {
@@ -83,11 +86,13 @@ function ranks(players: HubPlayer[]): PublicPlayer[] {
     locked: player.locked,
     score: player.score,
     rank: index + 1,
+    ...(player.face ? { face: player.face } : {}),
   }));
 }
 
 function mapPlayer(row: PlayerRow): HubPlayer {
   const mode = row.mode === "choice" || row.mode === "pin" ? row.mode : "type";
+  const face = sanitizeFace(row.face) ?? undefined;
   return {
     id: row.id,
     name: row.name,
@@ -97,6 +102,7 @@ function mapPlayer(row: PlayerRow): HubPlayer {
     typedPoints: Number(row.typed_points) || 0,
     input: row.input ?? "",
     mode,
+    ...(face ? { face } : {}),
   };
 }
 
@@ -139,7 +145,7 @@ export async function getRoom(code: string): Promise<RoomRecord | undefined> {
   const row = rooms[0];
   if (!row) return undefined;
   const players = await sql<PlayerRow>(
-    "select id, name, session_token, locked, score, streak, typed_points, input, mode from players where code = $1",
+    "select id, name, session_token, locked, score, streak, typed_points, input, mode, face from players where code = $1",
     [normalized],
   );
   return mapRoom(row, players.map(mapPlayer));
@@ -184,17 +190,31 @@ export async function joinRoom(
   playerName: string,
   playerId?: string,
   playerToken?: string,
+  playerFace?: string,
 ): Promise<{ player: HubPlayer; sessionToken: string } | null> {
   const room = await getRoom(code);
   if (!room) return null;
   const name = playerName.trim().slice(0, 14);
   if (!name) return null;
   if (room.players.length >= MAX_PLAYERS_PER_ROOM) return null;
+  const face = sanitizeFace(playerFace) ?? undefined;
   if (playerId) {
     const existing = room.players.find((player) => player.id === playerId);
     if (!existing) return null;
     const token = await playerTokenFor(playerId, room.code);
     if (!token || token !== playerToken?.trim()) return null;
+    if (face) {
+      await sql("update players set name = $1, face = $2 where id = $3 and code = $4", [
+        name,
+        face,
+        playerId,
+        room.code,
+      ]);
+      return {
+        player: { ...existing, name, face },
+        sessionToken: token,
+      };
+    }
     await sql("update players set name = $1 where id = $2 and code = $3", [name, playerId, room.code]);
     return {
       player: { ...existing, name },
@@ -204,8 +224,8 @@ export async function joinRoom(
   const id = randomId();
   const sessionToken = randomId();
   await sql(
-    "insert into players (id, code, name, session_token) values ($1, $2, $3, $4)",
-    [id, room.code, name, sessionToken],
+    "insert into players (id, code, name, session_token, face) values ($1, $2, $3, $4, $5)",
+    [id, room.code, name, sessionToken, face ?? null],
   );
   return {
     player: {
@@ -217,6 +237,7 @@ export async function joinRoom(
       typedPoints: 0,
       input: "",
       mode: "type",
+      ...(face ? { face } : {}),
     },
     sessionToken,
   };

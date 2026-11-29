@@ -45,6 +45,7 @@ export async function postRoom(
     playerId?: string;
     playerToken?: string;
     playerName?: string;
+    playerFace?: string;
     question?: ClientQuestion;
     standings?: Standing[];
     answer?: string;

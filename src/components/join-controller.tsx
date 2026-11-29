@@ -7,6 +7,7 @@ import { AnimatedStandings } from "@/components/leaderboard";
 import { listenRoom, postRoom } from "@/lib/multiplayer/client";
 import { normalizeRoomCode, type ClientQuestion, type WireMessage } from "@/lib/multiplayer/protocol";
 import { formatSignedPoints } from "@/lib/scoring";
+import { HoohooFaceCapture, PlayerFace } from "@/components/hoohoo-face";
 import { QuestionAudio } from "@/components/question-audio";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -14,10 +15,12 @@ import { Input } from "@/components/ui/input";
 const PLAYER_KEY = (code: string) => `whos-the-hoohoo-player-${code}`;
 const TOKEN_KEY = (code: string) => `whos-the-hoohoo-token-${code}`;
 const DISPLAY_NAME_KEY = (code: string) => `whos-the-hoohoo-name-${code}`;
+const FACE_KEY = (code: string) => `whos-the-hoohoo-face-${code}`;
 
 export function JoinController({ code: rawCode }: { code: string }) {
   const code = normalizeRoomCode(rawCode) ?? "";
   const [name, setName] = useState("");
+  const [face, setFace] = useState<string | null>(null);
   const [playerId, setPlayerId] = useState<string | null>(null);
   const [playerToken, setPlayerToken] = useState<string | null>(null);
   const [joinedName, setJoinedName] = useState("");
@@ -33,6 +36,8 @@ export function JoinController({ code: rawCode }: { code: string }) {
     const savedId = window.sessionStorage.getItem(PLAYER_KEY(code));
     const savedToken = window.sessionStorage.getItem(TOKEN_KEY(code));
     const savedName = window.sessionStorage.getItem(DISPLAY_NAME_KEY(code));
+    const savedFace = window.sessionStorage.getItem(FACE_KEY(code));
+    if (savedFace) setFace(savedFace);
     if (savedId && savedToken) {
       setPlayerId(savedId);
       setPlayerToken(savedToken);
@@ -77,11 +82,13 @@ export function JoinController({ code: rawCode }: { code: string }) {
         playerName: name,
         playerId: saved,
         playerToken: savedToken,
+        ...(face ? { playerFace: face } : {}),
       });
       if (!result.playerId || !result.playerToken) throw new Error("Need a pub name.");
       window.sessionStorage.setItem(PLAYER_KEY(code), result.playerId);
       window.sessionStorage.setItem(TOKEN_KEY(code), result.playerToken);
       window.sessionStorage.setItem(DISPLAY_NAME_KEY(code), result.playerName ?? name);
+      if (face) window.sessionStorage.setItem(FACE_KEY(code), face);
       setPlayerId(result.playerId);
       setPlayerToken(result.playerToken);
       setJoinedName(result.playerName ?? name);
@@ -117,14 +124,21 @@ export function JoinController({ code: rawCode }: { code: string }) {
     return (
       <JoinShell>
         <p className="text-[0.65rem] font-semibold tracking-[0.22em] text-brass-deep uppercase">Table {code}</p>
-        <h1 className="font-display mt-1 text-3xl text-ink">What do they call you?</h1>
-        <p className="mt-2 text-sm text-ink-soft">Nickname only — no account needed.</p>
+        <h1 className="font-display mt-1 text-3xl text-ink">Join!</h1>
+        <HoohooFaceCapture
+          value={face}
+          onChange={(next) => {
+            setFace(next);
+            if (next) window.sessionStorage.setItem(FACE_KEY(code), next);
+            else window.sessionStorage.removeItem(FACE_KEY(code));
+          }}
+        />
         <form onSubmit={join} className="mt-4">
           <Input
             value={name}
             maxLength={14}
             autoComplete="nickname"
-            placeholder="Pub name"
+            placeholder="Name"
             onChange={(event) => setName(event.target.value)}
             className="h-12 bg-white/60 text-lg"
           />
@@ -259,8 +273,9 @@ export function JoinController({ code: rawCode }: { code: string }) {
         {(state?.players ?? []).map((player) => (
           <li
             key={player.name}
-            className="rounded-full border border-paper-edge bg-paper px-2.5 py-1 text-sm text-ink"
+            className="inline-flex items-center gap-1.5 rounded-full border border-paper-edge bg-paper px-2.5 py-1 text-sm text-ink"
           >
+            <PlayerFace face={player.face} className="size-6" />
             {player.name}
           </li>
         ))}

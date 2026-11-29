@@ -66,7 +66,13 @@ export async function POST(
       if (room.players.length >= MAX_PLAYERS_PER_ROOM) {
         return Response.json({ error: "This table is full." }, { status: 429 });
       }
-      const joined = await joinRoom(code, body.playerName, body.playerId, body.playerToken);
+      const joined = await joinRoom(
+        code,
+        body.playerName,
+        body.playerId,
+        body.playerToken,
+        body.playerFace,
+      );
       if (!joined) return Response.json({ error: "Need a pub name." }, { status: 400 });
       return Response.json({
         playerId: joined.player.id,

@@ -23,6 +23,7 @@ export type PublicPlayer = {
   locked: boolean;
   score: number;
   rank: number;
+  face?: string;
 };
 
 export type PlayerResult = {
@@ -47,7 +48,7 @@ export type Standing = {
 };
 
 export type WireMessage =
-  | { type: "JOIN"; playerId?: string; playerName: string; playerToken?: string }
+  | { type: "JOIN"; playerId?: string; playerName: string; playerToken?: string; playerFace?: string }
   | { type: "STATE_SYNC"; phase: RoomPhase; players: PublicPlayer[]; question?: ClientQuestion; reveal?: RevealPayload; standings?: Standing[]; hostPlays: boolean; roundIndex: number; roundTotal: number }
   | { type: "QUESTION_START"; question: ClientQuestion }
   | { type: "SUBMIT_ANSWER"; playerId: string; playerToken: string; input: string; mode: "type" | "choice" | "pin" }
@@ -83,4 +84,17 @@ export function normalizeRoomCode(raw: string): string | null {
 
 export function randomId(): string {
   return crypto.randomUUID();
+}
+
+export const FACE_DATA_PREFIX = "data:image/jpeg;base64,";
+export const FACE_MAX_CHARS = 48_000;
+
+export function sanitizeFace(raw: unknown): string | null {
+  if (typeof raw !== "string") return null;
+  if (!raw.startsWith(FACE_DATA_PREFIX)) return null;
+  if (raw.length > FACE_MAX_CHARS) return null;
+  const payload = raw.slice(FACE_DATA_PREFIX.length);
+  if (payload.length < 32) return null;
+  if (!/^[A-Za-z0-9+/]+={0,2}$/.test(payload)) return null;
+  return raw;
 }

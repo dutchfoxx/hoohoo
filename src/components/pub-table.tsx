@@ -1,5 +1,6 @@
 "use client";
 
+import { PlayerFace } from "@/components/hoohoo-face";
 import { QrCode } from "@/components/qr-code";
 import type { PublicPlayer } from "@/lib/multiplayer/protocol";
 
@@ -27,8 +28,9 @@ export function PubTable({
               {players.map((player) => (
                 <li
                   key={player.name}
-                  className="inline-flex items-center gap-1 rounded-full border border-paper-edge bg-white/50 px-3 py-1.5 text-sm text-ink"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-paper-edge bg-white/50 px-3 py-1.5 text-sm text-ink"
                 >
+                  <PlayerFace face={player.face} className="size-6" />
                   {player.name}
                   <button
                     type="button"
