@@ -23,8 +23,12 @@ auth_github
 gh auth setup-git
 
 if gh repo view "$OLD_REPO" >/dev/null 2>&1; then
-  echo "Deleting old GitHub repo $OLD_REPO ..."
-  gh repo delete "$OLD_REPO" --yes
+  if [[ "${CONFIRM_GITHUB_DELETE:-}" == "1" ]]; then
+    echo "Deleting old GitHub repo $OLD_REPO ..."
+    gh repo delete "$OLD_REPO" --yes
+  else
+    echo "Leaving $OLD_REPO in place (set CONFIRM_GITHUB_DELETE=1 to delete it)."
+  fi
 fi
 
 if gh repo view "$NEW_REPO" >/dev/null 2>&1; then

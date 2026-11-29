@@ -5,8 +5,10 @@ import {
   FACE_MAX_CHARS,
   normalizeRoomCode,
   randomRoomCode,
+  redactTableIdentities,
   ROOM_CODE_ALPHABET,
   sanitizeFace,
+  type TableSync,
 } from "./protocol.ts";
 
 describe("room codes", () => {
@@ -36,5 +38,42 @@ describe("player faces", () => {
     assert.equal(sanitizeFace("https://evil.example/face.jpg"), null);
     assert.equal(sanitizeFace(`${FACE_DATA_PREFIX}not valid`), null);
     assert.equal(sanitizeFace(`${FACE_DATA_PREFIX}${"A".repeat(FACE_MAX_CHARS)}`), null);
+  });
+});
+
+describe("table identity redaction", () => {
+  it("strips names, faces, and typed answers from a public sync", () => {
+    const face = `${FACE_DATA_PREFIX}${"A".repeat(40)}==`;
+    const message: TableSync = {
+      type: "STATE_SYNC",
+      phase: "reveal",
+      hostPlays: false,
+      roundIndex: 1,
+      roundTotal: 10,
+      players: [{ name: "Ada", locked: true, score: 12, rank: 1, face }],
+      standings: [{ id: "p1", name: "Ada", score: 12, rank: 1, streak: 1, typedPoints: 12 }],
+      reveal: {
+        answer: "Paris",
+        results: [
+          {
+            id: "p1",
+            name: "Ada",
+            input: "Paris",
+            status: "correct",
+            mode: "type",
+            delta: 4,
+            score: 12,
+            rank: 1,
+          },
+        ],
+      },
+    };
+    const redacted = redactTableIdentities(message);
+    assert.equal(redacted.players[0]?.name, "Player");
+    assert.equal(redacted.players[0]?.face, undefined);
+    assert.equal(redacted.standings?.[0]?.name, "Player");
+    assert.equal(redacted.reveal?.results[0]?.name, "Player");
+    assert.equal(redacted.reveal?.results[0]?.input, "");
+    assert.equal(redacted.reveal?.answer, "Paris");
   });
 });

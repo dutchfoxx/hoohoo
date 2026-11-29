@@ -225,12 +225,33 @@ async function extractTarArchive(archivePath, dest, execFileSync) {
   }
 }
 
-export async function ensureMapsUnpacked() {
+/** Unpack a tar already on disk. Never fetches. */
+export async function unpackLocalMapsTar() {
   const { execFileSync } = await import("node:child_process");
-  const out = paths.mapsDir;
+  const { tarPath, legacyTarPath, mapsDir, pendingMarker, dataDir } = paths;
+  if (!existsSync(tarPath) && existsSync(legacyTarPath)) {
+    mkdirSync(dataDir, { recursive: true });
+    copyFileSync(legacyTarPath, tarPath);
+  }
+  if (!existsSync(tarPath)) {
+    console.warn("maps tar missing at runtime; not fetching");
+    return;
+  }
+  const pin = parsePin(readFileSync(pinPath, "utf8"));
+  const buf = readFileSync(tarPath);
+  const sha = createHash("sha256").update(buf).digest("hex");
+  if (pin.sha256 && sha !== pin.sha256) {
+    throw new Error(`maps.tar.gz sha256 mismatch (got ${sha}, expected ${pin.sha256})`);
+  }
+  if (pin.size > 0 && buf.length !== pin.size) {
+    throw new Error(`maps.tar.gz size mismatch (got ${buf.length}, expected ${pin.size})`);
+  }
+  assertMapsTarSafe(tarPath, execFileSync);
+  await extractTarArchive(tarPath, mapsDir, execFileSync);
+  if (existsSync(pendingMarker)) rmSync(pendingMarker);
+}
+
+export async function ensureMapsUnpacked() {
   await ensureMapsTar();
-  if (!existsSync(paths.tarPath)) return;
-  assertMapsTarSafe(paths.tarPath, execFileSync);
-  await extractTarArchive(paths.tarPath, out, execFileSync);
-  if (existsSync(paths.pendingMarker)) rmSync(paths.pendingMarker);
+  await unpackLocalMapsTar();
 }

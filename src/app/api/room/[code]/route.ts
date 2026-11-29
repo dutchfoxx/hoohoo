@@ -1,6 +1,7 @@
-import { connection } from "next/server";
+import { connection, NextResponse } from "next/server";
 import { readHostSecret } from "@/lib/multiplayer/host-secret";
 import { resolveViewerKey } from "@/lib/multiplayer/identity-gate";
+import { playerCookieName, serializeAuthCookie } from "@/lib/multiplayer/table-cookies";
 import { MAX_PLAYERS_PER_ROOM } from "@/lib/multiplayer/limits";
 import {
   closeRoom,
@@ -75,11 +76,16 @@ export async function POST(
         body.playerFace,
       );
       if (!joined) return Response.json({ error: "Need a pub name." }, { status: 400 });
-      return Response.json({
+      const joinedResponse = NextResponse.json({
         playerId: joined.player.id,
         playerName: joined.player.name,
         playerToken: joined.sessionToken,
       });
+      joinedResponse.headers.append(
+        "Set-Cookie",
+        serializeAuthCookie(request, playerCookieName(code), joined.sessionToken),
+      );
+      return joinedResponse;
     }
     case "KICK": {
       if (!body.hostSecret || !(await kickPlayer(code, body.hostSecret, body.playerName))) {

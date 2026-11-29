@@ -75,6 +75,28 @@ export type RevealPayload = {
   results: PlayerResult[];
 };
 
+export type TableSync = Extract<WireMessage, { type: "STATE_SYNC" }>;
+
+/** Drop names, photos, and typed answers for listeners who are not at the table. */
+export function redactTableIdentities(message: TableSync): TableSync {
+  return {
+    ...message,
+    players: message.players.map((player) => ({
+      name: "Player",
+      locked: player.locked,
+      score: player.score,
+      rank: player.rank,
+    })),
+    standings: message.standings?.map((row) => ({ ...row, name: "Player" })),
+    reveal: message.reveal
+      ? {
+          ...message.reveal,
+          results: message.reveal.results.map((row) => ({ ...row, name: "Player", input: "" })),
+        }
+      : undefined,
+  };
+}
+
 export const ROOM_CODE_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ";
 
 export function randomRoomCode(): string {

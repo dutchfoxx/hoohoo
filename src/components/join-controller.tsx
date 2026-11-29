@@ -65,7 +65,7 @@ export function JoinController({ code: rawCode }: { code: string }) {
       }
       if (message.type === "STATE_SYNC") setState(message);
     });
-  }, [code]);
+  }, [code, playerToken]);
 
   useEffect(() => {
     const tick = () => setNow(Date.now());

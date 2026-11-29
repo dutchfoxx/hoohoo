@@ -138,6 +138,17 @@ export function snapshot(room: RoomRecord): Extract<WireMessage, { type: "STATE_
   };
 }
 
+export async function roomHasPlayerToken(code: string, token: string): Promise<boolean> {
+  const normalized = normalizeRoomCode(code);
+  const session = token.trim();
+  if (!normalized || !session) return false;
+  const rows = await sql<{ ok: number }>(
+    "select 1 as ok from players where code = $1 and session_token = $2 limit 1",
+    [normalized, session],
+  );
+  return Boolean(rows[0]);
+}
+
 export async function getRoom(code: string): Promise<RoomRecord | undefined> {
   const normalized = normalizeRoomCode(code);
   if (!normalized) return undefined;

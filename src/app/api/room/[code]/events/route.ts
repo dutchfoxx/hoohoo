@@ -1,8 +1,10 @@
 import { connection } from "next/server";
 import { resolveViewerKey } from "@/lib/multiplayer/identity-gate";
-import { getRoom, snapshot } from "@/lib/multiplayer/hub";
-import { normalizeRoomCode } from "@/lib/multiplayer/protocol";
+import { readHostSecret } from "@/lib/multiplayer/host-secret";
+import { getRoom, roomHasPlayerToken, snapshot } from "@/lib/multiplayer/hub";
+import { normalizeRoomCode, redactTableIdentities } from "@/lib/multiplayer/protocol";
 import { releaseEventStream, tryAcquireEventStream } from "@/lib/multiplayer/sse-limit";
+import { hostCookieName, playerCookieName, readCookie } from "@/lib/multiplayer/table-cookies";
 
 const POLL_MS = 1500;
 
@@ -29,24 +31,30 @@ export async function GET(
     return new Response("No table with that code.", { status: 404 });
   }
 
+  const secret = readHostSecret(request) || readCookie(request, hostCookieName(code));
+  const token = readCookie(request, playerCookieName(code)) ?? "";
+  const identities =
+    Boolean(secret && secret === room.hostSecret) || (token ? await roomHasPlayerToken(code, token) : false);
+
   const encoder = new TextEncoder();
   const pad = `: ${" ".repeat(512)}\n`;
   let last = "";
-  let closed = false;
+  let released = false;
   let ticking = false;
+  let cleanup = () => {};
 
   const stream = new ReadableStream({
     start(controller) {
       const send = (chunk: string) => {
-        if (closed) return;
+        if (released) return;
         try {
           controller.enqueue(encoder.encode(chunk));
         } catch {
-          closed = true;
+          released = true;
         }
       };
       const tick = async () => {
-        if (closed || ticking || request.signal.aborted) return;
+        if (released || ticking || request.signal.aborted) return;
         ticking = true;
         try {
           const current = await getRoom(code);
@@ -60,7 +68,7 @@ export async function GET(
             }
             return;
           }
-          const payload = snapshot(current);
+          const payload = identities ? snapshot(current) : redactTableIdentities(snapshot(current));
           const json = JSON.stringify(payload);
           if (json !== last) {
             last = json;
@@ -75,9 +83,9 @@ export async function GET(
       const poll = setInterval(() => {
         void tick();
       }, POLL_MS);
-      const cleanup = () => {
-        if (closed) return;
-        closed = true;
+      cleanup = () => {
+        if (released) return;
+        released = true;
         clearInterval(poll);
         releaseEventStream(viewer);
         request.signal.removeEventListener("abort", cleanup);
@@ -86,8 +94,7 @@ export async function GET(
       void tick();
     },
     cancel() {
-      closed = true;
-      releaseEventStream(viewer);
+      cleanup();
     },
   });
 

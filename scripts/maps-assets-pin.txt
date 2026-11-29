@@ -1,5 +1,6 @@
 # Immutable maps archive (see tag maps-assets @ 6b2a532 on Origin).
-# Publish builds use HTTPS — no system git. Runtime unpacks into .data/maps (see src/app/maps and src/instrumentation.ts).
+# predev / prebuild / pretest may fetch this pin. Runtime only unpacks a local scripts/maps.tar.gz
+# (or .data/maps.tar.gz) — it never downloads. See src/instrumentation.ts and unpackLocalMapsTar.
 # MAPS_TAR_URL must be a direct https://…/*.tar.gz link, or set ORIGIN_ACCESS_TOKEN for the maps-assets tag.
 sha256=7c53b317e5db6f24cfff2c39da6423a214a8fb5f8c01683df5a98012b2c54cd3
 size=17488499

@@ -28,8 +28,8 @@ let unpackFlight: Promise<void> | null = null;
 export async function ensureMapsReady(): Promise<void> {
   if (!mapsNeedUnpack()) return;
   unpackFlight ??= (async () => {
-    const { ensureMapsUnpacked } = await import("../../scripts/ensure-maps-tar.mjs");
-    await ensureMapsUnpacked();
+    const { unpackLocalMapsTar } = await import("../../scripts/ensure-maps-tar.mjs");
+    await unpackLocalMapsTar();
   })()
     .catch((error) => {
       console.error("ensureMapsReady:", error);

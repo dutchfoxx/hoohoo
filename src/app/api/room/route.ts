@@ -1,7 +1,8 @@
-import { connection } from "next/server";
+import { connection, NextResponse } from "next/server";
 import { resolveViewerKey } from "@/lib/multiplayer/identity-gate";
 import { createRoom } from "@/lib/multiplayer/hub";
 import { allowRoomCreate } from "@/lib/multiplayer/limits";
+import { hostCookieName, serializeAuthCookie } from "@/lib/multiplayer/table-cookies";
 
 export async function POST(request: Request) {
   const viewer = await resolveViewerKey(request);
@@ -12,7 +13,12 @@ export async function POST(request: Request) {
   await connection();
   try {
     const room = await createRoom(viewer);
-    return Response.json(room);
+    const response = NextResponse.json(room);
+    response.headers.append(
+      "Set-Cookie",
+      serializeAuthCookie(request, hostCookieName(room.code), room.hostSecret),
+    );
+    return response;
   } catch (error) {
     if (error instanceof Error && error.message === "too_many_tables") {
       return Response.json({ error: "You already have several tables open." }, { status: 429 });

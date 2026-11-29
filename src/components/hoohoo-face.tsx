@@ -148,6 +148,9 @@ export function HoohooFaceCapture({
         )}
       </button>
       <p className="mt-2.5 text-center text-sm text-ink-soft">Take your nicest hoohoo face</p>
+      <p className="mt-1 max-w-[16rem] text-center text-[0.7rem] leading-snug text-ink-soft/80">
+        Shown only to this table. Cleared when the table packs up, or within 12 hours.
+      </p>
       {live ? (
         <div className="mt-2 flex items-center gap-3">
           <button
