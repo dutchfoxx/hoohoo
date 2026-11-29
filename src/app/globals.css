@@ -16,6 +16,7 @@
   --color-paper-edge: #e0d2b4;
   --color-ink: #1d1a15;
   --color-ink-soft: #5c5346;
+  --color-walnut: #4a4034;
   --color-claret: #8d3542;
   --color-moss: #2f6b4f;
   --color-ring: var(--ring);
@@ -254,8 +255,8 @@
 }
 
 .section-check.is-on {
-  border-color: var(--color-moss);
-  background: var(--color-moss);
+  border-color: var(--color-walnut);
+  background: var(--color-walnut);
 }
 
 .pin-map {
@@ -919,10 +920,10 @@
   left: 1px;
   width: calc((100% - 2px) / var(--segment-count, 1));
   border-radius: 9999px;
-  background: var(--color-moss);
+  background: var(--color-walnut);
   box-shadow:
-    0 1px 0 rgba(255, 255, 255, 0.14) inset,
-    0 4px 10px rgba(47, 107, 79, 0.22);
+    0 1px 0 rgba(255, 255, 255, 0.12) inset,
+    0 4px 10px rgba(74, 64, 52, 0.22);
   transform: translateX(calc(var(--segment-index, 0) * 100%));
 }
 
