@@ -74734,8 +74734,8 @@
     "choices": [
       "French",
       "Spanish",
-      "Italian",
-      "Portuguese"
+      "Catalan",
+      "Italian"
     ],
     "kind": "text",
     "note": "French is a Romance language; Parisian school French travelled with empire from Quebec to Dakar and still sets the written standard.",
@@ -74757,9 +74757,9 @@
     ],
     "choices": [
       "Spanish",
-      "French",
-      "Italian",
-      "Portuguese"
+      "Catalan",
+      "Portuguese",
+      "French"
     ],
     "kind": "text",
     "note": "Spanish is the most spoken Romance language; Latin America remade its vocabulary while the Real Academia still sits in Madrid.",
@@ -74782,7 +74782,7 @@
       "Italian",
       "Spanish",
       "French",
-      "Portuguese"
+      "Romanian"
     ],
     "kind": "text",
     "note": "Modern Italian grew from Tuscan used by Dante; the Accademia della Crusca in Florence has watched the language since 1583.",
@@ -74804,7 +74804,7 @@
     "choices": [
       "Portuguese",
       "Spanish",
-      "Italian",
+      "Catalan",
       "French"
     ],
     "kind": "text",
@@ -74813,6 +74813,52 @@
     "subtype": "audio-language",
     "topic": "Languages",
     "audio": "/audio/languages/portuguese.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "241a6a2c7c75",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Catalan",
+      "Català"
+    ],
+    "choices": [
+      "Catalan",
+      "Spanish",
+      "French",
+      "Portuguese"
+    ],
+    "kind": "text",
+    "note": "Catalan is the Romance language of Catalonia, Valencia, and the Balearics; it sits between French and Spanish without being a dialect of either.",
+    "family": "audio:language:catalan",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/catalan.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "4b94b016a2e0",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Romanian",
+      "Română"
+    ],
+    "choices": [
+      "Romanian",
+      "Italian",
+      "French",
+      "Spanish"
+    ],
+    "kind": "text",
+    "note": "Romanian is the easternmost major Romance language, surrounded by Slavic and Hungarian neighbours yet still plainly Latin at its core.",
+    "family": "audio:language:romanian",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/romanian.mp3",
     "imageCredit": "Spoken clip for Who’s the hoohoo?"
   },
   {
@@ -74895,9 +74941,9 @@
     ],
     "choices": [
       "Dutch",
+      "Afrikaans",
       "German",
-      "Danish",
-      "Swedish"
+      "Luxembourgish"
     ],
     "kind": "text",
     "note": "Dutch straddles German and English; it is West Germanic, and Afrikaans later split from Cape Dutch without quite becoming a dialect.",
@@ -74918,9 +74964,9 @@
     ],
     "choices": [
       "German",
+      "Luxembourgish",
       "Dutch",
-      "Danish",
-      "Swedish"
+      "Afrikaans"
     ],
     "kind": "text",
     "note": "German is the EU's largest mother tongue; Hochdeutsch was forged by printers, Luther's Bible, and nineteenth-century school reform.",
@@ -74928,6 +74974,51 @@
     "subtype": "audio-language",
     "topic": "Languages",
     "audio": "/audio/languages/german.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "0baed8fb5e40",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Afrikaans"
+    ],
+    "choices": [
+      "Afrikaans",
+      "Dutch",
+      "German",
+      "Luxembourgish"
+    ],
+    "kind": "text",
+    "note": "Afrikaans grew from Cape Dutch in South Africa and Namibia; it shed much of Dutch grammar while staying close enough for careful readers to follow.",
+    "family": "audio:language:afrikaans",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/afrikaans.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "d2184ee6928d",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Luxembourgish",
+      "Lëtzebuergesch"
+    ],
+    "choices": [
+      "Luxembourgish",
+      "German",
+      "Dutch",
+      "Afrikaans"
+    ],
+    "kind": "text",
+    "note": "Luxembourgish is a Moselle Franconian tongue now official in Luxembourg; German and French sit beside it on street signs and in school.",
+    "family": "audio:language:luxembourgish",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/luxembourgish.mp3",
     "imageCredit": "Spoken clip for Who’s the hoohoo?"
   },
   {
@@ -74941,9 +75032,9 @@
     ],
     "choices": [
       "Polish",
+      "Czech or Slovak",
       "Russian",
-      "Greek",
-      "Turkish"
+      "Bulgarian"
     ],
     "kind": "text",
     "note": "Polish is West Slavic in Latin script; stubborn consonant clusters and nasal vowels set it apart from its Czech and Slovak cousins.",
@@ -74965,8 +75056,8 @@
     "choices": [
       "Russian",
       "Polish",
-      "Greek",
-      "Turkish"
+      "Bulgarian",
+      "Serbian or Croatian"
     ],
     "kind": "text",
     "note": "Russian is East Slavic; Church Slavonic and a Peter-the-Great trim of Cyrillic still sit under the modern literary language.",
@@ -74974,6 +75065,78 @@
     "subtype": "audio-language",
     "topic": "Languages",
     "audio": "/audio/languages/russian.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "26a435905940",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Bulgarian"
+    ],
+    "choices": [
+      "Bulgarian",
+      "Serbian or Croatian",
+      "Russian",
+      "Polish"
+    ],
+    "kind": "text",
+    "note": "Bulgarian is South Slavic; it dropped noun cases and uses a definite article as a suffix, unlike Russian or Polish.",
+    "family": "audio:language:bulgarian",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/bulgarian.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "471cddc26cd9",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Serbian or Croatian",
+      "Serbian",
+      "Croatian",
+      "Bosnian",
+      "Serbo-Croatian"
+    ],
+    "choices": [
+      "Serbian or Croatian",
+      "Bulgarian",
+      "Russian",
+      "Czech or Slovak"
+    ],
+    "kind": "text",
+    "note": "Serbian and Croatian are one South Slavic language with two names and two scripts; Bosnian and Montenegrin sit on the same continuum.",
+    "family": "audio:language:serbian-croatian",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/serbian-croatian.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "e96f62e2df98",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Czech or Slovak",
+      "Czech",
+      "Slovak"
+    ],
+    "choices": [
+      "Czech or Slovak",
+      "Polish",
+      "Russian",
+      "Bulgarian"
+    ],
+    "kind": "text",
+    "note": "Czech and Slovak were one literary world for centuries; speakers still follow each other with little trouble across the old federal border.",
+    "family": "audio:language:czech-slovak",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/czech-slovak.mp3",
     "imageCredit": "Spoken clip for Who’s the hoohoo?"
   },
   {
@@ -74991,7 +75154,7 @@
       "Chinese",
       "Japanese",
       "Korean",
-      "Vietnamese"
+      "Burmese"
     ],
     "kind": "text",
     "note": "Mandarin Chinese is Sinitic and tonal; Putonghua is the school standard, while Cantonese and other varieties remain everyday speech.",
@@ -75058,9 +75221,9 @@
     ],
     "choices": [
       "Vietnamese",
-      "Chinese",
-      "Japanese",
-      "Korean"
+      "Thai",
+      "Burmese",
+      "Chinese"
     ],
     "kind": "text",
     "note": "Vietnamese is Austroasiatic and tonal; a Latin script with tone marks replaced chữ Nôm after French colonial schooling.",
@@ -75068,6 +75231,51 @@
     "subtype": "audio-language",
     "topic": "Languages",
     "audio": "/audio/languages/vietnamese.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "00328b21230b",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Thai"
+    ],
+    "choices": [
+      "Thai",
+      "Vietnamese",
+      "Burmese",
+      "Chinese"
+    ],
+    "kind": "text",
+    "note": "Thai is a tonal Tai language with no spaces between words; politeness particles do much of the social work that European grammar puts in endings.",
+    "family": "audio:language:thai",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/thai.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "f8ef66135f6c",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Burmese",
+      "Myanmar"
+    ],
+    "choices": [
+      "Burmese",
+      "Thai",
+      "Chinese",
+      "Vietnamese"
+    ],
+    "kind": "text",
+    "note": "Burmese is Tibeto-Burman; its circular script and register of polite particles mark official Myanmar speech in Yangon and Mandalay.",
+    "family": "audio:language:burmese",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/burmese.mp3",
     "imageCredit": "Spoken clip for Who’s the hoohoo?"
   },
   {
@@ -75081,9 +75289,9 @@
     ],
     "choices": [
       "Finnish",
-      "Turkish",
-      "Greek",
-      "Arabic"
+      "Estonian",
+      "Hungarian",
+      "Turkish"
     ],
     "kind": "text",
     "note": "Finnish is Uralic, not Indo-European; vowel harmony and long compound words make it a cousin of Estonian, not of Swedish.",
@@ -75091,6 +75299,52 @@
     "subtype": "audio-language",
     "topic": "Languages",
     "audio": "/audio/languages/finnish.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "5aa56eca0e25",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Estonian",
+      "Eesti"
+    ],
+    "choices": [
+      "Estonian",
+      "Finnish",
+      "Hungarian",
+      "Latvian"
+    ],
+    "kind": "text",
+    "note": "Estonian is Finnic like Finnish; three degrees of consonant length and a lost vowel harmony make it the southern sibling across the gulf.",
+    "family": "audio:language:estonian",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/estonian.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "5be0dfece417",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Hungarian",
+      "Magyar"
+    ],
+    "choices": [
+      "Hungarian",
+      "Finnish",
+      "Estonian",
+      "Turkish"
+    ],
+    "kind": "text",
+    "note": "Hungarian is Ugric, not Indo-European; Magyar stands alone in Central Europe with vowel harmony and case piled on case.",
+    "family": "audio:language:hungarian",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/hungarian.mp3",
     "imageCredit": "Spoken clip for Who’s the hoohoo?"
   },
   {
@@ -75104,9 +75358,9 @@
     ],
     "choices": [
       "Turkish",
-      "Finnish",
-      "Arabic",
-      "Greek"
+      "Kazakh",
+      "Persian",
+      "Hungarian"
     ],
     "kind": "text",
     "note": "Turkish is Turkic with vowel harmony; Atatürk's 1920s alphabet reform swapped Arabic letters for Latin almost overnight.",
@@ -75114,6 +75368,29 @@
     "subtype": "audio-language",
     "topic": "Languages",
     "audio": "/audio/languages/turkish.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "d274f32f2c53",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Kazakh",
+      "Qazaq"
+    ],
+    "choices": [
+      "Kazakh",
+      "Turkish",
+      "Persian",
+      "Hungarian"
+    ],
+    "kind": "text",
+    "note": "Kazakh is a Turkic language of the steppe; it has toggled Arabic, Latin, and Cyrillic scripts in a century and still shares agglutination with Turkish.",
+    "family": "audio:language:kazakh",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/kazakh.mp3",
     "imageCredit": "Spoken clip for Who’s the hoohoo?"
   },
   {
@@ -75127,9 +75404,9 @@
     ],
     "choices": [
       "Arabic",
-      "Turkish",
-      "Hindi",
-      "Greek"
+      "Hebrew",
+      "Persian",
+      "Turkish"
     ],
     "kind": "text",
     "note": "Arabic is Semitic and written right to left; Modern Standard Arabic is the news language tying dialects from Rabat to Baghdad.",
@@ -75137,6 +75414,51 @@
     "subtype": "audio-language",
     "topic": "Languages",
     "audio": "/audio/languages/arabic.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "437afa0edb95",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Hebrew"
+    ],
+    "choices": [
+      "Hebrew",
+      "Arabic",
+      "Persian",
+      "Turkish"
+    ],
+    "kind": "text",
+    "note": "Modern Hebrew was revived for daily life in the twentieth century; biblical grammar returned as a spoken national language.",
+    "family": "audio:language:hebrew",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/hebrew.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "0445dc6319ed",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Persian",
+      "Farsi"
+    ],
+    "choices": [
+      "Persian",
+      "Turkish",
+      "Arabic",
+      "Hindi"
+    ],
+    "kind": "text",
+    "note": "Persian, often called Farsi, is Iranian; it dropped most of the old case system and wrote Arabic script around an Indo-European core.",
+    "family": "audio:language:persian-farsi",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/persian-farsi.mp3",
     "imageCredit": "Spoken clip for Who’s the hoohoo?"
   },
   {
@@ -75149,9 +75471,9 @@
     ],
     "choices": [
       "Hindi",
-      "Arabic",
-      "Turkish",
-      "Greek"
+      "Bengali",
+      "Tamil",
+      "Persian"
     ],
     "kind": "text",
     "note": "Hindi is Indo-Aryan in Devanagari; it shares grammar with Urdu while the two usually part company on script and formal vocabulary.",
@@ -75159,6 +75481,51 @@
     "subtype": "audio-language",
     "topic": "Languages",
     "audio": "/audio/languages/hindi.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "47e56ac8a439",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Bengali",
+      "Bangla"
+    ],
+    "choices": [
+      "Bengali",
+      "Hindi",
+      "Tamil",
+      "Persian"
+    ],
+    "kind": "text",
+    "note": "Bengali is Indo-Aryan; it is the language of Bangladesh and West Bengal, with its own script and a literary world from Tagore onward.",
+    "family": "audio:language:bengali",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/bengali.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "2922c8c8cd86",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Tamil"
+    ],
+    "choices": [
+      "Tamil",
+      "Hindi",
+      "Bengali",
+      "Thai"
+    ],
+    "kind": "text",
+    "note": "Tamil is Dravidian, not Indo-Aryan; it is classical and modern at once, spoken from Tamil Nadu to northern Sri Lanka and Singapore.",
+    "family": "audio:language:tamil",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/tamil.mp3",
     "imageCredit": "Spoken clip for Who’s the hoohoo?"
   },
   {
@@ -75173,8 +75540,8 @@
     "choices": [
       "Greek",
       "Turkish",
-      "Arabic",
-      "Hindi"
+      "Bulgarian",
+      "Serbian or Croatian"
     ],
     "kind": "text",
     "note": "Greek is its own Hellenic branch of Indo-European; the alphabet has been stable in spirit since classical Athens.",
@@ -75182,6 +75549,171 @@
     "subtype": "audio-language",
     "topic": "Languages",
     "audio": "/audio/languages/greek.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "37098ee95bd9",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Latvian",
+      "Latviešu"
+    ],
+    "choices": [
+      "Latvian",
+      "Lithuanian",
+      "Estonian",
+      "Finnish"
+    ],
+    "kind": "text",
+    "note": "Latvian is Baltic, a small Indo-European branch shared only with Lithuanian; Estonian next door is Uralic and only a neighbour, not a cousin.",
+    "family": "audio:language:latvian",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/latvian.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "fdd2be0fe8c9",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Lithuanian",
+      "Lietuvių"
+    ],
+    "choices": [
+      "Lithuanian",
+      "Latvian",
+      "Estonian",
+      "Polish"
+    ],
+    "kind": "text",
+    "note": "Lithuanian is the more archaic Baltic language; its conservative grammar is a favourite of linguists reconstructing Proto-Indo-European.",
+    "family": "audio:language:lithuanian",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/lithuanian.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "ed4865b532cf",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Indonesian or Malay",
+      "Indonesian",
+      "Malay",
+      "Bahasa Indonesia",
+      "Bahasa Melayu"
+    ],
+    "choices": [
+      "Indonesian or Malay",
+      "Filipino",
+      "Thai",
+      "Vietnamese"
+    ],
+    "kind": "text",
+    "note": "Indonesian and Malay are one Austronesian language with two school standards; Bahasa Indonesia was agreed as a national language in 1928.",
+    "family": "audio:language:indonesian-malay",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/indonesian-malay.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "219bf2b355b3",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Filipino",
+      "Tagalog"
+    ],
+    "choices": [
+      "Filipino",
+      "Indonesian or Malay",
+      "Thai",
+      "Vietnamese"
+    ],
+    "kind": "text",
+    "note": "Filipino is built on Tagalog with Spanish and English loans; it is Austronesian, like Malay, and the capital Manila is its anchor.",
+    "family": "audio:language:filipino",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/filipino.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "928b31235b81",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Swahili",
+      "Kiswahili"
+    ],
+    "choices": [
+      "Swahili",
+      "Arabic",
+      "Indonesian or Malay",
+      "Hindi"
+    ],
+    "kind": "text",
+    "note": "Swahili spread as a coastal Bantu trade language on the Indian Ocean; Arabic loanwords sit on a grammar that is still firmly Bantu.",
+    "family": "audio:language:swahili",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/swahili.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "1f64263c33c3",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Georgian",
+      "Kartuli"
+    ],
+    "choices": [
+      "Georgian",
+      "Turkish",
+      "Russian",
+      "Kazakh"
+    ],
+    "kind": "text",
+    "note": "Georgian is Kartvelian, a family of the Caucasus with no proven cousins; its unique alphabet and consonant clusters mark speech from Tbilisi.",
+    "family": "audio:language:georgian",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/georgian.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "9d65c563c262",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Irish",
+      "Irish Gaelic",
+      "Gaeilge"
+    ],
+    "choices": [
+      "Irish",
+      "Luxembourgish",
+      "Catalan",
+      "Romanian"
+    ],
+    "kind": "text",
+    "note": "Irish is a Celtic language; broad and slender consonants and initial mutations make it a cousin of Scottish Gaelic, not of English.",
+    "family": "audio:language:gaelic-irish",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/gaelic-irish.mp3",
     "imageCredit": "Spoken clip for Who’s the hoohoo?"
   }
 ]

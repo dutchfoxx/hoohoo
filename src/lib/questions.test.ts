@@ -250,7 +250,7 @@ describe("question bank", () => {
 
   it("keeps Audio › Languages at level 3 with same-family four-choice foils", () => {
     const audio = questions.filter((question) => question.category === "Audio");
-    assert.ok(audio.length >= 20, `Audio has only ${audio.length} questions`);
+    assert.ok(audio.length >= 43, `Audio has only ${audio.length} questions`);
     assert.ok(
       audio.every((question) => question.topic === "Languages"),
       "Audio should only have Languages for now",
@@ -258,14 +258,19 @@ describe("question bank", () => {
     assert.ok(audio.every((question) => question.difficulty === 3));
     assert.ok(audio.every((question) => question.prompt === "Which language is this?"));
 
-    const germanic = new Set(["Danish", "Norwegian", "Swedish", "Dutch", "German"]);
-    const romance = new Set(["French", "Spanish", "Italian", "Portuguese"]);
-    const eastAsian = new Set(["Chinese", "Japanese", "Korean", "Vietnamese"]);
+    const germanic = new Set([
+      "Danish",
+      "Norwegian",
+      "Swedish",
+      "Dutch",
+      "German",
+      "Afrikaans",
+      "Luxembourgish",
+    ]);
+    const romance = new Set(["French", "Spanish", "Italian", "Portuguese", "Catalan", "Romanian"]);
+    const slavic = new Set(["Polish", "Russian", "Bulgarian", "Serbian or Croatian", "Czech or Slovak"]);
+    const uralic = new Set(["Finnish", "Estonian", "Hungarian"]);
     const byAnswer = new Map(audio.map((question) => [question.answers[0], question]));
-
-    const french = byAnswer.get("French");
-    assert.ok(french);
-    assert.deepEqual([...french.choices.slice(1)].sort(), ["Italian", "Portuguese", "Spanish"]);
 
     const swedish = byAnswer.get("Swedish");
     assert.ok(swedish);
@@ -291,16 +296,39 @@ describe("question bank", () => {
         `${name} foils left Germanic: ${card.choices.slice(1).join(", ")}`,
       );
     }
-    for (const name of eastAsian) {
+    for (const name of slavic) {
       const card = byAnswer.get(name);
       assert.ok(card, `missing ${name}`);
       assert.ok(
-        card.choices.slice(1).every((choice) => eastAsian.has(choice)),
-        `${name} foils left the East Asian cluster: ${card.choices.slice(1).join(", ")}`,
+        card.choices.slice(1).every((choice) => slavic.has(choice)),
+        `${name} foils left Slavic: ${card.choices.slice(1).join(", ")}`,
+      );
+    }
+    for (const name of uralic) {
+      const card = byAnswer.get(name);
+      assert.ok(card, `missing ${name}`);
+      const foils = card.choices.slice(1);
+      assert.ok(
+        foils.filter((choice) => uralic.has(choice)).length >= 2,
+        `${name} should keep Uralic siblings: ${foils.join(", ")}`,
       );
     }
     const polish = byAnswer.get("Polish");
-    assert.ok(polish?.choices.includes("Russian"), "Polish should keep Russian as a foil");
+    assert.ok(polish?.choices.includes("Czech or Slovak"), "Polish should keep Czech/Slovak as a foil");
+    const dutch = byAnswer.get("Dutch");
+    assert.ok(dutch?.choices.includes("Afrikaans"), "Dutch should keep Afrikaans as a foil");
+    const arabic = byAnswer.get("Arabic");
+    assert.ok(arabic?.choices.includes("Hebrew"), "Arabic should keep Hebrew as a foil");
+    const hindi = byAnswer.get("Hindi");
+    assert.ok(hindi?.choices.includes("Bengali"), "Hindi should keep Bengali as a foil");
+    const turkish = byAnswer.get("Turkish");
+    assert.ok(turkish?.choices.includes("Kazakh"), "Turkish should keep Kazakh as a foil");
+    const filipino = byAnswer.get("Filipino");
+    assert.ok(filipino?.choices.includes("Indonesian or Malay"), "Filipino should keep Malay as a foil");
+    const latvian = byAnswer.get("Latvian");
+    assert.ok(latvian?.choices.includes("Lithuanian"), "Latvian should keep Lithuanian as a foil");
+    const finnish = byAnswer.get("Finnish");
+    assert.ok(finnish?.choices.includes("Estonian"), "Finnish should keep Estonian as a foil");
 
     const onlyAudio = {
       categories: [] as (typeof CATEGORIES)[number][],
