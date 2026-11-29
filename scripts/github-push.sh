@@ -20,6 +20,7 @@ if ! command -v gh >/dev/null 2>&1; then
 fi
 
 auth_github
+gh auth setup-git
 
 if gh repo view "$OLD_REPO" >/dev/null 2>&1; then
   echo "Deleting old GitHub repo $OLD_REPO ..."
