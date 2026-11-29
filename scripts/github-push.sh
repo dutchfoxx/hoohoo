@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Push this project to GitHub (requires: gh auth login).
 # Usage: ./scripts/github-push.sh [owner/repo-name]
-# Example: ./scripts/github-push.sh xavier-bertrandias/the-snug
+# Example: ./scripts/github-push.sh xavier-bertrandias/hoohoo
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -12,7 +12,7 @@ fi
 
 TARGET="${1:-}"
 if [[ -z "$TARGET" ]]; then
-  echo "Usage: $0 OWNER/REPO   (e.g. xavier-bertrandias/the-snug)"
+  echo "Usage: $0 OWNER/REPO   (e.g. xavier-bertrandias/hoohoo)"
   exit 1
 fi
 
