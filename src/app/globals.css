@@ -149,7 +149,7 @@
 .brand-title-hoos {
   display: flex;
   align-items: center;
-  gap: 0.22em;
+  gap: 0;
   margin-top: -0.05rem;
   padding: 0.18rem 0.28rem 0.48rem 0.04rem;
   white-space: nowrap;
@@ -160,10 +160,14 @@
   font-family: var(--font-display);
   font-size: 1.85rem;
   font-weight: 600;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.1em;
   line-height: 0.82;
   color: var(--color-chalk);
   text-shadow: 0 1px 0 rgba(0, 0, 0, 0.18);
+}
+
+.brand-title-hoo + .brand-title-hoo {
+  margin-left: -2.8em;
 }
 
 .brand-title-hoo.is-up {
