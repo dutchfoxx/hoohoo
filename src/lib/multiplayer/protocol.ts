@@ -14,6 +14,8 @@ export type ClientQuestion = {
   audio?: string;
   choicesShuffled: string[];
   timerEndsAt: number | null;
+  /** Seconds on the clock; guests start this after the first audio playthrough. */
+  timerSeconds?: number;
 };
 
 export type PublicPlayer = {

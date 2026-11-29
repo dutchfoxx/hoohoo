@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { Pause, Volume2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-export const AUDIO_REPLAY_GAP_MS = 3000;
+export const AUDIO_REPLAY_GAP_MS = 5000;
 const PLAYS_PER_LISTEN = 2;
 
 type Phase = "idle" | "playing" | "gap" | "done";
@@ -13,23 +13,29 @@ export function QuestionAudio({
   src,
   autoPlay = false,
   compact = false,
+  onFirstPlayEnded,
 }: {
   src: string;
   autoPlay?: boolean;
   compact?: boolean;
+  onFirstPlayEnded?: () => void;
 }) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const gapTimer = useRef<number | null>(null);
   const playCount = useRef(0);
   const [phase, setPhase] = useState<Phase>("idle");
-  const [gapLeft, setGapLeft] = useState(3);
+  const firstEnded = useRef(false);
+  const onFirstEndedRef = useRef(onFirstPlayEnded);
+  onFirstEndedRef.current = onFirstPlayEnded;
+  const [gapLeft, setGapLeft] = useState(5);
   const [blocked, setBlocked] = useState(false);
 
   useEffect(() => {
     playCount.current = 0;
+    firstEnded.current = false;
     setPhase("idle");
     setBlocked(false);
-    setGapLeft(3);
+    setGapLeft(5);
     const node = audioRef.current;
     if (node) {
       node.pause();
@@ -67,7 +73,7 @@ export function QuestionAudio({
       gapTimer.current = null;
     }
     playCount.current = 0;
-    setGapLeft(3);
+    setGapLeft(5);
     node.pause();
     node.currentTime = 0;
     await playOnce(node);
@@ -90,6 +96,10 @@ export function QuestionAudio({
   function handleEnded() {
     const node = audioRef.current;
     if (!node) return;
+    if (playCount.current === 1 && !firstEnded.current) {
+      firstEnded.current = true;
+      onFirstEndedRef.current?.();
+    }
     if (playCount.current >= PLAYS_PER_LISTEN) {
       setPhase("done");
       return;
@@ -158,7 +168,7 @@ export function QuestionAudio({
         </Button>
         <div className="min-w-0">
           <p className="text-sm font-medium text-ink">{label}</p>
-          <p className="text-xs text-ink-soft">Clip, three-second pause, clip again.</p>
+          <p className="text-xs text-ink-soft">Clip, five-second pause, clip again.</p>
         </div>
       </div>
     </div>

@@ -340,7 +340,9 @@ function toClientQuestion(
     imageAlt: question.imageAlt,
     audio: question.audio,
     choicesShuffled: buildFourChoices(question),
-    timerEndsAt: timerSeconds > 0 ? Date.now() + timerSeconds * 1000 : null,
+    timerSeconds: timerSeconds > 0 ? timerSeconds : undefined,
+    timerEndsAt:
+      timerSeconds > 0 && !question.audio ? Date.now() + timerSeconds * 1000 : null,
   };
 }
 
@@ -448,6 +450,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
   const [choiceOptions, setChoiceOptions] = useState<string[]>([]);
   const [missedOnly, setMissedOnly] = useState(false);
   const [timer, setTimer] = useState<{ id: string; seconds: number; limit: number } | null>(null);
+  const [audioHeard, setAudioHeard] = useState(false);
   const [revealCountdown, setRevealCountdown] = useState<number | null>(null);
   const [feedbackOpen, setFeedbackOpen] = useState(false);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -468,6 +471,10 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
   const tableRef = useRef<Table | null>(null);
   const question = round[index];
   const multi = (settings.playMode ?? "single") === "multi";
+
+  useEffect(() => {
+    setAudioHeard(!question?.audio);
+  }, [question?.id, question?.audio]);
 
   useEffect(() => {
     answerModeRef.current = answerMode;
@@ -754,8 +761,10 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
   useEffect(() => {
     const limit = settings.timerSeconds ?? 0;
     if (screen !== "play" || revealed || !question || limit <= 0) return;
+    if (question.audio && !audioHeard) return;
     const questionId = question.id;
     const end = Date.now() + limit * 1000;
+    setTimer({ id: questionId, seconds: limit, limit });
     const id = window.setInterval(() => {
       const seconds = Math.max(0, Math.ceil((end - Date.now()) / 1000));
       setTimer({ id: questionId, seconds, limit });
@@ -770,14 +779,19 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
       }
     }, 1000);
     return () => window.clearInterval(id);
-  }, [screen, revealed, question, settings.timerSeconds]);
+  }, [screen, revealed, question, settings.timerSeconds, audioHeard]);
 
   const pool = useMemo(() => poolFor(catalog, settings), [catalog, settings]);
   const settled = revealed ? [...marks, revealed] : marks;
   const scoreSoFar = settled.reduce((sum, mark) => sum + pointsOf(mark), 0);
   const streak = streakOf(settled);
   const timerLimitNow = settings.timerSeconds ?? 0;
-  const timerLive = screen === "play" && !revealed && Boolean(question) && timerLimitNow > 0;
+  const timerLive =
+    screen === "play" &&
+    !revealed &&
+    Boolean(question) &&
+    timerLimitNow > 0 &&
+    (!question?.audio || audioHeard);
   const remainingSeconds = timerLive
     ? timer && question && timer.id === question.id
       ? timer.seconds
@@ -1135,7 +1149,12 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
                 badge={question.topic === "Brands"}
               />
             ) : question.audio ? (
-              <QuestionAudio key={question.id} src={question.audio} autoPlay={!revealed} />
+              <QuestionAudio
+                key={question.id}
+                src={question.audio}
+                autoPlay={!revealed}
+                onFirstPlayEnded={() => setAudioHeard(true)}
+              />
             ) : null}
             {!revealed && table && !hostPlays ? (
               <div className="mt-5">
@@ -1618,37 +1637,6 @@ function Start({
         </div>
 
         <div className="mt-6 flex items-baseline justify-between gap-3">
-          <h2 className={SECTION_TITLE}>Audio</h2>
-          <div className="flex gap-2 text-xs sm:text-sm">
-            <button
-              type="button"
-              className="text-ink-soft underline-offset-4 hover:underline"
-              onClick={() => onSettings((current) => ({ ...current, audioTopics: [...AUDIO_TOPICS] }))}
-            >
-              All
-            </button>
-            <button
-              type="button"
-              className="text-ink-soft underline-offset-4 hover:underline"
-              onClick={() => onSettings((current) => ({ ...current, audioTopics: [] }))}
-            >
-              None
-            </button>
-          </div>
-        </div>
-        <div className="mt-3 flex flex-wrap gap-1.5 sm:gap-2">
-          {AUDIO_TOPICS.map((topic) => (
-            <SubjectChip
-              key={topic}
-              icon={AUDIO_TOPIC_ICONS[topic]}
-              label={topic}
-              pressed={(settings.audioTopics ?? []).includes(topic)}
-              onClick={() => onToggleAudio(topic)}
-            />
-          ))}
-        </div>
-
-        <div className="mt-6 flex items-baseline justify-between gap-3">
           <h2 className={SECTION_TITLE}>Maps</h2>
           <div className="flex gap-2 text-xs sm:text-sm">
             <button
@@ -1680,6 +1668,37 @@ function Start({
                 />
               ))}
             </div>
+          ))}
+        </div>
+
+        <div className="mt-6 flex items-baseline justify-between gap-3">
+          <h2 className={SECTION_TITLE}>Audio</h2>
+          <div className="flex gap-2 text-xs sm:text-sm">
+            <button
+              type="button"
+              className="text-ink-soft underline-offset-4 hover:underline"
+              onClick={() => onSettings((current) => ({ ...current, audioTopics: [...AUDIO_TOPICS] }))}
+            >
+              All
+            </button>
+            <button
+              type="button"
+              className="text-ink-soft underline-offset-4 hover:underline"
+              onClick={() => onSettings((current) => ({ ...current, audioTopics: [] }))}
+            >
+              None
+            </button>
+          </div>
+        </div>
+        <div className="mt-3 flex flex-wrap gap-1.5 sm:gap-2">
+          {AUDIO_TOPICS.map((topic) => (
+            <SubjectChip
+              key={topic}
+              icon={AUDIO_TOPIC_ICONS[topic]}
+              label={topic}
+              pressed={(settings.audioTopics ?? []).includes(topic)}
+              onClick={() => onToggleAudio(topic)}
+            />
           ))}
         </div>
 

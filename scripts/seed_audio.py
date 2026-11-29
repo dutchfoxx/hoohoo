@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Write the Audio › Languages bank (spoken clips at level 3) and merge into questions.json."""
+"""Write the Audio › Languages bank (spoken clips at level 3) and merge into questions.json.
+
+Compress new clips with ffmpeg, then run scripts/normalize_audio.py so every
+file sits at the same speech loudness (-16 LUFS).
+"""
 
 from __future__ import annotations
 

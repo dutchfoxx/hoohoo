@@ -26,6 +26,7 @@ export function JoinController({ code: rawCode }: { code: string }) {
   const [state, setState] = useState<Extract<WireMessage, { type: "STATE_SYNC" }> | null>(null);
   const [draft, setDraft] = useState("");
   const [now, setNow] = useState(0);
+  const [audioTimerEndsAt, setAudioTimerEndsAt] = useState<number | null>(null);
 
   useEffect(() => {
     if (!code) return;
@@ -55,7 +56,13 @@ export function JoinController({ code: rawCode }: { code: string }) {
 
   const me = state?.players.find((player) => player.name === (joinedName || name));
   const question = state?.question;
-  const remaining = remainingSeconds(question, now);
+  const questionKey = question ? `${question.index}:${question.audio ?? ""}` : "";
+
+  useEffect(() => {
+    setAudioTimerEndsAt(null);
+  }, [questionKey]);
+
+  const remaining = remainingSeconds(question, now, audioTimerEndsAt);
 
   async function join(event: FormEvent) {
     event.preventDefault();
@@ -188,7 +195,16 @@ export function JoinController({ code: rawCode }: { code: string }) {
           // eslint-disable-next-line @next/next/no-img-element
           <img src={question.image} alt={question.imageAlt ?? ""} className="mt-3 max-h-40 w-full object-contain" />
         ) : null}
-        {question.audio ? <QuestionAudio src={question.audio} autoPlay /> : null}
+        {question.audio ? (
+          <QuestionAudio
+            src={question.audio}
+            autoPlay
+            onFirstPlayEnded={() => {
+              const seconds = question.timerSeconds ?? 0;
+              if (seconds > 0) setAudioTimerEndsAt(Date.now() + seconds * 1000);
+            }}
+          />
+        ) : null}
         {me?.locked ? (
           <p className="mt-4 text-sm text-moss">Locked in. Eyes on the telly.</p>
         ) : (
@@ -266,7 +282,12 @@ function JoinShell({ children }: { children: ReactNode }) {
   );
 }
 
-function remainingSeconds(question: ClientQuestion | undefined, now: number): number | null {
-  if (!question?.timerEndsAt) return null;
-  return Math.max(0, Math.ceil((question.timerEndsAt - now) / 1000));
+function remainingSeconds(
+  question: ClientQuestion | undefined,
+  now: number,
+  audioTimerEndsAt: number | null,
+): number | null {
+  const end = question?.audio ? audioTimerEndsAt : question?.timerEndsAt;
+  if (!end) return null;
+  return Math.max(0, Math.ceil((end - now) / 1000));
 }
