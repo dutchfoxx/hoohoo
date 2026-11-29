@@ -13,6 +13,7 @@ import {
   Headphones,
   Landmark,
   Languages,
+  MessageCircle,
   Mountain,
   MapPinned,
   Leaf,
@@ -59,7 +60,7 @@ export const IMAGE_TOPIC_ICONS: Record<ImageTopic, LucideIcon> = {
   Flags: Flag,
   "Art pieces": Palette,
   Brands: Tag,
-  Languages: Languages,
+  Languages: MessageCircle,
 };
 
 export const AUDIO_TOPIC_ICONS: Record<AudioTopic, LucideIcon> = {
@@ -71,9 +72,9 @@ export const MAP_TOPIC_ICONS: Record<MapTopic, LucideIcon> = {
   Outlines: SquareDashed,
   Capitals: Landmark,
   "Rivers & Lakes": WavesHorizontal,
+  "Geographic features": Mountain,
   "Pin the country": MapPinned,
   "Pin the capital": CapitalPin,
-  "Geographic features": Mountain,
 };
 
 export const CATEGORY_ICONS: Record<GeneralCategory, LucideIcon> = {

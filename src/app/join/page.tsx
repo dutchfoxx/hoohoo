@@ -3,7 +3,7 @@
 import { FormEvent, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Brain } from "lucide-react";
+import { Home } from "lucide-react";
 import { normalizeRoomCode } from "@/lib/multiplayer/protocol";
 
 export default function JoinIndexPage() {
@@ -20,7 +20,7 @@ export default function JoinIndexPage() {
     <main className="mx-auto flex min-h-full w-full max-w-md flex-1 flex-col px-4 py-8">
       <Link href="/" className="brand-mark self-start" aria-label="Home">
         <span className="brand-icon">
-          <Brain className="size-5" strokeWidth={1.9} />
+          <Home className="size-5" strokeWidth={1.9} />
         </span>
       </Link>
       <p className="mt-6 text-[0.65rem] font-semibold tracking-[0.28em] text-brass uppercase">Who’s the hoohoo?</p>

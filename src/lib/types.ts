@@ -18,14 +18,6 @@ export const GENERAL_CATEGORIES = [
   "Miscellaneous",
 ] as const;
 
-/** Start-page chip rows: world, STEM, culture, play. */
-export const SUBJECT_ROWS: readonly (readonly (typeof GENERAL_CATEGORIES)[number][])[] = [
-  ["Geography", "History & Treaties", "Politics"],
-  ["Science & Astronomy", "Nature", "Mathematics", "Technology"],
-  ["Literature", "Linguistics", "Art", "Music", "Film & Television"],
-  ["Sports", "Gaming", "Food & Drink", "Mythology", "Miscellaneous"],
-];
-
 export const IMAGE_TOPICS = [
   "People",
   "Landmarks",
@@ -41,15 +33,10 @@ export const MAP_TOPICS = [
   "Outlines",
   "Capitals",
   "Rivers & Lakes",
+  "Geographic features",
   "Pin the country",
   "Pin the capital",
-  "Geographic features",
 ] as const;
-
-export const MAP_TOPIC_ROWS: readonly (readonly (typeof MAP_TOPICS)[number][])[] = [
-  ["Countries", "Outlines", "Capitals", "Rivers & Lakes"],
-  ["Pin the country", "Pin the capital", "Geographic features"],
-];
 
 export const AUDIO_TOPICS = ["Languages"] as const;
 

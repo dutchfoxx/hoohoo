@@ -1,8 +1,9 @@
 "use client";
 
-import { createElement, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
+import { createElement, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from "react";
 import {
-  Brain,
+  Check,
+  Home,
   Headphones,
   Image as ImageIcon,
   Map as MapIcon,
@@ -13,6 +14,7 @@ import {
   type LucideIcon,
 } from "lucide-react";
 import { AnswerControls } from "@/components/answer-controls";
+import { BrandTitle } from "@/components/brand-title";
 import { AnswerPopup } from "@/components/answer-popup";
 import { FunFact } from "@/components/fun-fact";
 import { LanguageMenu } from "@/components/language-menu";
@@ -52,10 +54,8 @@ import {
   AUDIO_TOPICS,
   GENERAL_CATEGORIES,
   IMAGE_TOPICS,
-  MAP_TOPIC_ROWS,
   MAP_TOPICS,
   MAX_DIFFICULTY,
-  SUBJECT_ROWS,
   type AudioTopic,
   type Category,
   type ImageTopic,
@@ -831,47 +831,6 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
     commitSettings(typeof next === "function" ? next(settings) : next);
   }
 
-  function toggleCategory(category: Category) {
-    updateSettings((current) => {
-      const has = current.categories.includes(category);
-      const categories = has
-        ? current.categories.filter((item) => item !== category)
-        : [...current.categories, category];
-      return { ...current, categories };
-    });
-  }
-
-  function toggleImageTopic(topic: ImageTopic) {
-    updateSettings((current) => {
-      const has = current.imageTopics.includes(topic);
-      const imageTopics = has
-        ? current.imageTopics.filter((item) => item !== topic)
-        : [...current.imageTopics, topic];
-      return { ...current, imageTopics };
-    });
-  }
-
-  function toggleMapTopic(topic: MapTopic) {
-    updateSettings((current) => {
-      const has = current.mapTopics.includes(topic);
-      const mapTopics = has
-        ? current.mapTopics.filter((item) => item !== topic)
-        : [...current.mapTopics, topic];
-      return { ...current, mapTopics };
-    });
-  }
-
-  function toggleAudioTopic(topic: AudioTopic) {
-    updateSettings((current) => {
-      const currentTopics = current.audioTopics ?? [];
-      const has = currentTopics.includes(topic);
-      const audioTopics = has
-        ? currentTopics.filter((item) => item !== topic)
-        : [...currentTopics, topic];
-      return { ...current, audioTopics };
-    });
-  }
-
   async function begin() {
     let dealt: Question[];
     try {
@@ -1028,15 +987,9 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
       <header className="mb-0 flex items-center justify-between gap-3 px-3 py-2 sm:mb-5 sm:px-0">
         <div className="brand-mark">
           <button type="button" className="brand-icon" aria-label="Home" onClick={goHome}>
-            <Brain className="size-5" strokeWidth={1.9} />
+            <Home className="size-5" strokeWidth={1.9} />
           </button>
-          <h1
-            className={`font-display min-w-0 text-[1.35rem] leading-[1.05] tracking-tight text-chalk sm:text-[2.05rem] ${
-              screen === "play" ? "hidden sm:block" : ""
-            }`}
-          >
-            Who’s the hoohoo?
-          </h1>
+          <BrandTitle className={screen === "play" ? "hidden sm:flex" : ""} />
         </div>
         <div className="hidden sm:block">
           <LanguageMenu />
@@ -1066,10 +1019,6 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
               />
             ) : null
           }
-          onToggle={toggleCategory}
-          onToggleImage={toggleImageTopic}
-          onToggleTopic={toggleMapTopic}
-          onToggleAudio={toggleAudioTopic}
           onSettings={updateSettings}
           onMultiTable={ensureMultiTable}
           onCloseTable={closeOpenTable}
@@ -1318,30 +1267,48 @@ function SegmentedSelector<T extends string | number>({
   ariaLabel,
 }: {
   value: T;
-  options: { value: T; label: string; title?: string }[];
+  options: { value: T; label: string; title?: string; icon?: LucideIcon }[];
   onChange: (value: T) => void;
   ariaLabel: string;
 }) {
-  const segment = (on: boolean) =>
-    `inline-flex h-7 flex-1 items-center justify-center rounded-full px-2 text-xs transition-colors ${
-      on ? "bg-ink text-paper shadow-sm" : "text-ink-soft hover:text-ink"
-    }`;
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    const id = window.requestAnimationFrame(() => setReady(true));
+    return () => window.cancelAnimationFrame(id);
+  }, []);
+  const selected = Math.max(
+    0,
+    options.findIndex((option) => option.value === value),
+  );
 
   return (
     <div
-      className="flex w-full rounded-full border border-paper-edge bg-white/40 p-px"
+      className={`segmented${ready ? " is-ready" : ""}`}
       role="group"
       aria-label={ariaLabel}
+      style={
+        {
+          "--segment-count": options.length,
+          "--segment-index": selected,
+        } as CSSProperties
+      }
     >
+      <span className="segmented-pill" aria-hidden />
       {options.map((option) => (
         <button
           key={String(option.value)}
           type="button"
           title={option.title}
           aria-pressed={value === option.value}
-          className={segment(value === option.value)}
           onClick={() => onChange(option.value)}
         >
+          {option.icon
+            ? createElement(option.icon, {
+                "aria-hidden": true,
+                className: "size-4 shrink-0",
+                strokeWidth: 1.75,
+              })
+            : null}
           {option.label}
         </button>
       ))}
@@ -1356,46 +1323,101 @@ function PlayModeToggle({
   playMode: PlayMode;
   onChange: (mode: PlayMode) => void;
 }) {
-  const single = (playMode ?? "single") === "single";
-  const segment = (on: boolean) =>
-    `inline-flex h-7 flex-1 items-center justify-center gap-1 rounded-full px-2.5 text-xs transition-colors ${
-      on ? "bg-ink text-paper shadow-sm" : "text-ink-soft hover:text-ink"
-    }`;
-
   return (
-    <div
-      className="flex w-full rounded-full border border-paper-edge bg-white/40 p-px"
-      role="group"
-      aria-label="Play mode"
-    >
-      <button
-        type="button"
-        aria-pressed={single}
-        className={segment(single)}
-        onClick={() => onChange("single")}
-      >
-        <User aria-hidden className="size-4 shrink-0" strokeWidth={1.75} />
-        Single
-      </button>
-      <button
-        type="button"
-        aria-pressed={!single}
-        className={segment(!single)}
-        onClick={() => onChange("multi")}
-      >
-        <Users aria-hidden className="size-4 shrink-0" strokeWidth={1.75} />
-        Multiplayer
-      </button>
-    </div>
+    <SegmentedSelector
+      value={playMode ?? "single"}
+      ariaLabel="Play mode"
+      options={[
+        { value: "single" as const, label: "Single", icon: User },
+        { value: "multi" as const, label: "Multiplayer", icon: Users },
+      ]}
+      onChange={onChange}
+    />
   );
 }
 
 const SETTINGS_GRID =
-  "grid w-full grid-cols-1 gap-x-4 gap-y-4 sm:grid-cols-[5.25rem_minmax(0,1fr)] sm:items-center";
+  "flex w-full flex-col gap-2 sm:grid sm:grid-cols-[5.25rem_minmax(0,1fr)] sm:items-center sm:gap-x-4 sm:gap-y-1.5";
 const SETTING_LABEL =
   "text-xs font-semibold tracking-[0.1em] text-ink-soft uppercase";
 const SETTING_FIELD = "flex w-full min-w-0 items-center";
+const SETTING_ROW = "flex flex-col gap-1 sm:contents";
 const SECTION_TITLE = "font-display text-lg text-ink sm:text-xl";
+
+function SectionCheck({
+  checked,
+  label,
+  onChange,
+}: {
+  checked: boolean;
+  label: string;
+  onChange: (checked: boolean) => void;
+}) {
+  return (
+    <button
+      type="button"
+      role="checkbox"
+      aria-checked={checked}
+      aria-label={`${label} included`}
+      onClick={() => onChange(!checked)}
+      className="flex items-center gap-2.5 rounded-lg text-left"
+    >
+      <span className={`section-check${checked ? " is-on" : ""}`} aria-hidden>
+        {checked ? <Check className="size-3.5" strokeWidth={3} /> : null}
+      </span>
+      <h2 className={SECTION_TITLE}>{label}</h2>
+    </button>
+  );
+}
+
+function TopicSection<T extends string>({
+  title,
+  items,
+  selected,
+  icons,
+  onChange,
+}: {
+  title: string;
+  items: readonly T[];
+  selected: readonly T[];
+  icons: Record<T, LucideIcon>;
+  onChange: (next: T[]) => void;
+}) {
+  const snapshot = useRef<T[]>(selected.length > 0 ? [...selected] : [...items]);
+  useEffect(() => {
+    if (selected.length > 0) snapshot.current = [...selected];
+  }, [selected]);
+  const on = selected.length > 0;
+
+  return (
+    <div className={`topic-section${on ? "" : " is-off"}`}>
+      <div className="mt-6 flex items-center">
+        <SectionCheck
+          checked={on}
+          label={title}
+          onChange={(checked) => onChange(checked ? [...snapshot.current] : [])}
+        />
+      </div>
+      <div className="mt-3 flex flex-wrap gap-1.5 sm:gap-2">
+        {items.map((item) => (
+          <SubjectChip
+            key={item}
+            icon={icons[item]}
+            label={item}
+            pressed={selected.includes(item)}
+            onClick={() =>
+              onChange(
+                selected.includes(item)
+                  ? selected.filter((entry) => entry !== item)
+                  : [...selected, item],
+              )
+            }
+          />
+        ))}
+      </div>
+    </div>
+  );
+}
 
 function Start({
   settings,
@@ -1404,10 +1426,6 @@ function Start({
   startBusy = false,
   tableError,
   table,
-  onToggle,
-  onToggleImage,
-  onToggleTopic,
-  onToggleAudio,
   onSettings,
   onMultiTable,
   onCloseTable,
@@ -1419,10 +1437,6 @@ function Start({
   startBusy?: boolean;
   tableError?: string | null;
   table?: ReactNode;
-  onToggle: (category: Category) => void;
-  onToggleImage: (topic: ImageTopic) => void;
-  onToggleTopic: (topic: MapTopic) => void;
-  onToggleAudio: (topic: AudioTopic) => void;
   onSettings: (next: RoundSettings | ((current: RoundSettings) => RoundSettings)) => void;
   onMultiTable: () => void;
   onCloseTable: () => void;
@@ -1449,198 +1463,101 @@ function Start({
       ) : null}
       <section className="paper rounded-none p-4 sm:rounded-2xl sm:p-6">
         <div className={SETTINGS_GRID}>
-          <Label className={SETTING_LABEL}>Mode</Label>
-          <div className={SETTING_FIELD}>
-            <PlayModeToggle
-              playMode={settings.playMode ?? "single"}
-              onChange={(playMode) => {
-                onSettings((current) => ({ ...current, playMode }));
-                if (playMode === "multi") onMultiTable();
-                else onCloseTable();
-              }}
-            />
-          </div>
-
-          <Label className={SETTING_LABEL}>Timer</Label>
-          <div className={SETTING_FIELD}>
-            <SegmentedSelector
-              value={timer}
-              ariaLabel="Round timer"
-              options={TIMERS.map((choice) => ({ value: choice.seconds, label: choice.label }))}
-              onChange={(seconds) =>
-                onSettings((current) => ({ ...current, timerSeconds: seconds }))
-              }
-            />
-          </div>
-
-          <Label className={SETTING_LABEL}>Difficulty</Label>
-          <div className={SETTING_FIELD}>
-            <SegmentedSelector
-              value={snapDifficultyBand(low, high).id}
-              ariaLabel="Difficulty"
-              options={DIFFICULTY_BANDS.map((band) => ({
-                value: band.id,
-                label: band.label,
-                title: band.title,
-              }))}
-              onChange={(id: DifficultyBandId) => {
-                const band = DIFFICULTY_BANDS.find((item) => item.id === id);
-                if (!band) return;
-                onSettings((current) => ({
-                  ...current,
-                  minDifficulty: band.min,
-                  maxDifficulty: band.max,
-                }));
-              }}
-            />
-          </div>
-
-          <Label className={SETTING_LABEL}>Questions</Label>
-          <div className={SETTING_FIELD}>
-            <SegmentedSelector
-              value={snapRoundCount(settings.count)}
-              ariaLabel="Questions per round"
-              options={ROUND_LENGTHS.map((count) => ({ value: count, label: String(count) }))}
-              onChange={(count) => onSettings((current) => ({ ...current, count }))}
-            />
-          </div>
-        </div>
-
-        <hr className="mt-6 border-paper-edge" />
-
-        <div className="mt-6 flex items-baseline justify-between gap-3">
-          <h2 className={SECTION_TITLE}>Subjects</h2>
-          <div className="flex gap-2 text-xs sm:text-sm">
-            <button
-              type="button"
-              className="text-ink-soft underline-offset-4 hover:underline"
-              onClick={() =>
-                onSettings((current) => ({ ...current, categories: [...GENERAL_CATEGORIES] }))
-              }
-            >
-              All
-            </button>
-            <button
-              type="button"
-              className="text-ink-soft underline-offset-4 hover:underline"
-              onClick={() => onSettings((current) => ({ ...current, categories: [] }))}
-            >
-              None
-            </button>
-          </div>
-        </div>
-        <div className="chip-rows mt-3">
-          {SUBJECT_ROWS.map((row) => (
-            <div key={row.join("|")} className="chip-row">
-              {row.map((category) => (
-                <SubjectChip
-                  key={category}
-                  icon={CATEGORY_ICONS[category]}
-                  label={category}
-                  pressed={settings.categories.includes(category)}
-                  onClick={() => onToggle(category)}
-                />
-              ))}
+          <div className={SETTING_ROW}>
+            <Label className={SETTING_LABEL}>Mode</Label>
+            <div className={SETTING_FIELD}>
+              <PlayModeToggle
+                playMode={settings.playMode ?? "single"}
+                onChange={(playMode) => {
+                  onSettings((current) => ({ ...current, playMode }));
+                  if (playMode === "multi") onMultiTable();
+                  else onCloseTable();
+                }}
+              />
             </div>
-          ))}
-        </div>
-
-        <div className="mt-6 flex items-baseline justify-between gap-3">
-          <h2 className={SECTION_TITLE}>Images</h2>
-          <div className="flex gap-2 text-xs sm:text-sm">
-            <button
-              type="button"
-              className="text-ink-soft underline-offset-4 hover:underline"
-              onClick={() => onSettings((current) => ({ ...current, imageTopics: [...IMAGE_TOPICS] }))}
-            >
-              All
-            </button>
-            <button
-              type="button"
-              className="text-ink-soft underline-offset-4 hover:underline"
-              onClick={() => onSettings((current) => ({ ...current, imageTopics: [] }))}
-            >
-              None
-            </button>
           </div>
-        </div>
-        <div className="mt-3 flex flex-wrap gap-1.5 sm:gap-2">
-          {IMAGE_TOPICS.map((topic) => (
-            <SubjectChip
-              key={topic}
-              icon={IMAGE_TOPIC_ICONS[topic]}
-              label={topic}
-              pressed={(settings.imageTopics ?? []).includes(topic)}
-              onClick={() => onToggleImage(topic)}
-            />
-          ))}
-        </div>
 
-        <div className="mt-6 flex items-baseline justify-between gap-3">
-          <h2 className={SECTION_TITLE}>Maps</h2>
-          <div className="flex gap-2 text-xs sm:text-sm">
-            <button
-              type="button"
-              className="text-ink-soft underline-offset-4 hover:underline"
-              onClick={() => onSettings((current) => ({ ...current, mapTopics: [...MAP_TOPICS] }))}
-            >
-              All
-            </button>
-            <button
-              type="button"
-              className="text-ink-soft underline-offset-4 hover:underline"
-              onClick={() => onSettings((current) => ({ ...current, mapTopics: [] }))}
-            >
-              None
-            </button>
-          </div>
-        </div>
-        <div className="chip-rows mt-3">
-          {MAP_TOPIC_ROWS.map((row) => (
-            <div key={row.join("|")} className="chip-row">
-              {row.map((topic) => (
-                <SubjectChip
-                  key={topic}
-                  icon={MAP_TOPIC_ICONS[topic]}
-                  label={topic}
-                  pressed={settings.mapTopics.includes(topic)}
-                  onClick={() => onToggleTopic(topic)}
-                />
-              ))}
+          <div className={SETTING_ROW}>
+            <Label className={SETTING_LABEL}>Timer</Label>
+            <div className={SETTING_FIELD}>
+              <SegmentedSelector
+                value={timer}
+                ariaLabel="Round timer"
+                options={TIMERS.map((choice) => ({ value: choice.seconds, label: choice.label }))}
+                onChange={(seconds) =>
+                  onSettings((current) => ({ ...current, timerSeconds: seconds }))
+                }
+              />
             </div>
-          ))}
-        </div>
+          </div>
 
-        <div className="mt-6 flex items-baseline justify-between gap-3">
-          <h2 className={SECTION_TITLE}>Audio</h2>
-          <div className="flex gap-2 text-xs sm:text-sm">
-            <button
-              type="button"
-              className="text-ink-soft underline-offset-4 hover:underline"
-              onClick={() => onSettings((current) => ({ ...current, audioTopics: [...AUDIO_TOPICS] }))}
-            >
-              All
-            </button>
-            <button
-              type="button"
-              className="text-ink-soft underline-offset-4 hover:underline"
-              onClick={() => onSettings((current) => ({ ...current, audioTopics: [] }))}
-            >
-              None
-            </button>
+          <div className={SETTING_ROW}>
+            <Label className={SETTING_LABEL}>Difficulty</Label>
+            <div className={SETTING_FIELD}>
+              <SegmentedSelector
+                value={snapDifficultyBand(low, high).id}
+                ariaLabel="Difficulty"
+                options={DIFFICULTY_BANDS.map((band) => ({
+                  value: band.id,
+                  label: band.label,
+                  title: band.title,
+                }))}
+                onChange={(id: DifficultyBandId) => {
+                  const band = DIFFICULTY_BANDS.find((item) => item.id === id);
+                  if (!band) return;
+                  onSettings((current) => ({
+                    ...current,
+                    minDifficulty: band.min,
+                    maxDifficulty: band.max,
+                  }));
+                }}
+              />
+            </div>
+          </div>
+
+          <div className={SETTING_ROW}>
+            <Label className={SETTING_LABEL}>Questions</Label>
+            <div className={SETTING_FIELD}>
+              <SegmentedSelector
+                value={snapRoundCount(settings.count)}
+                ariaLabel="Questions per round"
+                options={ROUND_LENGTHS.map((count) => ({ value: count, label: String(count) }))}
+                onChange={(count) => onSettings((current) => ({ ...current, count }))}
+              />
+            </div>
           </div>
         </div>
-        <div className="mt-3 flex flex-wrap gap-1.5 sm:gap-2">
-          {AUDIO_TOPICS.map((topic) => (
-            <SubjectChip
-              key={topic}
-              icon={AUDIO_TOPIC_ICONS[topic]}
-              label={topic}
-              pressed={(settings.audioTopics ?? []).includes(topic)}
-              onClick={() => onToggleAudio(topic)}
-            />
-          ))}
-        </div>
+
+        <hr className="mt-4 border-paper-edge" />
+
+        <TopicSection
+          title="Subjects"
+          items={GENERAL_CATEGORIES}
+          selected={GENERAL_CATEGORIES.filter((category) => settings.categories.includes(category))}
+          icons={CATEGORY_ICONS}
+          onChange={(categories) => onSettings((current) => ({ ...current, categories }))}
+        />
+        <TopicSection
+          title="Images"
+          items={IMAGE_TOPICS}
+          selected={IMAGE_TOPICS.filter((topic) => (settings.imageTopics ?? []).includes(topic))}
+          icons={IMAGE_TOPIC_ICONS}
+          onChange={(imageTopics) => onSettings((current) => ({ ...current, imageTopics }))}
+        />
+        <TopicSection
+          title="Maps"
+          items={MAP_TOPICS}
+          selected={MAP_TOPICS.filter((topic) => settings.mapTopics.includes(topic))}
+          icons={MAP_TOPIC_ICONS}
+          onChange={(mapTopics) => onSettings((current) => ({ ...current, mapTopics }))}
+        />
+        <TopicSection
+          title="Audio"
+          items={AUDIO_TOPICS}
+          selected={AUDIO_TOPICS.filter((topic) => (settings.audioTopics ?? []).includes(topic))}
+          icons={AUDIO_TOPIC_ICONS}
+          onChange={(audioTopics) => onSettings((current) => ({ ...current, audioTopics }))}
+        />
 
         <hr className="mt-6 border-paper-edge" />
 
