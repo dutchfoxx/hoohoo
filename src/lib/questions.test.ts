@@ -4,7 +4,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { matchAnswer } from "./match.ts";
-import { bucketKey, dealRound, difficultyTargets, poolFor, sectionKey } from "./quiz.ts";
+import { bucketKey, dealRound, difficultyTargets, hidesStake, poolFor, sectionKey } from "./quiz.ts";
 import {
   AUDIO_TOPICS,
   CATEGORIES,
@@ -87,7 +87,10 @@ describe("question bank", () => {
           existsSync(join(publicRoot, question.audio.replace(/^\//, ""))),
           `missing file for ${question.audio}`,
         );
-        assert.equal(question.difficulty, 3, `Audio should be level 3: ${question.family}`);
+        assert.ok(
+          question.difficulty >= 1 && question.difficulty <= 5,
+          `Audio level out of range: ${question.family}`,
+        );
       }
     }
 
@@ -266,15 +269,43 @@ describe("question bank", () => {
     }
   });
 
-  it("keeps Audio › Languages at level 3 with same-family four-choice foils", () => {
+  it("spreads language cards 1–5 and keeps same-family four-choice foils", () => {
     const audio = questions.filter((question) => question.category === "Audio");
+    const imageLang = questions.filter(
+      (question) => question.category === "Images" && question.topic === "Languages",
+    );
     assert.ok(audio.length >= 43, `Audio has only ${audio.length} questions`);
     assert.ok(
       audio.every((question) => question.topic === "Languages"),
       "Audio should only have Languages for now",
     );
-    assert.ok(audio.every((question) => question.difficulty === 3));
     assert.ok(audio.every((question) => question.prompt === "Which language is this?"));
+    assert.ok(audio.every((question) => hidesStake(question)));
+    assert.ok(imageLang.every((question) => hidesStake(question)));
+    for (const level of [1, 2, 3, 4, 5]) {
+      assert.ok(
+        audio.filter((question) => question.difficulty === level).length >= 7,
+        `Audio level ${level} is thin`,
+      );
+      assert.ok(
+        imageLang.filter((question) => question.difficulty === level).length >= 8,
+        `Images Languages level ${level} is thin`,
+      );
+    }
+    const audioLevel = Object.fromEntries(audio.map((question) => [question.answers[0], question.difficulty]));
+    const imageLevel = Object.fromEntries(
+      imageLang.map((question) => [question.answers[0], question.difficulty]),
+    );
+    assert.equal(audioLevel.French, 1);
+    assert.equal(audioLevel.Spanish, 1);
+    assert.ok((audioLevel.Danish ?? 0) >= 4, "Danish should sit with the Scandinavian cluster");
+    assert.ok((audioLevel.Latvian ?? 0) >= 4, "Latvian should sit with the Baltic cluster");
+    assert.equal(audioLevel.Afrikaans, 5);
+    assert.equal(imageLevel.French, 1);
+    assert.equal(imageLevel.Chinese, 1);
+    assert.equal(imageLevel.Korean, 1);
+    assert.ok((imageLevel.Swedish ?? 0) >= 4, "Swedish writing should not be an easy Latin giveaway");
+    assert.equal(imageLevel.Lao, 5);
 
     const germanic = new Set([
       "Danish",
@@ -354,13 +385,12 @@ describe("question bank", () => {
       mapTopics: [] as (typeof MAP_TOPICS)[number][],
       audioTopics: [...AUDIO_TOPICS],
       count: 10,
-      minDifficulty: 3,
-      maxDifficulty: 3,
+      minDifficulty: 1,
+      maxDifficulty: 5,
     };
     assert.equal(poolFor(questions, onlyAudio).length, audio.length);
-    assert.equal(
-      poolFor(questions, { ...onlyAudio, minDifficulty: 1, maxDifficulty: 2 }).length,
-      0,
+    assert.ok(
+      poolFor(questions, { ...onlyAudio, minDifficulty: 1, maxDifficulty: 2 }).length >= 16,
     );
     const round = dealRound(questions, onlyAudio, rng(4));
     assert.equal(round.length, 10);
@@ -442,6 +472,34 @@ describe("question bank", () => {
     assert.equal(matchAnswer("de Gaulle", deGaulle).status, "correct");
     assert.equal(matchAnswer("General De Gaulle", deGaulle).status, "correct");
     assert.equal(matchAnswer("Général de Gaulle", deGaulle).status, "correct");
+    const washington = questions.find((question) => question.family === "img:person:george-washington");
+    assert.ok(washington, "George Washington people card is missing");
+    assert.equal(matchAnswer("George Washington", washington).status, "correct");
+    const messi = questions.find((question) => question.family === "img:person:lionel-messi");
+    assert.ok(messi, "Messi people card is missing");
+    assert.equal(matchAnswer("Messi", messi).status, "correct");
+    const mccartney = questions.find((question) => question.family === "img:person:paul-mccartney");
+    assert.ok(mccartney, "Paul McCartney people card is missing");
+    assert.equal(matchAnswer("McCartney", mccartney).status, "correct");
+    const madonna = questions.find((question) => question.family === "img:person:madonna");
+    assert.ok(madonna, "Madonna people card is missing");
+    const rhino = questions.find((question) => question.family === "img:animal:rhinoceros");
+    assert.ok(rhino, "Rhinoceros animal card is missing");
+    assert.equal(matchAnswer("Rhino", rhino).status, "correct");
+    const orangutan = questions.find((question) => question.family === "img:animal:orangutan");
+    assert.ok(orangutan, "Orangutan animal card is missing");
+    const canal = questions.find((question) => question.family === "img:landmark:grand-canal");
+    assert.ok(canal, "Grand Canal landmark is missing");
+    const trevi = questions.find((question) => question.family === "img:landmark:trevi-fountain");
+    assert.ok(trevi, "Trevi Fountain landmark is missing");
+    assert.ok(
+      !questions.some((question) => question.family === "img:landmark:rapa-nui-orongo"),
+      "Orongo is still in the bank",
+    );
+    assert.ok(
+      !questions.some((question) => question.family === "img:landmark:moai-ahu-tongariki"),
+      "Ahu Tongariki is still in the bank",
+    );
   });
 
   it("accepts every canonical answer and stored alternative", () => {

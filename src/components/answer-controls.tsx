@@ -35,15 +35,24 @@ export function StakePill({
   points,
   level,
   stacked = false,
+  hidden = false,
   className = "",
   jackpotPoints = FULL_JACKPOT,
 }: {
   points: number;
   level?: number;
   stacked?: boolean;
+  hidden?: boolean;
   className?: string;
   jackpotPoints?: number;
 }) {
+  if (hidden) {
+    return (
+      <span className={`stake-pill stake-pill-compact stake-pill-hidden ${className}`}>
+        Hidden points
+      </span>
+    );
+  }
   const label = points > 0 ? `${formatSignedPoints(points)} pts` : "0 pts";
   if (stacked && level != null) {
     return (
@@ -76,6 +85,7 @@ export function AnswerControls({
   onChoice,
   onPass,
   disabled = false,
+  hiddenStake = false,
   inputRef,
   inputId = "answer",
   fieldCount = 1,
@@ -95,6 +105,7 @@ export function AnswerControls({
   onChoice: (option: string) => void;
   onPass: () => void;
   disabled?: boolean;
+  hiddenStake?: boolean;
   inputRef?: Ref<HTMLInputElement>;
   inputId?: string;
   fieldCount?: number;
@@ -128,6 +139,7 @@ export function AnswerControls({
             points={stake}
             level={difficulty}
             stacked
+            hidden={hiddenStake}
             jackpotPoints={jackpotPoints}
             className="answer-shell-stake pointer-events-none select-none"
           />
@@ -152,14 +164,17 @@ export function AnswerControls({
       onSubmit={onSubmit}
     >
       <Label htmlFor={inputId} className="sr-only">
-        {fieldLabel ? `${fieldLabel}. ` : ""}Your answer — {typedStake} points if typed, {mcqStake} if
-        you pick from four
+        {fieldLabel ? `${fieldLabel}. ` : ""}
+        {hiddenStake
+          ? "Your answer — points are hidden until you lock in"
+          : `Your answer — ${typedStake} points if typed, ${mcqStake} if you pick from four`}
       </Label>
       <div className="answer-shell-stage">
         <StakePill
           points={stake}
           level={difficulty}
           stacked
+          hidden={hiddenStake}
           jackpotPoints={jackpotPoints}
           className="answer-shell-stake pointer-events-none select-none"
         />
@@ -204,9 +219,13 @@ export function AnswerControls({
                     type="button"
                     role="option"
                     disabled={disabled || typed}
-                    title={`${formatSignedPoints(mcqStake)} if this is right${
-                      mcqWrong < 0 ? `, ${formatSignedPoints(mcqWrong)} if not` : ""
-                    }`}
+                    title={
+                      hiddenStake
+                        ? undefined
+                        : `${formatSignedPoints(mcqStake)} if this is right${
+                            mcqWrong < 0 ? `, ${formatSignedPoints(mcqWrong)} if not` : ""
+                          }`
+                    }
                     onClick={() => onChoice(option)}
                   >
                     {option}
@@ -218,9 +237,13 @@ export function AnswerControls({
         </div>
       </div>
       <span id={`${inputId}-stake`} className="sr-only">
-        Level {difficulty}. {typed
-          ? `A correct typed answer scores ${typedStake} points.`
-          : `A correct pick scores ${mcqStake} points.${mcqWrong < 0 ? ` A wrong pick scores ${mcqWrong}.` : ""}`}
+        {hiddenStake
+          ? "Points for this language are hidden so the difficulty cannot give the answer away."
+          : `Level ${difficulty}. ${
+              typed
+                ? `A correct typed answer scores ${typedStake} points.`
+                : `A correct pick scores ${mcqStake} points.${mcqWrong < 0 ? ` A wrong pick scores ${mcqWrong}.` : ""}`
+            }`}
       </span>
       <div className="answer-shell-bar">
         <button
@@ -234,19 +257,29 @@ export function AnswerControls({
           ) : (
             <CircleSlash aria-hidden className="size-4" strokeWidth={1.85} />
           )}
-          {typed && hasDraft ? `Answer (${ptsLabel(typedStake)})` : `Pass (${ptsLabel(0)})`}
+          {typed && hasDraft
+            ? hiddenStake
+              ? "Answer"
+              : `Answer (${ptsLabel(typedStake)})`
+            : hiddenStake
+              ? "Pass"
+              : `Pass (${ptsLabel(0)})`}
         </button>
         {typed ? (
           <button
             type="button"
             disabled={disabled}
-            title={`Four answers · ${formatSignedPoints(mcqStake)} if you are right${
-              mcqWrong < 0 ? `, ${formatSignedPoints(mcqWrong)} if not` : ""
-            }`}
+            title={
+              hiddenStake
+                ? "Four answers"
+                : `Four answers · ${formatSignedPoints(mcqStake)} if you are right${
+                    mcqWrong < 0 ? `, ${formatSignedPoints(mcqWrong)} if not` : ""
+                  }`
+            }
             onClick={onSwitchToChoices}
           >
             <LayoutGrid aria-hidden className="size-4" strokeWidth={1.85} />
-            Four choices ({ptsLabel(mcqStake)})
+            {hiddenStake ? "Four choices" : `Four choices (${ptsLabel(mcqStake)})`}
           </button>
         ) : null}
       </div>

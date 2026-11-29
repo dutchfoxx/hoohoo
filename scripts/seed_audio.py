@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the Audio › Languages bank (spoken clips at level 3) and merge into questions.json.
+"""Write the Audio › Languages bank (spoken clips, levels 1–5) and merge into questions.json.
 
 Compress new clips with ffmpeg, then run scripts/normalize_audio.py so every
 file sits at the same speech loudness (-16 LUFS).
@@ -17,7 +17,54 @@ QUESTIONS = ROOT / "src" / "data" / "questions.json"
 AUDIO_DIR = ROOT / "public" / "audio" / "languages"
 
 # Same-family foils so a four-choice pick is not "that's obviously not French".
-# All cards sit at level 3 so difficulty cannot leak which sibling it is.
+# Famous, instantly recognisable languages sit low; sibling clusters sit high.
+# The play UI hides the stake on language cards so the level cannot leak the answer.
+AUDIO_LEVELS: dict[str, int] = {
+    "french": 1,
+    "spanish": 1,
+    "italian": 1,
+    "german": 1,
+    "chinese": 1,
+    "japanese": 1,
+    "arabic": 1,
+    "russian": 1,
+    "korean": 1,
+    "portuguese": 2,
+    "dutch": 2,
+    "greek": 2,
+    "hindi": 2,
+    "turkish": 2,
+    "polish": 2,
+    "hebrew": 2,
+    "vietnamese": 2,
+    "swahili": 2,
+    "romanian": 3,
+    "hungarian": 3,
+    "indonesian-malay": 3,
+    "filipino": 3,
+    "persian-farsi": 3,
+    "thai": 3,
+    "tamil": 3,
+    "gaelic-irish": 3,
+    "finnish": 3,
+    "danish": 4,
+    "norwegian": 4,
+    "swedish": 4,
+    "estonian": 4,
+    "latvian": 4,
+    "lithuanian": 4,
+    "czech-slovak": 4,
+    "catalan": 4,
+    "afrikaans": 5,
+    "luxembourgish": 5,
+    "serbian-croatian": 5,
+    "kazakh": 5,
+    "bengali": 5,
+    "burmese": 5,
+    "georgian": 5,
+    "bulgarian": 5,
+}
+
 ROWS: list[tuple[str, list[str], list[str], str]] = [
     (
         "french",
@@ -286,7 +333,7 @@ def card(slug: str, answers: list[str], choices: list[str], note: str) -> dict:
     if not path.is_file():
         raise SystemExit(f"Missing audio file {path}")
     return {
-        "difficulty": 3,
+        "difficulty": AUDIO_LEVELS[slug],
         "prompt": "Which language is this?",
         "answers": answers,
         "kind": "text",
@@ -321,7 +368,12 @@ def built_item(entry: dict) -> dict:
 
 
 def main() -> None:
-    missing = [slug for slug, *_ in ROWS if not (AUDIO_DIR / f"{slug}.mp3").is_file()]
+    slugs = [slug for slug, *_ in ROWS]
+    missing_levels = [slug for slug in slugs if slug not in AUDIO_LEVELS]
+    extra_levels = [slug for slug in AUDIO_LEVELS if slug not in slugs]
+    if missing_levels or extra_levels:
+        raise SystemExit(f"AUDIO_LEVELS mismatch missing={missing_levels} extra={extra_levels}")
+    missing = [slug for slug in slugs if not (AUDIO_DIR / f"{slug}.mp3").is_file()]
     if missing:
         raise SystemExit(f"Missing compressed clips: {', '.join(missing)}")
 

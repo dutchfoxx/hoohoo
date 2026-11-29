@@ -4,7 +4,7 @@ import { FormEvent, useEffect, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { AnswerControls, DoubleAnswerControls, lockDualAnswer } from "@/components/answer-controls";
 import { CategoryPill } from "@/components/subject-chip";
-import { subjectLine } from "@/lib/quiz";
+import { hidesStake, subjectLine } from "@/lib/quiz";
 import { subjectIcon } from "@/lib/subject-icons";
 import { AnimatedStandings } from "@/components/leaderboard";
 import { listenRoom, postRoom } from "@/lib/multiplayer/client";
@@ -285,6 +285,7 @@ export function JoinController({ code: rawCode }: { code: string }) {
             onChoice={(option) => void lock(option, "choice")}
             onPass={() => void lock("", "type")}
             disabled={busy}
+            hiddenStake={hidesStake(question)}
             inputId="join-answer"
           />
         )}

@@ -819,6 +819,12 @@
   color: #8d3542;
 }
 
+.stake-pill-hidden {
+  border-color: var(--color-paper-edge);
+  background: color-mix(in srgb, white 48%, transparent);
+  color: var(--color-ink-soft);
+}
+
 .stake-pill-jackpot {
   border-color: #6b2832;
   background: #8d3542;

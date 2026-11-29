@@ -39,6 +39,7 @@ import { dealQuestions } from "@/lib/deal-round";
 import { matchAnswer } from "@/lib/match";
 import {
   difficultyLabel,
+  hidesStake,
   poolFor,
   scoreLine,
   subjectLine,
@@ -1196,6 +1197,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
                 onType={() => grade(false)}
                 onChoice={gradeChoice}
                 onPass={() => grade(true)}
+                hiddenStake={hidesStake(question)}
                 inputRef={inputRef}
               />
             ) : (

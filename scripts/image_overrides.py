@@ -4,7 +4,7 @@
 COMMONS_FILES: dict[str, str] = {
     # Art
     "img:art:the-persistence-of-memory": "The Persistence of Memory crop.jpg",
-    "img:art:guernica": "Guernica (mural).jpg",
+    "img:art:guernica": 'Mural del "Guernica" de Picasso.jpg',
     "img:art:where-do-we-come-from-what-are-we-where-are-we-going": (
         "Gauguin - Where Do We Come From? What Are We? Where Are We Going? (1897-98).jpg"
     ),

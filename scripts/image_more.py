@@ -69,6 +69,29 @@ PEOPLE: list[tuple[int, str, list[str], str, str]] = [
     (5, "Mary Wollstonecraft", ["Mary Wollstonecraft", "Wollstonecraft"], "Mary Wollstonecraft", "Her 1792 Vindication of the Rights of Woman argued that girls should be educated as rational beings, not ornaments."),
     (5, "Sappho", ["Sappho"], "Sappho", "The poet of Lesbos was called the tenth Muse in antiquity; almost all of her work survives only in fragments."),
     (5, "Christine de Pizan", ["Christine de Pizan", "Christine de Pisan"], "Christine de Pizan", "A professional writer at the French court, she answered the Romance of the Rose with The Book of the City of Ladies."),
+    (1, "George Washington", ["George Washington", "Washington"], "George Washington", "The Virginia planter commanded the Continental Army and became the first president of the United States."),
+    (1, "Steve Jobs", ["Steve Jobs", "Jobs"], "Steve Jobs", "He co-founded Apple, was pushed out, came back, and turned the iPhone into the object that ate the music player and the camera."),
+    (1, "Michael Jordan", ["Michael Jordan", "Jordan", "MJ"], "Michael Jordan", "The Chicago Bulls shooting guard won six NBA titles and made the silhouette of a dunk into a shoe logo."),
+    (1, "Lionel Messi", ["Lionel Messi", "Messi", "Leo Messi"], "Lionel Messi", "The Rosario forward spent most of his career at Barcelona, won the World Cup with Argentina in 2022, and is the all-time Ballon d'Or leader."),
+    (1, "Bob Marley", ["Bob Marley", "Marley"], "Bob Marley", "The Jamaican reggae singer of One Love and Redemption Song made Rastafari and Kingston audible everywhere."),
+    (1, "Madonna", ["Madonna"], "Madonna", "The Michigan-born pop star of Like a Virgin and Like a Prayer spent the 1980s turning music videos into provocations."),
+    (1, "Paul McCartney", ["Paul McCartney", "McCartney"], "Paul McCartney", "The Beatle who wrote Yesterday and Hey Jude, he was the left-handed bassist with the boyish face next to Lennon."),
+    (1, "Cristiano Ronaldo", ["Cristiano Ronaldo", "Ronaldo", "CR7"], "Cristiano Ronaldo", "The Portuguese forward went from Sporting to Manchester United, Real Madrid, and the rest, and is football's other global face beside Messi."),
+    (1, "Serena Williams", ["Serena Williams", "Serena"], "Serena Williams", "She won 23 Grand Slam singles titles and, with her sister Venus, remade what a tennis champion looked like."),
+    (2, "Mao Zedong", ["Mao Zedong", "Mao", "Chairman Mao", "Mao Tse-tung"], "Mao Zedong", "The Chinese Communist Party chairman proclaimed the People's Republic in 1949; his portrait still hangs on Tiananmen."),
+    (2, "Joseph Stalin", ["Joseph Stalin", "Stalin", "Iosif Stalin"], "Joseph Stalin", "The Soviet dictator industrialised the USSR, won the war against Hitler, and ran a terror whose death toll is still argued over."),
+    (2, "Diego Maradona", ["Diego Maradona", "Maradona"], "Diego Maradona", "The Argentine playmaker scored the Hand of God and the Goal of the Century in the same 1986 World Cup quarter-final."),
+    (2, "Bruce Lee", ["Bruce Lee", "Lee"], "Bruce Lee", "The San Francisco-born martial artist of Enter the Dragon made nunchaku and one-inch punches a global language of film."),
+    (2, "Mother Teresa", ["Mother Teresa", "Saint Teresa of Calcutta", "Teresa of Calcutta"], "Mother Teresa", "The Albanian-born nun who founded the Missionaries of Charity in Calcutta was canonised in 2016."),
+    (2, "Dalai Lama", ["Dalai Lama", "Tenzin Gyatso", "14th Dalai Lama"], "14th Dalai Lama", "Tenzin Gyatso, the 14th Dalai Lama, fled Tibet in 1959 and became the world's best-known Buddhist exile."),
+    (2, "Tiger Woods", ["Tiger Woods", "Woods"], "Tiger Woods", "He won the Masters by twelve shots as a 21-year-old and spent a decade as the face of golf, red shirt on Sunday."),
+    (2, "David Beckham", ["David Beckham", "Beckham"], "David Beckham", "Manchester United's right-footed free-kicks, the England captaincy, and a move to LA made him a fashion brand as much as a footballer."),
+    (3, "Jesse Owens", ["Jesse Owens", "Owens"], "Jesse Owens", "At the 1936 Berlin Olympics the American sprinter won four golds and undercut Nazi ideas of Aryan supremacy on their own track."),
+    (3, "Ayrton Senna", ["Ayrton Senna", "Senna"], "Ayrton Senna", "The Brazilian Formula One driver won three world titles and died at Imola in 1994; wet-weather qualifying was his theatre."),
+    (3, "Roger Federer", ["Roger Federer", "Federer"], "Roger Federer", "The Swiss tennis player of the one-handed backhand won 20 Grand Slam singles titles and made elegance look like a tactic."),
+    (3, "Mike Tyson", ["Mike Tyson", "Tyson", "Iron Mike"], "Mike Tyson", "The youngest heavyweight champion, he bit Holyfield's ear and later became as famous for the face tattoo as for the punch."),
+    (4, "Nadia Comăneci", ["Nadia Comăneci", "Nadia Comaneci", "Comăneci"], "Nadia Comăneci", "At the 1976 Montreal Olympics the Romanian gymnast scored the first perfect 10, and the scoreboard had to show 1.00."),
+    (4, "Jonah Lomu", ["Jonah Lomu", "Lomu"], "Jonah Lomu", "The All Black wing who ran through Mike Catt in 1995 made rugby a global television sport; he was 1.96 metres and unstoppable."),
 ]
 
 LANDMARKS: list[tuple[int, str, list[str], str, str]] = [
@@ -132,6 +155,16 @@ LANDMARKS: list[tuple[int, str, list[str], str, str]] = [
     (5, "Leptis Magna", ["Leptis Magna", "Leptis"], "Leptis Magna", "The Roman city on the Libyan coast, birthplace of Septimius Severus, is one of the best-preserved urban plans of the empire."),
     (5, "Palmyra", ["Palmyra", "Tadmur"], "Palmyra", "The caravan city in the Syrian desert, queen Zenobia's capital, is a colonnade of Roman and local gods in the oasis."),
     (5, "Timgad", ["Timgad"], "Timgad", "Trajan's colony in Algeria was laid out as a perfect Roman grid and then abandoned to the sand, theatre and all."),
+    (1, "Grand Canal", ["Grand Canal", "Grand Canal of Venice", "Canal Grande"], "Grand Canal (Venice)", "Venice's main waterway is an S of palaces from the railway station to San Marco; the vaporetti are the buses."),
+    (1, "Trevi Fountain", ["Trevi Fountain", "Fontana di Trevi"], "Trevi Fountain", "Rome's Baroque fountain, with Oceanus in the middle, is where visitors throw a coin to guarantee a return."),
+    (2, "Sydney Harbour Bridge", ["Sydney Harbour Bridge", "Harbour Bridge", "the Coathanger"], "Sydney Harbour Bridge", "The steel arch over Port Jackson opened in 1932 and is the other half of the postcard that already has the Opera House."),
+    (2, "Lincoln Memorial", ["Lincoln Memorial"], "Lincoln Memorial", "The seated marble Lincoln in a Doric temple on the National Mall is where King gave the I Have a Dream speech."),
+    (2, "Pantheon", ["Pantheon", "the Pantheon", "Pantheon of Rome"], "Pantheon, Rome", "Hadrian's Roman temple to all the gods still has the largest unreinforced concrete dome, with an oculus open to the rain."),
+    (3, "Florence Cathedral", ["Florence Cathedral", "Duomo of Florence", "Santa Maria del Fiore", "Brunelleschi's Dome"], "Florence Cathedral", "Brunelleschi’s brick dome still dominates Florence; it was the largest in the world when it was closed in the 1430s."),
+    (3, "Golden Temple", ["Golden Temple", "Harmandir Sahib", "Darbar Sahib"], "Golden Temple", "The Sikh gurdwara in Amritsar sits in a sacred pool, gold leaf above white marble, and feeds thousands in its langar every day."),
+    (4, "Varanasi", ["Varanasi", "Benares", "Kashi"], "Varanasi", "The ghats on the Ganges at Varanasi are Hinduism's great cremation and pilgrimage shore, a city older than the word India."),
+    (5, "Hampi", ["Hampi"], "Hampi", "The ruined capital of Vijayanagara is a boulder landscape of temples and bazaars on the Tungabhadra in Karnataka."),
+    (5, "Pont du Gard", ["Pont du Gard"], "Pont du Gard", "The three-tier Roman aqueduct over the Gardon in Provence is the best-preserved stretch of the Nîmes water supply."),
 ]
 
 ART: list[tuple[int, str, list[str], str, str]] = [
@@ -270,6 +303,10 @@ def extra_people() -> list[dict]:
         "Winston Churchill",
         "Frida Kahlo",
         "Marie Curie",
+        "Abraham Lincoln",
+        "Pelé",
+        "Muhammad Ali",
+        "Usain Bolt",
     ]
     return _cards("People", "Who is this?", "name", "img:person", "image-person", PEOPLE, pool)
 
@@ -309,12 +346,12 @@ def extra_art() -> list[dict]:
 def _check() -> None:
     for name, rows in (("people", PEOPLE), ("landmarks", LANDMARKS), ("art", ART)):
         shipped = list(rows)
-        if len(shipped) != 60:
-            raise SystemExit(f"{name} extras are {len(shipped)}, expected 60")
+        if len(shipped) < 60:
+            raise SystemExit(f"{name} extras are {len(shipped)}, expected at least 60")
         for level in range(1, 6):
             count = sum(1 for row in shipped if row[0] == level)
-            if count != 12:
-                raise SystemExit(f"{name} level {level} has {count}, expected 12")
+            if count < 12:
+                raise SystemExit(f"{name} level {level} has {count}, expected at least 12")
         for row in shipped:
             if len(row[4]) < 40:
                 raise SystemExit(f"thin note: {row[1]}")

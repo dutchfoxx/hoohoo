@@ -316,8 +316,9 @@ def main() -> None:
             for topic in AUDIO_TOPICS:
                 if topics[topic] < 8:
                     raise SystemExit(f"Audio topic {topic} has only {topics[topic]} questions")
-            if cat_diffs[3] < AUDIO_MINIMUM:
-                raise SystemExit(f"Audio has only {cat_diffs[3]} questions at difficulty 3")
+            for level in range(1, MAX_DIFFICULTY + 1):
+                if cat_diffs[level] < 2:
+                    raise SystemExit(f"{category} has only {cat_diffs[level]} questions at difficulty {level}")
         elif len(raw_items) < CATEGORY_MINIMUM:
             raise SystemExit(f"{category} has {len(raw_items)} questions; expected at least {CATEGORY_MINIMUM}")
         if category != "Audio":

@@ -36381,29 +36381,6 @@
     "imageCredit": "Wikimedia Commons"
   },
   {
-    "id": "821bbe5f57f2",
-    "category": "Images",
-    "difficulty": 5,
-    "prompt": "What is this landmark?",
-    "answers": [
-      "Orongo",
-      "Orongo village"
-    ],
-    "choices": [
-      "Orongo",
-      "Anakena",
-      "Ahu Tongariki",
-      "Rano Raraku"
-    ],
-    "kind": "place",
-    "note": "The ceremonial village on Rapa Nui's crater rim was the seat of the birdman cult that succeeded the moai era.",
-    "family": "img:landmark:rapa-nui-orongo",
-    "subtype": "image-landmark",
-    "topic": "Landmarks",
-    "image": "/images/landmarks/rapa-nui-orongo.webp",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
     "id": "c52b24e17d7a",
     "category": "Images",
     "difficulty": 5,
@@ -36424,29 +36401,6 @@
     "subtype": "image-landmark",
     "topic": "Landmarks",
     "image": "/images/landmarks/great-mosque-of-djenné.webp",
-    "imageCredit": "Wikimedia Commons"
-  },
-  {
-    "id": "6ac059dda167",
-    "category": "Images",
-    "difficulty": 5,
-    "prompt": "What is this landmark?",
-    "answers": [
-      "Ahu Tongariki",
-      "Tongariki"
-    ],
-    "choices": [
-      "Ahu Tongariki",
-      "Ahu Akivi",
-      "Anakena",
-      "Rano Raraku"
-    ],
-    "kind": "place",
-    "note": "Fifteen restored moai stand in a line on Rapa Nui's largest ahu, toppled by a tsunami and raised again in the 1990s.",
-    "family": "img:landmark:moai-ahu-tongariki",
-    "subtype": "image-landmark",
-    "topic": "Landmarks",
-    "image": "/images/landmarks/moai-ahu-tongariki.webp",
     "imageCredit": "Wikimedia Commons"
   },
   {
@@ -48626,7 +48580,7 @@
   {
     "id": "4c5e4a401a01",
     "category": "Images",
-    "difficulty": 1,
+    "difficulty": 2,
     "prompt": "Which language is this?",
     "answers": [
       "Portuguese"
@@ -48648,7 +48602,7 @@
   {
     "id": "a5f3ee46c6a9",
     "category": "Images",
-    "difficulty": 1,
+    "difficulty": 2,
     "prompt": "Which language is this?",
     "answers": [
       "Dutch"
@@ -48670,7 +48624,7 @@
   {
     "id": "7de42a2a8107",
     "category": "Images",
-    "difficulty": 1,
+    "difficulty": 4,
     "prompt": "Which language is this?",
     "answers": [
       "Swedish"
@@ -48692,7 +48646,7 @@
   {
     "id": "8134bbfe13c5",
     "category": "Images",
-    "difficulty": 1,
+    "difficulty": 3,
     "prompt": "Which language is this?",
     "answers": [
       "Romanian"
@@ -48736,7 +48690,7 @@
   {
     "id": "5077d07c37d2",
     "category": "Images",
-    "difficulty": 2,
+    "difficulty": 4,
     "prompt": "Which language is this?",
     "answers": [
       "Czech"
@@ -48758,7 +48712,7 @@
   {
     "id": "79f260efc1d6",
     "category": "Images",
-    "difficulty": 2,
+    "difficulty": 3,
     "prompt": "Which language is this?",
     "answers": [
       "Hungarian"
@@ -48802,7 +48756,7 @@
   {
     "id": "ae490a552fd0",
     "category": "Images",
-    "difficulty": 2,
+    "difficulty": 3,
     "prompt": "Which language is this?",
     "answers": [
       "Vietnamese"
@@ -48824,7 +48778,7 @@
   {
     "id": "2a2a4747a4ed",
     "category": "Images",
-    "difficulty": 2,
+    "difficulty": 3,
     "prompt": "Which language is this?",
     "answers": [
       "Indonesian"
@@ -48846,7 +48800,7 @@
   {
     "id": "57e98dad235d",
     "category": "Images",
-    "difficulty": 2,
+    "difficulty": 3,
     "prompt": "Which language is this?",
     "answers": [
       "Filipino",
@@ -48869,7 +48823,7 @@
   {
     "id": "5a49fa74c8c4",
     "category": "Images",
-    "difficulty": 2,
+    "difficulty": 3,
     "prompt": "Which language is this?",
     "answers": [
       "Swahili"
@@ -48891,7 +48845,7 @@
   {
     "id": "62a877f9405a",
     "category": "Images",
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which language is this?",
     "answers": [
       "Russian"
@@ -48913,7 +48867,7 @@
   {
     "id": "7dd142192be0",
     "category": "Images",
-    "difficulty": 3,
+    "difficulty": 4,
     "prompt": "Which language is this?",
     "answers": [
       "Ukrainian"
@@ -48935,7 +48889,7 @@
   {
     "id": "83a043715491",
     "category": "Images",
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which language is this?",
     "answers": [
       "Greek"
@@ -48957,7 +48911,7 @@
   {
     "id": "1d0f50580c5a",
     "category": "Images",
-    "difficulty": 3,
+    "difficulty": 4,
     "prompt": "Which language is this?",
     "answers": [
       "Bulgarian"
@@ -48979,7 +48933,7 @@
   {
     "id": "7f8ab039e9c5",
     "category": "Images",
-    "difficulty": 3,
+    "difficulty": 4,
     "prompt": "Which language is this?",
     "answers": [
       "Serbian"
@@ -49001,7 +48955,7 @@
   {
     "id": "b2df779e83dd",
     "category": "Images",
-    "difficulty": 3,
+    "difficulty": 5,
     "prompt": "Which language is this?",
     "answers": [
       "Belarusian"
@@ -49023,7 +48977,7 @@
   {
     "id": "69d2f7e3760f",
     "category": "Images",
-    "difficulty": 3,
+    "difficulty": 5,
     "prompt": "Which language is this?",
     "answers": [
       "Macedonian"
@@ -49045,7 +48999,7 @@
   {
     "id": "4b645573c069",
     "category": "Images",
-    "difficulty": 3,
+    "difficulty": 4,
     "prompt": "Which language is this?",
     "answers": [
       "Kazakh"
@@ -49067,7 +49021,7 @@
   {
     "id": "03d3a8439df4",
     "category": "Images",
-    "difficulty": 4,
+    "difficulty": 1,
     "prompt": "Which language is this?",
     "answers": [
       "Arabic"
@@ -49089,7 +49043,7 @@
   {
     "id": "967850eb564e",
     "category": "Images",
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which language is this?",
     "answers": [
       "Hebrew"
@@ -49111,7 +49065,7 @@
   {
     "id": "3f2deb9cf8fb",
     "category": "Images",
-    "difficulty": 4,
+    "difficulty": 2,
     "prompt": "Which language is this?",
     "answers": [
       "Hindi"
@@ -49155,7 +49109,7 @@
   {
     "id": "d7c45403b91c",
     "category": "Images",
-    "difficulty": 4,
+    "difficulty": 1,
     "prompt": "Which language is this?",
     "answers": [
       "Korean"
@@ -49177,7 +49131,7 @@
   {
     "id": "a39705d4068b",
     "category": "Images",
-    "difficulty": 4,
+    "difficulty": 1,
     "prompt": "Which language is this?",
     "answers": [
       "Japanese"
@@ -49199,7 +49153,7 @@
   {
     "id": "b00715475863",
     "category": "Images",
-    "difficulty": 4,
+    "difficulty": 1,
     "prompt": "Which language is this?",
     "answers": [
       "Chinese",
@@ -49222,7 +49176,7 @@
   {
     "id": "3368dfa9eb3d",
     "category": "Images",
-    "difficulty": 4,
+    "difficulty": 3,
     "prompt": "Which language is this?",
     "answers": [
       "Armenian"
@@ -49244,7 +49198,7 @@
   {
     "id": "54d9dc426b50",
     "category": "Images",
-    "difficulty": 5,
+    "difficulty": 3,
     "prompt": "Which language is this?",
     "answers": [
       "Georgian"
@@ -49400,7 +49354,7 @@
   {
     "id": "1b056dfd1f1c",
     "category": "Images",
-    "difficulty": 5,
+    "difficulty": 4,
     "prompt": "Which language is this?",
     "answers": [
       "Mongolian"
@@ -49418,6 +49372,756 @@
     "topic": "Languages",
     "image": "/images/languages/mongolian.webp",
     "imageCredit": "Phrase rendered for Who’s the hoohoo?"
+  },
+  {
+    "id": "d43e6384eee2",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "George Washington",
+      "Washington"
+    ],
+    "choices": [
+      "George Washington",
+      "Julius Caesar",
+      "Diego Maradona",
+      "Mother Teresa"
+    ],
+    "kind": "name",
+    "note": "The Virginia planter commanded the Continental Army and became the first president of the United States.",
+    "family": "img:person:george-washington",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/george-washington.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "41832ad135e2",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Steve Jobs",
+      "Jobs"
+    ],
+    "choices": [
+      "Steve Jobs",
+      "Muhammad Ali",
+      "Abraham Lincoln",
+      "Confucius"
+    ],
+    "kind": "name",
+    "note": "He co-founded Apple, was pushed out, came back, and turned the iPhone into the object that ate the music player and the camera.",
+    "family": "img:person:steve-jobs",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/steve-jobs.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "8adf0b6b112a",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Michael Jordan",
+      "Jordan",
+      "MJ"
+    ],
+    "choices": [
+      "Michael Jordan",
+      "Harriet Tubman",
+      "Horatio Nelson",
+      "Tiger Woods"
+    ],
+    "kind": "name",
+    "note": "The Chicago Bulls shooting guard won six NBA titles and made the silhouette of a dunk into a shoe logo.",
+    "family": "img:person:michael-jordan",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/michael-jordan.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "140c4ded06bd",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Lionel Messi",
+      "Messi",
+      "Leo Messi"
+    ],
+    "choices": [
+      "Lionel Messi",
+      "David Beckham",
+      "Nelson Mandela",
+      "Amelia Earhart"
+    ],
+    "kind": "name",
+    "note": "The Rosario forward spent most of his career at Barcelona, won the World Cup with Argentina in 2022, and is the all-time Ballon d'Or leader.",
+    "family": "img:person:lionel-messi",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/lionel-messi.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "7046f6523966",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Bob Marley",
+      "Marley"
+    ],
+    "choices": [
+      "Bob Marley",
+      "Rumi",
+      "Anne Frank",
+      "George Orwell"
+    ],
+    "kind": "name",
+    "note": "The Jamaican reggae singer of One Love and Redemption Song made Rastafari and Kingston audible everywhere.",
+    "family": "img:person:bob-marley",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/bob-marley.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "8e395f224516",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Madonna"
+    ],
+    "choices": [
+      "Madonna",
+      "Florence Nightingale",
+      "Diego Maradona",
+      "Abraham Lincoln"
+    ],
+    "kind": "name",
+    "note": "The Michigan-born pop star of Like a Virgin and Like a Prayer spent the 1980s turning music videos into provocations.",
+    "family": "img:person:madonna",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/madonna.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "c89e4cecf932",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Paul McCartney",
+      "McCartney"
+    ],
+    "choices": [
+      "Paul McCartney",
+      "Charles de Gaulle",
+      "Genghis Khan",
+      "Michael Jackson"
+    ],
+    "kind": "name",
+    "note": "The Beatle who wrote Yesterday and Hey Jude, he was the left-handed bassist with the boyish face next to Lennon.",
+    "family": "img:person:paul-mccartney",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/paul-mccartney.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "a64d52fb8868",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Cristiano Ronaldo",
+      "Ronaldo",
+      "CR7"
+    ],
+    "choices": [
+      "Cristiano Ronaldo",
+      "Oscar Wilde",
+      "Frida Kahlo",
+      "George Orwell"
+    ],
+    "kind": "name",
+    "note": "The Portuguese forward went from Sporting to Manchester United, Real Madrid, and the rest, and is football's other global face beside Messi.",
+    "family": "img:person:cristiano-ronaldo",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/cristiano-ronaldo.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "dce78a2b5f42",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Who is this?",
+    "answers": [
+      "Serena Williams",
+      "Serena"
+    ],
+    "choices": [
+      "Serena Williams",
+      "David Beckham",
+      "Mansa Musa",
+      "Ibn Battuta"
+    ],
+    "kind": "name",
+    "note": "She won 23 Grand Slam singles titles and, with her sister Venus, remade what a tennis champion looked like.",
+    "family": "img:person:serena-williams",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/serena-williams.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "40657c05dff0",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Mao Zedong",
+      "Mao",
+      "Chairman Mao",
+      "Mao Tse-tung"
+    ],
+    "choices": [
+      "Mao Zedong",
+      "Bob Marley",
+      "Ibn Battuta",
+      "Rumi"
+    ],
+    "kind": "name",
+    "note": "The Chinese Communist Party chairman proclaimed the People's Republic in 1949; his portrait still hangs on Tiananmen.",
+    "family": "img:person:mao-zedong",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/mao-zedong.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "7294360c5d70",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Joseph Stalin",
+      "Stalin",
+      "Iosif Stalin"
+    ],
+    "choices": [
+      "Joseph Stalin",
+      "Marco Polo",
+      "Walt Disney",
+      "Oscar Wilde"
+    ],
+    "kind": "name",
+    "note": "The Soviet dictator industrialised the USSR, won the war against Hitler, and ran a terror whose death toll is still argued over.",
+    "family": "img:person:joseph-stalin",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/joseph-stalin.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "a82a26c9a756",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Diego Maradona",
+      "Maradona"
+    ],
+    "choices": [
+      "Diego Maradona",
+      "Virginia Woolf",
+      "George Orwell",
+      "Marilyn Monroe"
+    ],
+    "kind": "name",
+    "note": "The Argentine playmaker scored the Hand of God and the Goal of the Century in the same 1986 World Cup quarter-final.",
+    "family": "img:person:diego-maradona",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/diego-maradona.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "458f3ce3668f",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Bruce Lee",
+      "Lee"
+    ],
+    "choices": [
+      "Bruce Lee",
+      "Angela Merkel",
+      "Vincent van Gogh",
+      "Vladimir Lenin"
+    ],
+    "kind": "name",
+    "note": "The San Francisco-born martial artist of Enter the Dragon made nunchaku and one-inch punches a global language of film.",
+    "family": "img:person:bruce-lee",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/bruce-lee.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "522223f8786d",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Mother Teresa",
+      "Saint Teresa of Calcutta",
+      "Teresa of Calcutta"
+    ],
+    "choices": [
+      "Mother Teresa",
+      "Homer",
+      "Florence Nightingale",
+      "Roger Federer"
+    ],
+    "kind": "name",
+    "note": "The Albanian-born nun who founded the Missionaries of Charity in Calcutta was canonised in 2016.",
+    "family": "img:person:mother-teresa",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/mother-teresa.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "2aec1b6bfde8",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Dalai Lama",
+      "Tenzin Gyatso",
+      "14th Dalai Lama"
+    ],
+    "choices": [
+      "Dalai Lama",
+      "Emmeline Pankhurst",
+      "Ayrton Senna",
+      "Queen Victoria"
+    ],
+    "kind": "name",
+    "note": "Tenzin Gyatso, the 14th Dalai Lama, fled Tibet in 1959 and became the world's best-known Buddhist exile.",
+    "family": "img:person:dalai-lama",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/dalai-lama.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "39c4be50d876",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "Tiger Woods",
+      "Woods"
+    ],
+    "choices": [
+      "Tiger Woods",
+      "Julius Caesar",
+      "Harriet Tubman",
+      "Abraham Lincoln"
+    ],
+    "kind": "name",
+    "note": "He won the Masters by twelve shots as a 21-year-old and spent a decade as the face of golf, red shirt on Sunday.",
+    "family": "img:person:tiger-woods",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/tiger-woods.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "d272a7ac9f1e",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Who is this?",
+    "answers": [
+      "David Beckham",
+      "Beckham"
+    ],
+    "choices": [
+      "David Beckham",
+      "Michael Jordan",
+      "Virginia Woolf",
+      "Nelson Mandela"
+    ],
+    "kind": "name",
+    "note": "Manchester United's right-footed free-kicks, the England captaincy, and a move to LA made him a fashion brand as much as a footballer.",
+    "family": "img:person:david-beckham",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/david-beckham.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "97173dc6ed71",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Jesse Owens",
+      "Owens"
+    ],
+    "choices": [
+      "Jesse Owens",
+      "Napoleon",
+      "Albert Einstein",
+      "Rumi"
+    ],
+    "kind": "name",
+    "note": "At the 1936 Berlin Olympics the American sprinter won four golds and undercut Nazi ideas of Aryan supremacy on their own track.",
+    "family": "img:person:jesse-owens",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/jesse-owens.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "6526f407c4cf",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Ayrton Senna",
+      "Senna"
+    ],
+    "choices": [
+      "Ayrton Senna",
+      "Nelson Mandela",
+      "Jesse Owens",
+      "Al-Khwarizmi"
+    ],
+    "kind": "name",
+    "note": "The Brazilian Formula One driver won three world titles and died at Imola in 1994; wet-weather qualifying was his theatre.",
+    "family": "img:person:ayrton-senna",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/ayrton-senna.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "a3165631fd52",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Roger Federer",
+      "Federer"
+    ],
+    "choices": [
+      "Roger Federer",
+      "Napoleon",
+      "Homer",
+      "Marie Antoinette"
+    ],
+    "kind": "name",
+    "note": "The Swiss tennis player of the one-handed backhand won 20 Grand Slam singles titles and made elegance look like a tactic.",
+    "family": "img:person:roger-federer",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/roger-federer.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "52f7a755130f",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "Who is this?",
+    "answers": [
+      "Mike Tyson",
+      "Tyson",
+      "Iron Mike"
+    ],
+    "choices": [
+      "Mike Tyson",
+      "Marie Curie",
+      "Virginia Woolf",
+      "Serena Williams"
+    ],
+    "kind": "name",
+    "note": "The youngest heavyweight champion, he bit Holyfield's ear and later became as famous for the face tattoo as for the punch.",
+    "family": "img:person:mike-tyson",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/mike-tyson.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "9712acb4e271",
+    "category": "Images",
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "Nadia Comăneci",
+      "Nadia Comaneci",
+      "Comăneci"
+    ],
+    "choices": [
+      "Nadia Comăneci",
+      "Galileo Galilei",
+      "Confucius",
+      "Julius Caesar"
+    ],
+    "kind": "name",
+    "note": "At the 1976 Montreal Olympics the Romanian gymnast scored the first perfect 10, and the scoreboard had to show 1.00.",
+    "family": "img:person:nadia-comăneci",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/nadia-comăneci.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "3abfc10689c8",
+    "category": "Images",
+    "difficulty": 4,
+    "prompt": "Who is this?",
+    "answers": [
+      "Jonah Lomu",
+      "Lomu"
+    ],
+    "choices": [
+      "Jonah Lomu",
+      "Homer",
+      "Alexander the Great",
+      "Cleopatra"
+    ],
+    "kind": "name",
+    "note": "The All Black wing who ran through Mike Catt in 1995 made rugby a global television sport; he was 1.96 metres and unstoppable.",
+    "family": "img:person:jonah-lomu",
+    "subtype": "image-person",
+    "topic": "People",
+    "image": "/images/people/jonah-lomu.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "317d14db3954",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Grand Canal",
+      "Grand Canal of Venice",
+      "Canal Grande"
+    ],
+    "choices": [
+      "Grand Canal",
+      "Pompeii",
+      "Stonehenge",
+      "Winter Palace"
+    ],
+    "kind": "place",
+    "note": "Venice's main waterway is an S of palaces from the railway station to San Marco; the vaporetti are the buses.",
+    "family": "img:landmark:grand-canal",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "image": "/images/landmarks/grand-canal.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "113a83b7955b",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Trevi Fountain",
+      "Fontana di Trevi"
+    ],
+    "choices": [
+      "Trevi Fountain",
+      "Grand Canyon",
+      "Stari Most",
+      "Kilimanjaro"
+    ],
+    "kind": "place",
+    "note": "Rome's Baroque fountain, with Oceanus in the middle, is where visitors throw a coin to guarantee a return.",
+    "family": "img:landmark:trevi-fountain",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "image": "/images/landmarks/trevi-fountain.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "776b94bbc87a",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Sydney Harbour Bridge",
+      "Harbour Bridge",
+      "the Coathanger"
+    ],
+    "choices": [
+      "Sydney Harbour Bridge",
+      "Mount Everest",
+      "Brandenburg Gate",
+      "St. Peter's Basilica"
+    ],
+    "kind": "place",
+    "note": "The steel arch over Port Jackson opened in 1932 and is the other half of the postcard that already has the Opera House.",
+    "family": "img:landmark:sydney-harbour-bridge",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "image": "/images/landmarks/sydney-harbour-bridge.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "3c1da3bb0d68",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Lincoln Memorial"
+    ],
+    "choices": [
+      "Lincoln Memorial",
+      "Notre-Dame",
+      "Timbuktu",
+      "Ajanta Caves"
+    ],
+    "kind": "place",
+    "note": "The seated marble Lincoln in a Doric temple on the National Mall is where King gave the I Have a Dream speech.",
+    "family": "img:landmark:lincoln-memorial",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "image": "/images/landmarks/lincoln-memorial.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "adbe831ca6b6",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Pantheon",
+      "the Pantheon",
+      "Pantheon of Rome"
+    ],
+    "choices": [
+      "Pantheon",
+      "Sydney Opera House",
+      "St. Peter's Basilica",
+      "Victoria Falls"
+    ],
+    "kind": "place",
+    "note": "Hadrian's Roman temple to all the gods still has the largest unreinforced concrete dome, with an oculus open to the rain.",
+    "family": "img:landmark:pantheon",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "image": "/images/landmarks/pantheon.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "2f4d7fe81f58",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Florence Cathedral",
+      "Duomo of Florence",
+      "Santa Maria del Fiore",
+      "Brunelleschi's Dome"
+    ],
+    "choices": [
+      "Florence Cathedral",
+      "Prambanan",
+      "Shore Temple",
+      "Ephesus"
+    ],
+    "kind": "place",
+    "note": "Brunelleschi’s brick dome still dominates Florence; it was the largest in the world when it was closed in the 1430s.",
+    "family": "img:landmark:florence-cathedral",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "image": "/images/landmarks/florence-cathedral.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "157159fae3f2",
+    "category": "Images",
+    "difficulty": 3,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Golden Temple",
+      "Harmandir Sahib",
+      "Darbar Sahib"
+    ],
+    "choices": [
+      "Golden Temple",
+      "Ephesus",
+      "Sydney Opera House",
+      "Timgad"
+    ],
+    "kind": "place",
+    "note": "The Sikh gurdwara in Amritsar sits in a sacred pool, gold leaf above white marble, and feeds thousands in its langar every day.",
+    "family": "img:landmark:golden-temple",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "image": "/images/landmarks/golden-temple.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "060e21670b9e",
+    "category": "Images",
+    "difficulty": 4,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Varanasi",
+      "Benares",
+      "Kashi"
+    ],
+    "choices": [
+      "Varanasi",
+      "Terracotta Army",
+      "Grand Canyon",
+      "Ephesus"
+    ],
+    "kind": "place",
+    "note": "The ghats on the Ganges at Varanasi are Hinduism's great cremation and pilgrimage shore, a city older than the word India.",
+    "family": "img:landmark:varanasi",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "image": "/images/landmarks/varanasi.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "c16cdc6a25e4",
+    "category": "Images",
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Hampi"
+    ],
+    "choices": [
+      "Hampi",
+      "Burj Khalifa",
+      "Eiffel Tower",
+      "Terracotta Army"
+    ],
+    "kind": "place",
+    "note": "The ruined capital of Vijayanagara is a boulder landscape of temples and bazaars on the Tungabhadra in Karnataka.",
+    "family": "img:landmark:hampi",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "image": "/images/landmarks/hampi.webp",
+    "imageCredit": "Wikimedia Commons"
   },
   {
     "id": "5c2f856bfa04",
@@ -49650,6 +50354,100 @@
     "imageCredit": "Wikimedia Commons"
   },
   {
+    "id": "8aed5fe6dc3e",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Rhinoceros",
+      "Rhino",
+      "White rhinoceros"
+    ],
+    "choices": [
+      "Rhinoceros",
+      "Hippopotamus",
+      "Elephant",
+      "Tapir"
+    ],
+    "kind": "text",
+    "note": "The name means nose-horn; a white rhino's square lip is for grazing, and the horn is keratin, the same stuff as hoof and nail.",
+    "family": "img:animal:rhinoceros",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/rhinoceros.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "7a538f1937e2",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Leopard"
+    ],
+    "choices": [
+      "Leopard",
+      "Cheetah",
+      "Jaguar",
+      "Lion"
+    ],
+    "kind": "text",
+    "note": "A spotted big cat that hauls kills into trees; rosettes, not solid spots, and a more powerful build than a cheetah.",
+    "family": "img:animal:leopard",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/leopard.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "ce5986b428bd",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Great white shark",
+      "Great white",
+      "White shark"
+    ],
+    "choices": [
+      "Great white shark",
+      "Tiger shark",
+      "Orca",
+      "Hammerhead shark"
+    ],
+    "kind": "text",
+    "note": "The largest predatory fish; it often inspects a surfboard from below and can smell blood at vanishingly small concentrations.",
+    "family": "img:animal:great-white-shark",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/great-white-shark.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "a6e5d316dde5",
+    "category": "Images",
+    "difficulty": 1,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Camel",
+      "Dromedary",
+      "Dromedary camel"
+    ],
+    "choices": [
+      "Camel",
+      "Llama",
+      "Alpaca",
+      "Guanaco"
+    ],
+    "kind": "text",
+    "note": "The one-hump working camel of the Sahara and Arabia; the hump is fat, not water, and it can drink a hundred litres at a go.",
+    "family": "img:animal:camel",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/camel.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
     "id": "1011cff7b4fe",
     "category": "Images",
     "difficulty": 2,
@@ -49878,6 +50676,100 @@
     "subtype": "image-animal",
     "topic": "Animals",
     "image": "/images/animals/peacock.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "97b140bc946e",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Orangutan",
+      "Orang-utan",
+      "Bornean orangutan"
+    ],
+    "choices": [
+      "Orangutan",
+      "Gorilla",
+      "Chimpanzee",
+      "Gibbon"
+    ],
+    "kind": "text",
+    "note": "The name means person of the forest; orangutans are Asian great apes, long-armed, and the males grow cheek flanges.",
+    "family": "img:animal:orangutan",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/orangutan.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "073fc75ec2a8",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Wolf",
+      "Grey wolf",
+      "Gray wolf"
+    ],
+    "choices": [
+      "Wolf",
+      "Coyote",
+      "Dingo",
+      "Jackal"
+    ],
+    "kind": "text",
+    "note": "The ancestor of the domestic dog; grey wolves hunt in packs and still range from Alaska to the Arabian desert.",
+    "family": "img:animal:wolf",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/wolf.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "caaa93bc7c75",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Blue whale"
+    ],
+    "choices": [
+      "Blue whale",
+      "Humpback whale",
+      "Sperm whale",
+      "Orca"
+    ],
+    "kind": "text",
+    "note": "The largest animal that has ever lived; a blue whale's tongue weighs as much as an elephant, and it feeds on krill.",
+    "family": "img:animal:blue-whale",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/blue-whale.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "e94a15c9b2ad",
+    "category": "Images",
+    "difficulty": 2,
+    "prompt": "Which animal is this?",
+    "answers": [
+      "Sea turtle",
+      "Green sea turtle",
+      "Turtle"
+    ],
+    "choices": [
+      "Sea turtle",
+      "Tortoise",
+      "Terrapin",
+      "Seal"
+    ],
+    "kind": "text",
+    "note": "A marine turtle that grazes seagrass; adults return to natal beaches to nest, and the shell is fused to the spine.",
+    "family": "img:animal:sea-turtle",
+    "subtype": "image-animal",
+    "topic": "Animals",
+    "image": "/images/animals/sea-turtle.webp",
     "imageCredit": "Wikimedia Commons"
   },
   {
@@ -50561,6 +51453,28 @@
     "subtype": "image-animal",
     "topic": "Animals",
     "image": "/images/animals/pink-fairy-armadillo.webp",
+    "imageCredit": "Wikimedia Commons"
+  },
+  {
+    "id": "ee44cc54e40c",
+    "category": "Images",
+    "difficulty": 5,
+    "prompt": "What is this landmark?",
+    "answers": [
+      "Pont du Gard"
+    ],
+    "choices": [
+      "Pont du Gard",
+      "Colosseum",
+      "Niagara Falls",
+      "Notre-Dame"
+    ],
+    "kind": "place",
+    "note": "The three-tier Roman aqueduct over the Gardon in Provence is the best-preserved stretch of the Nîmes water supply.",
+    "family": "img:landmark:pont-du-gard",
+    "subtype": "image-landmark",
+    "topic": "Landmarks",
+    "image": "/images/landmarks/pont-du-gard.webp",
     "imageCredit": "Wikimedia Commons"
   },
   {
@@ -76621,7 +77535,7 @@
   {
     "id": "35ed436ef698",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 1,
     "prompt": "Which language is this?",
     "answers": [
       "French",
@@ -76644,7 +77558,7 @@
   {
     "id": "aafc1853d5a5",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 1,
     "prompt": "Which language is this?",
     "answers": [
       "Spanish",
@@ -76668,7 +77582,7 @@
   {
     "id": "f5f4b9319d34",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 1,
     "prompt": "Which language is this?",
     "answers": [
       "Italian",
@@ -76691,7 +77605,7 @@
   {
     "id": "4ae6e47b5693",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which language is this?",
     "answers": [
       "Portuguese",
@@ -76714,7 +77628,7 @@
   {
     "id": "241a6a2c7c75",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 4,
     "prompt": "Which language is this?",
     "answers": [
       "Catalan",
@@ -76760,7 +77674,7 @@
   {
     "id": "9642d8ed34ea",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 4,
     "prompt": "Which language is this?",
     "answers": [
       "Danish",
@@ -76783,7 +77697,7 @@
   {
     "id": "c32ec1f7c399",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 4,
     "prompt": "Which language is this?",
     "answers": [
       "Norwegian",
@@ -76806,7 +77720,7 @@
   {
     "id": "1620ad51f1a7",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 4,
     "prompt": "Which language is this?",
     "answers": [
       "Swedish",
@@ -76829,7 +77743,7 @@
   {
     "id": "2dc82ed82d72",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which language is this?",
     "answers": [
       "Dutch",
@@ -76852,7 +77766,7 @@
   {
     "id": "871377924cce",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 1,
     "prompt": "Which language is this?",
     "answers": [
       "German",
@@ -76875,7 +77789,7 @@
   {
     "id": "0baed8fb5e40",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 5,
     "prompt": "Which language is this?",
     "answers": [
       "Afrikaans"
@@ -76897,7 +77811,7 @@
   {
     "id": "d2184ee6928d",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 5,
     "prompt": "Which language is this?",
     "answers": [
       "Luxembourgish",
@@ -76920,7 +77834,7 @@
   {
     "id": "74c18e4cf4a0",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which language is this?",
     "answers": [
       "Polish",
@@ -76943,7 +77857,7 @@
   {
     "id": "b15551cab4a7",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 1,
     "prompt": "Which language is this?",
     "answers": [
       "Russian",
@@ -76966,7 +77880,7 @@
   {
     "id": "26a435905940",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 5,
     "prompt": "Which language is this?",
     "answers": [
       "Bulgarian"
@@ -76988,7 +77902,7 @@
   {
     "id": "471cddc26cd9",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 5,
     "prompt": "Which language is this?",
     "answers": [
       "Serbian or Croatian",
@@ -77014,7 +77928,7 @@
   {
     "id": "e96f62e2df98",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 4,
     "prompt": "Which language is this?",
     "answers": [
       "Czech or Slovak",
@@ -77038,7 +77952,7 @@
   {
     "id": "f9edd1f3484c",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 1,
     "prompt": "Which language is this?",
     "answers": [
       "Chinese",
@@ -77063,7 +77977,7 @@
   {
     "id": "95b799cfbc9b",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 1,
     "prompt": "Which language is this?",
     "answers": [
       "Japanese",
@@ -77086,7 +78000,7 @@
   {
     "id": "1931a5d71479",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 1,
     "prompt": "Which language is this?",
     "answers": [
       "Korean",
@@ -77109,7 +78023,7 @@
   {
     "id": "05a1e649195e",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which language is this?",
     "answers": [
       "Vietnamese",
@@ -77154,7 +78068,7 @@
   {
     "id": "f8ef66135f6c",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 5,
     "prompt": "Which language is this?",
     "answers": [
       "Burmese",
@@ -77200,7 +78114,7 @@
   {
     "id": "5aa56eca0e25",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 4,
     "prompt": "Which language is this?",
     "answers": [
       "Estonian",
@@ -77246,7 +78160,7 @@
   {
     "id": "2e1b31a6932d",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which language is this?",
     "answers": [
       "Turkish",
@@ -77269,7 +78183,7 @@
   {
     "id": "d274f32f2c53",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 5,
     "prompt": "Which language is this?",
     "answers": [
       "Kazakh",
@@ -77292,7 +78206,7 @@
   {
     "id": "0617c4c879fb",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 1,
     "prompt": "Which language is this?",
     "answers": [
       "Arabic",
@@ -77315,7 +78229,7 @@
   {
     "id": "437afa0edb95",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which language is this?",
     "answers": [
       "Hebrew"
@@ -77360,7 +78274,7 @@
   {
     "id": "be7d1ec5afac",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which language is this?",
     "answers": [
       "Hindi"
@@ -77382,7 +78296,7 @@
   {
     "id": "47e56ac8a439",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 5,
     "prompt": "Which language is this?",
     "answers": [
       "Bengali",
@@ -77427,7 +78341,7 @@
   {
     "id": "39f0dc83c4de",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which language is this?",
     "answers": [
       "Greek",
@@ -77450,7 +78364,7 @@
   {
     "id": "37098ee95bd9",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 4,
     "prompt": "Which language is this?",
     "answers": [
       "Latvian",
@@ -77473,7 +78387,7 @@
   {
     "id": "fdd2be0fe8c9",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 4,
     "prompt": "Which language is this?",
     "answers": [
       "Lithuanian",
@@ -77545,7 +78459,7 @@
   {
     "id": "928b31235b81",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 2,
     "prompt": "Which language is this?",
     "answers": [
       "Swahili",
@@ -77568,7 +78482,7 @@
   {
     "id": "1f64263c33c3",
     "category": "Audio",
-    "difficulty": 3,
+    "difficulty": 5,
     "prompt": "Which language is this?",
     "answers": [
       "Georgian",

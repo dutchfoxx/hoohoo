@@ -210,6 +210,11 @@ export function difficultyLabel(level: number): string {
   return `Level ${clamped}`;
 }
 
+/** Images/Audio › Languages hide the stake so the level cannot leak the answer. */
+export function hidesStake(question: { topic?: string } | null | undefined): boolean {
+  return question?.topic === "Languages";
+}
+
 export function subjectLine(question: Pick<Question, "category" | "topic"> | { category: string; topic?: string }): string {
   if (
     (question.category === "Maps" ||
