@@ -1531,7 +1531,7 @@ function Start({
         <hr className="mt-4 border-paper-edge" />
 
         <TopicSection
-          title="Subjects"
+          title="General Knowledge"
           items={GENERAL_CATEGORIES}
           selected={GENERAL_CATEGORIES.filter((category) => settings.categories.includes(category))}
           icons={CATEGORY_ICONS}
