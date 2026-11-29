@@ -6,7 +6,8 @@ export async function POST() {
   try {
     const room = await createRoom();
     return Response.json(room);
-  } catch {
+  } catch (error) {
+    console.error("POST /api/room:", error);
     return Response.json({ error: "Could not open a table." }, { status: 500 });
   }
 }

@@ -7,16 +7,29 @@ export type Table = {
   joinUrl: string;
 };
 
+function friendlyApiError(response: Response, error?: string): string {
+  if (error === "sign_in_required") {
+    return "Sign in to Cursor to host a multiplayer table.";
+  }
+  if (error) return error;
+  if (response.status === 401) return "Sign in to Cursor to host a multiplayer table.";
+  return "The table did not answer.";
+}
+
 async function readJson<T>(response: Response): Promise<T> {
   const body = (await response.json().catch(() => ({}))) as T & { error?: string };
   if (!response.ok) {
-    throw new Error(body.error || "The table did not answer.");
+    throw new Error(friendlyApiError(response, body.error));
   }
   return body;
 }
 
 export async function openTable(): Promise<Table> {
-  const response = await fetch("/api/room", { method: "POST", cache: "no-store" });
+  const response = await fetch("/api/room", {
+    method: "POST",
+    cache: "no-store",
+    credentials: "same-origin",
+  });
   const data = await readJson<{ code: string; hostSecret: string }>(response);
   const code = normalizeRoomCode(data.code);
   if (!code || !data.hostSecret) throw new Error("Could not open a table.");
@@ -31,6 +44,7 @@ export async function postRoom(code: string, body: WireMessage & { hostSecret?: 
   const response = await fetch(`/api/room/${code}`, {
     method: "POST",
     cache: "no-store",
+    credentials: "same-origin",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(body),
   });
@@ -40,6 +54,7 @@ export async function postRoom(code: string, body: WireMessage & { hostSecret?: 
 export async function fetchAnswers(code: string, hostSecret: string) {
   const response = await fetch(`/api/room/${code}?answers=1&secret=${encodeURIComponent(hostSecret)}`, {
     cache: "no-store",
+    credentials: "same-origin",
   });
   const data = await readJson<{
     phase?: RoomPhase;
