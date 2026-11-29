@@ -1,14 +1,13 @@
 #!/usr/bin/env node
 import { createHash } from "node:crypto";
-import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
-import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
+import { copyFileSync, existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { join } from "node:path";
+import { mapsDirs, repoRoot } from "./maps-paths.mjs";
 
-const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const tarPath = join(root, "scripts", "maps.tar.gz");
+const root = repoRoot();
+const paths = mapsDirs(root);
 const pinPath = join(root, "scripts", "maps-assets-pin.txt");
 const DEFAULT_GIT = "https://origin.cursor.com/git/xavier-bertrandias/the-snug.git";
-const PENDING_MARKER = join(root, "public", "maps", ".unpack-pending");
 
 function parsePin(text) {
   const pin = {
@@ -77,8 +76,9 @@ function verifyAndWrite(buf, expectedSha, expectedSize) {
   if (expectedSize > 0 && buf.length !== expectedSize) {
     throw new Error(`maps.tar.gz size mismatch (got ${buf.length}, expected ${expectedSize})`);
   }
-  writeFileSync(tarPath, buf);
-  if (existsSync(PENDING_MARKER)) rmSync(PENDING_MARKER);
+  mkdirSync(paths.dataDir, { recursive: true });
+  writeFileSync(paths.tarPath, buf);
+  if (existsSync(paths.pendingMarker)) rmSync(paths.pendingMarker);
 }
 
 async function downloadUrl(url, pin) {
@@ -100,7 +100,7 @@ async function cloneViaIsomorphicGit(pin) {
     import("isomorphic-git/http/node"),
   ]);
   const fs = await import("node:fs");
-  const scratch = join(root, ".cache", "maps-tar-fetch");
+  const scratch = join(paths.dataDir, "maps-tar-fetch");
   rmSync(scratch, { recursive: true, force: true });
   mkdirSync(scratch, { recursive: true });
   try {
@@ -126,14 +126,19 @@ async function cloneViaIsomorphicGit(pin) {
 }
 
 async function fetchMapsTar(pin) {
+  const { tarPath, legacyTarPath } = paths;
   if (existsSync(tarPath)) return;
+  if (existsSync(legacyTarPath)) {
+    mkdirSync(paths.dataDir, { recursive: true });
+    copyFileSync(legacyTarPath, tarPath);
+    return;
+  }
   const errors = [];
   const token = readToken();
   const mapUrl = process.env.MAPS_TAR_URL?.trim();
   const pinUrl = pin.url.trim();
 
   const attempts = [];
-  if (token) attempts.push(() => cloneViaIsomorphicGit(pin));
   if (mapUrl && looksLikeArchiveUrl(mapUrl)) {
     attempts.push(() => downloadUrl(mapUrl, pin));
   } else if (mapUrl) {
@@ -142,6 +147,7 @@ async function fetchMapsTar(pin) {
   if (pinUrl && looksLikeArchiveUrl(pinUrl)) {
     attempts.push(() => downloadUrl(pinUrl, pin));
   }
+  if (token) attempts.push(() => cloneViaIsomorphicGit(pin));
 
   for (const attempt of attempts) {
     try {
@@ -154,8 +160,8 @@ async function fetchMapsTar(pin) {
 
   throw new Error(
     [
-      "Could not fetch scripts/maps.tar.gz.",
-      "Build: stub maps were used; production unpacks on server start when secrets are available.",
+      "Could not fetch maps.tar.gz.",
+      "Set MAPS_TAR_URL to a direct .tar.gz URL, or ORIGIN_ACCESS_TOKEN for the maps-assets tag.",
       ...errors.map((line) => `- ${line}`),
     ].join("\n"),
   );
@@ -163,7 +169,6 @@ async function fetchMapsTar(pin) {
 
 export function mapsBuildMayStub() {
   if (process.env.MAPS_FETCH_REQUIRED === "1") return false;
-  // `prebuild` runs before `next build`, so CI / NEXT_PHASE are often unset on publish hosts.
   if (process.env.npm_lifecycle_event === "prebuild") return true;
   return (
     process.env.NEXT_PHASE === "phase-production-build" ||
@@ -173,12 +178,13 @@ export function mapsBuildMayStub() {
 }
 
 export function stubMapsForBuild() {
-  const out = join(root, "public", "maps");
-  mkdirSync(out, { recursive: true });
-  writeFileSync(PENDING_MARKER, "pending\n", "utf8");
-  if (!existsSync(join(out, "placeholder.svg"))) {
+  const { publicMapsDir, mapsDir, pendingMarker, publicPlaceholder } = paths;
+  mkdirSync(publicMapsDir, { recursive: true });
+  mkdirSync(mapsDir, { recursive: true });
+  writeFileSync(pendingMarker, "pending\n", "utf8");
+  if (!existsSync(publicPlaceholder)) {
     writeFileSync(
-      join(out, "placeholder.svg"),
+      publicPlaceholder,
       '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1 1"/>',
       "utf8",
     );
@@ -208,13 +214,23 @@ function assertMapsTarSafe(archivePath, execFileSync) {
   }
 }
 
+async function extractTarArchive(archivePath, dest, execFileSync) {
+  mkdirSync(dest, { recursive: true });
+  try {
+    const { execSync } = await import("node:child_process");
+    execSync(`tar -xzf "${archivePath}" -C "${dest}"`, { stdio: "pipe" });
+  } catch {
+    const { extract } = await import("tar");
+    await extract({ file: archivePath, cwd: dest });
+  }
+}
+
 export async function ensureMapsUnpacked() {
-  const { execFileSync, execSync } = await import("node:child_process");
-  const out = join(root, "public", "maps");
+  const { execFileSync } = await import("node:child_process");
+  const out = paths.mapsDir;
   await ensureMapsTar();
-  if (!existsSync(tarPath)) return;
-  assertMapsTarSafe(tarPath, execFileSync);
-  mkdirSync(out, { recursive: true });
-  execSync(`tar -xzf "${tarPath}" -C "${out}"`, { stdio: "inherit" });
-  if (existsSync(PENDING_MARKER)) rmSync(PENDING_MARKER);
+  if (!existsSync(paths.tarPath)) return;
+  assertMapsTarSafe(paths.tarPath, execFileSync);
+  await extractTarArchive(paths.tarPath, out, execFileSync);
+  if (existsSync(paths.pendingMarker)) rmSync(paths.pendingMarker);
 }

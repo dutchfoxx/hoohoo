@@ -1,14 +1,14 @@
 import { existsSync } from "node:fs";
 import { readFile } from "node:fs/promises";
 import { join } from "node:path";
-import { ensureMapsReady } from "@/lib/maps-ready";
+import { ensureMapsReady, mapsStorageDir } from "@/lib/maps-ready";
 
 function mapFilePath(segments: string[]): string | null {
   if (segments.length !== 1) return null;
   const name = segments[0] ?? "";
   if (!/^[\w.-]+\.svg$/i.test(name) || name.includes("..")) return null;
   if (name.includes("/") || name.includes("\\")) return null;
-  return join(process.cwd(), "public", "maps", name);
+  return join(mapsStorageDir(), name);
 }
 
 export async function GET(

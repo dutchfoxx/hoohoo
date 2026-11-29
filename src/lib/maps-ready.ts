@@ -3,10 +3,18 @@ import { join } from "node:path";
 
 const MIN_MAP_FILES = 50;
 
+export function mapsStorageDir(): string {
+  return join(process.cwd(), ".data", "maps");
+}
+
+function pendingMarker(): string {
+  return join(mapsStorageDir(), ".unpack-pending");
+}
+
 export function mapsNeedUnpack(): boolean {
-  const dir = join(process.cwd(), "public", "maps");
+  const dir = mapsStorageDir();
   if (!existsSync(dir)) return true;
-  if (existsSync(join(dir, ".unpack-pending"))) return true;
+  if (existsSync(pendingMarker())) return true;
   try {
     const svgs = readdirSync(dir).filter((file) => file.endsWith(".svg") && file !== "placeholder.svg");
     return svgs.length < MIN_MAP_FILES;

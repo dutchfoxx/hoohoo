@@ -1,19 +1,16 @@
 #!/usr/bin/env node
-import { execSync } from "node:child_process";
 import { existsSync, mkdirSync } from "node:fs";
-import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
+import { mapsDirs } from "./maps-paths.mjs";
 import { ensureMapsTar } from "./ensure-maps-tar.mjs";
 
-const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const tarPath = join(root, "scripts", "maps.tar.gz");
-const out = join(root, "public", "maps");
+const paths = mapsDirs();
 
 await ensureMapsTar();
 
-if (!existsSync(tarPath)) {
+if (!existsSync(paths.tarPath)) {
   process.exit(0);
 }
 
-mkdirSync(out, { recursive: true });
-execSync(`tar -xzf "${tarPath}" -C "${out}"`, { stdio: "inherit" });
+const { execSync } = await import("node:child_process");
+mkdirSync(paths.mapsDir, { recursive: true });
+execSync(`tar -xzf "${paths.tarPath}" -C "${paths.mapsDir}"`, { stdio: "inherit" });

@@ -30,6 +30,8 @@ scripts/source/*.geojson
 # Fetched at build time from the maps-assets git tag when absent locally
 /scripts/maps.tar.gz
 .cache/
+# Runtime map unpack (fetched tarball + SVGs on publish hosts)
+/.data/
 # Unpacked from scripts/maps.tar.gz
 /public/maps/*.svg
 /public/maps/.unpack-pending
