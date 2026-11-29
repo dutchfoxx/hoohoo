@@ -51,6 +51,18 @@ function FlagFr() {
   );
 }
 
+function FlagDe() {
+  return (
+    <FlagFrame label="Germany">
+      <svg viewBox="0 0 60 30" className="h-full w-full" aria-hidden>
+        <rect width="60" height="10" fill="#000" />
+        <rect y="10" width="60" height="10" fill="#DD0000" />
+        <rect y="20" width="60" height="10" fill="#FFCE00" />
+      </svg>
+    </FlagFrame>
+  );
+}
+
 function FlagGr() {
   return (
     <FlagFrame label="Greece">
@@ -71,6 +83,7 @@ function FlagGr() {
 const OPTIONS = [
   { id: "en", label: "English", flag: <FlagGb />, current: true },
   { id: "fr", label: "Français", flag: <FlagFr />, current: false },
+  { id: "de", label: "Deutsch", flag: <FlagDe />, current: false },
   { id: "el", label: "Ελληνικά", flag: <FlagGr />, current: false },
 ] as const;
 
