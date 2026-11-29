@@ -920,6 +920,13 @@
   right: 0.45rem;
 }
 
+.answer-shell.is-type .answer-shell-stake {
+  top: 0;
+  bottom: 0;
+  height: fit-content;
+  margin-block: auto;
+}
+
 .answer-pane {
   display: grid;
   grid-template-rows: 0fr;
