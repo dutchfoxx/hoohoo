@@ -29,7 +29,7 @@ PEOPLE: list[tuple[int, str, list[str], str, str]] = [
     (2, "Usain Bolt", ["Usain Bolt", "Bolt"], "Usain Bolt", "The Jamaican sprinter won Olympic 100 m and 200 m gold three times and still holds both world records."),
     (2, "Margaret Thatcher", ["Margaret Thatcher", "Thatcher"], "Margaret Thatcher", "Britain's first woman prime minister, the Iron Lady led the Conservatives from 1979 to 1990."),
     (2, "Angela Merkel", ["Angela Merkel", "Merkel"], "Angela Merkel", "The physicist-turned-chancellor led Germany for sixteen years and was the central figure of European politics in that time."),
-    (2, "Charles de Gaulle", ["Charles de Gaulle", "de Gaulle"], "Charles de Gaulle", "He led Free France from London and later founded the Fifth Republic, serving as its first president."),
+    (2, "Charles de Gaulle", ["Charles de Gaulle", "de Gaulle", "General de Gaulle", "Général de Gaulle"], "Charles de Gaulle", "He led Free France from London and later founded the Fifth Republic, serving as its first president."),
     (2, "Cleopatra", ["Cleopatra", "Cleopatra VII"], "Cleopatra", "The last active ruler of the Ptolemaic kingdom allied with Caesar and Antony before Egypt fell to Rome."),
     (2, "Julius Caesar", ["Julius Caesar", "Caesar"], "Julius Caesar", "The Roman general crossed the Rubicon, ended the Republic in all but name, and was stabbed on the Ides of March."),
     (2, "Galileo Galilei", ["Galileo Galilei", "Galileo"], "Galileo Galilei", "He turned a telescope on Jupiter's moons and was tried by the Inquisition for saying the Earth moves around the Sun."),

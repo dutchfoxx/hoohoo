@@ -34638,7 +34638,9 @@
     "prompt": "Who is this?",
     "answers": [
       "Charles de Gaulle",
-      "de Gaulle"
+      "de Gaulle",
+      "General de Gaulle",
+      "Général de Gaulle"
     ],
     "choices": [
       "Charles de Gaulle",

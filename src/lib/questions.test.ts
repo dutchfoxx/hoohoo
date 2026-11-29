@@ -436,6 +436,12 @@ describe("question bank", () => {
     assert.ok(germany, "Germany country card is missing");
     assert.equal(matchAnswer("Germany", germany).status, "correct");
     assert.equal(matchAnswer("Deutschland", germany).status, "correct");
+    const deGaulle = questions.find((question) => question.family === "img:person:charles-de-gaulle");
+    assert.ok(deGaulle, "Charles de Gaulle people card is missing");
+    assert.equal(matchAnswer("Charles de Gaulle", deGaulle).status, "correct");
+    assert.equal(matchAnswer("de Gaulle", deGaulle).status, "correct");
+    assert.equal(matchAnswer("General De Gaulle", deGaulle).status, "correct");
+    assert.equal(matchAnswer("Général de Gaulle", deGaulle).status, "correct");
   });
 
   it("accepts every canonical answer and stored alternative", () => {
