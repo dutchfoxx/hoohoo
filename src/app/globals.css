@@ -254,8 +254,8 @@
 }
 
 .section-check.is-on {
-  border-color: var(--color-ink);
-  background: var(--color-ink);
+  border-color: var(--color-moss);
+  background: var(--color-moss);
 }
 
 .pin-map {
@@ -919,10 +919,10 @@
   left: 1px;
   width: calc((100% - 2px) / var(--segment-count, 1));
   border-radius: 9999px;
-  background: var(--color-ink);
+  background: var(--color-moss);
   box-shadow:
-    0 1px 0 rgba(255, 255, 255, 0.12) inset,
-    0 4px 10px rgba(29, 26, 21, 0.18);
+    0 1px 0 rgba(255, 255, 255, 0.14) inset,
+    0 4px 10px rgba(47, 107, 79, 0.22);
   transform: translateX(calc(var(--segment-index, 0) * 100%));
 }
 
@@ -953,7 +953,7 @@
 }
 
 .segmented button[aria-pressed="true"] {
-  color: var(--color-paper);
+  color: var(--color-chalk);
 }
 
 .segmented button:hover:not([aria-pressed="true"]) {

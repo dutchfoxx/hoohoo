@@ -1651,7 +1651,7 @@ function Results({
             aria-pressed={missedOnly}
             onClick={() => onMissedOnly(!missedOnly)}
             className={`min-h-9 rounded-full border px-2.5 text-xs sm:text-sm ${
-              missedOnly ? "border-ink bg-ink text-paper" : "border-paper-edge text-ink-soft"
+              missedOnly ? "border-moss bg-moss text-chalk" : "border-paper-edge text-ink-soft"
             }`}
           >
             Missed only

@@ -103,7 +103,7 @@ export function LanguageMenu() {
                     aria-current={option.current ? "true" : undefined}
                     className={`flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left text-sm ${
                       option.current
-                        ? "bg-ink text-paper"
+                        ? "bg-moss text-chalk"
                         : "cursor-not-allowed text-ink-soft opacity-55"
                     }`}
                   >

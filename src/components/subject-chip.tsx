@@ -18,7 +18,7 @@ export function SubjectChip({
       onClick={onClick}
       className={`inline-flex min-h-9 items-center gap-1.5 rounded-full border px-2.5 text-xs transition-colors sm:gap-2 sm:px-3 sm:text-sm ${
         pressed
-          ? "border-ink bg-ink text-paper"
+          ? "border-moss bg-moss text-chalk"
           : "border-paper-edge bg-white/40 text-ink-soft hover:border-brass-deep"
       }`}
     >
