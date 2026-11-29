@@ -11,16 +11,32 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 
 const PLAYER_KEY = (code: string) => `whos-the-hoohoo-player-${code}`;
+const TOKEN_KEY = (code: string) => `whos-the-hoohoo-token-${code}`;
+const DISPLAY_NAME_KEY = (code: string) => `whos-the-hoohoo-name-${code}`;
 
 export function JoinController({ code: rawCode }: { code: string }) {
   const code = normalizeRoomCode(rawCode) ?? "";
   const [name, setName] = useState("");
   const [playerId, setPlayerId] = useState<string | null>(null);
+  const [playerToken, setPlayerToken] = useState<string | null>(null);
+  const [joinedName, setJoinedName] = useState("");
   const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
   const [state, setState] = useState<Extract<WireMessage, { type: "STATE_SYNC" }> | null>(null);
   const [draft, setDraft] = useState("");
   const [now, setNow] = useState(0);
+
+  useEffect(() => {
+    if (!code) return;
+    const savedId = window.sessionStorage.getItem(PLAYER_KEY(code));
+    const savedToken = window.sessionStorage.getItem(TOKEN_KEY(code));
+    const savedName = window.sessionStorage.getItem(DISPLAY_NAME_KEY(code));
+    if (savedId && savedToken) {
+      setPlayerId(savedId);
+      setPlayerToken(savedToken);
+      if (savedName) setJoinedName(savedName);
+    }
+  }, [code]);
 
   useEffect(() => {
     if (!code) return;
@@ -36,7 +52,7 @@ export function JoinController({ code: rawCode }: { code: string }) {
     return () => window.clearInterval(id);
   }, []);
 
-  const me = state?.players.find((player) => player.id === playerId);
+  const me = state?.players.find((player) => player.name === (joinedName || name));
   const question = state?.question;
   const remaining = remainingSeconds(question, now);
 
@@ -47,10 +63,20 @@ export function JoinController({ code: rawCode }: { code: string }) {
     setError(null);
     try {
       const saved = window.sessionStorage.getItem(PLAYER_KEY(code)) ?? undefined;
-      const result = await postRoom(code, { type: "JOIN", playerName: name, playerId: saved });
-      if (!result.playerId) throw new Error("Need a pub name.");
+      const savedToken = window.sessionStorage.getItem(TOKEN_KEY(code)) ?? undefined;
+      const result = await postRoom(code, {
+        type: "JOIN",
+        playerName: name,
+        playerId: saved,
+        playerToken: savedToken,
+      });
+      if (!result.playerId || !result.playerToken) throw new Error("Need a pub name.");
       window.sessionStorage.setItem(PLAYER_KEY(code), result.playerId);
+      window.sessionStorage.setItem(TOKEN_KEY(code), result.playerToken);
+      window.sessionStorage.setItem(DISPLAY_NAME_KEY(code), result.playerName ?? name);
       setPlayerId(result.playerId);
+      setPlayerToken(result.playerToken);
+      setJoinedName(result.playerName ?? name);
     } catch (joinError) {
       setError(joinError instanceof Error ? joinError.message : "Could not find that table.");
     } finally {
@@ -59,11 +85,11 @@ export function JoinController({ code: rawCode }: { code: string }) {
   }
 
   async function lock(input: string, mode: "type" | "choice") {
-    if (!playerId || !code || me?.locked) return;
+    if (!playerId || !playerToken || !code || me?.locked) return;
     setBusy(true);
     setError(null);
     try {
-      await postRoom(code, { type: "SUBMIT_ANSWER", playerId, input, mode });
+      await postRoom(code, { type: "SUBMIT_ANSWER", playerId, playerToken, input, mode });
     } catch (lockError) {
       setError(lockError instanceof Error ? lockError.message : "Could not lock that in.");
     } finally {
@@ -84,7 +110,7 @@ export function JoinController({ code: rawCode }: { code: string }) {
       <JoinShell>
         <p className="text-[0.65rem] font-semibold tracking-[0.22em] text-brass-deep uppercase">Table {code}</p>
         <h1 className="font-display mt-1 text-3xl text-ink">What do they call you?</h1>
-        <p className="mt-2 text-sm text-ink-soft">Nickname only — no account or app sign-in.</p>
+        <p className="mt-2 text-sm text-ink-soft">Open this page signed in to Cursor, then pick a nickname.</p>
         <form onSubmit={join} className="mt-4">
           <Input
             value={name}
@@ -214,7 +240,7 @@ export function JoinController({ code: rawCode }: { code: string }) {
       <ul className="mt-4 flex flex-wrap gap-1.5">
         {(state?.players ?? []).map((player) => (
           <li
-            key={player.id}
+            key={player.name}
             className="rounded-full border border-paper-edge bg-paper px-2.5 py-1 text-sm text-ink"
           >
             {player.name}

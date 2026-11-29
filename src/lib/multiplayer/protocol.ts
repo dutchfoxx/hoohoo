@@ -16,7 +16,6 @@ export type ClientQuestion = {
 };
 
 export type PublicPlayer = {
-  id: string;
   name: string;
   locked: boolean;
   score: number;
@@ -45,15 +44,15 @@ export type Standing = {
 };
 
 export type WireMessage =
-  | { type: "JOIN"; playerId?: string; playerName: string }
+  | { type: "JOIN"; playerId?: string; playerName: string; playerToken?: string }
   | { type: "STATE_SYNC"; phase: RoomPhase; players: PublicPlayer[]; question?: ClientQuestion; reveal?: RevealPayload; standings?: Standing[]; hostPlays: boolean; roundIndex: number; roundTotal: number }
   | { type: "QUESTION_START"; question: ClientQuestion }
-  | { type: "SUBMIT_ANSWER"; playerId: string; input: string; mode: "type" | "choice" | "pin" }
+  | { type: "SUBMIT_ANSWER"; playerId: string; playerToken: string; input: string; mode: "type" | "choice" | "pin" }
   | { type: "PLAYER_LOCKED"; playerId: string }
   | { type: "QUESTION_REVEAL"; answer: string; note?: string; results: PlayerResult[]; standings: Standing[] }
   | { type: "SHOW_LEADERBOARD" }
   | { type: "ROUND_OVER"; standings: Standing[] }
-  | { type: "KICK"; playerId: string }
+  | { type: "KICK"; playerName: string }
   | { type: "CLOSE_ROUND" }
   | { type: "RESET_LOBBY" }
   | { type: "HOST_PLAYS"; on: boolean };

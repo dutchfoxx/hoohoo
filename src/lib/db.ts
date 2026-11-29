@@ -17,7 +17,12 @@ export async function sql<T = Record<string, unknown>>(
   params: unknown[] = [],
 ): Promise<T[]> {
   if (databaseUrl !== "") {
-    glob.__snugPgPool ??= new pg.Pool({ connectionString: databaseUrl, max: 5 });
+    glob.__snugPgPool ??= new pg.Pool({
+      connectionString: databaseUrl,
+      max: 5,
+      connectionTimeoutMillis: 8_000,
+      idleTimeoutMillis: 30_000,
+    });
     return (await glob.__snugPgPool.query(text, params)).rows as T[];
   }
   glob.__snugPglite ??= startLocal().catch((error: unknown) => {

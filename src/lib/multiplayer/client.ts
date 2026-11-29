@@ -1,3 +1,4 @@
+import { HOST_SECRET_HEADER } from "./host-secret.ts";
 import type { ClientQuestion, PlayerResult, RoomPhase, Standing, WireMessage } from "./protocol.ts";
 import { normalizeRoomCode } from "./protocol.ts";
 
@@ -40,7 +41,23 @@ export async function openTable(): Promise<Table> {
   };
 }
 
-export async function postRoom(code: string, body: WireMessage & { hostSecret?: string; playerId?: string; playerName?: string; question?: ClientQuestion; standings?: Standing[]; answer?: string; note?: string; results?: unknown; on?: boolean; input?: string; mode?: "type" | "choice" | "pin" }) {
+export async function postRoom(
+  code: string,
+  body: WireMessage & {
+    hostSecret?: string;
+    playerId?: string;
+    playerToken?: string;
+    playerName?: string;
+    question?: ClientQuestion;
+    standings?: Standing[];
+    answer?: string;
+    note?: string;
+    results?: unknown;
+    on?: boolean;
+    input?: string;
+    mode?: "type" | "choice" | "pin";
+  },
+) {
   const response = await fetch(`/api/room/${code}`, {
     method: "POST",
     cache: "no-store",
@@ -48,13 +65,14 @@ export async function postRoom(code: string, body: WireMessage & { hostSecret?: 
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(body),
   });
-  return readJson<{ ok?: boolean; playerId?: string; playerName?: string }>(response);
+  return readJson<{ ok?: boolean; playerId?: string; playerName?: string; playerToken?: string }>(response);
 }
 
 export async function fetchAnswers(code: string, hostSecret: string) {
-  const response = await fetch(`/api/room/${code}?answers=1&secret=${encodeURIComponent(hostSecret)}`, {
+  const response = await fetch(`/api/room/${code}?answers=1`, {
     cache: "no-store",
     credentials: "same-origin",
+    headers: { [HOST_SECRET_HEADER]: hostSecret },
   });
   const data = await readJson<{
     phase?: RoomPhase;
@@ -74,7 +92,10 @@ export async function fetchAnswers(code: string, hostSecret: string) {
 }
 
 export function listenRoom(code: string, onMessage: (message: WireMessage) => void): () => void {
-  const source = new EventSource(`/api/room/${encodeURIComponent(code)}/events?c=${crypto.randomUUID()}`);
+  const source = new EventSource(
+    `/api/room/${encodeURIComponent(code)}/events?c=${crypto.randomUUID()}`,
+    { withCredentials: true },
+  );
   source.onmessage = (event) => {
     try {
       onMessage(JSON.parse(event.data) as WireMessage);

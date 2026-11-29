@@ -50,6 +50,7 @@ type RoomRow = {
 type PlayerRow = {
   id: string;
   name: string;
+  session_token: string | null;
   locked: boolean | string | number;
   score: number | string;
   streak: number | string;
@@ -77,7 +78,6 @@ function asJson<T>(value: unknown, fallback: T): T {
 function ranks(players: HubPlayer[]): PublicPlayer[] {
   const ordered = [...players].sort((a, b) => b.score - a.score || a.name.localeCompare(b.name));
   return ordered.map((player, index) => ({
-    id: player.id,
     name: player.name,
     locked: player.locked,
     score: player.score,
@@ -138,7 +138,7 @@ export async function getRoom(code: string): Promise<RoomRecord | undefined> {
   const row = rooms[0];
   if (!row) return undefined;
   const players = await sql<PlayerRow>(
-    "select id, name, locked, score, streak, typed_points, input, mode from players where code = $1",
+    "select id, name, session_token, locked, score, streak, typed_points, input, mode from players where code = $1",
     [normalized],
   );
   return mapRoom(row, players.map(mapPlayer));
@@ -162,37 +162,62 @@ export async function createRoom(): Promise<{ code: string; hostSecret: string }
   throw new Error("Could not open a table.");
 }
 
-export async function joinRoom(code: string, playerName: string, playerId?: string): Promise<HubPlayer | null> {
+async function playerTokenFor(id: string, code: string): Promise<string | null> {
+  const rows = await sql<{ session_token: string | null }>(
+    "select session_token from players where id = $1 and code = $2",
+    [id, code],
+  );
+  return rows[0]?.session_token ?? null;
+}
+
+export async function joinRoom(
+  code: string,
+  playerName: string,
+  playerId?: string,
+  playerToken?: string,
+): Promise<{ player: HubPlayer; sessionToken: string } | null> {
   const room = await getRoom(code);
   if (!room) return null;
   const name = playerName.trim().slice(0, 14);
   if (!name) return null;
-  const existing = playerId ? room.players.find((player) => player.id === playerId) : undefined;
-  const id = existing?.id ?? randomId();
-  if (existing) {
-    await sql("update players set name = $1 where id = $2", [name, id]);
-    return { ...existing, name };
+  if (playerId) {
+    const existing = room.players.find((player) => player.id === playerId);
+    if (!existing) return null;
+    const token = await playerTokenFor(playerId, room.code);
+    if (!token || token !== playerToken?.trim()) return null;
+    await sql("update players set name = $1 where id = $2 and code = $3", [name, playerId, room.code]);
+    return {
+      player: { ...existing, name },
+      sessionToken: token,
+    };
   }
+  const id = randomId();
+  const sessionToken = randomId();
   await sql(
-    "insert into players (id, code, name) values ($1, $2, $3)",
-    [id, room.code, name],
+    "insert into players (id, code, name, session_token) values ($1, $2, $3, $4)",
+    [id, room.code, name, sessionToken],
   );
   return {
-    id,
-    name,
-    locked: false,
-    score: 0,
-    streak: 0,
-    typedPoints: 0,
-    input: "",
-    mode: "type",
+    player: {
+      id,
+      name,
+      locked: false,
+      score: 0,
+      streak: 0,
+      typedPoints: 0,
+      input: "",
+      mode: "type",
+    },
+    sessionToken,
   };
 }
 
-export async function kickPlayer(code: string, hostSecret: string, playerId: string): Promise<boolean> {
+export async function kickPlayer(code: string, hostSecret: string, playerName: string): Promise<boolean> {
   const room = await getRoom(code);
   if (!room || room.hostSecret !== hostSecret) return false;
-  await sql("delete from players where code = $1 and id = $2", [room.code, playerId]);
+  const name = playerName.trim().slice(0, 14);
+  if (!name) return false;
+  await sql("delete from players where code = $1 and name = $2", [room.code, name]);
   return true;
 }
 
@@ -225,19 +250,22 @@ export async function startQuestion(
 export async function submitAnswer(
   code: string,
   playerId: string,
+  playerToken: string,
   input: string,
   mode: "type" | "choice" | "pin",
 ): Promise<boolean> {
   const room = await getRoom(code);
   if (!room || room.phase !== "question") return false;
   const player = room.players.find((item) => item.id === playerId);
-  if (!player) return false;
+  if (!player || player.locked) return false;
+  const token = await playerTokenFor(playerId, room.code);
+  if (!token || token !== playerToken.trim()) return false;
   const safeMode = mode === "choice" || mode === "pin" ? mode : "type";
-  await sql(
-    "update players set input = $1, mode = $2, locked = true where id = $3 and code = $4",
-    [input.slice(0, 200), safeMode, playerId, room.code],
+  const updated = await sql<{ id: string }>(
+    "update players set input = $1, mode = $2, locked = true where id = $3 and code = $4 and locked = false and session_token = $5 returning id",
+    [input.slice(0, 200), safeMode, playerId, room.code, token],
   );
-  return true;
+  return updated.length > 0;
 }
 
 export async function revealQuestion(

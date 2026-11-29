@@ -1,22 +1,40 @@
 import { connection } from "next/server";
+import { requireSignedIn } from "@/lib/multiplayer/identity-gate";
 import { getRoom, snapshot } from "@/lib/multiplayer/hub";
 import { normalizeRoomCode } from "@/lib/multiplayer/protocol";
+import { releaseEventStream, tryAcquireEventStream } from "@/lib/multiplayer/sse-limit";
+
+const POLL_MS = 1500;
 
 export async function GET(
   request: Request,
   { params }: { params: Promise<{ code: string }> },
 ) {
+  const identity = await requireSignedIn(request);
+  if (identity instanceof Response) return identity;
   await connection();
+  if (!tryAcquireEventStream()) {
+    return new Response("Too many listeners at this table.", { status: 503 });
+  }
+
   const { code: raw } = await params;
   const code = normalizeRoomCode(raw);
-  if (!code) return new Response("No table with that code.", { status: 404 });
+  if (!code) {
+    releaseEventStream();
+    return new Response("No table with that code.", { status: 404 });
+  }
   const room = await getRoom(code);
-  if (!room) return new Response("No table with that code.", { status: 404 });
+  if (!room) {
+    releaseEventStream();
+    return new Response("No table with that code.", { status: 404 });
+  }
 
   const encoder = new TextEncoder();
-  const pad = `: ${" ".repeat(2048)}\n`;
+  const pad = `: ${" ".repeat(512)}\n`;
   let last = "";
   let closed = false;
+  let ticking = false;
+
   const stream = new ReadableStream({
     start(controller) {
       const send = (chunk: string) => {
@@ -28,10 +46,8 @@ export async function GET(
         }
       };
       const tick = async () => {
-        if (closed || request.signal.aborted) {
-          cleanup();
-          return;
-        }
+        if (closed || ticking || request.signal.aborted) return;
+        ticking = true;
         try {
           const current = await getRoom(code);
           if (!current) {
@@ -51,15 +67,18 @@ export async function GET(
           }
         } catch {
           /* keep the telly listening */
+        } finally {
+          ticking = false;
         }
       };
       const poll = setInterval(() => {
         void tick();
-      }, 400);
+      }, POLL_MS);
       const cleanup = () => {
         if (closed) return;
         closed = true;
         clearInterval(poll);
+        releaseEventStream();
         request.signal.removeEventListener("abort", cleanup);
       };
       request.signal.addEventListener("abort", cleanup);
@@ -67,6 +86,7 @@ export async function GET(
     },
     cancel() {
       closed = true;
+      releaseEventStream();
     },
   });
 

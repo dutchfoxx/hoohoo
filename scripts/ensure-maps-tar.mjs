@@ -197,11 +197,23 @@ export async function ensureMapsTar() {
   }
 }
 
+function assertMapsTarSafe(archivePath, execFileSync) {
+  const listing = execFileSync("tar", ["-tzf", archivePath], { encoding: "utf8" });
+  for (const line of listing.split("\n")) {
+    const entry = line.trim();
+    if (!entry) continue;
+    if (entry.startsWith("/") || entry.includes("../") || entry.startsWith("..")) {
+      throw new Error(`maps archive has unsafe path: ${entry}`);
+    }
+  }
+}
+
 export async function ensureMapsUnpacked() {
-  const { execSync } = await import("node:child_process");
+  const { execFileSync, execSync } = await import("node:child_process");
   const out = join(root, "public", "maps");
   await ensureMapsTar();
   if (!existsSync(tarPath)) return;
+  assertMapsTarSafe(tarPath, execFileSync);
   mkdirSync(out, { recursive: true });
   execSync(`tar -xzf "${tarPath}" -C "${out}"`, { stdio: "inherit" });
   if (existsSync(PENDING_MARKER)) rmSync(PENDING_MARKER);

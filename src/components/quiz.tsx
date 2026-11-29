@@ -439,6 +439,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
   const [roomPlayers, setRoomPlayers] = useState<PublicPlayer[]>([]);
   const [hostPlays, setHostPlays] = useState(true);
   const [hostPlayerId, setHostPlayerId] = useState<string | null>(null);
+  const [hostPlayerToken, setHostPlayerToken] = useState<string | null>(null);
   const [tableBusy, setTableBusy] = useState(false);
   const [tableError, setTableError] = useState<string | null>(null);
   const [playerResults, setPlayerResults] = useState<PlayerResult[] | null>(null);
@@ -486,6 +487,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
           });
           const joined = await postRoom(created.code, { type: "JOIN", playerName: "Host" });
           if (joined.playerId) setHostPlayerId(joined.playerId);
+          if (joined.playerToken) setHostPlayerToken(joined.playerToken);
           setHostPlays(true);
         } catch {
           setTableError("Could not ready the room.");
@@ -537,10 +539,11 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
     const card = question;
     void (async () => {
       try {
-        if (plays && hostId) {
+        if (plays && hostId && hostPlayerToken) {
           await postRoom(open.code, {
             type: "SUBMIT_ANSWER",
             playerId: hostId,
+            playerToken: hostPlayerToken,
             input: mark.input,
             mode: mark.mode,
           });
@@ -590,7 +593,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
         setTableError(error instanceof Error ? error.message : "Could not score the table.");
       }
     })();
-  }, [table, revealed, question, screen, index, hostPlayerId, hostPlays]);
+  }, [table, revealed, question, screen, index, hostPlayerId, hostPlayerToken, hostPlays]);
 
   useEffect(() => {
     if (screen !== "play" || round.length === 0) return;
@@ -979,11 +982,11 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
                 code={table.code}
                 joinUrl={table.joinUrl}
                 players={roomPlayers.filter((player) => player.name !== "Host")}
-                onKick={(playerId) => {
+                onKick={(playerName) => {
                   void postRoom(table.code, {
                     type: "KICK",
                     hostSecret: table.hostSecret,
-                    playerId,
+                    playerName,
                   }).catch(() => setTableError("Could not kick that regular."));
                 }}
               />
@@ -1051,14 +1054,13 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
                       label: `${formatSignedPoints(result.delta)} pts`,
                     }))
                   : roomPlayers.map((player) => ({
-                      id: player.id,
                       name: player.name,
                       locked: player.locked,
                       label: player.locked ? "in" : "…",
                     }))
                 ).map((player) => (
                   <li
-                    key={player.id}
+                    key={player.name}
                     className={`rounded-full border px-2.5 py-1 text-xs ${
                       player.locked
                         ? "border-moss bg-moss/10 text-moss"
@@ -1654,7 +1656,7 @@ function Results({
           <p className="text-[0.6875rem] tracking-[0.22em] text-brass-deep uppercase">The table</p>
           <ol className="mt-3 space-y-1.5">
             {standings.map((player) => (
-              <li key={player.id} className="flex items-center justify-between text-sm text-ink">
+              <li key={`${player.rank}-${player.name}`} className="flex items-center justify-between text-sm text-ink">
                 <span>
                   {player.rank}. {player.name}
                 </span>

@@ -1,7 +1,10 @@
 import { connection } from "next/server";
+import { requireSignedIn } from "@/lib/multiplayer/identity-gate";
 import { createRoom } from "@/lib/multiplayer/hub";
 
-export async function POST() {
+export async function POST(request: Request) {
+  const identity = await requireSignedIn(request);
+  if (identity instanceof Response) return identity;
   await connection();
   try {
     const room = await createRoom();

@@ -11,7 +11,7 @@ export function PubTable({
   code: string;
   joinUrl: string;
   players: PublicPlayer[];
-  onKick: (playerId: string) => void;
+  onKick: (playerName: string) => void;
 }) {
   return (
     <div className="rounded-2xl border border-paper-edge bg-paper p-4 sm:p-5">
@@ -26,7 +26,7 @@ export function PubTable({
             <ul className="flex flex-wrap gap-2">
               {players.map((player) => (
                 <li
-                  key={player.id}
+                  key={player.name}
                   className="inline-flex items-center gap-1 rounded-full border border-paper-edge bg-white/50 px-3 py-1.5 text-sm text-ink"
                 >
                   {player.name}
@@ -34,7 +34,7 @@ export function PubTable({
                     type="button"
                     aria-label={`Remove ${player.name}`}
                     className="text-ink-soft hover:text-claret"
-                    onClick={() => onKick(player.id)}
+                    onClick={() => onKick(player.name)}
                   >
                     ×
                   </button>
