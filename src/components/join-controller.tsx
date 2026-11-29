@@ -265,6 +265,7 @@ export function JoinController({ code: rawCode }: { code: string }) {
             answerMode={answerMode === "choice" ? "choice" : "type"}
             choiceOptions={question.choicesShuffled}
             onSwitchToChoices={() => setAnswerMode("choice")}
+            onSwitchToType={() => setAnswerMode("type")}
             onType={() => void lock(draft, "type")}
             onChoice={(option) => void lock(option, "choice")}
             onPass={() => void lock("", "type")}

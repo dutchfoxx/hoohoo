@@ -901,6 +901,195 @@
   }
 }
 
+.answer-shell {
+  margin-top: 0.85rem;
+  overflow: hidden;
+  border: 1px solid var(--color-paper-edge);
+  border-radius: 0.95rem;
+  background: color-mix(in srgb, white 52%, transparent);
+}
+
+.answer-shell-stage {
+  position: relative;
+}
+
+.answer-shell-stake {
+  position: absolute;
+  z-index: 2;
+  top: 0.45rem;
+  right: 0.45rem;
+}
+
+.answer-pane {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.answer-pane.is-open {
+  grid-template-rows: 1fr;
+}
+
+.answer-pane-clip {
+  min-height: 0;
+  overflow: hidden;
+}
+
+.answer-pane-inner {
+  opacity: 0;
+  transform: translateY(8px);
+  transition:
+    opacity 0.28s ease,
+    transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.answer-pane.is-open .answer-pane-inner {
+  opacity: 1;
+  transform: none;
+}
+
+.answer-shell-input {
+  display: block;
+  width: 100%;
+  min-height: 3.15rem;
+  appearance: none;
+  border: 0;
+  background: transparent;
+  padding: 0.85rem 5.6rem 0.85rem 0.95rem;
+  color: var(--color-ink);
+  font-family: inherit;
+  font-size: 1.05rem;
+  line-height: 1.3;
+  outline: none;
+}
+
+.answer-shell-input::placeholder {
+  color: var(--color-ink-soft);
+  opacity: 0.78;
+}
+
+.answer-shell-choices {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.answer-shell-choices button {
+  min-height: 2.85rem;
+  appearance: none;
+  cursor: pointer;
+  border: 0;
+  border-right: 1px solid var(--color-paper-edge);
+  border-bottom: 1px solid var(--color-paper-edge);
+  background: transparent;
+  padding: 0.7rem 0.8rem;
+  color: var(--color-ink);
+  font-family: inherit;
+  font-size: 0.875rem;
+  line-height: 1.3;
+  text-align: left;
+  transition:
+    background 0.18s ease,
+    color 0.18s ease;
+}
+
+.answer-shell-choices button:nth-child(2n) {
+  border-right: 0;
+}
+
+.answer-shell-choices button:nth-child(2) {
+  padding-right: 4.75rem;
+}
+
+.answer-shell-choices button:nth-last-child(-n + 2) {
+  border-bottom: 0;
+}
+
+.answer-shell-choices button:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--color-walnut) 9%, transparent);
+}
+
+.answer-shell-choices button:active:not(:disabled) {
+  background: color-mix(in srgb, var(--color-walnut) 16%, transparent);
+}
+
+.answer-shell-choices button:focus-visible {
+  outline: 2px solid var(--color-brass-deep);
+  outline-offset: -2px;
+}
+
+.answer-shell-bar {
+  display: flex;
+  border-top: 1px solid var(--color-paper-edge);
+  background: color-mix(in srgb, white 28%, transparent);
+}
+
+.answer-shell-bar button {
+  display: inline-flex;
+  height: 2.45rem;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  appearance: none;
+  cursor: pointer;
+  border: 0;
+  background: transparent;
+  padding: 0 0.7rem;
+  color: var(--color-ink-soft);
+  font-family: inherit;
+  font-size: 0.8125rem;
+  line-height: 1;
+  transition:
+    background 0.18s ease,
+    color 0.18s ease;
+}
+
+.answer-shell-bar button + button {
+  border-left: 1px solid var(--color-paper-edge);
+}
+
+.answer-shell-bar button:hover:not(:disabled):not(.is-primary) {
+  color: var(--color-ink);
+  background: color-mix(in srgb, white 40%, transparent);
+}
+
+.answer-shell-bar button.is-primary {
+  background: var(--color-walnut);
+  color: var(--color-chalk);
+}
+
+.answer-shell-bar button.is-primary:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--color-walnut) 88%, black);
+}
+
+.answer-shell-bar button:focus-visible {
+  outline: 2px solid var(--color-brass-deep);
+  outline-offset: -2px;
+}
+
+.answer-shell-bar button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+
+@media (min-width: 640px) {
+  .answer-shell-input {
+    min-height: 3.35rem;
+    padding-right: 6.1rem;
+    font-size: 1.15rem;
+  }
+
+  .answer-shell-choices button {
+    min-height: 3.05rem;
+    font-size: 0.9375rem;
+  }
+
+  .answer-shell-bar button {
+    height: 2.6rem;
+    font-size: 0.875rem;
+  }
+}
+
 .segmented {
   position: relative;
   display: flex;
@@ -1010,6 +1199,12 @@
   }
   .segmented.is-ready .segmented-pill,
   .segmented button {
+    transition: none;
+  }
+  .answer-pane,
+  .answer-pane-inner,
+  .answer-shell-choices button,
+  .answer-shell-bar button {
     transition: none;
   }
   .segmented button:active {

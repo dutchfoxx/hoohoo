@@ -907,6 +907,11 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
     setDraft("");
   }
 
+  function switchToType() {
+    if (!question || revealed) return;
+    setAnswerMode("type");
+  }
+
   function grade(passed: boolean) {
     if (!question || revealed) return;
     const input = draft.trim();
@@ -1126,6 +1131,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
                 answerMode={answerMode === "choice" ? "choice" : "type"}
                 choiceOptions={choiceOptions}
                 onSwitchToChoices={switchToChoices}
+                onSwitchToType={switchToType}
                 onType={() => grade(false)}
                 onChoice={gradeChoice}
                 onPass={() => grade(true)}

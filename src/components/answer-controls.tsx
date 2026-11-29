@@ -1,9 +1,7 @@
 "use client";
 
 import { type FormEvent, type Ref } from "react";
-import { LayoutGrid, SendHorizontal, SkipForward } from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
+import { Keyboard, LayoutGrid, SendHorizontal, SkipForward } from "lucide-react";
 import { Label } from "@/components/ui/label";
 import {
   formatPoints,
@@ -55,6 +53,7 @@ export function AnswerControls({
   answerMode,
   choiceOptions,
   onSwitchToChoices,
+  onSwitchToType,
   onType,
   onChoice,
   onPass,
@@ -68,6 +67,7 @@ export function AnswerControls({
   answerMode: "type" | "choice";
   choiceOptions: string[];
   onSwitchToChoices: () => void;
+  onSwitchToType?: () => void;
   onType: () => void;
   onChoice: (option: string) => void;
   onPass: () => void;
@@ -75,108 +75,120 @@ export function AnswerControls({
   inputRef?: Ref<HTMLInputElement>;
   inputId?: string;
 }) {
+  const typed = answerMode !== "choice";
+  const hasDraft = Boolean(draft.trim());
   const typedStake = stakePoints(difficulty, "type");
   const mcqStake = stakePoints(difficulty, "choice");
   const mcqWrong = tierScore(difficulty).mcqWrong;
+  const stake = typed ? typedStake : mcqStake;
 
   function onSubmit(event: FormEvent) {
     event.preventDefault();
-    if (disabled) return;
-    if (draft.trim()) onType();
+    if (disabled || !typed) return;
+    if (hasDraft) onType();
     else onPass();
   }
 
-  if (answerMode === "choice") {
-    return (
-      <div className="mt-5">
-        <div className="mb-2 flex justify-end">
-          <StakePill points={mcqStake} level={difficulty} stacked />
-        </div>
-        {mcqWrong < 0 ? (
-          <p className="mb-2 text-xs text-ink-soft">
-            Wrong pick scores{" "}
-            <span className="font-medium tabular-nums text-claret">{formatSignedPoints(mcqWrong)}</span>
-          </p>
-        ) : null}
-        <div className="grid gap-2 sm:grid-cols-2">
-          {choiceOptions.map((option) => (
-            <Button
-              key={option}
-              type="button"
-              variant="outline"
-              disabled={disabled}
-              className="h-auto min-h-10 whitespace-normal px-3 py-2 text-left text-sm sm:min-h-11 sm:py-2.5 sm:text-base"
-              title={`${formatSignedPoints(mcqStake)} if this is right`}
-              onClick={() => onChoice(option)}
-            >
-              {option}
-            </Button>
-          ))}
-        </div>
-        <Button
-          type="button"
-          variant="outline"
-          disabled={disabled}
-          className="mt-3 h-10 w-full gap-2 text-sm sm:h-11 sm:text-base"
-          onClick={onPass}
-        >
-          <SkipForward className="size-4 sm:size-5" />
-          Pass ({ptsLabel(0)})
-        </Button>
-      </div>
-    );
-  }
-
   return (
-    <form onSubmit={onSubmit} className="mt-5">
+    <form className={`answer-shell${typed ? " is-type" : " is-choice"}`} onSubmit={onSubmit}>
       <Label htmlFor={inputId} className="sr-only">
-        Your answer — {typedStake} points if correct
+        Your answer — {typedStake} points if typed, {mcqStake} if you pick from four
       </Label>
-      <div className="relative">
+      <div className="answer-shell-stage">
         <StakePill
-          points={typedStake}
+          points={stake}
           level={difficulty}
           stacked
-          className="pointer-events-none absolute top-1/2 right-2.5 z-10 -translate-y-1/2 select-none sm:right-3"
+          className="answer-shell-stake pointer-events-none select-none"
         />
-        <Input
-          ref={inputRef}
-          id={inputId}
-          value={draft}
-          disabled={disabled}
-          autoComplete="off"
-          autoCapitalize="off"
-          spellCheck={false}
-          enterKeyHint={draft.trim() ? "done" : "go"}
-          placeholder="Type the answer · Enter to pass"
-          onChange={(event) => onDraft(event.target.value)}
-          aria-describedby={`${inputId}-stake`}
-          className="min-h-11! h-auto! bg-white/50 py-2.5 pr-[5.75rem] pl-3.5 text-lg! sm:min-h-12! sm:py-3 sm:pr-[6.5rem] sm:pl-4 sm:text-xl!"
-        />
-        <span id={`${inputId}-stake`} className="sr-only">
-          Level {difficulty}. A correct typed answer scores {typedStake} points.
-        </span>
-      </div>
-      <div className="mt-2.5 flex flex-col gap-2 sm:flex-row">
-        <Button type="submit" disabled={disabled} className="h-10 flex-1 gap-2 text-sm sm:h-11 sm:text-base">
-          {draft.trim() ? (
-            <SendHorizontal className="size-4 sm:size-5" />
-          ) : (
-            <SkipForward className="size-4 sm:size-5" />
-          )}
-          {draft.trim() ? `Answer (${ptsLabel(typedStake)})` : `Pass (${ptsLabel(0)})`}
-        </Button>
-        <Button
-          type="button"
-          variant="outline"
-          disabled={disabled}
-          className="h-10 flex-1 gap-2 text-sm sm:h-11 sm:max-w-56 sm:text-base"
-          title={`Four answers · ${formatSignedPoints(tierScore(difficulty).mcqCorrect)} if you are right, ${formatSignedPoints(mcqWrong)} if not`}
-          onClick={onSwitchToChoices}
+        <div
+          className={`answer-pane${typed ? " is-open" : ""}`}
+          aria-hidden={!typed}
+          inert={!typed ? true : undefined}
         >
-          <LayoutGrid className="size-4 sm:size-5" />
-          Multichoice ({ptsLabel(mcqStake)})
-        </Button>
+          <div className="answer-pane-clip">
+            <div className="answer-pane-inner">
+              <input
+                ref={inputRef}
+                id={inputId}
+                value={draft}
+                disabled={disabled || !typed}
+                autoComplete="off"
+                autoCapitalize="off"
+                spellCheck={false}
+                enterKeyHint={hasDraft ? "done" : "go"}
+                placeholder="Type the answer · Enter to pass"
+                onChange={(event) => onDraft(event.target.value)}
+                aria-describedby={`${inputId}-stake`}
+                className="answer-shell-input"
+              />
+            </div>
+          </div>
+        </div>
+        <div
+          className={`answer-pane${typed ? "" : " is-open"}`}
+          aria-hidden={typed}
+          inert={typed ? true : undefined}
+        >
+          <div className="answer-pane-clip">
+            <div className="answer-pane-inner">
+              <div className="answer-shell-choices" role="listbox" aria-label="Four answers">
+                {choiceOptions.map((option) => (
+                  <button
+                    key={option}
+                    type="button"
+                    role="option"
+                    disabled={disabled || typed}
+                    title={`${formatSignedPoints(mcqStake)} if this is right${
+                      mcqWrong < 0 ? `, ${formatSignedPoints(mcqWrong)} if not` : ""
+                    }`}
+                    onClick={() => onChoice(option)}
+                  >
+                    {option}
+                  </button>
+                ))}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <span id={`${inputId}-stake`} className="sr-only">
+        Level {difficulty}. {typed
+          ? `A correct typed answer scores ${typedStake} points.`
+          : `A correct pick scores ${mcqStake} points.${mcqWrong < 0 ? ` A wrong pick scores ${mcqWrong}.` : ""}`}
+      </span>
+      <div className="answer-shell-bar">
+        <button
+          type={typed && hasDraft ? "submit" : "button"}
+          disabled={disabled}
+          className={typed && hasDraft ? "is-primary" : undefined}
+          onClick={typed && hasDraft ? undefined : onPass}
+        >
+          {typed && hasDraft ? (
+            <SendHorizontal aria-hidden className="size-4" strokeWidth={1.85} />
+          ) : (
+            <SkipForward aria-hidden className="size-4" strokeWidth={1.85} />
+          )}
+          {typed && hasDraft ? `Answer (${ptsLabel(typedStake)})` : `Pass (${ptsLabel(0)})`}
+        </button>
+        {typed ? (
+          <button
+            type="button"
+            disabled={disabled}
+            title={`Four answers · ${formatSignedPoints(mcqStake)} if you are right${
+              mcqWrong < 0 ? `, ${formatSignedPoints(mcqWrong)} if not` : ""
+            }`}
+            onClick={onSwitchToChoices}
+          >
+            <LayoutGrid aria-hidden className="size-4" strokeWidth={1.85} />
+            Four choices ({ptsLabel(mcqStake)})
+          </button>
+        ) : (
+          <button type="button" disabled={disabled || !onSwitchToType} onClick={onSwitchToType}>
+            <Keyboard aria-hidden className="size-4" strokeWidth={1.85} />
+            Type it
+          </button>
+        )}
       </div>
     </form>
   );
