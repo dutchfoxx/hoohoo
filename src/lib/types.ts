@@ -3,7 +3,7 @@ export const GENERAL_CATEGORIES = [
   "History & Treaties",
   "Politics",
   "Science & Astronomy",
-  "Medicine & Human body",
+  "Medicine",
   "Nature",
   "Mathematics",
   "Technology",

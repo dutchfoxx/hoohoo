@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Medicine & Human body bank, plus obvious L2–L4 gaps in other GK topics."""
+"""Medicine bank, plus obvious L2–L4 gaps in other GK topics."""
 
 from __future__ import annotations
 
@@ -267,7 +267,7 @@ def gaps() -> list[dict]:
 
 
 EXPECTED_NEW = {
-    "Medicine & Human body": (12, 24, 32, 26, 12),
+    "Medicine": (12, 24, 32, 26, 12),
 }
 
 
@@ -312,8 +312,8 @@ def apply() -> None:
     if not isinstance(bank, list):
         raise SystemExit("questions.json must be an array")
 
-    if any(item.get("category") == "Medicine & Human body" for item in bank):
-        print("Medicine & Human body already in questions.json; skip apply")
+    if any(item.get("category") == "Medicine" for item in bank):
+        print("Medicine already in questions.json; skip apply")
         return
 
     by_family = {item.get("family"): item for item in bank if item.get("family")}
@@ -324,7 +324,7 @@ def apply() -> None:
         if item is None:
             raise SystemExit(f"missing card to move: {old_family}")
         item["family"] = new_family
-        item["category"] = "Medicine & Human body"
+        item["category"] = "Medicine"
         item["id"] = _id_for(new_family)
         by_family[new_family] = item
         by_family.pop(old_family, None)
@@ -343,7 +343,7 @@ def apply() -> None:
         if key in prompts:
             raise SystemExit(f"duplicate prompt: {item['prompt']!r}")
         prompts.add(key)
-        category = "Medicine & Human body" if family.startswith("med:") else {
+        category = "Medicine" if family.startswith("med:") else {
             "sci:": "Science & Astronomy",
             "hist:": "History & Treaties",
             "geo:": "Geography",
@@ -364,7 +364,7 @@ def apply() -> None:
 
     QUESTIONS.write_text(json.dumps(bank, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     counts = Counter(q["category"] for q in bank if q.get("category") not in {"Images", "Maps", "Audio"})
-    med = [q for q in bank if q["category"] == "Medicine & Human body"]
+    med = [q for q in bank if q["category"] == "Medicine"]
     med_d = Counter(q["difficulty"] for q in med)
     print(f"Wrote {len(bank)} questions")
     print("Medicine:", len(med), {level: med_d[level] for level in range(1, 6)})

@@ -106,13 +106,13 @@ describe("question bank", () => {
       }
     }
 
-    const medicine = questions.filter((question) => question.category === "Medicine & Human body");
-    assert.ok(medicine.length >= 80, `Medicine & Human body has only ${medicine.length}`);
+    const medicine = questions.filter((question) => question.category === "Medicine");
+    assert.ok(medicine.length >= 80, `Medicine has only ${medicine.length}`);
     for (const level of [2, 3, 4]) {
       const atLevel = medicine.filter((question) => question.difficulty === level);
       assert.ok(
         atLevel.length >= 20,
-        `Medicine & Human body has only ${atLevel.length} questions at difficulty ${level}`,
+        `Medicine has only ${atLevel.length} questions at difficulty ${level}`,
       );
     }
 

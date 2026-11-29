@@ -83,7 +83,7 @@ export const CATEGORY_ICONS: Record<GeneralCategory, LucideIcon> = {
   "History & Treaties": ScrollText,
   Politics: UserTie,
   "Science & Astronomy": Atom,
-  "Medicine & Human body": HeartPulse,
+  "Medicine": HeartPulse,
   Nature: Leaf,
   Literature: BookOpen,
   "Film & Television": Clapperboard,

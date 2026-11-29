@@ -6228,7 +6228,7 @@
   },
   {
     "id": "a09e5e4bbed1",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "Which vitamin is produced naturally in human skin when it is exposed to UVB sunlight?",
     "answers": [
@@ -6247,7 +6247,7 @@
   },
   {
     "id": "1d126c027050",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "Which Scottish scientist accidentally discovered penicillin in 1928 after leaving a petri dish unattended on holiday?",
     "answers": [
@@ -6285,7 +6285,7 @@
   },
   {
     "id": "e014b61760d6",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "How many bones are in a typical adult human skeleton?",
     "answers": [
@@ -6537,7 +6537,7 @@
   },
   {
     "id": "28772e72e228",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "What is the smallest bone in the human body, located inside the middle ear?",
     "answers": [
@@ -6966,7 +6966,7 @@
   },
   {
     "id": "451e8703bdf1",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "Which English physician developed the first smallpox vaccine in 1796 by inoculating a boy with cowpox?",
     "answers": [
@@ -7104,7 +7104,7 @@
   },
   {
     "id": "2be60d02c1a0",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "Which Chinese scientist won the 2015 Nobel Prize in Physiology or Medicine for extracting the antimalarial drug artemisinin from sweet wormwood?",
     "answers": [
@@ -7184,7 +7184,7 @@
   },
   {
     "id": "917106c3dfc1",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "Which Hungarian physician showed in 1840s Vienna that doctors could cut childbed fever by washing their hands in chlorinated lime?",
     "answers": [
@@ -75747,7 +75747,7 @@
   },
   {
     "id": "c46a5faa20b2",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 1,
     "prompt": "Which organ is the largest in the human body, covering the surface as a waterproof barrier?",
     "answers": [
@@ -75767,7 +75767,7 @@
   },
   {
     "id": "e3c45ed65a84",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 1,
     "prompt": "How many chambers does a human heart have?",
     "answers": [
@@ -75786,7 +75786,7 @@
   },
   {
     "id": "3e1dc896a262",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 1,
     "prompt": "Which organ pumps blood around the body through arteries and veins?",
     "answers": [
@@ -75806,7 +75806,7 @@
   },
   {
     "id": "a2b65ae9dcc7",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 1,
     "prompt": "How many teeth does a typical adult human have, wisdom teeth included?",
     "answers": [
@@ -75824,7 +75824,7 @@
   },
   {
     "id": "5bd6bfbdff15",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 1,
     "prompt": "What is the longest bone in the human body, running from hip to knee?",
     "answers": [
@@ -75844,7 +75844,7 @@
   },
   {
     "id": "d32c1b5e8c9e",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 1,
     "prompt": "Which internal organ is the largest, sitting on the right side of the abdomen and producing bile?",
     "answers": [
@@ -75863,7 +75863,7 @@
   },
   {
     "id": "f8f1ce63d067",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 1,
     "prompt": "Which pair of organs takes oxygen from the air and passes it into the blood?",
     "answers": [
@@ -75882,7 +75882,7 @@
   },
   {
     "id": "c9b0f7d2ffb8",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 1,
     "prompt": "Which organ, inside the skull, is the control centre of the nervous system?",
     "answers": [
@@ -75902,7 +75902,7 @@
   },
   {
     "id": "2f5cc87fa32f",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 1,
     "prompt": "How many traditional senses does a human have, in the list that starts with sight and hearing?",
     "answers": [
@@ -75921,7 +75921,7 @@
   },
   {
     "id": "6ac5a7890416",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 1,
     "prompt": "Which pair of organs filter waste from the blood and produce urine?",
     "answers": [
@@ -75940,7 +75940,7 @@
   },
   {
     "id": "f0a78d084b85",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 1,
     "prompt": "Which ancient Greek physician is traditionally called the father of medicine, and lends his name to an oath?",
     "answers": [
@@ -75959,7 +75959,7 @@
   },
   {
     "id": "e25df44b5cd8",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 1,
     "prompt": "Which bag-like organ in the abdomen churns food with acid at the start of digestion?",
     "answers": [
@@ -75978,7 +75978,7 @@
   },
   {
     "id": "726c4cf315b0",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "Which hormone, made in the pancreas, lowers blood sugar by helping cells take up glucose?",
     "answers": [
@@ -75996,7 +75996,7 @@
   },
   {
     "id": "dfc68aafc8a1",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "Which blood group is called the universal donor for red-cell transfusions?",
     "answers": [
@@ -76017,7 +76017,7 @@
   },
   {
     "id": "673fe6a7d4e0",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "How many chromosomes are in a typical human body cell?",
     "answers": [
@@ -76035,7 +76035,7 @@
   },
   {
     "id": "1b36c100aafa",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "Which French scientist developed pasteurisation and helped prove that germs, not 'bad air', cause many diseases?",
     "answers": [
@@ -76055,7 +76055,7 @@
   },
   {
     "id": "a500f9f4d8bc",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "Which common painkiller was first isolated from willow bark, whose bitter tea had been used for fever for centuries?",
     "answers": [
@@ -76075,7 +76075,7 @@
   },
   {
     "id": "ce808d599908",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "Which disease, caused by a lack of vitamin C, made sailors' gums bleed on long voyages until citrus became routine?",
     "answers": [
@@ -76094,7 +76094,7 @@
   },
   {
     "id": "aa34f936e1f0",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "What is the name of the largest artery in the body, leaving the left ventricle in a great arch?",
     "answers": [
@@ -76113,7 +76113,7 @@
   },
   {
     "id": "4b5c3858b4bf",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "What is the anatomical name for the kneecap?",
     "answers": [
@@ -76133,7 +76133,7 @@
   },
   {
     "id": "8aab1759a306",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "Which cells in the blood carry oxygen, using the iron-rich pigment haemoglobin?",
     "answers": [
@@ -76153,7 +76153,7 @@
   },
   {
     "id": "86f824764b30",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "Which cells in the blood are the main fighters of infection?",
     "answers": [
@@ -76173,7 +76173,7 @@
   },
   {
     "id": "302501139511",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "Which tiny cell fragments in blood clump together to start a clot when you cut yourself?",
     "answers": [
@@ -76193,7 +76193,7 @@
   },
   {
     "id": "c8979a0115b2",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "Which hormone, also called epinephrine, is released in a fight-or-flight surge from the adrenal glands?",
     "answers": [
@@ -76212,7 +76212,7 @@
   },
   {
     "id": "bdfdb35e5112",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "What is the name of a nerve cell, the basic signalling unit of the brain and spinal cord?",
     "answers": [
@@ -76232,7 +76232,7 @@
   },
   {
     "id": "0ae6fa476321",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "What tissue connects muscle to bone?",
     "answers": [
@@ -76251,7 +76251,7 @@
   },
   {
     "id": "f5b1d6ee57a3",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "What tissue connects bone to bone across a joint?",
     "answers": [
@@ -76270,7 +76270,7 @@
   },
   {
     "id": "ec883b64f94f",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "Which light-sensitive layer at the back of the eye contains rods and cones?",
     "answers": [
@@ -76289,7 +76289,7 @@
   },
   {
     "id": "6ba19fd03be6",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "What is the pale yellow liquid part of blood called, once the cells have been spun out?",
     "answers": [
@@ -76307,7 +76307,7 @@
   },
   {
     "id": "0a2638a57033",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "How many pairs of ribs does a typical human have?",
     "answers": [
@@ -76326,7 +76326,7 @@
   },
   {
     "id": "ff989d9231c6",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "What pigment in skin, hair and eyes darkens in sunlight and helps block ultraviolet light?",
     "answers": [
@@ -76344,7 +76344,7 @@
   },
   {
     "id": "4693045ee787",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "Which German physicist discovered X-rays in 1895, work that later let doctors see broken bones without a knife?",
     "answers": [
@@ -76367,7 +76367,7 @@
   },
   {
     "id": "f5fcd06c28ba",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "Which American physician developed the first widely used injected polio vaccine in the 1950s?",
     "answers": [
@@ -76387,7 +76387,7 @@
   },
   {
     "id": "0241fcaad0b8",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "What is the common name for the trachea, the tube that carries air from the throat to the lungs?",
     "answers": [
@@ -76408,7 +76408,7 @@
   },
   {
     "id": "a81c4760560e",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "What is the anatomical name for the collarbone?",
     "answers": [
@@ -76428,7 +76428,7 @@
   },
   {
     "id": "18323a5d62c5",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 2,
     "prompt": "Which British surgeon pioneered antiseptic surgery in the 1860s by using carbolic acid on wounds and instruments?",
     "answers": [
@@ -76448,7 +76448,7 @@
   },
   {
     "id": "99bf81ea7f4b",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Which four letters name the bases in DNA, pairing A with T and C with G?",
     "answers": [
@@ -76468,7 +76468,7 @@
   },
   {
     "id": "9bba3b59ba34",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Which two Cambridge scientists published the double-helix structure of DNA in 1953, building on Rosalind Franklin's images?",
     "answers": [
@@ -76489,7 +76489,7 @@
   },
   {
     "id": "85b3fc3446da",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Which hospital scanner uses strong magnets and radio waves, not X-rays, to image soft tissue?",
     "answers": [
@@ -76509,7 +76509,7 @@
   },
   {
     "id": "aa33f3372c88",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "What is the name of the tracing of the heart's electrical activity, with its familiar PQRST squiggle?",
     "answers": [
@@ -76529,7 +76529,7 @@
   },
   {
     "id": "209a19b99ed7",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Which seahorse-shaped part of the brain is essential for forming new memories?",
     "answers": [
@@ -76548,7 +76548,7 @@
   },
   {
     "id": "a4ece27e1fde",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Which part of the brain, tucked under the back of the cerebrum, mainly coordinates balance and fine movement?",
     "answers": [
@@ -76567,7 +76567,7 @@
   },
   {
     "id": "65cdbe4cae02",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Which pea-sized gland at the base of the brain is often called the master gland of the hormone system?",
     "answers": [
@@ -76587,7 +76587,7 @@
   },
   {
     "id": "ae4527a80a84",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "What word describes the body's habit of keeping temperature, blood sugar and other internals in a steady range?",
     "answers": [
@@ -76606,7 +76606,7 @@
   },
   {
     "id": "8989cce19afe",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "What is the name of the junction where one neuron passes a chemical signal to the next?",
     "answers": [
@@ -76625,7 +76625,7 @@
   },
   {
     "id": "02fb973a0d00",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Which neurotransmitter is associated with reward and movement, and is in short supply in Parkinson's disease?",
     "answers": [
@@ -76643,7 +76643,7 @@
   },
   {
     "id": "e61f0eb3e1d1",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "What are the tiny air sacs in the lungs called, where oxygen crosses into the blood?",
     "answers": [
@@ -76663,7 +76663,7 @@
   },
   {
     "id": "dafcbca71157",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Which blood group is the universal recipient, able to receive red cells from A, B, AB or O?",
     "answers": [
@@ -76683,7 +76683,7 @@
   },
   {
     "id": "e7d5232b3cbe",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Which Canadian surgeon, with Charles Best, isolated insulin in 1921 and turned type 1 diabetes from a fatal disease into a treatable one?",
     "answers": [
@@ -76704,7 +76704,7 @@
   },
   {
     "id": "7502daf8fbac",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Which Austrian scientist classified the ABO blood groups in 1901, making transfusion far less of a lottery?",
     "answers": [
@@ -76723,7 +76723,7 @@
   },
   {
     "id": "7503a34e87bf",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Which English physician mapped a Soho cholera outbreak to the Broad Street pump in 1854, a founding story of epidemiology?",
     "answers": [
@@ -76742,7 +76742,7 @@
   },
   {
     "id": "46182f79163c",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Which 17th-century English physician first described the circulation of the blood, pumped in a loop by the heart?",
     "answers": [
@@ -76762,7 +76762,7 @@
   },
   {
     "id": "73ed603ca023",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "What two-word name is given to the 19th-century idea that specific microbes cause specific infectious diseases?",
     "answers": [
@@ -76782,7 +76782,7 @@
   },
   {
     "id": "1bf4a4eb0ccd",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "What problem arises when bacteria evolve so that standard drugs no longer kill them?",
     "answers": [
@@ -76803,7 +76803,7 @@
   },
   {
     "id": "d53cf4df375c",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Do antibiotics kill viruses, bacteria, both, or neither?",
     "answers": [
@@ -76822,7 +76822,7 @@
   },
   {
     "id": "a8ce852c5443",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Which organ makes both digestive enzymes and the hormones insulin and glucagon?",
     "answers": [
@@ -76842,7 +76842,7 @@
   },
   {
     "id": "597f00699778",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Which part of the gut does most of the absorbing of nutrients, lined with villi to increase its surface area?",
     "answers": [
@@ -76862,7 +76862,7 @@
   },
   {
     "id": "59ce6a50a985",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Where in the body are new red and white blood cells made in an adult?",
     "answers": [
@@ -76881,7 +76881,7 @@
   },
   {
     "id": "6a1dcfa141a3",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Which tendon, named for a Greek hero, joins the calf muscles to the heel bone?",
     "answers": [
@@ -76901,7 +76901,7 @@
   },
   {
     "id": "186f026c7d9c",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Which coloured part of the eye is a muscle that opens and closes the pupil?",
     "answers": [
@@ -76920,7 +76920,7 @@
   },
   {
     "id": "705b228a1a7f",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Which spiral structure in the inner ear turns vibration into nerve signals for hearing?",
     "answers": [
@@ -76939,7 +76939,7 @@
   },
   {
     "id": "da9c785e984c",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Which iron-containing protein in red blood cells binds oxygen in the lungs and releases it in the tissues?",
     "answers": [
@@ -76959,7 +76959,7 @@
   },
   {
     "id": "b4ccee702421",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "What is the medical name for a brain attack caused by a blocked or burst blood vessel?",
     "answers": [
@@ -76979,7 +76979,7 @@
   },
   {
     "id": "d4198aeb6380",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "What is the common name for a myocardial infarction, when a coronary artery blocks and heart muscle starts to die?",
     "answers": [
@@ -77000,7 +77000,7 @@
   },
   {
     "id": "cbd8f93844fd",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Which disease, in its type 1 form, destroys the pancreas's insulin-making cells and needs lifelong insulin?",
     "answers": [
@@ -77021,7 +77021,7 @@
   },
   {
     "id": "181d836b47c0",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Which common lung condition makes the airways tighten and wheeze, often triggered by pollen, cold air or exercise?",
     "answers": [
@@ -77039,7 +77039,7 @@
   },
   {
     "id": "ae31f4dd1220",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "What name is given to a dummy treatment used in trials so that expectation does not fake the result?",
     "answers": [
@@ -77059,7 +77059,7 @@
   },
   {
     "id": "9a74bfa8a439",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "What word describes a disease outbreak that has spread across countries or continents, beyond a local epidemic?",
     "answers": [
@@ -77078,7 +77078,7 @@
   },
   {
     "id": "510f04ba21b7",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "Which Geneva-based UN agency, founded in 1948, coordinates international public health and names pandemics?",
     "answers": [
@@ -77098,7 +77098,7 @@
   },
   {
     "id": "35fc9070c72b",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 3,
     "prompt": "What two-number reading, written like 120/80, measures the pressure of blood in the arteries?",
     "answers": [
@@ -77118,7 +77118,7 @@
   },
   {
     "id": "c92ed2e1e43e",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "Which region of the left frontal lobe, named after a 19th-century French surgeon, is crucial for producing speech?",
     "answers": [
@@ -77138,7 +77138,7 @@
   },
   {
     "id": "d700999ed485",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "Which language area in the temporal lobe, damaged, leaves fluent but empty speech and poor understanding?",
     "answers": [
@@ -77159,7 +77159,7 @@
   },
   {
     "id": "8b5b3977cad9",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "What is the name of the heart's natural pacemaker, a knot of cells in the right atrium that sets the beat?",
     "answers": [
@@ -77179,7 +77179,7 @@
   },
   {
     "id": "125658152b9f",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "What is the name of the kidney's microscopic filtering unit, a glomerulus plus a twisted tubule?",
     "answers": [
@@ -77198,7 +77198,7 @@
   },
   {
     "id": "5121a0006ae5",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "What fatty sheath around many axons speeds up nerve signals and looks white in 'white matter'?",
     "answers": [
@@ -77217,7 +77217,7 @@
   },
   {
     "id": "ba6cdcbd5aaa",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "What name is given to the tightly joined capillaries that stop many drugs and toxins entering the brain?",
     "answers": [
@@ -77237,7 +77237,7 @@
   },
   {
     "id": "4e9875baffe1",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "Which two Oxford scientists turned Fleming's penicillin mould into a usable wartime drug, sharing a 1945 Nobel with him?",
     "answers": [
@@ -77258,7 +77258,7 @@
   },
   {
     "id": "fde5669e0765",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "Which South African surgeon performed the first human-to-human heart transplant, in Cape Town in 1967?",
     "answers": [
@@ -77279,7 +77279,7 @@
   },
   {
     "id": "b774b13058e5",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "Which 21st chromosome condition, once called mongolism, is the most common genetic cause of intellectual disability?",
     "answers": [
@@ -77299,7 +77299,7 @@
   },
   {
     "id": "b11966daa95a",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "Which inherited blood disease, common where malaria is or was endemic, distorts red cells into a crescent when oxygen is low?",
     "answers": [
@@ -77320,7 +77320,7 @@
   },
   {
     "id": "45e404019fc3",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "Which X-linked clotting disorder, famously carried by Queen Victoria's descendants, causes prolonged bleeding?",
     "answers": [
@@ -77340,7 +77340,7 @@
   },
   {
     "id": "47c30893f7cc",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "Which neurodegenerative disease, with tremor and stiffness, is linked to loss of dopamine cells in the substantia nigra?",
     "answers": [
@@ -77360,7 +77360,7 @@
   },
   {
     "id": "32fdb5ab84d8",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "Which disease is the most common cause of dementia, marked by plaques of amyloid and tangles of tau in the brain?",
     "answers": [
@@ -77381,7 +77381,7 @@
   },
   {
     "id": "bac358645884",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "What kind of disease is it when the immune system attacks the body's own tissues, as in rheumatoid arthritis or lupus?",
     "answers": [
@@ -77401,7 +77401,7 @@
   },
   {
     "id": "c30d22c7b5a8",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "What word describes cancer spreading from its original site to distant organs?",
     "answers": [
@@ -77422,7 +77422,7 @@
   },
   {
     "id": "937be3ec69b9",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "What treatment filters the blood when kidneys have failed, classically three times a week in hospital?",
     "answers": [
@@ -77442,7 +77442,7 @@
   },
   {
     "id": "f2d6b13e3632",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "Which German doctor laid down four postulates for proving that a given microbe causes a given disease?",
     "answers": [
@@ -77462,7 +77462,7 @@
   },
   {
     "id": "20aabdeb9d61",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "Which 16th-century Flemish anatomist wrote De humani corporis fabrica, based on human dissection rather than Galen's animals?",
     "answers": [
@@ -77482,7 +77482,7 @@
   },
   {
     "id": "772aa4a37fee",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "Which Persian physician wrote The Canon of Medicine, a textbook used in Europe and the Islamic world for centuries?",
     "answers": [
@@ -77502,7 +77502,7 @@
   },
   {
     "id": "d122404ce41e",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "Which painkiller is derived from opium poppies and remains the template for a whole family of opioids?",
     "answers": [
@@ -77520,7 +77520,7 @@
   },
   {
     "id": "dded395ed3df",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "Which heart drug, originally from foxglove leaves, was introduced by William Withering in 18th-century Birmingham?",
     "answers": [
@@ -77540,7 +77540,7 @@
   },
   {
     "id": "4672ab5e8d89",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "Which neck swelling is caused by iodine deficiency, once common in inland regions far from seafood?",
     "answers": [
@@ -77560,7 +77560,7 @@
   },
   {
     "id": "be76fa591711",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "Which childhood bone disease, from a lack of vitamin D, causes bowed legs and was rife in industrial smog?",
     "answers": [
@@ -77578,7 +77578,7 @@
   },
   {
     "id": "e8e75ae8cbc9",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "Which band of nerve fibres joins the two cerebral hemispheres and is sometimes cut to treat severe epilepsy?",
     "answers": [
@@ -77597,7 +77597,7 @@
   },
   {
     "id": "509ab6c437de",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "Which almond-shaped brain structure is central to fear and emotional memory?",
     "answers": [
@@ -77616,7 +77616,7 @@
   },
   {
     "id": "9f3f76f28654",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 4,
     "prompt": "Which New Zealand-born obstetrician devised a ten-point score for newborns, taken at one and five minutes after birth?",
     "answers": [
@@ -77636,7 +77636,7 @@
   },
   {
     "id": "caee37955e7a",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 5,
     "prompt": "Which African-American woman, who died of cervical cancer in 1951, is the source of the immortal HeLa cell line?",
     "answers": [
@@ -77656,7 +77656,7 @@
   },
   {
     "id": "e44ff93d141c",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 5,
     "prompt": "Which 19th-century American railway worker survived an iron rod through his frontal lobes and became a case study in personality change?",
     "answers": [
@@ -77676,7 +77676,7 @@
   },
   {
     "id": "e09cbbb45309",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 5,
     "prompt": "Which U-shaped segment of the kidney tubule, named after a 19th-century German anatomist, creates the concentrating gradient of the medulla?",
     "answers": [
@@ -77696,7 +77696,7 @@
   },
   {
     "id": "8aaa00ad3015",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 5,
     "prompt": "Which spiral organ inside the cochlea, named after an Italian anatomist, contains the hair cells that detect sound?",
     "answers": [
@@ -77715,7 +77715,7 @@
   },
   {
     "id": "e578595cd13f",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 5,
     "prompt": "Which specialised heart fibres, named after a Swiss cardiologist, carry the beat from the AV node down into the ventricles?",
     "answers": [
@@ -77735,7 +77735,7 @@
   },
   {
     "id": "3a07c563d225",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 5,
     "prompt": "What is the name of the arterial ring at the base of the brain that can keep blood flowing if one neck artery fails?",
     "answers": [
@@ -77755,7 +77755,7 @@
   },
   {
     "id": "cff024a8aac9",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 5,
     "prompt": "What name is given to the hormone-making cell clusters in the pancreas, after a 19th-century German pathologist?",
     "answers": [
@@ -77776,7 +77776,7 @@
   },
   {
     "id": "81c750b4a90c",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 5,
     "prompt": "Which morning-sickness drug, withdrawn in 1961, caused thousands of babies to be born with missing or shortened limbs?",
     "answers": [
@@ -77794,7 +77794,7 @@
   },
   {
     "id": "8a503564e3aa",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 5,
     "prompt": "Which bacterium, formerly Pasteurella pestis, causes bubonic, septicaemic and pneumonic plague?",
     "answers": [
@@ -77813,7 +77813,7 @@
   },
   {
     "id": "a909e15056da",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 5,
     "prompt": "Which cook, born Mary Mallon, was an asymptomatic typhoid carrier who infected dozens of New York households in the early 1900s?",
     "answers": [
@@ -77832,7 +77832,7 @@
   },
   {
     "id": "881bd16406c4",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 5,
     "prompt": "What is the name of the large opening at the base of the skull through which the spinal cord meets the brain?",
     "answers": [
@@ -77850,7 +77850,7 @@
   },
   {
     "id": "46b7e5c630f5",
-    "category": "Medicine & Human body",
+    "category": "Medicine",
     "difficulty": 5,
     "prompt": "Which misfolded proteins, with no DNA of their own, cause Creutzfeldt–Jakob disease and the cattle disease BSE?",
     "answers": [

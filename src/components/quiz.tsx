@@ -139,9 +139,9 @@ function parseSettings(raw: string): RoundSettings | null {
       Treaties: "History & Treaties",
       Science: "Science & Astronomy",
       Astronomy: "Science & Astronomy",
-      Medicine: "Medicine & Human body",
-      Medecine: "Medicine & Human body",
-      "Human body": "Medicine & Human body",
+      "Medicine & Human body": "Medicine",
+      Medecine: "Medicine",
+      "Human body": "Medicine",
     };
     let categories = [
       ...new Set((value.categories ?? []).map((category) => renamed[String(category)] ?? category)),
