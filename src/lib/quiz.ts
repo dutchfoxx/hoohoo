@@ -12,6 +12,50 @@ export type TimerSeconds = 0 | 10 | 15 | 20;
 
 export type PlayMode = "single" | "multi";
 
+/** Percent sprinkles for the start-page difficulty bands. */
+export const DIFFICULTY_SPRINKLES: Record<string, Record<number, number>> = {
+  "1-3": { 1: 50, 2: 35, 3: 15 },
+  "2-4": { 2: 30, 3: 45, 4: 25 },
+  "3-5": { 3: 25, 4: 50, 5: 25 },
+  "1-5": { 1: 15, 2: 25, 3: 30, 4: 20, 5: 10 },
+};
+
+export function difficultyWeights(minDifficulty: number, maxDifficulty: number): Record<number, number> {
+  const low = Math.min(minDifficulty, maxDifficulty);
+  const high = Math.max(minDifficulty, maxDifficulty);
+  const named = DIFFICULTY_SPRINKLES[`${low}-${high}`];
+  if (named) return named;
+  const equal: Record<number, number> = {};
+  for (let level = low; level <= high; level++) equal[level] = 1;
+  return equal;
+}
+
+/** Largest-remainder quotas so Easy/Medium/Hard/Mix land the sprinkle, not an even split. */
+export function difficultyTargets(
+  count: number,
+  minDifficulty: number,
+  maxDifficulty: number,
+): Map<number, number> {
+  const weights = difficultyWeights(minDifficulty, maxDifficulty);
+  const levels = Object.keys(weights).map(Number);
+  const totalWeight = levels.reduce((sum, level) => sum + (weights[level] ?? 0), 0);
+  const parts = levels.map((level) => {
+    const exact = totalWeight > 0 ? (count * (weights[level] ?? 0)) / totalWeight : 0;
+    const whole = Math.floor(exact);
+    return { level, exact, whole, frac: exact - whole };
+  });
+  let leftover = count - parts.reduce((sum, part) => sum + part.whole, 0);
+  const ranked = [...parts].sort(
+    (left, right) => right.frac - left.frac || right.exact - left.exact || left.level - right.level,
+  );
+  for (const part of ranked) {
+    if (leftover <= 0) break;
+    part.whole += 1;
+    leftover -= 1;
+  }
+  return new Map(parts.map((part) => [part.level, part.whole]));
+}
+
 export type RoundSettings = {
   categories: Category[];
   imageTopics: ImageTopic[];
@@ -81,9 +125,10 @@ export function poolFor<T extends PoolCard>(questions: readonly T[], settings: R
 
 /**
  * Draw a round. Spend each question at most once until the pool is exhausted,
- * then prefer a fresh shape and fact, then rotate General / Images / Maps / Audio,
- * then difficulty inside the chosen band, then subject (or picture topic).
+ * then prefer a fresh shape and fact, then fill the band's difficulty sprinkle,
+ * then rotate General / Images / Maps / Audio, then subject (or picture topic).
  * Ties avoid repeating the last section, subject, or level back-to-back.
+ * If a level runs dry, leftover slots spill to the next-nearest sprinkle.
  */
 export function dealRound(
   questions: Question[],
@@ -92,6 +137,7 @@ export function dealRound(
 ): Question[] {
   const pool = poolFor(questions, settings);
   if (pool.length === 0) return [];
+  const targets = difficultyTargets(settings.count, settings.minDifficulty, settings.maxDifficulty);
   let remaining = shuffle(pool, random);
   const picked: Question[] = [];
   const seenIds = new Set<string>();
@@ -116,11 +162,14 @@ export function dealRound(
       const question = remaining[index];
       const section = sectionKey(question);
       const bucket = bucketKey(question);
+      const have = difficulties.get(question.difficulty) ?? 0;
+      const target = targets.get(question.difficulty) ?? 0;
+      const overshoot = target > 0 ? have / target : have + 1;
       const rank = [
         question.subtype ? (subtypes.get(question.subtype) ?? 0) : 0,
         question.family ? (families.get(question.family) ?? 0) : 0,
+        overshoot,
         sections.get(section) ?? 0,
-        difficulties.get(question.difficulty) ?? 0,
         buckets.get(bucket) ?? 0,
         lastSection && section === lastSection ? 1 : 0,
         lastBucket && bucket === lastBucket ? 1 : 0,
@@ -161,7 +210,7 @@ export function difficultyLabel(level: number): string {
   return `Level ${clamped}`;
 }
 
-export function subjectLine(question: Question): string {
+export function subjectLine(question: Pick<Question, "category" | "topic"> | { category: string; topic?: string }): string {
   if (
     (question.category === "Maps" ||
       question.category === "Images" ||

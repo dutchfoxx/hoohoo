@@ -3,6 +3,9 @@
 import { FormEvent, useEffect, useState, type ReactNode } from "react";
 import Link from "next/link";
 import { AnswerControls } from "@/components/answer-controls";
+import { CategoryPill } from "@/components/subject-chip";
+import { subjectLine } from "@/lib/quiz";
+import { subjectIcon } from "@/lib/subject-icons";
 import { AnimatedStandings } from "@/components/leaderboard";
 import { listenRoom, postRoom } from "@/lib/multiplayer/client";
 import { normalizeRoomCode, type ClientQuestion, type WireMessage } from "@/lib/multiplayer/protocol";
@@ -230,7 +233,10 @@ export function JoinController({ code: rawCode }: { code: string }) {
           Question {question.index} of {question.total}
           {remaining !== null ? ` · ${remaining}s` : ""}
         </p>
-        <h1 className="font-display mt-2 text-2xl leading-snug text-ink">{question.prompt}</h1>
+        <div className="mt-2">
+          <CategoryPill icon={subjectIcon(question)} label={subjectLine(question)} />
+        </div>
+        <h1 className="font-display mt-3 text-2xl leading-snug text-ink">{question.prompt}</h1>
         {question.image ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img

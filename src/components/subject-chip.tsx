@@ -27,3 +27,18 @@ export function SubjectChip({
     </button>
   );
 }
+
+export function CategoryPill({
+  icon: Icon,
+  label,
+}: {
+  icon?: LucideIcon;
+  label: string;
+}) {
+  return (
+    <span className="category-pill inline-flex h-7 max-w-full items-center gap-1 rounded-full bg-walnut px-2.5 text-xs font-medium leading-none text-chalk shadow-[inset_0_1px_0_rgba(255,255,255,0.12),0_4px_10px_rgba(74,64,52,0.22)]">
+      {Icon ? <Icon aria-hidden className="size-3.5 shrink-0" strokeWidth={1.75} /> : null}
+      {label}
+    </span>
+  );
+}

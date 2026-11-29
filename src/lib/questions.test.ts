@@ -4,7 +4,7 @@ import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { matchAnswer } from "./match.ts";
-import { bucketKey, dealRound, poolFor, sectionKey } from "./quiz.ts";
+import { bucketKey, dealRound, difficultyTargets, poolFor, sectionKey } from "./quiz.ts";
 import {
   AUDIO_TOPICS,
   CATEGORIES,
@@ -465,6 +465,82 @@ describe("question bank", () => {
     );
   });
 
+  it("sprinkles Easy, Medium, Hard, and Mix instead of even-splitting the band", () => {
+    assert.deepEqual(
+      [...difficultyTargets(10, 1, 3)].sort((left, right) => left[0] - right[0]),
+      [
+        [1, 5],
+        [2, 4],
+        [3, 1],
+      ],
+    );
+    assert.deepEqual(
+      [...difficultyTargets(10, 2, 4)].sort((left, right) => left[0] - right[0]),
+      [
+        [2, 3],
+        [3, 5],
+        [4, 2],
+      ],
+    );
+    assert.deepEqual(
+      [...difficultyTargets(10, 3, 5)].sort((left, right) => left[0] - right[0]),
+      [
+        [3, 3],
+        [4, 5],
+        [5, 2],
+      ],
+    );
+    assert.deepEqual(
+      [...difficultyTargets(10, 1, 5)].sort((left, right) => left[0] - right[0]),
+      [
+        [1, 1],
+        [2, 3],
+        [3, 3],
+        [4, 2],
+        [5, 1],
+      ],
+    );
+
+    const deck = [1, 2, 3, 4, 5].flatMap((level) =>
+      Array.from({ length: 12 }, (_, index) => {
+        const question = card(`L${level}-${index}`, `shape-${level}-${index}`);
+        question.difficulty = level;
+        return question;
+      }),
+    );
+    const settingsOf = (min: number, max: number, count = 20) => ({
+      categories: ["Miscellaneous" as const],
+      imageTopics: [] as (typeof IMAGE_TOPICS)[number][],
+      mapTopics: [] as (typeof MAP_TOPICS)[number][],
+      count,
+      minDifficulty: min,
+      maxDifficulty: max,
+    });
+    const countsOf = (min: number, max: number, count: number, seed: number) =>
+      countBy(dealRound(deck, settingsOf(min, max, count), rng(seed)), (question) =>
+        String(question.difficulty),
+      );
+
+    const easy = countsOf(1, 3, 20, 4);
+    assert.equal(easy.get("1"), 10);
+    assert.equal(easy.get("2"), 7);
+    assert.equal(easy.get("3"), 3);
+    const medium = countsOf(2, 4, 20, 5);
+    assert.equal(medium.get("2"), 6);
+    assert.equal(medium.get("3"), 9);
+    assert.equal(medium.get("4"), 5);
+    const hard = countsOf(3, 5, 20, 6);
+    assert.equal(hard.get("3"), 5);
+    assert.equal(hard.get("4"), 10);
+    assert.equal(hard.get("5"), 5);
+    const mix = countsOf(1, 5, 20, 7);
+    assert.equal(mix.get("1"), 3);
+    assert.equal(mix.get("2"), 5);
+    assert.equal(mix.get("3"), 6);
+    assert.equal(mix.get("4"), 4);
+    assert.equal(mix.get("5"), 2);
+  });
+
   it("spends each question shape and fact once before repeating it", () => {
     const rounds = (settings: {
       categories: (typeof CATEGORIES)[number][];
@@ -583,11 +659,18 @@ describe("question bank", () => {
       );
 
       const difficultyCounts = countBy(round, (question) => String(question.difficulty));
+      const mixTargets = difficultyTargets(10, 1, MAX_DIFFICULTY);
       assert.equal(difficultyCounts.size, 5, `seed ${seed} used ${difficultyCounts.size} levels`);
-      assert.ok(
-        Math.max(...difficultyCounts.values()) - Math.min(...difficultyCounts.values()) <= 1,
-        `seed ${seed} difficulty split ${[...difficultyCounts]}`,
-      );
+      for (const [level, target] of mixTargets) {
+        const got = difficultyCounts.get(String(level)) ?? 0;
+        assert.ok(
+          Math.abs(got - target) <= 1,
+          `seed ${seed} level ${level} got ${got}, target ${target} (${[...difficultyCounts]})`,
+        );
+      }
+      const threes = difficultyCounts.get("3") ?? 0;
+      const fives = difficultyCounts.get("5") ?? 0;
+      assert.ok(threes >= fives, `seed ${seed} Mix should sprinkle 3s over 5s: ${[...difficultyCounts]}`);
 
       const uniqueBuckets = new Set(round.map((question) => bucketKey(question)));
       assert.ok(uniqueBuckets.size >= 8, `seed ${seed} only ${uniqueBuckets.size} subjects`);

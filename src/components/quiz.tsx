@@ -4,8 +4,6 @@ import { createElement, useCallback, useEffect, useMemo, useRef, useState, useSy
 import {
   Check,
   Home,
-  Headphones,
-  Image as ImageIcon,
   Map as MapIcon,
   Play,
   SkipForward,
@@ -24,7 +22,7 @@ import { preloadAudio, QuestionAudio } from "@/components/question-audio";
 import { CopyFeedbackButton, QuestionFeedback } from "@/components/question-feedback";
 import { PinMap, preloadPinMap } from "@/components/pin-map";
 import { PubTable } from "@/components/pub-table";
-import { SubjectChip } from "@/components/subject-chip";
+import { CategoryPill, SubjectChip } from "@/components/subject-chip";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { buildFourChoices, isChoiceCorrect } from "@/lib/choices";
@@ -63,7 +61,7 @@ import {
   type MatchVia,
   type Question,
 } from "@/lib/types";
-import { AUDIO_TOPIC_ICONS, CATEGORY_ICONS, IMAGE_TOPIC_ICONS, MAP_TOPIC_ICONS } from "@/lib/subject-icons";
+import { AUDIO_TOPIC_ICONS, CATEGORY_ICONS, IMAGE_TOPIC_ICONS, MAP_TOPIC_ICONS, subjectIcon } from "@/lib/subject-icons";
 import { fetchAnswers, listenRoom, openTable, postRoom, type Table } from "@/lib/multiplayer/client";
 import { gradeLockedAnswer, standingsFromResults, toPlayerResults } from "@/lib/multiplayer/grade";
 import type { ClientQuestion, PlayerResult, PublicPlayer, Standing, WireMessage } from "@/lib/multiplayer/protocol";
@@ -325,24 +323,6 @@ function toClientQuestion(
   };
 }
 
-function subjectIcon(question: Question): LucideIcon {
-  if (question.category === "Maps") {
-    return question.topic && question.topic in MAP_TOPIC_ICONS
-      ? MAP_TOPIC_ICONS[question.topic as MapTopic]
-      : MapIcon;
-  }
-  if (question.category === "Images") {
-    return question.topic && question.topic in IMAGE_TOPIC_ICONS
-      ? IMAGE_TOPIC_ICONS[question.topic as ImageTopic]
-      : ImageIcon;
-  }
-  if (question.category === "Audio") {
-    return question.topic && question.topic in AUDIO_TOPIC_ICONS
-      ? AUDIO_TOPIC_ICONS[question.topic as AudioTopic]
-      : Headphones;
-  }
-  return CATEGORY_ICONS[question.category];
-}
 
 function ScoreHud({ score, onCard = false }: { score: number; onCard?: boolean }) {
   const [shown, setShown] = useState(score);
@@ -1048,25 +1028,18 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
             </p>
           </div>
           <div className="p-4 sm:p-6">
-            <div className="flex items-start justify-between gap-3">
-              <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-2 gap-y-1 text-[0.9375rem] tracking-[0.1em] text-brass-deep uppercase sm:text-lg">
-                <span className="inline-flex items-center gap-2 font-semibold text-ink">
-                  {createElement(topicIcon, {
-                    "aria-hidden": true,
-                    className: "size-[1.05rem] shrink-0 sm:size-5",
-                    strokeWidth: 1.85,
-                  })}
-                  {subjectLine(question)}
-                </span>
+            <div className="flex items-center justify-between gap-3">
+              <div className="flex min-w-0 flex-1 flex-wrap items-center gap-2">
+                <CategoryPill icon={topicIcon} label={subjectLine(question)} />
                 {streak >= 2 ? (
-                  <span className="text-xs font-sans font-medium tracking-normal text-moss sm:text-sm">
+                  <span className="text-xs font-medium text-moss sm:text-sm">
                     {streak} in a row
                   </span>
                 ) : null}
               </div>
               <ScoreHud key={round[0]?.id ?? "score"} score={scoreSoFar} onCard />
             </div>
-            <h2 className="font-display mt-2.5 text-[1.375rem] leading-snug text-ink sm:mt-3 sm:text-[1.5rem]">
+            <h2 className="font-display mt-3 text-[1.375rem] leading-snug text-ink sm:mt-3.5 sm:text-[1.5rem]">
               {question.prompt}
             </h2>
             {table && (playerResults?.length || roomPlayers.length > 0) ? (

@@ -10,6 +10,7 @@ import {
   Flag,
   Gamepad2,
   Globe,
+  Headphones,
   Landmark,
   Languages,
   MessageCircle,
@@ -95,3 +96,22 @@ export const CATEGORY_ICONS: Record<GeneralCategory, LucideIcon> = {
   Mathematics: Calculator,
   Miscellaneous: Lightbulb,
 };
+
+export function subjectIcon(question: { category: string; topic?: string }): LucideIcon {
+  if (question.category === "Maps") {
+    return question.topic && question.topic in MAP_TOPIC_ICONS
+      ? MAP_TOPIC_ICONS[question.topic as MapTopic]
+      : Globe;
+  }
+  if (question.category === "Images") {
+    return question.topic && question.topic in IMAGE_TOPIC_ICONS
+      ? IMAGE_TOPIC_ICONS[question.topic as ImageTopic]
+      : Palette;
+  }
+  if (question.category === "Audio") {
+    return question.topic && question.topic in AUDIO_TOPIC_ICONS
+      ? AUDIO_TOPIC_ICONS[question.topic as AudioTopic]
+      : Headphones;
+  }
+  return CATEGORY_ICONS[question.category as GeneralCategory] ?? Lightbulb;
+}
