@@ -58,6 +58,7 @@ export type WireMessage =
   | { type: "ROUND_OVER"; standings: Standing[] }
   | { type: "KICK"; playerName: string }
   | { type: "CLOSE_ROUND" }
+  | { type: "TABLE_CLOSED" }
   | { type: "RESET_LOBBY" }
   | { type: "HOST_PLAYS"; on: boolean };
 

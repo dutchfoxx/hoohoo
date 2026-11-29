@@ -15,7 +15,7 @@ export function PubTable({
   onKick: (playerName: string) => void;
 }) {
   return (
-    <div className="rounded-2xl border border-paper-edge bg-paper p-4 sm:p-5">
+    <div className="rounded-none border-x-0 border-paper-edge bg-paper p-4 sm:rounded-2xl sm:border-x sm:p-5">
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center">
         <div className="mx-auto w-40 shrink-0 sm:mx-0">
           <QrCode value={joinUrl} label="Join game" />

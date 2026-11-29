@@ -2,11 +2,11 @@
 
 import { FormEvent, useEffect, useState, type ReactNode } from "react";
 import Link from "next/link";
-import { Brain } from "lucide-react";
+import { AnswerControls } from "@/components/answer-controls";
 import { AnimatedStandings } from "@/components/leaderboard";
 import { listenRoom, postRoom } from "@/lib/multiplayer/client";
 import { normalizeRoomCode, type ClientQuestion, type WireMessage } from "@/lib/multiplayer/protocol";
-import { formatSignedPoints } from "@/lib/scoring";
+import { formatSignedPoints, type AnswerMode } from "@/lib/scoring";
 import { HoohooFaceCapture, PlayerFace } from "@/components/hoohoo-face";
 import { QuestionAudio } from "@/components/question-audio";
 import { Button } from "@/components/ui/button";
@@ -28,6 +28,8 @@ export function JoinController({ code: rawCode }: { code: string }) {
   const [busy, setBusy] = useState(false);
   const [state, setState] = useState<Extract<WireMessage, { type: "STATE_SYNC" }> | null>(null);
   const [draft, setDraft] = useState("");
+  const [answerMode, setAnswerMode] = useState<AnswerMode>("type");
+  const [closed, setClosed] = useState(false);
   const [now, setNow] = useState(0);
   const [audioTimerEndsAt, setAudioTimerEndsAt] = useState<number | null>(null);
 
@@ -48,6 +50,16 @@ export function JoinController({ code: rawCode }: { code: string }) {
   useEffect(() => {
     if (!code) return;
     return listenRoom(code, (message) => {
+      if (message.type === "TABLE_CLOSED") {
+        setClosed(true);
+        setState(null);
+        window.sessionStorage.removeItem(PLAYER_KEY(code));
+        window.sessionStorage.removeItem(TOKEN_KEY(code));
+        window.sessionStorage.removeItem(DISPLAY_NAME_KEY(code));
+        setPlayerId(null);
+        setPlayerToken(null);
+        return;
+      }
       if (message.type === "STATE_SYNC") setState(message);
     });
   }, [code]);
@@ -65,6 +77,8 @@ export function JoinController({ code: rawCode }: { code: string }) {
 
   useEffect(() => {
     setAudioTimerEndsAt(null);
+    setAnswerMode("type");
+    setDraft("");
   }, [questionKey]);
 
   const remaining = remainingSeconds(question, now, audioTimerEndsAt);
@@ -116,6 +130,18 @@ export function JoinController({ code: rawCode }: { code: string }) {
     return (
       <JoinShell>
         <p className="text-sm text-ink-soft">That is not a table code.</p>
+      </JoinShell>
+    );
+  }
+
+  if (closed) {
+    return (
+      <JoinShell>
+        <h1 className="font-display text-3xl text-ink">Table’s packed up.</h1>
+        <p className="mt-2 text-sm text-ink-soft">The host closed this game.</p>
+        <Link href="/" className="mt-4 inline-block text-sm text-brass-deep underline-offset-4 hover:underline">
+          Home
+        </Link>
       </JoinShell>
     );
   }
@@ -207,7 +233,11 @@ export function JoinController({ code: rawCode }: { code: string }) {
         <h1 className="font-display mt-2 text-2xl leading-snug text-ink">{question.prompt}</h1>
         {question.image ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={question.image} alt={question.imageAlt ?? ""} className="mt-3 max-h-40 w-full object-contain" />
+          <img
+            src={question.image}
+            alt={question.imageAlt ?? ""}
+            className="mt-3 max-h-[42vh] w-full object-contain"
+          />
         ) : null}
         {question.audio ? (
           <QuestionAudio
@@ -222,42 +252,19 @@ export function JoinController({ code: rawCode }: { code: string }) {
         {me?.locked ? (
           <p className="mt-4 text-sm text-moss">Locked in. Eyes on the telly.</p>
         ) : (
-          <>
-            <form
-              className="mt-4"
-              onSubmit={(event) => {
-                event.preventDefault();
-                void lock(draft, "type");
-              }}
-            >
-              <Input
-                value={draft}
-                autoComplete="off"
-                autoCapitalize="off"
-                spellCheck={false}
-                placeholder="Type it · look at the telly"
-                onChange={(event) => setDraft(event.target.value)}
-                className="h-12 bg-white/60 text-lg"
-              />
-              <Button type="submit" className="mt-2 h-11 w-full" disabled={busy}>
-                Lock it in
-              </Button>
-            </form>
-            <div className="mt-3 grid gap-2">
-              {question.choicesShuffled.map((choice) => (
-                <Button
-                  key={choice}
-                  type="button"
-                  variant="outline"
-                  className="h-auto min-h-10 whitespace-normal px-3 py-2 text-left"
-                  disabled={busy}
-                  onClick={() => void lock(choice, "choice")}
-                >
-                  {choice}
-                </Button>
-              ))}
-            </div>
-          </>
+          <AnswerControls
+            difficulty={question.difficulty}
+            draft={draft}
+            onDraft={setDraft}
+            answerMode={answerMode === "choice" ? "choice" : "type"}
+            choiceOptions={question.choicesShuffled}
+            onSwitchToChoices={() => setAnswerMode("choice")}
+            onType={() => void lock(draft, "type")}
+            onChoice={(option) => void lock(option, "choice")}
+            onPass={() => void lock("", "type")}
+            disabled={busy}
+            inputId="join-answer"
+          />
         )}
         {error ? <p className="mt-2 text-sm text-claret">{error}</p> : null}
       </JoinShell>
@@ -286,13 +293,10 @@ export function JoinController({ code: rawCode }: { code: string }) {
 
 function JoinShell({ children }: { children: ReactNode }) {
   return (
-    <main className="mx-auto flex min-h-full w-full max-w-md flex-1 flex-col px-4 py-8">
-      <Link href="/" className="brand-mark self-start" aria-label="Home">
-        <span className="brand-icon">
-          <Brain className="size-5" strokeWidth={1.9} />
-        </span>
-      </Link>
-      <section className="paper mt-6 rounded-2xl p-5">{children}</section>
+    <main className="flex min-h-dvh flex-1 flex-col sm:mx-auto sm:max-w-md sm:px-4 sm:py-8">
+      <section className="paper flex min-h-dvh flex-1 flex-col rounded-none p-5 sm:min-h-0 sm:rounded-2xl">
+        {children}
+      </section>
     </main>
   );
 }

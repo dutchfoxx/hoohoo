@@ -3,6 +3,7 @@ import { readHostSecret } from "@/lib/multiplayer/host-secret";
 import { resolveViewerKey } from "@/lib/multiplayer/identity-gate";
 import { MAX_PLAYERS_PER_ROOM } from "@/lib/multiplayer/limits";
 import {
+  closeRoom,
   finishRound,
   getRoom,
   joinRoom,
@@ -133,9 +134,14 @@ export async function POST(
       }
       return Response.json({ ok: true });
     }
-    case "RESET_LOBBY":
-    case "CLOSE_ROUND": {
+    case "RESET_LOBBY": {
       if (!body.hostSecret || !(await resetLobby(code, body.hostSecret))) {
+        return Response.json({ error: "Host only." }, { status: 403 });
+      }
+      return Response.json({ ok: true });
+    }
+    case "CLOSE_ROUND": {
+      if (!body.hostSecret || !(await closeRoom(code, body.hostSecret))) {
         return Response.json({ error: "Host only." }, { status: 403 });
       }
       return Response.json({ ok: true });

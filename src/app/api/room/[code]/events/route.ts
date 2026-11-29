@@ -51,6 +51,7 @@ export async function GET(
         try {
           const current = await getRoom(code);
           if (!current) {
+            send(`${pad}data: ${JSON.stringify({ type: "TABLE_CLOSED" })}\n\n`);
             cleanup();
             try {
               controller.close();

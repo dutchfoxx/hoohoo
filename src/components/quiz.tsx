@@ -1,19 +1,18 @@
 "use client";
 
-import { createElement, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent, type ReactNode } from "react";
+import { createElement, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
 import {
   Brain,
   Headphones,
   Image as ImageIcon,
-  LayoutGrid,
   Map as MapIcon,
-  SendHorizontal,
   Play,
   SkipForward,
   User,
   Users,
   type LucideIcon,
 } from "lucide-react";
+import { AnswerControls } from "@/components/answer-controls";
 import { AnswerPopup } from "@/components/answer-popup";
 import { FunFact } from "@/components/fun-fact";
 import { LanguageMenu } from "@/components/language-menu";
@@ -25,7 +24,6 @@ import { PinMap, preloadPinMap } from "@/components/pin-map";
 import { PubTable } from "@/components/pub-table";
 import { SubjectChip } from "@/components/subject-chip";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Slider } from "@/components/ui/slider";
 import { buildFourChoices, isChoiceCorrect } from "@/lib/choices";
@@ -47,7 +45,6 @@ import {
   formatSignedPoints,
   markPoints,
   pinCapitalStatus,
-  stakeColorTier,
   stakePoints,
   tierScore,
   type AnswerMode,
@@ -274,10 +271,6 @@ function tone(status: Mark["status"]): string {
   return "text-claret";
 }
 
-function ptsLabel(value: number): string {
-  return `${formatPoints(value)} pts`;
-}
-
 function isCountryPin(question: Question): boolean {
   return question.topic === "Pin the country";
 }
@@ -288,37 +281,6 @@ function isCapitalPin(question: Question): boolean {
 
 function isPinPlay(question: Question): boolean {
   return isCountryPin(question) || isCapitalPin(question);
-}
-
-const JACKPOT_STAKE = stakePoints(5, "type");
-
-function stakePillClass(points: number): string {
-  const tier = stakeColorTier(points);
-  const jackpot = points === JACKPOT_STAKE ? " stake-pill-jackpot" : "";
-  return `stake-pill stake-pill-compact stake-pill-${tier}${jackpot}`;
-}
-
-function StakePill({
-  points,
-  level,
-  stacked = false,
-  className = "",
-}: {
-  points: number;
-  level?: number;
-  stacked?: boolean;
-  className?: string;
-}) {
-  const label = points > 0 ? `${formatSignedPoints(points)} pts` : "0 pts";
-  if (stacked && level != null) {
-    return (
-      <span className={`${stakePillClass(points)} stake-pill-stack tabular-nums ${className}`}>
-        <span className="stake-pill-level">Level {level}</span>
-        <span className="stake-pill-points">{label}</span>
-      </span>
-    );
-  }
-  return <span className={`${stakePillClass(points)} tabular-nums ${className}`}>{label}</span>;
 }
 
 function toClientQuestion(
@@ -469,8 +431,10 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
   const revealViewRef = useRef<"answer" | "board">("answer");
   const revealKeyRef = useRef<string | null>(null);
   const tableRef = useRef<Table | null>(null);
+  const multiRef = useRef(false);
   const question = round[index];
   const multi = (settings.playMode ?? "single") === "multi";
+  multiRef.current = multi;
 
   useEffect(() => {
     setAudioHeard(!question?.audio);
@@ -484,15 +448,41 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
     tableRef.current = table;
   }, [table]);
 
+  function clearTableState() {
+    tableRef.current = null;
+    setTable(null);
+    setHostPlayerId(null);
+    setHostPlayerToken(null);
+    setRoomPlayers([]);
+    setTableError(null);
+  }
+
+  function closeOpenTable() {
+    const open = tableRef.current;
+    if (!open) return;
+    void postRoom(open.code, { type: "CLOSE_ROUND", hostSecret: open.hostSecret }).catch(() => {
+      /* table may already be gone */
+    });
+    clearTableState();
+  }
+
   useEffect(() => {
     if (multi) return;
-    const id = window.setTimeout(() => {
-      setTable(null);
-      setHostPlayerId(null);
-      setTableError(null);
-    }, 0);
+    const id = window.setTimeout(() => closeOpenTable(), 0);
     return () => window.clearTimeout(id);
   }, [multi]);
+
+  useEffect(() => {
+    function onLeave() {
+      if (!multiRef.current) return;
+      const open = tableRef.current;
+      if (!open) return;
+      const body = JSON.stringify({ type: "CLOSE_ROUND", hostSecret: open.hostSecret });
+      navigator.sendBeacon(`/api/room/${open.code}`, new Blob([body], { type: "application/json" }));
+    }
+    window.addEventListener("pagehide", onLeave);
+    return () => window.removeEventListener("pagehide", onLeave);
+  }, []);
 
   const openingTable = useRef(false);
 
@@ -503,6 +493,12 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
     setTableError(null);
     void openTable()
       .then(async (created) => {
+        if (!multiRef.current) {
+          await postRoom(created.code, { type: "CLOSE_ROUND", hostSecret: created.hostSecret }).catch(
+            () => undefined,
+          );
+          return;
+        }
         setTable(created);
         try {
           await postRoom(created.code, {
@@ -539,6 +535,11 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
       return () => window.clearTimeout(id);
     }
     return listenRoom(table.code, (message: WireMessage) => {
+      if (message.type === "TABLE_CLOSED") {
+        clearTableState();
+        setScreen("start");
+        return;
+      }
       if (message.type === "STATE_SYNC") {
         setRoomPlayers(message.players);
         setHostPlays(message.hostPlays);
@@ -979,12 +980,6 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
     setRevealed(mark);
   }
 
-  function onSubmit(event: FormEvent) {
-    event.preventDefault();
-    if (revealed) nextFromReveal();
-    else grade(!draft.trim());
-  }
-
   function revealTable() {
     if (!question || revealed) return;
     if (hostPlays) {
@@ -1008,22 +1003,27 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
   const typedStake = question
     ? question.pinMax ?? stakePoints(question.difficulty, "type")
     : 0;
-  const mcqStake = question ? stakePoints(question.difficulty, "choice") : 0;
   const lastQuestion = index + 1 >= round.length;
   const topicIcon = question ? subjectIcon(question) : MapIcon;
 
   return (
-    <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col px-4 py-5 sm:px-6 sm:py-8">
-      <header className="mb-4 flex items-center justify-between gap-3 sm:mb-5">
+    <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col px-0 py-0 sm:px-6 sm:py-8">
+      <header className="mb-0 flex items-center justify-between gap-3 px-3 py-2 sm:mb-5 sm:px-0">
         <div className="brand-mark">
           <button type="button" className="brand-icon" aria-label="Home" onClick={goHome}>
             <Brain className="size-5" strokeWidth={1.9} />
           </button>
-          <h1 className="font-display min-w-0 text-[1.35rem] leading-[1.05] tracking-tight text-chalk sm:text-[2.05rem]">
+          <h1
+            className={`font-display min-w-0 text-[1.35rem] leading-[1.05] tracking-tight text-chalk sm:text-[2.05rem] ${
+              screen === "play" ? "hidden sm:block" : ""
+            }`}
+          >
             Who’s the hoohoo?
           </h1>
         </div>
-        <LanguageMenu />
+        <div className="hidden sm:block">
+          <LanguageMenu />
+        </div>
       </header>
 
       {screen === "start" ? (
@@ -1055,13 +1055,14 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
           onToggleAudio={toggleAudioTopic}
           onSettings={updateSettings}
           onMultiTable={ensureMultiTable}
+          onCloseTable={closeOpenTable}
           onStart={() => void openOrBegin()}
         />
       ) : null}
 
       {screen === "play" && question ? (
         <div>
-        <section className="paper rise overflow-hidden rounded-2xl">
+        <section className="paper rise min-h-[calc(100svh-3.25rem)] overflow-hidden rounded-none sm:min-h-0 sm:rounded-2xl">
           <div
             className="relative h-8 w-full bg-paper-edge"
             role="progressbar"
@@ -1175,98 +1176,22 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
                   onClick={() => grade(true)}
                 >
                   <SkipForward className="size-4 sm:size-5" />
-                  Pass ({ptsLabel(0)})
+                  Pass (0 pts)
                 </Button>
               </div>
             ) : !revealed ? (
-              answerMode === "type" ? (
-                <form onSubmit={onSubmit} className="mt-5">
-                  <Label htmlFor="answer" className="sr-only">
-                    Your answer — {typedStake} points if correct
-                  </Label>
-                  <div className="relative">
-                    <StakePill
-                      points={typedStake}
-                      level={question.difficulty}
-                      stacked
-                      className="pointer-events-none absolute top-1/2 right-2.5 z-10 -translate-y-1/2 select-none sm:right-3"
-                    />
-                    <Input
-                      ref={inputRef}
-                      id="answer"
-                      value={draft}
-                      autoComplete="off"
-                      autoCapitalize="off"
-                      spellCheck={false}
-                      enterKeyHint={draft.trim() ? "done" : "go"}
-                      placeholder="Type the answer · Enter to pass"
-                      onChange={(event) => setDraft(event.target.value)}
-                      aria-describedby="answer-stake"
-                      className="min-h-11! h-auto! bg-white/50 py-2.5 pr-[5.75rem] pl-3.5 text-lg! sm:min-h-12! sm:py-3 sm:pr-[6.5rem] sm:pl-4 sm:text-xl!"
-                    />
-                    <span id="answer-stake" className="sr-only">
-                      Level {question.difficulty}. A correct typed answer scores {typedStake} points.
-                    </span>
-                  </div>
-                  <div className="mt-2.5 flex flex-col gap-2 sm:flex-row">
-                    <Button type="submit" className="h-10 flex-1 gap-2 text-sm sm:h-11 sm:text-base">
-                      {draft.trim() ? (
-                        <SendHorizontal className="size-4 sm:size-5" />
-                      ) : (
-                        <SkipForward className="size-4 sm:size-5" />
-                      )}
-                      {draft.trim() ? `Answer (${ptsLabel(typedStake)})` : `Pass (${ptsLabel(0)})`}
-                    </Button>
-                    <Button
-                      type="button"
-                      variant="outline"
-                      className="h-10 flex-1 gap-2 text-sm sm:h-11 sm:max-w-56 sm:text-base"
-                      title={`Four answers · ${formatSignedPoints(tierScore(question.difficulty).mcqCorrect)} if you are right, ${formatSignedPoints(tierScore(question.difficulty).mcqWrong)} if not`}
-                      onClick={switchToChoices}
-                    >
-                      <LayoutGrid className="size-4 sm:size-5" />
-                      Multichoice ({ptsLabel(mcqStake)})
-                    </Button>
-                  </div>
-                </form>
-              ) : (
-                <div className="mt-5">
-                  <div className="mb-2 flex justify-end">
-                    <StakePill points={mcqStake} level={question.difficulty} stacked />
-                  </div>
-                  {tierScore(question.difficulty).mcqWrong < 0 ? (
-                    <p className="mb-2 text-xs text-ink-soft">
-                      Wrong pick scores{" "}
-                      <span className="font-medium tabular-nums text-claret">
-                        {formatSignedPoints(tierScore(question.difficulty).mcqWrong)}
-                      </span>
-                    </p>
-                  ) : null}
-                  <div className="grid gap-2 sm:grid-cols-2">
-                    {choiceOptions.map((option) => (
-                      <Button
-                        key={option}
-                        type="button"
-                        variant="outline"
-                        className="h-auto min-h-10 whitespace-normal px-3 py-2 text-left text-sm sm:min-h-11 sm:py-2.5 sm:text-base"
-                        title={`${formatSignedPoints(mcqStake)} if this is right`}
-                        onClick={() => gradeChoice(option)}
-                      >
-                      {option}
-                      </Button>
-                    ))}
-                  </div>
-                  <Button
-                    type="button"
-                    variant="outline"
-                    className="mt-3 h-10 w-full gap-2 text-sm sm:h-11 sm:text-base"
-                    onClick={() => grade(true)}
-                  >
-                    <SkipForward className="size-4 sm:size-5" />
-                    Pass ({ptsLabel(0)})
-                  </Button>
-                </div>
-              )
+              <AnswerControls
+                difficulty={question.difficulty}
+                draft={draft}
+                onDraft={setDraft}
+                answerMode={answerMode === "choice" ? "choice" : "type"}
+                choiceOptions={choiceOptions}
+                onSwitchToChoices={switchToChoices}
+                onType={() => grade(false)}
+                onChoice={gradeChoice}
+                onPass={() => grade(true)}
+                inputRef={inputRef}
+              />
             ) : (
               <p className="mt-5 text-sm text-ink-soft">
                 {table && playerResults === null ? (tableError ?? "Scoring the table…") : "The answer is up."}
@@ -1468,6 +1393,7 @@ function Start({
   onToggleAudio,
   onSettings,
   onMultiTable,
+  onCloseTable,
   onStart,
 }: {
   settings: RoundSettings;
@@ -1482,6 +1408,7 @@ function Start({
   onToggleAudio: (topic: AudioTopic) => void;
   onSettings: (next: RoundSettings | ((current: RoundSettings) => RoundSettings)) => void;
   onMultiTable: () => void;
+  onCloseTable: () => void;
   onStart: () => void;
 }) {
   const low = Math.min(settings.minDifficulty, settings.maxDifficulty);
@@ -1503,7 +1430,7 @@ function Start({
           )}
         </div>
       ) : null}
-      <section className="paper rounded-2xl p-4 sm:p-6">
+      <section className="paper rounded-none p-4 sm:rounded-2xl sm:p-6">
         <div className={SETTINGS_GRID}>
           <Label className={SETTING_LABEL}>Mode</Label>
           <div className={SETTING_FIELD}>
@@ -1512,6 +1439,7 @@ function Start({
               onChange={(playMode) => {
                 onSettings((current) => ({ ...current, playMode }));
                 if (playMode === "multi") onMultiTable();
+                else onCloseTable();
               }}
             />
           </div>
@@ -1754,7 +1682,7 @@ function Results({
   return (
     <div className="flex flex-col gap-4">
       {standings.length > 0 ? (
-        <section className="paper rounded-2xl p-4 sm:p-6">
+        <section className="paper rounded-none p-4 sm:rounded-2xl sm:p-6">
           <p className="text-[0.6875rem] tracking-[0.22em] text-brass-deep uppercase">The table</p>
           <ol className="mt-3 space-y-1.5">
             {standings.map((player) => (

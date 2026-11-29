@@ -358,6 +358,13 @@ export async function resetLobby(code: string, hostSecret: string): Promise<bool
   return true;
 }
 
+export async function closeRoom(code: string, hostSecret: string): Promise<boolean> {
+  const room = await getRoom(code);
+  if (!room || room.hostSecret !== hostSecret) return false;
+  await sql("delete from rooms where code = $1", [room.code]);
+  return true;
+}
+
 export async function playerAnswers(
   code: string,
 ): Promise<
