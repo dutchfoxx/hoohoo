@@ -25,7 +25,6 @@ import { PubTable } from "@/components/pub-table";
 import { SubjectChip } from "@/components/subject-chip";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
-import { Slider } from "@/components/ui/slider";
 import { buildFourChoices, isChoiceCorrect } from "@/lib/choices";
 import { dealQuestions } from "@/lib/deal-round";
 import { matchAnswer } from "@/lib/match";
@@ -73,7 +72,7 @@ const STORAGE_KEY = "whos-the-hoohoo-v1";
 const LEGACY_STORAGE_KEYS = ["last-orders-v1", "the-snug-v5"];
 const REVEAL_AUTO_ADVANCE_SECONDS = 10;
 
-const ROUND_LENGTHS = [10, 20, 30, 40, 50] as const;
+const ROUND_LENGTHS = [10, 15, 20, 25, 30] as const;
 const TIMERS: { seconds: TimerSeconds; label: string }[] = [
   { seconds: 0, label: "Off" },
   { seconds: 10, label: "10s" },
@@ -81,10 +80,31 @@ const TIMERS: { seconds: TimerSeconds; label: string }[] = [
   { seconds: 20, label: "20s" },
 ];
 
+const DIFFICULTY_BANDS = [
+  { id: "easy", label: "Easy", title: "Levels 1, 2 and 3", min: 1, max: 3 },
+  { id: "medium", label: "Medium", title: "Levels 2, 3 and 4", min: 2, max: 4 },
+  { id: "hard", label: "Hard", title: "Levels 3, 4 and 5", min: 3, max: 5 },
+  { id: "mix", label: "Mix", title: "All levels", min: 1, max: 5 },
+] as const;
+
+type DifficultyBandId = (typeof DIFFICULTY_BANDS)[number]["id"];
+
 function snapRoundCount(count: number): number {
   return ROUND_LENGTHS.reduce((best, step) =>
     Math.abs(step - count) < Math.abs(best - count) ? step : best,
   );
+}
+
+function snapDifficultyBand(min: number, max: number): (typeof DIFFICULTY_BANDS)[number] {
+  const low = Math.min(min, max);
+  const high = Math.max(min, max);
+  const exact = DIFFICULTY_BANDS.find((band) => band.min === low && band.max === high);
+  if (exact) return exact;
+  return DIFFICULTY_BANDS.reduce((best, band) => {
+    const distance = Math.abs(band.min - low) + Math.abs(band.max - high);
+    const bestDistance = Math.abs(best.min - low) + Math.abs(best.max - high);
+    return distance < bestDistance ? band : best;
+  });
 }
 
 type Screen = "start" | "play" | "results";
@@ -106,7 +126,7 @@ const DEFAULTS: RoundSettings = {
   mapTopics: [...MAP_TOPICS],
   audioTopics: [...AUDIO_TOPICS],
   count: 10,
-  minDifficulty: 2,
+  minDifficulty: 1,
   maxDifficulty: 3,
   timerSeconds: 0,
   playMode: "single",
@@ -178,14 +198,15 @@ function parseSettings(raw: string): RoundSettings | null {
     ) {
       return null;
     }
+    const band = snapDifficultyBand(minDifficulty, maxDifficulty);
     return {
       categories,
       imageTopics,
       mapTopics,
       audioTopics,
       count: roundCount,
-      minDifficulty,
-      maxDifficulty,
+      minDifficulty: band.min,
+      maxDifficulty: band.max,
       timerSeconds,
       playMode,
     };
@@ -233,10 +254,6 @@ function readSettings(): RoundSettings {
     memory = saved ? (parseSettings(saved) ?? DEFAULTS) : DEFAULTS;
   }
   return memory;
-}
-
-function numbers(value: number | readonly number[]): number[] {
-  return typeof value === "number" ? [value] : [...value];
 }
 
 function pointsOf(mark: Mark): number {
@@ -1301,7 +1318,7 @@ function SegmentedSelector<T extends string | number>({
   ariaLabel,
 }: {
   value: T;
-  options: { value: T; label: string }[];
+  options: { value: T; label: string; title?: string }[];
   onChange: (value: T) => void;
   ariaLabel: string;
 }) {
@@ -1320,6 +1337,7 @@ function SegmentedSelector<T extends string | number>({
         <button
           key={String(option.value)}
           type="button"
+          title={option.title}
           aria-pressed={value === option.value}
           className={segment(value === option.value)}
           onClick={() => onChange(option.value)}
@@ -1376,7 +1394,6 @@ const SETTINGS_GRID =
   "grid w-full grid-cols-1 gap-x-4 gap-y-4 sm:grid-cols-[5.25rem_minmax(0,1fr)] sm:items-center";
 const SETTING_LABEL =
   "text-xs font-semibold tracking-[0.1em] text-ink-soft uppercase";
-const SETTING_LABEL_SLIDER = `${SETTING_LABEL} pt-0 sm:self-start sm:pt-[0.5625rem]`;
 const SETTING_FIELD = "flex w-full min-w-0 items-center";
 const SECTION_TITLE = "font-display text-lg text-ink sm:text-xl";
 
@@ -1456,40 +1473,35 @@ function Start({
             />
           </div>
 
-          <Label className={SETTING_LABEL_SLIDER}>Difficulty</Label>
-          <div className={`${SETTING_FIELD} sm:items-start`}>
-            <Slider
-              min={1}
-              max={MAX_DIFFICULTY}
-              step={1}
-              minStepsBetweenValues={0}
-              value={[low, high]}
-              onValueChange={(value) => {
-                const [minDifficulty, maxDifficulty] = numbers(value);
-                if (minDifficulty && maxDifficulty) {
-                  onSettings((current) => ({ ...current, minDifficulty, maxDifficulty }));
-                }
+          <Label className={SETTING_LABEL}>Difficulty</Label>
+          <div className={SETTING_FIELD}>
+            <SegmentedSelector
+              value={snapDifficultyBand(low, high).id}
+              ariaLabel="Difficulty"
+              options={DIFFICULTY_BANDS.map((band) => ({
+                value: band.id,
+                label: band.label,
+                title: band.title,
+              }))}
+              onChange={(id: DifficultyBandId) => {
+                const band = DIFFICULTY_BANDS.find((item) => item.id === id);
+                if (!band) return;
+                onSettings((current) => ({
+                  ...current,
+                  minDifficulty: band.min,
+                  maxDifficulty: band.max,
+                }));
               }}
-              className="w-full"
-              thumbLabels
-              aria-label={`Difficulty ${low} to ${high}`}
             />
           </div>
 
-          <Label className={SETTING_LABEL_SLIDER}>Questions</Label>
-          <div className={`${SETTING_FIELD} sm:items-start`}>
-            <Slider
-              min={10}
-              max={50}
-              step={10}
-              value={[snapRoundCount(settings.count)]}
-              onValueChange={(value) => {
-                const [count] = numbers(value);
-                if (count) onSettings((current) => ({ ...current, count: snapRoundCount(count) }));
-              }}
-              className="w-full"
-              thumbLabels
-              aria-label={`${snapRoundCount(settings.count)} questions per round`}
+          <Label className={SETTING_LABEL}>Questions</Label>
+          <div className={SETTING_FIELD}>
+            <SegmentedSelector
+              value={snapRoundCount(settings.count)}
+              ariaLabel="Questions per round"
+              options={ROUND_LENGTHS.map((count) => ({ value: count, label: String(count) }))}
+              onChange={(count) => onSettings((current) => ({ ...current, count }))}
             />
           </div>
         </div>
