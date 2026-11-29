@@ -5,6 +5,7 @@ import { normalizeRoomCode } from "./protocol.ts";
 export type Table = {
   code: string;
   hostSecret: string;
+  joinKey: string;
   joinUrl: string;
 };
 
@@ -28,13 +29,14 @@ export async function openTable(): Promise<Table> {
     cache: "no-store",
     credentials: "same-origin",
   });
-  const data = await readJson<{ code: string; hostSecret: string }>(response);
+  const data = await readJson<{ code: string; hostSecret: string; joinKey: string }>(response);
   const code = normalizeRoomCode(data.code);
-  if (!code || !data.hostSecret) throw new Error("Could not open a table.");
+  if (!code || !data.hostSecret || !data.joinKey) throw new Error("Could not open a table.");
   return {
     code,
     hostSecret: data.hostSecret,
-    joinUrl: `${window.location.origin}/join/${code}`,
+    joinKey: data.joinKey,
+    joinUrl: `${window.location.origin}/join/${code}?k=${encodeURIComponent(data.joinKey)}`,
   };
 }
 
@@ -42,6 +44,7 @@ export async function postRoom(
   code: string,
   body: WireMessage & {
     hostSecret?: string;
+    joinKey?: string;
     playerId?: string;
     playerToken?: string;
     playerName?: string;
@@ -89,9 +92,14 @@ export async function fetchAnswers(code: string, hostSecret: string) {
   return data;
 }
 
-export function listenRoom(code: string, onMessage: (message: WireMessage) => void): () => void {
+export function listenRoom(
+  code: string,
+  onMessage: (message: WireMessage) => void,
+  joinKey?: string,
+): () => void {
+  const invite = joinKey ? `&k=${encodeURIComponent(joinKey)}` : "";
   const source = new EventSource(
-    `/api/room/${encodeURIComponent(code)}/events?c=${crypto.randomUUID()}`,
+    `/api/room/${encodeURIComponent(code)}/events?c=${crypto.randomUUID()}${invite}`,
     { withCredentials: true },
   );
   source.onmessage = (event) => {

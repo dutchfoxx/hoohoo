@@ -2,11 +2,13 @@ import { connection, NextResponse } from "next/server";
 import { resolveViewerKey } from "@/lib/multiplayer/identity-gate";
 import { createRoom } from "@/lib/multiplayer/hub";
 import { allowRoomCreate } from "@/lib/multiplayer/limits";
+import { declaredBodyTooLarge, tooLargeResponse } from "@/lib/multiplayer/read-body";
 import { hostCookieName, serializeAuthCookie } from "@/lib/multiplayer/table-cookies";
 
 export async function POST(request: Request) {
   const viewer = await resolveViewerKey(request);
   if (viewer instanceof Response) return viewer;
+  if (declaredBodyTooLarge(request)) return tooLargeResponse();
   if (!allowRoomCreate(viewer)) {
     return Response.json({ error: "Slow down — try again in a moment." }, { status: 429 });
   }

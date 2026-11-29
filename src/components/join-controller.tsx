@@ -2,6 +2,7 @@
 
 import { FormEvent, useEffect, useState, type ReactNode } from "react";
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { AnswerControls, DoubleAnswerControls, lockDualAnswer } from "@/components/answer-controls";
 import { CategoryPill } from "@/components/subject-chip";
 import { hidesStake, subjectLine } from "@/lib/quiz";
@@ -22,6 +23,7 @@ const FACE_KEY = (code: string) => `whos-the-hoohoo-face-${code}`;
 
 export function JoinController({ code: rawCode }: { code: string }) {
   const code = normalizeRoomCode(rawCode) ?? "";
+  const joinKey = useSearchParams().get("k")?.trim() ?? "";
   const [name, setName] = useState("");
   const [face, setFace] = useState<string | null>(null);
   const [playerId, setPlayerId] = useState<string | null>(null);
@@ -64,8 +66,8 @@ export function JoinController({ code: rawCode }: { code: string }) {
         return;
       }
       if (message.type === "STATE_SYNC") setState(message);
-    });
-  }, [code, playerToken]);
+    }, joinKey);
+  }, [code, playerToken, joinKey]);
 
   useEffect(() => {
     const tick = () => setNow(Date.now());
@@ -99,6 +101,7 @@ export function JoinController({ code: rawCode }: { code: string }) {
         playerName: name,
         playerId: saved,
         playerToken: savedToken,
+        joinKey,
         ...(face ? { playerFace: face } : {}),
       });
       if (!result.playerId || !result.playerToken) throw new Error("Need a pub name.");

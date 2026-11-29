@@ -2,7 +2,9 @@ import { connection, NextResponse } from "next/server";
 import { readHostSecret } from "@/lib/multiplayer/host-secret";
 import { resolveViewerKey } from "@/lib/multiplayer/identity-gate";
 import { playerCookieName, serializeAuthCookie } from "@/lib/multiplayer/table-cookies";
-import { MAX_PLAYERS_PER_ROOM } from "@/lib/multiplayer/limits";
+import { allowJoin, allowRoomPost, allowRoomProbe, MAX_PLAYERS_PER_ROOM } from "@/lib/multiplayer/limits";
+import { declaredBodyTooLarge, readLimitedJson, tooLargeResponse } from "@/lib/multiplayer/read-body";
+import { secretsMatch } from "@/lib/multiplayer/secrets";
 import {
   closeRoom,
   finishRound,
@@ -19,7 +21,11 @@ import {
 } from "@/lib/multiplayer/hub";
 import { normalizeRoomCode, type WireMessage } from "@/lib/multiplayer/protocol";
 
-type Body = WireMessage & { hostSecret?: string; playerToken?: string };
+type Body = WireMessage & { hostSecret?: string; playerToken?: string; joinKey?: string };
+
+function missingTable(): Response {
+  return Response.json({ error: "No table with that code." }, { status: 404 });
+}
 
 export async function GET(
   request: Request,
@@ -27,18 +33,20 @@ export async function GET(
 ) {
   const viewer = await resolveViewerKey(request);
   if (viewer instanceof Response) return viewer;
+  if (!allowRoomProbe(viewer)) {
+    return Response.json({ error: "Slow down — try again in a moment." }, { status: 429 });
+  }
   await connection();
-  const { code: raw } = await params;
-  const code = normalizeRoomCode(raw);
-  if (!code) return Response.json({ error: "No table with that code." }, { status: 404 });
-  const room = await getRoom(code);
-  if (!room) return Response.json({ error: "No table with that code." }, { status: 404 });
   const url = new URL(request.url);
   if (url.searchParams.get("answers") !== "1") {
     return Response.json({ error: "Not found." }, { status: 404 });
   }
+  const { code: raw } = await params;
+  const code = normalizeRoomCode(raw);
   const secret = readHostSecret(request);
-  if (!secret || secret !== room.hostSecret) {
+  if (!code || !secret) return Response.json({ error: "Host only." }, { status: 403 });
+  const room = await getRoom(code);
+  if (!room || secret !== room.hostSecret) {
     return Response.json({ error: "Host only." }, { status: 403 });
   }
   return Response.json({
@@ -55,16 +63,24 @@ export async function POST(
 ) {
   const viewer = await resolveViewerKey(request);
   if (viewer instanceof Response) return viewer;
+  if (declaredBodyTooLarge(request)) return tooLargeResponse();
+  if (!allowRoomPost(viewer)) {
+    return Response.json({ error: "Slow down — try again in a moment." }, { status: 429 });
+  }
+  const body = await readLimitedJson<Body>(request);
+  if (body instanceof Response) return body;
   await connection();
   const { code: raw } = await params;
   const code = normalizeRoomCode(raw);
-  if (!code) return Response.json({ error: "No table with that code." }, { status: 404 });
+  if (!code) return missingTable();
   const room = await getRoom(code);
-  if (!room) return Response.json({ error: "No table with that code." }, { status: 404 });
 
-  const body = (await request.json()) as Body;
   switch (body.type) {
     case "JOIN": {
+      if (!allowJoin(viewer)) {
+        return Response.json({ error: "Slow down — try again in a moment." }, { status: 429 });
+      }
+      if (!room || !secretsMatch(body.joinKey, room.joinKey)) return missingTable();
       if (room.players.length >= MAX_PLAYERS_PER_ROOM) {
         return Response.json({ error: "This table is full." }, { status: 429 });
       }

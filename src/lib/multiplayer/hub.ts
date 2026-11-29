@@ -28,6 +28,7 @@ export type HubPlayer = {
 export type RoomRecord = {
   code: string;
   hostSecret: string;
+  joinKey: string;
   hostPlays: boolean;
   phase: RoomPhase;
   question?: ClientQuestion;
@@ -41,6 +42,7 @@ export type RoomRecord = {
 type RoomRow = {
   code: string;
   host_secret: string;
+  join_key: string | null;
   host_plays: boolean | string | number;
   phase: string;
   question: unknown;
@@ -113,6 +115,7 @@ function mapRoom(row: RoomRow, players: HubPlayer[]): RoomRecord {
   return {
     code: row.code,
     hostSecret: row.host_secret,
+    joinKey: row.join_key?.trim() ?? "",
     hostPlays: asBool(row.host_plays),
     phase,
     question: asJson<ClientQuestion | undefined>(row.question, undefined),
@@ -162,7 +165,9 @@ export async function getRoom(code: string): Promise<RoomRecord | undefined> {
   return mapRoom(row, players.map(mapPlayer));
 }
 
-export async function createRoom(hostViewer: string): Promise<{ code: string; hostSecret: string }> {
+export async function createRoom(
+  hostViewer: string,
+): Promise<{ code: string; hostSecret: string; joinKey: string }> {
   await sql("delete from rooms where created_at < now() - interval '12 hours'");
   const [{ count }] = await sql<{ count: string }>(
     `select count(*)::text as count from rooms
@@ -175,12 +180,13 @@ export async function createRoom(hostViewer: string): Promise<{ code: string; ho
   for (let attempt = 0; attempt < 12; attempt++) {
     const code = randomRoomCode();
     const hostSecret = randomId();
+    const joinKey = randomId();
     try {
       await sql(
-        "insert into rooms (code, host_secret, phase, host_plays, host_viewer) values ($1, $2, 'lobby', true, $3)",
-        [code, hostSecret, hostViewer],
+        "insert into rooms (code, host_secret, phase, host_plays, host_viewer, join_key) values ($1, $2, 'lobby', true, $3, $4)",
+        [code, hostSecret, hostViewer, joinKey],
       );
-      return { code, hostSecret };
+      return { code, hostSecret, joinKey };
     } catch {
       /* code collision */
     }

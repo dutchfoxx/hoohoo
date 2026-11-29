@@ -55,7 +55,7 @@ export type Standing = {
 };
 
 export type WireMessage =
-  | { type: "JOIN"; playerId?: string; playerName: string; playerToken?: string; playerFace?: string }
+  | { type: "JOIN"; playerId?: string; playerName: string; playerToken?: string; playerFace?: string; joinKey?: string }
   | { type: "STATE_SYNC"; phase: RoomPhase; players: PublicPlayer[]; question?: ClientQuestion; reveal?: RevealPayload; standings?: Standing[]; hostPlays: boolean; roundIndex: number; roundTotal: number }
   | { type: "QUESTION_START"; question: ClientQuestion }
   | { type: "SUBMIT_ANSWER"; playerId: string; playerToken: string; input: string; mode: "type" | "choice" | "pin" }

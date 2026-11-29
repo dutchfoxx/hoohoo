@@ -537,7 +537,11 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
             hostSecret: created.hostSecret,
             on: true,
           });
-          const joined = await postRoom(created.code, { type: "JOIN", playerName: "Host" });
+          const joined = await postRoom(created.code, {
+            type: "JOIN",
+            playerName: "Host",
+            joinKey: created.joinKey,
+          });
           if (joined.playerId) setHostPlayerId(joined.playerId);
           if (joined.playerToken) setHostPlayerToken(joined.playerToken);
           setHostPlays(true);
