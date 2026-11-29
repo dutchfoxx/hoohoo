@@ -607,6 +607,7 @@
 
 .audio-frame-compact {
   max-width: 24rem;
+  margin-inline: auto;
 }
 
 .picture-frame {
@@ -853,18 +854,67 @@
   }
 }
 
+.answer-pop-frame.has-points {
+  padding-top: 2.75rem;
+}
+
+.answer-pop-frame.has-points .paper {
+  padding-top: 3.35rem;
+}
+
+.answer-pop-points {
+  position: absolute;
+  z-index: 2;
+  top: 2.75rem;
+  left: 50%;
+  display: flex;
+  width: 5.5rem;
+  height: 5.5rem;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid #e0d2b4;
+  border-radius: 999px;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.55), transparent 55%),
+    #f3ead8;
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.75) inset,
+    0 10px 22px rgba(0, 0, 0, 0.2);
+  color: var(--color-ink);
+  font-family: var(--font-display), Georgia, serif;
+  font-size: 1.55rem;
+  line-height: 1;
+  transform: translate(-50%, -50%);
+}
+
+.answer-pop-points.is-up {
+  border-color: color-mix(in srgb, var(--color-moss) 62%, #e0d2b4);
+  color: var(--color-moss);
+}
+
+.answer-pop-points.is-down {
+  border-color: color-mix(in srgb, var(--color-claret) 62%, #e0d2b4);
+  color: var(--color-claret);
+}
+
+.answer-pop-points.is-flat {
+  border-color: color-mix(in srgb, var(--color-brass-deep) 48%, #e0d2b4);
+  color: var(--color-brass-deep);
+}
+
 .verdict-points {
-  display: inline-block;
-  margin-left: 0.45rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   animation: verdict-points 0.72s cubic-bezier(0.18, 0.9, 0.22, 1.15) both;
 }
 
 .verdict-points-unit {
-  margin-left: 0.22rem;
+  margin-top: 0.12rem;
   font-family: var(--font-outfit), sans-serif;
-  font-size: 0.62em;
+  font-size: 0.68rem;
   font-weight: 600;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.08em;
   text-transform: lowercase;
 }
 

@@ -55,66 +55,70 @@ export function AnswerPopup({
 }) {
   return (
     <OverlayPortal>
-    <div className="answer-veil fixed inset-0 z-[200] flex items-end justify-center sm:items-center" role="presentation">
+    <div className="answer-veil fixed inset-0 z-[200] flex items-center justify-center p-4 sm:p-6" role="presentation">
       <div className="absolute inset-0 bg-baize-deep/72" />
-      <div
-        role="dialog"
-        aria-modal="true"
-        aria-labelledby="answer-popup-title"
-        className="answer-pop paper relative mb-0 flex max-h-[90vh] w-full max-w-xl flex-col overflow-y-auto rounded-t-3xl px-5 pt-6 pb-5 shadow-2xl sm:mb-8 sm:rounded-3xl sm:px-8 sm:pt-8 sm:pb-6"
-      >
-        {hostOnly ? null : (
-          <p className={`relative z-10 shrink-0 font-display text-lg sm:text-xl ${tone(status)}`}>
-            {verdict}
-            <PopupPoints value={points} />
-          </p>
-        )}
-        <p
-          id="answer-popup-title"
-          className="relative z-10 mt-2 shrink-0 font-display text-4xl leading-[0.95] text-ink sm:mt-3 sm:text-6xl"
+      <div className={`answer-pop answer-pop-frame relative w-full max-w-xl ${hostOnly ? "" : "has-points"}`}>
+        {hostOnly ? null : <PopupPoints value={points} />}
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-labelledby="answer-popup-title"
+          className="paper relative flex max-h-[min(82vh,calc(100dvh-5.5rem))] w-full flex-col items-center overflow-y-auto rounded-3xl px-5 pt-6 pb-5 text-center shadow-2xl sm:px-8 sm:pb-6"
         >
-          {answer}
-        </p>
-        <AnswerMedia
-          question={question}
-          pinGuess={pinGuess}
-          pinPoints={pinPoints}
-          pinPicked={pinPicked}
-        />
-        {written && status !== "correct" ? (
-          <p className="mt-2 text-sm text-ink-soft">
-            You {writtenVerb ?? "wrote"} “{written}”.
-          </p>
-        ) : null}
-        <FunFact text={note} />
-        <div className="relative mt-5 w-full overflow-hidden rounded-lg">
-          <Button
-            ref={nextRef}
-            type="button"
-            className="h-11 w-full justify-center text-base sm:h-12"
-            disabled={nextDisabled}
-            onClick={onNext}
+          {hostOnly ? null : (
+            <p className={`relative z-10 w-full shrink-0 font-display text-lg sm:text-xl ${tone(status)}`}>
+              {verdict}
+            </p>
+          )}
+          <p
+            id="answer-popup-title"
+            className="relative z-10 mt-2 w-full shrink-0 font-display text-4xl leading-[0.95] text-balance text-ink sm:mt-3 sm:text-6xl"
           >
-            <span className="inline-flex items-center justify-center gap-2">
-              {nextLabel === "See the scores" ? (
-                <Trophy className="size-5" />
-              ) : (
-                <ArrowRight className="size-5" />
-              )}
-              <span>{nextDisabled ? "Scoring the table…" : nextLabel}</span>
-              {countdown !== null && !nextDisabled ? (
-                <span className="font-sans text-sm font-normal text-ink-soft">· {countdown}s</span>
-              ) : null}
-            </span>
-          </Button>
-          {countdown !== null && !nextDisabled ? (
-            <div className="reveal-advance-bar pointer-events-none" aria-hidden>
-              <span style={{ width: `${(countdown / countdownMax) * 100}%` }} />
-            </div>
+            {answer}
+          </p>
+          <div className="w-full">
+            <AnswerMedia
+              question={question}
+              pinGuess={pinGuess}
+              pinPoints={pinPoints}
+              pinPicked={pinPicked}
+            />
+          </div>
+          {written && status !== "correct" ? (
+            <p className="mt-2 w-full text-sm text-ink-soft">
+              You {writtenVerb ?? "wrote"} “{written}”.
+            </p>
           ) : null}
-        </div>
-        <div className="mt-4">
-          <DifficultyNote question={question} onOpenChange={onFeedbackOpen} />
+          <FunFact text={note} />
+          <div className="relative mt-5 w-full overflow-hidden rounded-lg">
+            <Button
+              ref={nextRef}
+              type="button"
+              className="h-11 w-full justify-center text-base sm:h-12"
+              disabled={nextDisabled}
+              onClick={onNext}
+            >
+              <span className="inline-flex items-center justify-center gap-2">
+                {nextLabel === "See the scores" ? (
+                  <Trophy className="size-5" />
+                ) : (
+                  <ArrowRight className="size-5" />
+                )}
+                <span>{nextDisabled ? "Scoring the table…" : nextLabel}</span>
+                {countdown !== null && !nextDisabled ? (
+                  <span className="font-sans text-sm font-normal text-ink-soft">· {countdown}s</span>
+                ) : null}
+              </span>
+            </Button>
+            {countdown !== null && !nextDisabled ? (
+              <div className="reveal-advance-bar pointer-events-none" aria-hidden>
+                <span style={{ width: `${(countdown / countdownMax) * 100}%` }} />
+              </div>
+            ) : null}
+          </div>
+          <div className="mt-4 w-full">
+            <DifficultyNote question={question} onOpenChange={onFeedbackOpen} />
+          </div>
         </div>
       </div>
     </div>
@@ -181,10 +185,16 @@ function PopupPoints({ value }: { value: number }) {
   }, [value]);
 
   const label = shown === 0 && value > 0 ? "+0" : formatSignedPoints(shown);
+  const toneClass = value > 0 ? "is-up" : value < 0 ? "is-down" : "is-flat";
   return (
-    <span className={`verdict-points tabular-nums ${value > 0 ? "is-up" : "is-down"}`}>
-      {label}
-      <span className="verdict-points-unit">pts</span>
-    </span>
+    <div
+      className={`answer-pop-points ${toneClass}`}
+      aria-label={`${formatSignedPoints(value)} points`}
+    >
+      <span className="verdict-points tabular-nums">
+        {label}
+        <span className="verdict-points-unit">pts</span>
+      </span>
+    </div>
   );
 }
