@@ -8,12 +8,10 @@ export async function register() {
     console.error("migrate on startup:", error);
   });
 
-  const { existsSync } = await import("node:fs");
-  const { join } = await import("node:path");
-  const pending = existsSync(join(process.cwd(), "public", "maps", ".unpack-pending"));
-  if (!pending) return;
-  const { ensureMapsUnpacked } = await import("../scripts/ensure-maps-tar.mjs");
-  await ensureMapsUnpacked().catch((error) => {
-    console.error("maps unpack on startup:", error);
-  });
+  const { mapsNeedUnpack, ensureMapsReady } = await import("./lib/maps-ready.ts");
+  if (mapsNeedUnpack()) {
+    await ensureMapsReady().catch((error) => {
+      console.error("maps unpack on startup:", error);
+    });
+  }
 }
