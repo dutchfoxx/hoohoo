@@ -813,8 +813,18 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
   }
 
   async function begin() {
-    const dealt = await dealQuestions(settings);
-    if (dealt.length === 0) return;
+    let dealt: Question[];
+    try {
+      dealt = dealQuestions(settings);
+    } catch (error) {
+      console.error("dealQuestions:", error);
+      setTableError("Could not deal this round. Try refreshing the page.");
+      return;
+    }
+    if (dealt.length === 0) {
+      setTableError("No questions match this mix. Widen subjects or difficulty.");
+      return;
+    }
     if ((settings.playMode ?? "single") === "single") {
       setTable(null);
       setHostPlayerId(null);
@@ -857,7 +867,12 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
   }
 
   async function openOrBegin() {
-    if (multi && !table) return;
+    if (multi && !table) {
+      if (!tableBusy) ensureMultiTable();
+      setTableError(tableError ?? "Waiting for a multiplayer table…");
+      return;
+    }
+    setTableError(null);
     await begin();
   }
 
