@@ -1129,9 +1129,13 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
                 onDrop={gradePinCapital}
               />
             ) : question.image ? (
-              <QuestionFigure src={question.image} badge={question.topic === "Brands"} />
+              <QuestionFigure
+                key={question.id}
+                src={question.image}
+                badge={question.topic === "Brands"}
+              />
             ) : question.audio ? (
-              <QuestionAudio src={question.audio} autoPlay={!revealed} />
+              <QuestionAudio key={question.id} src={question.audio} autoPlay={!revealed} />
             ) : null}
             {!revealed && table && !hostPlays ? (
               <div className="mt-5">
@@ -1805,6 +1809,7 @@ function Results({
                 ) : mark.question.image ? (
                   <>
                     <QuestionFigure
+                      key={mark.question.id}
                       src={mark.question.image}
                       compact
                       badge={mark.question.topic === "Brands"}
