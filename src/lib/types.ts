@@ -51,13 +51,16 @@ export const MAP_TOPIC_ROWS: readonly (readonly (typeof MAP_TOPICS)[number][])[]
   ["Pin the country", "Pin the capital", "Geographic features"],
 ];
 
-export const CATEGORIES = [...GENERAL_CATEGORIES, "Images", "Maps"] as const;
+export const AUDIO_TOPICS = ["Languages"] as const;
+
+export const CATEGORIES = [...GENERAL_CATEGORIES, "Images", "Maps", "Audio"] as const;
 
 export type GeneralCategory = (typeof GENERAL_CATEGORIES)[number];
 export type ImageTopic = (typeof IMAGE_TOPICS)[number];
 export type MapTopic = (typeof MAP_TOPICS)[number];
+export type AudioTopic = (typeof AUDIO_TOPICS)[number];
 export type Category = (typeof CATEGORIES)[number];
-export type PictureTopic = ImageTopic | MapTopic;
+export type PictureTopic = ImageTopic | MapTopic | AudioTopic;
 
 export const MAX_DIFFICULTY = 5;
 
@@ -83,12 +86,14 @@ export type Question = {
   family?: string;
   /** Question shape, such as an ISO code or an atomic number. A round spends each shape once before repeating it. */
   subtype?: string;
-  /** Images or Maps subsection. */
+  /** Images, Maps, or Audio subsection. */
   topic?: PictureTopic;
   /** When false, a bare surname does not pass. Default true for names. */
   surname?: boolean;
   /** Public path or remote URL for a picture clue. */
   image?: string;
+  /** Public path for a spoken clue. */
+  audio?: string;
   imageAlt?: string;
   imageCredit?: string;
   /** ISO A3 code of the country to tap, for Maps › Pin the country. */

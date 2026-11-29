@@ -37,6 +37,7 @@ CATEGORY_FILES: list[tuple[str, str]] = [
     ("Miscellaneous", "miscellaneous.json"),
     ("Images", "images.json"),
     ("Maps", "maps.json"),
+    ("Audio", "audio.json"),
 ]
 
 KINDS = {"text", "name", "place", "year", "number", "formula", "short"}
@@ -56,6 +57,8 @@ CATEGORY_MINIMUM = 33
 IMAGES_MINIMUM = 32
 FLAGS_MINIMUM = 193
 MAPS_MINIMUM = 400
+AUDIO_MINIMUM = 16
+AUDIO_TOPICS = {"Languages"}
 
 
 def clean_answers(raw: list[str]) -> list[str]:
@@ -165,6 +168,10 @@ def validate_entry(category: str, index: int, entry: dict) -> dict:
         if topic not in IMAGE_TOPICS:
             raise SystemExit(f"{category}[{index}]: bad image topic {topic!r}")
         item["topic"] = topic
+    elif category == "Audio":
+        if topic not in AUDIO_TOPICS:
+            raise SystemExit(f"{category}[{index}]: bad audio topic {topic!r}")
+        item["topic"] = topic
     elif topic:
         raise SystemExit(f"{category}[{index}]: unexpected topic {topic!r}")
     pin_target = str(entry.get("pinTarget", "")).strip()
@@ -175,6 +182,18 @@ def validate_entry(category: str, index: int, entry: dict) -> dict:
         item["pinMax"] = pin_max
     if kind == "name" and entry.get("surname") is False:
         item["surname"] = False
+    audio = str(entry.get("audio", "")).strip()
+    if audio:
+        public_audio = ROOT / "public" / audio.lstrip("/")
+        if not public_audio.is_file():
+            raise SystemExit(f"{category}[{index}]: missing audio file {public_audio} for {prompt!r}")
+        item["audio"] = audio
+        credit = " ".join(str(entry.get("imageCredit", "")).split())
+        if credit:
+            item["imageCredit"] = credit
+    if category == "Audio" and not audio:
+        raise SystemExit(f"{category}[{index}]: Audio questions need an audio file for {prompt!r}")
+
     image = str(entry.get("image", "")).strip()
     if image.startswith("http://") or image.startswith("https://"):
         if category == "Images":
@@ -217,7 +236,7 @@ def main() -> None:
         for index, entry in enumerate(raw_items):
             item = validate_entry(category, index, entry)
             norm = item["prompt"].casefold()
-            if category not in {"Maps", "Images"}:
+            if category not in {"Maps", "Images", "Audio"}:
                 if norm in seen_prompts:
                     raise SystemExit(f"Duplicate prompt: {item['prompt']!r}")
                 seen_prompts.add(norm)
@@ -247,13 +266,23 @@ def main() -> None:
                     raise SystemExit(f"Images topic {topic} has only {topics[topic]} questions")
             if topics["Flags"] < FLAGS_MINIMUM:
                 raise SystemExit(f"Flags has only {topics['Flags']} questions; expected at least {FLAGS_MINIMUM}")
+        elif category == "Audio":
+            if len(raw_items) < AUDIO_MINIMUM:
+                raise SystemExit(f"Audio has {len(raw_items)} questions; expected at least {AUDIO_MINIMUM}")
+            topics = Counter(item.get("topic") for item in questions if item["category"] == "Audio")
+            for topic in AUDIO_TOPICS:
+                if topics[topic] < 8:
+                    raise SystemExit(f"Audio topic {topic} has only {topics[topic]} questions")
+            if cat_diffs[3] < AUDIO_MINIMUM:
+                raise SystemExit(f"Audio has only {cat_diffs[3]} questions at difficulty 3")
         elif len(raw_items) < CATEGORY_MINIMUM:
             raise SystemExit(f"{category} has {len(raw_items)} questions; expected at least {CATEGORY_MINIMUM}")
-        for level in range(1, MAX_DIFFICULTY + 1):
-            if cat_diffs[level] < 2:
-                raise SystemExit(f"{category} has only {cat_diffs[level]} questions at difficulty {level}")
+        if category != "Audio":
+            for level in range(1, MAX_DIFFICULTY + 1):
+                if cat_diffs[level] < 2:
+                    raise SystemExit(f"{category} has only {cat_diffs[level]} questions at difficulty {level}")
 
-    general = sum(1 for question in questions if question["category"] not in {"Maps", "Images"})
+    general = sum(1 for question in questions if question["category"] not in {"Maps", "Images", "Audio"})
     if general < GENERAL_MINIMUM:
         raise SystemExit(f"Expected at least {GENERAL_MINIMUM} general questions, got {general}")
 

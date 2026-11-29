@@ -1,6 +1,7 @@
 import { shuffle } from "./shuffle.ts";
 import {
   MAX_DIFFICULTY,
+  type AudioTopic,
   type Category,
   type ImageTopic,
   type MapTopic,
@@ -15,6 +16,7 @@ export type RoundSettings = {
   categories: Category[];
   imageTopics: ImageTopic[];
   mapTopics: MapTopic[];
+  audioTopics?: AudioTopic[];
   count: number;
   minDifficulty: number;
   maxDifficulty: number;
@@ -26,13 +28,17 @@ export type RoundSettings = {
 export function bucketKey(question: Question): string {
   if (question.category === "Maps") return `Maps:${question.topic ?? question.subtype ?? "maps"}`;
   if (question.category === "Images") return `Images:${question.topic ?? question.subtype ?? "images"}`;
+  if (question.category === "Audio") return `Audio:${question.topic ?? question.subtype ?? "audio"}`;
   return question.category;
 }
 
-/** Play section: typed General vs picture Images vs picture Maps. */
-export function sectionKey(question: Pick<Question, "category">): "Maps" | "Images" | "General" {
+/** Play section: typed General vs picture Images vs picture Maps vs spoken Audio. */
+export function sectionKey(
+  question: Pick<Question, "category">,
+): "Maps" | "Images" | "Audio" | "General" {
   if (question.category === "Maps") return "Maps";
   if (question.category === "Images") return "Images";
+  if (question.category === "Audio") return "Audio";
   return "General";
 }
 
@@ -55,6 +61,7 @@ export function poolFor<T extends PoolCard>(questions: readonly T[], settings: R
   const selected = new Set(settings.categories);
   const imageTopics = new Set(settings.imageTopics ?? []);
   const topics = new Set(settings.mapTopics);
+  const audioTopics = new Set(settings.audioTopics ?? []);
   const low = Math.min(settings.minDifficulty, settings.maxDifficulty);
   const high = Math.max(settings.minDifficulty, settings.maxDifficulty);
   return questions.filter((question) => {
@@ -65,13 +72,16 @@ export function poolFor<T extends PoolCard>(questions: readonly T[], settings: R
     if (question.category === "Images") {
       return Boolean(question.topic && imageTopics.has(question.topic as ImageTopic));
     }
+    if (question.category === "Audio") {
+      return Boolean(question.topic && audioTopics.has(question.topic as AudioTopic));
+    }
     return selected.has(question.category);
   });
 }
 
 /**
  * Draw a round. Spend each question at most once until the pool is exhausted,
- * then prefer a fresh shape and fact, then rotate General / Images / Maps,
+ * then prefer a fresh shape and fact, then rotate General / Images / Maps / Audio,
  * then difficulty inside the chosen band, then subject (or picture topic).
  * Ties avoid repeating the last section, subject, or level back-to-back.
  */
@@ -152,7 +162,12 @@ export function difficultyLabel(level: number): string {
 }
 
 export function subjectLine(question: Question): string {
-  if ((question.category === "Maps" || question.category === "Images") && question.topic) {
+  if (
+    (question.category === "Maps" ||
+      question.category === "Images" ||
+      question.category === "Audio") &&
+    question.topic
+  ) {
     return question.topic;
   }
   return question.category;

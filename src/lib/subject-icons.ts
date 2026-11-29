@@ -10,6 +10,7 @@ import {
   Flag,
   Gamepad2,
   Globe,
+  Headphones,
   Landmark,
   Languages,
   Mountain,
@@ -28,7 +29,7 @@ import {
   WavesHorizontal,
   type LucideIcon,
 } from "lucide-react";
-import type { GeneralCategory, ImageTopic, MapTopic } from "./types.ts";
+import type { AudioTopic, GeneralCategory, ImageTopic, MapTopic } from "./types.ts";
 
 /** Bust with a necktie — Politics. Lucide has no stock user-tie. */
 const UserTie = createLucideIcon("user-tie", [
@@ -59,6 +60,10 @@ export const IMAGE_TOPIC_ICONS: Record<ImageTopic, LucideIcon> = {
   "Art pieces": Palette,
   Brands: Tag,
   Languages: Languages,
+};
+
+export const AUDIO_TOPIC_ICONS: Record<AudioTopic, LucideIcon> = {
+  Languages: Headphones,
 };
 
 export const MAP_TOPIC_ICONS: Record<MapTopic, LucideIcon> = {

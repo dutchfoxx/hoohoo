@@ -74721,5 +74721,467 @@
     "topic": "Geographic features",
     "image": "/maps/feature-tian-shan.svg",
     "imageCredit": "Natural Earth, public domain"
+  },
+  {
+    "id": "35ed436ef698",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "French",
+      "Français"
+    ],
+    "choices": [
+      "French",
+      "Spanish",
+      "Italian",
+      "Portuguese"
+    ],
+    "kind": "text",
+    "note": "French is a Romance language; Parisian school French travelled with empire from Quebec to Dakar and still sets the written standard.",
+    "family": "audio:language:french",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/french.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "aafc1853d5a5",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Spanish",
+      "Español",
+      "Castilian"
+    ],
+    "choices": [
+      "Spanish",
+      "French",
+      "Italian",
+      "Portuguese"
+    ],
+    "kind": "text",
+    "note": "Spanish is the most spoken Romance language; Latin America remade its vocabulary while the Real Academia still sits in Madrid.",
+    "family": "audio:language:spanish",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/spanish.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "f5f4b9319d34",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Italian",
+      "Italiano"
+    ],
+    "choices": [
+      "Italian",
+      "Spanish",
+      "French",
+      "Portuguese"
+    ],
+    "kind": "text",
+    "note": "Modern Italian grew from Tuscan used by Dante; the Accademia della Crusca in Florence has watched the language since 1583.",
+    "family": "audio:language:italian",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/italian.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "4ae6e47b5693",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Portuguese",
+      "Português"
+    ],
+    "choices": [
+      "Portuguese",
+      "Spanish",
+      "Italian",
+      "French"
+    ],
+    "kind": "text",
+    "note": "Portuguese sailed with explorers; Brazil alone now has more speakers than Portugal, Angola, and Mozambique combined.",
+    "family": "audio:language:portuguese",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/portuguese.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "9642d8ed34ea",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Danish",
+      "Dansk"
+    ],
+    "choices": [
+      "Danish",
+      "Norwegian",
+      "Swedish",
+      "Dutch"
+    ],
+    "kind": "text",
+    "note": "Danish is North Germanic; stød and swallowed consonants make it the Scandinavian language its neighbours joke they can read but not hear.",
+    "family": "audio:language:danish",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/danish.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "c32ec1f7c399",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Norwegian",
+      "Norsk"
+    ],
+    "choices": [
+      "Norwegian",
+      "Danish",
+      "Swedish",
+      "Dutch"
+    ],
+    "kind": "text",
+    "note": "Norwegian sits between Danish writing and Swedish speech; Bokmål and Nynorsk are two official standards of the same language.",
+    "family": "audio:language:norwegian",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/norwegian.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "1620ad51f1a7",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Swedish",
+      "Svenska"
+    ],
+    "choices": [
+      "Swedish",
+      "Danish",
+      "Norwegian",
+      "German"
+    ],
+    "kind": "text",
+    "note": "Swedish is East Scandinavian; pitch accent and a singsong melody mark it off from Danish even when the words still match.",
+    "family": "audio:language:swedish",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/swedish.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "2dc82ed82d72",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Dutch",
+      "Nederlands"
+    ],
+    "choices": [
+      "Dutch",
+      "German",
+      "Danish",
+      "Swedish"
+    ],
+    "kind": "text",
+    "note": "Dutch straddles German and English; it is West Germanic, and Afrikaans later split from Cape Dutch without quite becoming a dialect.",
+    "family": "audio:language:dutch",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/dutch.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "871377924cce",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "German",
+      "Deutsch"
+    ],
+    "choices": [
+      "German",
+      "Dutch",
+      "Danish",
+      "Swedish"
+    ],
+    "kind": "text",
+    "note": "German is the EU's largest mother tongue; Hochdeutsch was forged by printers, Luther's Bible, and nineteenth-century school reform.",
+    "family": "audio:language:german",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/german.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "74c18e4cf4a0",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Polish",
+      "Polski"
+    ],
+    "choices": [
+      "Polish",
+      "Russian",
+      "Greek",
+      "Turkish"
+    ],
+    "kind": "text",
+    "note": "Polish is West Slavic in Latin script; stubborn consonant clusters and nasal vowels set it apart from its Czech and Slovak cousins.",
+    "family": "audio:language:polish",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/polish.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "b15551cab4a7",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Russian",
+      "Russkiy"
+    ],
+    "choices": [
+      "Russian",
+      "Polish",
+      "Greek",
+      "Turkish"
+    ],
+    "kind": "text",
+    "note": "Russian is East Slavic; Church Slavonic and a Peter-the-Great trim of Cyrillic still sit under the modern literary language.",
+    "family": "audio:language:russian",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/russian.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "f9edd1f3484c",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Chinese",
+      "Mandarin",
+      "Mandarin Chinese",
+      "Putonghua"
+    ],
+    "choices": [
+      "Chinese",
+      "Japanese",
+      "Korean",
+      "Vietnamese"
+    ],
+    "kind": "text",
+    "note": "Mandarin Chinese is Sinitic and tonal; Putonghua is the school standard, while Cantonese and other varieties remain everyday speech.",
+    "family": "audio:language:chinese",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/chinese.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "95b799cfbc9b",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Japanese",
+      "Nihongo"
+    ],
+    "choices": [
+      "Japanese",
+      "Chinese",
+      "Korean",
+      "Vietnamese"
+    ],
+    "kind": "text",
+    "note": "Japanese is Japonic; a sentence may mix hiragana, katakana, and kanji without changing how it sounds on the ear.",
+    "family": "audio:language:japanese",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/japanese.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "1931a5d71479",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Korean",
+      "Hangugeo"
+    ],
+    "choices": [
+      "Korean",
+      "Japanese",
+      "Chinese",
+      "Vietnamese"
+    ],
+    "kind": "text",
+    "note": "Korean is Koreanic; Hangul was designed in the 1440s so letter shapes echo the mouth, and King Sejong is still celebrated for it.",
+    "family": "audio:language:korean",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/korean.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "05a1e649195e",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Vietnamese",
+      "Tiếng Việt"
+    ],
+    "choices": [
+      "Vietnamese",
+      "Chinese",
+      "Japanese",
+      "Korean"
+    ],
+    "kind": "text",
+    "note": "Vietnamese is Austroasiatic and tonal; a Latin script with tone marks replaced chữ Nôm after French colonial schooling.",
+    "family": "audio:language:vietnamese",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/vietnamese.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "10b64f3e5961",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Finnish",
+      "Suomi"
+    ],
+    "choices": [
+      "Finnish",
+      "Turkish",
+      "Greek",
+      "Arabic"
+    ],
+    "kind": "text",
+    "note": "Finnish is Uralic, not Indo-European; vowel harmony and long compound words make it a cousin of Estonian, not of Swedish.",
+    "family": "audio:language:finnish",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/finnish.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "2e1b31a6932d",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Turkish",
+      "Türkçe"
+    ],
+    "choices": [
+      "Turkish",
+      "Finnish",
+      "Arabic",
+      "Greek"
+    ],
+    "kind": "text",
+    "note": "Turkish is Turkic with vowel harmony; Atatürk's 1920s alphabet reform swapped Arabic letters for Latin almost overnight.",
+    "family": "audio:language:turkish",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/turkish.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "0617c4c879fb",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Arabic",
+      "Al-Arabiyya"
+    ],
+    "choices": [
+      "Arabic",
+      "Turkish",
+      "Hindi",
+      "Greek"
+    ],
+    "kind": "text",
+    "note": "Arabic is Semitic and written right to left; Modern Standard Arabic is the news language tying dialects from Rabat to Baghdad.",
+    "family": "audio:language:arabic",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/arabic.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "be7d1ec5afac",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Hindi"
+    ],
+    "choices": [
+      "Hindi",
+      "Arabic",
+      "Turkish",
+      "Greek"
+    ],
+    "kind": "text",
+    "note": "Hindi is Indo-Aryan in Devanagari; it shares grammar with Urdu while the two usually part company on script and formal vocabulary.",
+    "family": "audio:language:hindi",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/hindi.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "39f0dc83c4de",
+    "category": "Audio",
+    "difficulty": 3,
+    "prompt": "Which language is this?",
+    "answers": [
+      "Greek",
+      "Ellinika"
+    ],
+    "choices": [
+      "Greek",
+      "Turkish",
+      "Arabic",
+      "Hindi"
+    ],
+    "kind": "text",
+    "note": "Greek is its own Hellenic branch of Indo-European; the alphabet has been stable in spirit since classical Athens.",
+    "family": "audio:language:greek",
+    "subtype": "audio-language",
+    "topic": "Languages",
+    "audio": "/audio/languages/greek.mp3",
+    "imageCredit": "Spoken clip for Who’s the hoohoo?"
   }
 ]

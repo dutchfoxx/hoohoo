@@ -4,6 +4,7 @@ import { useEffect, useState, type Ref } from "react";
 import { ArrowRight, Trophy } from "lucide-react";
 import { FunFact } from "@/components/fun-fact";
 import { QuestionFigure } from "@/components/map-figure";
+import { QuestionAudio } from "@/components/question-audio";
 import { OverlayPortal } from "@/components/overlay-portal";
 import { PinMap } from "@/components/pin-map";
 import { DifficultyNote } from "@/components/question-feedback";
@@ -132,6 +133,7 @@ function AnswerMedia({
   pinPoints?: number;
   pinPicked?: string;
 }) {
+  if (question.audio) return <QuestionAudio src={question.audio} compact />;
   if (!question.image) return null;
   if (question.topic === "Pin the capital" || question.topic === "Pin the country") {
     return (

@@ -7,6 +7,7 @@ import { AnimatedStandings } from "@/components/leaderboard";
 import { listenRoom, postRoom } from "@/lib/multiplayer/client";
 import { normalizeRoomCode, type ClientQuestion, type WireMessage } from "@/lib/multiplayer/protocol";
 import { formatSignedPoints } from "@/lib/scoring";
+import { QuestionAudio } from "@/components/question-audio";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 
@@ -187,6 +188,7 @@ export function JoinController({ code: rawCode }: { code: string }) {
           // eslint-disable-next-line @next/next/no-img-element
           <img src={question.image} alt={question.imageAlt ?? ""} className="mt-3 max-h-40 w-full object-contain" />
         ) : null}
+        {question.audio ? <QuestionAudio src={question.audio} autoPlay /> : null}
         {me?.locked ? (
           <p className="mt-4 text-sm text-moss">Locked in. Eyes on the telly.</p>
         ) : (

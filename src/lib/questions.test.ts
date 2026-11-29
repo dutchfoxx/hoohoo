@@ -6,6 +6,7 @@ import { dirname, join } from "node:path";
 import { matchAnswer } from "./match.ts";
 import { bucketKey, dealRound, poolFor, sectionKey } from "./quiz.ts";
 import {
+  AUDIO_TOPICS,
   CATEGORIES,
   GENERAL_CATEGORIES,
   IMAGE_TOPICS,
@@ -22,7 +23,10 @@ const publicRoot = join(dirname(fileURLToPath(import.meta.url)), "../../public")
 describe("question bank", () => {
   it("has at least 500 general questions and large Images and Maps banks, ranked 1 to 5", () => {
     const general = questions.filter(
-      (question) => question.category !== "Maps" && question.category !== "Images",
+      (question) =>
+        question.category !== "Maps" &&
+        question.category !== "Images" &&
+        question.category !== "Audio",
     );
     const maps = questions.filter((question) => question.category === "Maps");
     const images = questions.filter((question) => question.category === "Images");
@@ -68,6 +72,22 @@ describe("question bank", () => {
           existsSync(join(publicRoot, question.image.replace(/^\//, ""))),
           `missing file for ${question.image}`,
         );
+      }
+      if (question.category === "Audio") {
+        assert.ok(
+          question.topic && (AUDIO_TOPICS as readonly string[]).includes(question.topic),
+          question.prompt,
+        );
+        assert.ok(question.audio, `Audio card missing clip: ${question.family}`);
+        assert.ok(
+          question.audio.startsWith("/audio/"),
+          `Audio card needs a local path: ${question.family}`,
+        );
+        assert.ok(
+          existsSync(join(publicRoot, question.audio.replace(/^\//, ""))),
+          `missing file for ${question.audio}`,
+        );
+        assert.equal(question.difficulty, 3, `Audio should be level 3: ${question.family}`);
       }
     }
 
@@ -226,6 +246,79 @@ describe("question bank", () => {
       const atLevel = maps.filter((question) => question.difficulty === level);
       assert.ok(atLevel.length >= 2, `Maps has only ${atLevel.length} questions at difficulty ${level}`);
     }
+  });
+
+  it("keeps Audio › Languages at level 3 with same-family four-choice foils", () => {
+    const audio = questions.filter((question) => question.category === "Audio");
+    assert.ok(audio.length >= 20, `Audio has only ${audio.length} questions`);
+    assert.ok(
+      audio.every((question) => question.topic === "Languages"),
+      "Audio should only have Languages for now",
+    );
+    assert.ok(audio.every((question) => question.difficulty === 3));
+    assert.ok(audio.every((question) => question.prompt === "Which language is this?"));
+
+    const germanic = new Set(["Danish", "Norwegian", "Swedish", "Dutch", "German"]);
+    const romance = new Set(["French", "Spanish", "Italian", "Portuguese"]);
+    const eastAsian = new Set(["Chinese", "Japanese", "Korean", "Vietnamese"]);
+    const byAnswer = new Map(audio.map((question) => [question.answers[0], question]));
+
+    const french = byAnswer.get("French");
+    assert.ok(french);
+    assert.deepEqual([...french.choices.slice(1)].sort(), ["Italian", "Portuguese", "Spanish"]);
+
+    const swedish = byAnswer.get("Swedish");
+    assert.ok(swedish);
+    assert.ok(!swedish.choices.includes("Finnish"), "Swedish foil is still Finnish");
+    assert.ok(
+      swedish.choices.slice(1).every((choice) => germanic.has(choice)),
+      `Swedish foils left the family: ${swedish.choices.slice(1).join(", ")}`,
+    );
+
+    for (const name of romance) {
+      const card = byAnswer.get(name);
+      assert.ok(card, `missing ${name}`);
+      assert.ok(
+        card.choices.slice(1).every((choice) => romance.has(choice)),
+        `${name} foils left Romance: ${card.choices.slice(1).join(", ")}`,
+      );
+    }
+    for (const name of germanic) {
+      const card = byAnswer.get(name);
+      assert.ok(card, `missing ${name}`);
+      assert.ok(
+        card.choices.slice(1).every((choice) => germanic.has(choice)),
+        `${name} foils left Germanic: ${card.choices.slice(1).join(", ")}`,
+      );
+    }
+    for (const name of eastAsian) {
+      const card = byAnswer.get(name);
+      assert.ok(card, `missing ${name}`);
+      assert.ok(
+        card.choices.slice(1).every((choice) => eastAsian.has(choice)),
+        `${name} foils left the East Asian cluster: ${card.choices.slice(1).join(", ")}`,
+      );
+    }
+    const polish = byAnswer.get("Polish");
+    assert.ok(polish?.choices.includes("Russian"), "Polish should keep Russian as a foil");
+
+    const onlyAudio = {
+      categories: [] as (typeof CATEGORIES)[number][],
+      imageTopics: [] as (typeof IMAGE_TOPICS)[number][],
+      mapTopics: [] as (typeof MAP_TOPICS)[number][],
+      audioTopics: [...AUDIO_TOPICS],
+      count: 10,
+      minDifficulty: 3,
+      maxDifficulty: 3,
+    };
+    assert.equal(poolFor(questions, onlyAudio).length, audio.length);
+    assert.equal(
+      poolFor(questions, { ...onlyAudio, minDifficulty: 1, maxDifficulty: 2 }).length,
+      0,
+    );
+    const round = dealRound(questions, onlyAudio, rng(4));
+    assert.equal(round.length, 10);
+    assert.ok(round.every((question) => sectionKey(question) === "Audio"));
   });
 
   it("calibrates easy warm-ups low and specialist wipeouts high across difficulty bands", () => {

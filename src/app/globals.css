@@ -528,6 +528,14 @@
   line-height: 1;
 }
 
+.audio-frame {
+  width: 100%;
+}
+
+.audio-frame-compact {
+  max-width: 24rem;
+}
+
 .picture-frame {
   width: 100%;
 }

@@ -3,6 +3,7 @@
 import { createElement, useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore, type FormEvent, type ReactNode } from "react";
 import {
   Brain,
+  Headphones,
   Image as ImageIcon,
   LayoutGrid,
   Map as MapIcon,
@@ -18,6 +19,7 @@ import { FunFact } from "@/components/fun-fact";
 import { LanguageMenu } from "@/components/language-menu";
 import { LeaderboardPopup } from "@/components/leaderboard";
 import { MediaCredit, QuestionFigure, preloadPicture } from "@/components/map-figure";
+import { preloadAudio, QuestionAudio } from "@/components/question-audio";
 import { CopyFeedbackButton, QuestionFeedback } from "@/components/question-feedback";
 import { PinMap, preloadPinMap } from "@/components/pin-map";
 import { PubTable } from "@/components/pub-table";
@@ -51,19 +53,21 @@ import {
   type AnswerMode,
 } from "@/lib/scoring";
 import {
+  AUDIO_TOPICS,
   GENERAL_CATEGORIES,
   IMAGE_TOPICS,
   MAP_TOPIC_ROWS,
   MAP_TOPICS,
   MAX_DIFFICULTY,
   SUBJECT_ROWS,
+  type AudioTopic,
   type Category,
   type ImageTopic,
   type MapTopic,
   type MatchVia,
   type Question,
 } from "@/lib/types";
-import { CATEGORY_ICONS, IMAGE_TOPIC_ICONS, MAP_TOPIC_ICONS } from "@/lib/subject-icons";
+import { AUDIO_TOPIC_ICONS, CATEGORY_ICONS, IMAGE_TOPIC_ICONS, MAP_TOPIC_ICONS } from "@/lib/subject-icons";
 import { fetchAnswers, listenRoom, openTable, postRoom, type Table } from "@/lib/multiplayer/client";
 import { gradeLockedAnswer, standingsFromResults, toPlayerResults } from "@/lib/multiplayer/grade";
 import type { ClientQuestion, PlayerResult, PublicPlayer, Standing, WireMessage } from "@/lib/multiplayer/protocol";
@@ -103,6 +107,7 @@ const DEFAULTS: RoundSettings = {
   categories: [...GENERAL_CATEGORIES],
   imageTopics: [...IMAGE_TOPICS],
   mapTopics: [...MAP_TOPICS],
+  audioTopics: [...AUDIO_TOPICS],
   count: 10,
   minDifficulty: 2,
   maxDifficulty: 3,
@@ -150,6 +155,12 @@ function parseSettings(raw: string): RoundSettings | null {
     } else if (value.mapTopics === undefined) {
       mapTopics = [...MAP_TOPICS];
     }
+    let audioTopics = (value.audioTopics ?? []).filter((topic): topic is AudioTopic =>
+      (AUDIO_TOPICS as readonly string[]).includes(topic),
+    );
+    if (value.audioTopics === undefined) {
+      audioTopics = [...AUDIO_TOPICS];
+    }
     const count = Number(value.count);
     const minDifficulty = Number(value.minDifficulty);
     const maxDifficulty = Number(value.maxDifficulty);
@@ -174,6 +185,7 @@ function parseSettings(raw: string): RoundSettings | null {
       categories,
       imageTopics,
       mapTopics,
+      audioTopics,
       count: roundCount,
       minDifficulty,
       maxDifficulty,
@@ -326,6 +338,7 @@ function toClientQuestion(
     prompt: question.prompt,
     image: question.image,
     imageAlt: question.imageAlt,
+    audio: question.audio,
     choicesShuffled: buildFourChoices(question),
     timerEndsAt: timerSeconds > 0 ? Date.now() + timerSeconds * 1000 : null,
   };
@@ -341,6 +354,11 @@ function subjectIcon(question: Question): LucideIcon {
     return question.topic && question.topic in IMAGE_TOPIC_ICONS
       ? IMAGE_TOPIC_ICONS[question.topic as ImageTopic]
       : ImageIcon;
+  }
+  if (question.category === "Audio") {
+    return question.topic && question.topic in AUDIO_TOPIC_ICONS
+      ? AUDIO_TOPIC_ICONS[question.topic as AudioTopic]
+      : Headphones;
   }
   return CATEGORY_ICONS[question.category];
 }
@@ -597,13 +615,12 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
 
   useEffect(() => {
     if (screen !== "play" || round.length === 0) return;
-    const sources = round
-      .slice(index, index + 3)
-      .map((card) => card.image)
-      .filter((src): src is string => Boolean(src));
-    for (const src of sources) {
-      if (src.startsWith("/maps/pin")) preloadPinMap(src);
-      else preloadPicture(src);
+    const upcoming = round.slice(index, index + 3);
+    for (const card of upcoming) {
+      if (card.audio) preloadAudio(card.audio);
+      if (!card.image) continue;
+      if (card.image.startsWith("/maps/pin")) preloadPinMap(card.image);
+      else preloadPicture(card.image);
     }
   }, [screen, round, index]);
 
@@ -812,6 +829,17 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
     });
   }
 
+  function toggleAudioTopic(topic: AudioTopic) {
+    updateSettings((current) => {
+      const currentTopics = current.audioTopics ?? [];
+      const has = currentTopics.includes(topic);
+      const audioTopics = has
+        ? currentTopics.filter((item) => item !== topic)
+        : [...currentTopics, topic];
+      return { ...current, audioTopics };
+    });
+  }
+
   async function begin() {
     let dealt: Question[];
     try {
@@ -1010,6 +1038,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
           onToggle={toggleCategory}
           onToggleImage={toggleImageTopic}
           onToggleTopic={toggleMapTopic}
+          onToggleAudio={toggleAudioTopic}
           onSettings={updateSettings}
           onMultiTable={ensureMultiTable}
           onStart={() => void openOrBegin()}
@@ -1101,6 +1130,8 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
               />
             ) : question.image ? (
               <QuestionFigure src={question.image} badge={question.topic === "Brands"} />
+            ) : question.audio ? (
+              <QuestionAudio src={question.audio} autoPlay={!revealed} />
             ) : null}
             {!revealed && table && !hostPlays ? (
               <div className="mt-5">
@@ -1411,6 +1442,7 @@ function Start({
   onToggle,
   onToggleImage,
   onToggleTopic,
+  onToggleAudio,
   onSettings,
   onMultiTable,
   onStart,
@@ -1424,6 +1456,7 @@ function Start({
   onToggle: (category: Category) => void;
   onToggleImage: (topic: ImageTopic) => void;
   onToggleTopic: (topic: MapTopic) => void;
+  onToggleAudio: (topic: AudioTopic) => void;
   onSettings: (next: RoundSettings | ((current: RoundSettings) => RoundSettings)) => void;
   onMultiTable: () => void;
   onStart: () => void;
@@ -1576,6 +1609,37 @@ function Start({
               label={topic}
               pressed={(settings.imageTopics ?? []).includes(topic)}
               onClick={() => onToggleImage(topic)}
+            />
+          ))}
+        </div>
+
+        <div className="mt-6 flex items-baseline justify-between gap-3">
+          <h2 className={SECTION_TITLE}>Audio</h2>
+          <div className="flex gap-2 text-xs sm:text-sm">
+            <button
+              type="button"
+              className="text-ink-soft underline-offset-4 hover:underline"
+              onClick={() => onSettings((current) => ({ ...current, audioTopics: [...AUDIO_TOPICS] }))}
+            >
+              All
+            </button>
+            <button
+              type="button"
+              className="text-ink-soft underline-offset-4 hover:underline"
+              onClick={() => onSettings((current) => ({ ...current, audioTopics: [] }))}
+            >
+              None
+            </button>
+          </div>
+        </div>
+        <div className="mt-3 flex flex-wrap gap-1.5 sm:gap-2">
+          {AUDIO_TOPICS.map((topic) => (
+            <SubjectChip
+              key={topic}
+              icon={AUDIO_TOPIC_ICONS[topic]}
+              label={topic}
+              pressed={(settings.audioTopics ?? []).includes(topic)}
+              onClick={() => onToggleAudio(topic)}
             />
           ))}
         </div>
@@ -1747,6 +1811,8 @@ function Results({
                     />
                     <MediaCredit text={mark.question.imageCredit} />
                   </>
+                ) : mark.question.audio ? (
+                  <QuestionAudio src={mark.question.audio} compact />
                 ) : null}
                 <p className={`mt-1 text-sm ${tone(mark.status)}`}>
                   {verdictPhrase(mark)}

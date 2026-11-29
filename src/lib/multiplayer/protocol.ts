@@ -11,6 +11,7 @@ export type ClientQuestion = {
   prompt: string;
   image?: string;
   imageAlt?: string;
+  audio?: string;
   choicesShuffled: string[];
   timerEndsAt: number | null;
 };
