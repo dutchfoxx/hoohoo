@@ -148,7 +148,7 @@ export function AnswerControls({
 
   return (
     <form
-      className={`answer-shell${typed ? " is-type" : " is-choice"}${icon ? " has-field-icon" : ""}`}
+      className={`answer-shell${typed ? " is-type" : " is-choice"}${typed && icon ? " has-field-icon" : ""}`}
       onSubmit={onSubmit}
     >
       <Label htmlFor={inputId} className="sr-only">
@@ -156,7 +156,6 @@ export function AnswerControls({
         you pick from four
       </Label>
       <div className="answer-shell-stage">
-        {typed ? null : <FieldIcon icon={icon} />}
         <StakePill
           points={stake}
           level={difficulty}

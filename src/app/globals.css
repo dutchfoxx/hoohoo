@@ -994,15 +994,6 @@
   padding-left: 0.45rem;
 }
 
-.answer-shell.is-choice .answer-shell-field-mark {
-  position: absolute;
-  z-index: 2;
-  left: 0.65rem;
-  top: 0.38rem;
-  width: var(--answer-field-mark, 2.7rem);
-  min-width: var(--answer-field-mark, 2.7rem);
-}
-
 .answer-shell-field-mark {
   display: flex;
   flex-direction: column;
@@ -1021,10 +1012,6 @@
 
 .answer-shell-field-icon svg {
   display: block;
-}
-
-.answer-shell.has-field-icon.is-choice .answer-shell-choices button:first-child {
-  padding-left: calc(0.65rem + var(--answer-field-mark) + 0.45rem);
 }
 
 .answer-pane {
