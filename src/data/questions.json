@@ -223,7 +223,8 @@
     ],
     "kind": "place",
     "note": "Previously known as Byzantium and Constantinople, it is Turkey's largest city—though Ankara is the capital.",
-    "family": "geo:istanbul"
+    "family": "geo:istanbul",
+    "subtype": "which major *"
   },
   {
     "id": "9275cacfd393",
@@ -704,7 +705,8 @@
     ],
     "kind": "place",
     "note": "They are the longest continental mountain range on Earth, and home to the highest peaks outside Asia.",
-    "family": "geo:andes"
+    "family": "geo:andes",
+    "subtype": "which mountain *"
   },
   {
     "id": "66cc2bb90eb9",
@@ -1344,7 +1346,8 @@
     ],
     "kind": "place",
     "note": "Surveyors named it for being the second peak in their Karakoram list. It has no local holy-name consensus, and its fatality rate dwarfs Everest's.",
-    "family": "geo:k2"
+    "family": "geo:k2",
+    "subtype": "which mountain *"
   },
   {
     "id": "036c54143117",
@@ -2765,7 +2768,8 @@
     ],
     "kind": "text",
     "note": "Nero's suicide the year before left a vacuum. Vespasian won, founded the Flavian dynasty, and started the Colosseum.",
-    "family": "hist:four-emperors"
+    "family": "hist:four-emperors",
+    "subtype": "which roman *"
   },
   {
     "id": "c51f0e34d2ec",
@@ -6089,7 +6093,8 @@
     ],
     "kind": "formula",
     "note": "Two hydrogen atoms bonded to one oxygen atom—still the only common substance found naturally as solid, liquid, and gas on Earth.",
-    "family": "sci:water"
+    "family": "sci:water",
+    "subtype": "what is the chemical formula for *"
   },
   {
     "id": "bb2210287a24",
@@ -6181,7 +6186,8 @@
     ],
     "kind": "number",
     "note": "Up on the summit of Mount Everest, lower air pressure drops water's boiling point to around 68°C.",
-    "family": "sci:boiling-point"
+    "family": "sci:boiling-point",
+    "subtype": "at what temperature in degrees *"
   },
   {
     "id": "6296591b1cce",
@@ -6221,8 +6227,8 @@
     "family": "sci:mercury"
   },
   {
-    "id": "e8bf6a242724",
-    "category": "Science & Astronomy",
+    "id": "a09e5e4bbed1",
+    "category": "Medicine & Human body",
     "difficulty": 2,
     "prompt": "Which vitamin is produced naturally in human skin when it is exposed to UVB sunlight?",
     "answers": [
@@ -6237,11 +6243,11 @@
     ],
     "kind": "text",
     "note": "Technically it acts more like a hormone than a classic vitamin once converted by the liver and kidneys.",
-    "family": "sci:vitamin-d"
+    "family": "med:vitamin-d"
   },
   {
-    "id": "db6a7af11ac9",
-    "category": "Science & Astronomy",
+    "id": "1d126c027050",
+    "category": "Medicine & Human body",
     "difficulty": 2,
     "prompt": "Which Scottish scientist accidentally discovered penicillin in 1928 after leaving a petri dish unattended on holiday?",
     "answers": [
@@ -6255,7 +6261,7 @@
     ],
     "kind": "name",
     "note": "He returned to find a stray speck of mould dissolving all the bacteria around it.",
-    "family": "sci:penicillin",
+    "family": "med:penicillin",
     "subtype": "which scottish *"
   },
   {
@@ -6278,8 +6284,8 @@
     "family": "sci:mitochondria"
   },
   {
-    "id": "6255f8b8930c",
-    "category": "Science & Astronomy",
+    "id": "e014b61760d6",
+    "category": "Medicine & Human body",
     "difficulty": 2,
     "prompt": "How many bones are in a typical adult human skeleton?",
     "answers": [
@@ -6293,7 +6299,7 @@
     ],
     "kind": "number",
     "note": "Babies are born with roughly 270 bones, many of which fuse together as we grow.",
-    "family": "sci:human-bones"
+    "family": "med:human-bones"
   },
   {
     "id": "924f18a866af",
@@ -6372,7 +6378,8 @@
     ],
     "kind": "number",
     "note": "That is cold enough to freeze liquid mercury solid (-38.8°C).",
-    "family": "sci:minus-40"
+    "family": "sci:minus-40",
+    "subtype": "at what temperature in degrees *"
   },
   {
     "id": "de6a4d341dde",
@@ -6529,8 +6536,8 @@
     "subtype": "which british *"
   },
   {
-    "id": "7d075cef85b3",
-    "category": "Science & Astronomy",
+    "id": "28772e72e228",
+    "category": "Medicine & Human body",
     "difficulty": 4,
     "prompt": "What is the smallest bone in the human body, located inside the middle ear?",
     "answers": [
@@ -6546,7 +6553,7 @@
     ],
     "kind": "text",
     "note": "Named after its stirrup shape, it measures only about three millimetres long.",
-    "family": "sci:stapes"
+    "family": "med:stapes"
   },
   {
     "id": "63da3d2bc5cf",
@@ -6621,7 +6628,8 @@
     ],
     "kind": "text",
     "note": "Voyager 1 is now over 24 billion kilometres away and still sends back faint radio signals.",
-    "family": "sci:heliopause"
+    "family": "sci:heliopause",
+    "subtype": "what is the name of the imaginary *"
   },
   {
     "id": "9a9a29ad3d87",
@@ -6953,11 +6961,12 @@
     ],
     "kind": "formula",
     "note": "One carbon, two oxygens, a linear molecule. It is a trace gas in air, but a potent greenhouse blanket, which is why a few hundred parts per million matter.",
-    "family": "sci:co2"
+    "family": "sci:co2",
+    "subtype": "what is the chemical formula for *"
   },
   {
-    "id": "e2b941602573",
-    "category": "Science & Astronomy",
+    "id": "451e8703bdf1",
+    "category": "Medicine & Human body",
     "difficulty": 2,
     "prompt": "Which English physician developed the first smallpox vaccine in 1796 by inoculating a boy with cowpox?",
     "answers": [
@@ -6972,7 +6981,7 @@
     ],
     "kind": "name",
     "note": "Milkmaids with cowpox seemed to skip smallpox. He named the technique after vacca, Latin for cow, and two centuries later smallpox became the first disease driven extinct on purpose.",
-    "family": "sci:jenner",
+    "family": "med:jenner",
     "subtype": "which english *"
   },
   {
@@ -7094,8 +7103,8 @@
     "subtype": "which english *"
   },
   {
-    "id": "d7bfce4fe8fb",
-    "category": "Science & Astronomy",
+    "id": "2be60d02c1a0",
+    "category": "Medicine & Human body",
     "difficulty": 4,
     "prompt": "Which Chinese scientist won the 2015 Nobel Prize in Physiology or Medicine for extracting the antimalarial drug artemisinin from sweet wormwood?",
     "answers": [
@@ -7110,7 +7119,7 @@
     ],
     "kind": "name",
     "note": "She worked on Mao's secret Project 523, screening classical prescriptions. A 1,600-year-old hint to soak, not boil, the herb was what saved the active compound.",
-    "family": "sci:tu-youyou",
+    "family": "med:tu-youyou",
     "subtype": "which chinese *"
   },
   {
@@ -7174,8 +7183,8 @@
     "subtype": "what name is given to *"
   },
   {
-    "id": "6808ce5f907d",
-    "category": "Science & Astronomy",
+    "id": "917106c3dfc1",
+    "category": "Medicine & Human body",
     "difficulty": 4,
     "prompt": "Which Hungarian physician showed in 1840s Vienna that doctors could cut childbed fever by washing their hands in chlorinated lime?",
     "answers": [
@@ -7190,7 +7199,7 @@
     ],
     "kind": "name",
     "note": "His colleagues were insulted at the idea that they carried death under their nails. He died in a lunatic asylum; Lister and Pasteur later made the principle orthodox.",
-    "family": "sci:semmelweis",
+    "family": "med:semmelweis",
     "subtype": "which hungarian *"
   },
   {
@@ -8659,7 +8668,8 @@
     ],
     "kind": "text",
     "note": "Both Titan arum (tallest unbranched bloom) and Rafflesia arnoldii (largest single flower) earn the corpse-flower nickname in Sumatra.",
-    "family": "nat:corpse-flower"
+    "family": "nat:corpse-flower",
+    "subtype": "what is the common *"
   },
   {
     "id": "73b64a69d0d7",
@@ -8792,7 +8802,8 @@
     ],
     "kind": "text",
     "note": "Alfred Russel Wallace noticed that islands only 35 kilometres apart, like Bali and Lombok, hosted completely different wildlife.",
-    "family": "nat:wallace-line"
+    "family": "nat:wallace-line",
+    "subtype": "what is the name of the imaginary *"
   },
   {
     "id": "d3765e33566d",
@@ -9911,7 +9922,8 @@
     ],
     "kind": "text",
     "note": "The ghara is named after a pot. Gharials eat fish and are among the most endangered of all crocodilians.",
-    "family": "nat:gharial"
+    "family": "nat:gharial",
+    "subtype": "which indian *"
   },
   {
     "id": "c02b4a5470f0",
@@ -10175,7 +10187,8 @@
     ],
     "kind": "text",
     "note": "It is the closest a solar-powered animal gets to being a leaf, keeping kleptoplasts running long after the algae are gone.",
-    "family": "nat:elysia-chlorotica"
+    "family": "nat:elysia-chlorotica",
+    "subtype": "which sea *"
   },
   {
     "id": "b8d5e3f5dff1",
@@ -11218,7 +11231,8 @@
     ],
     "kind": "name",
     "note": "Barrie gifted the rights to Great Ormond Street Hospital, so a children's hospital still collects whenever Peter flies.",
-    "family": "lit:peter-pan"
+    "family": "lit:peter-pan",
+    "subtype": "which j *"
   },
   {
     "id": "69e409e55fbb",
@@ -11447,7 +11461,8 @@
     ],
     "kind": "text",
     "note": "Milton dictated it after going blind. Satan gets all the best lines, which has worried pious readers ever since.",
-    "family": "lit:paradise-lost"
+    "family": "lit:paradise-lost",
+    "subtype": "which john *"
   },
   {
     "id": "b64b57b5d98c",
@@ -11705,7 +11720,8 @@
     ],
     "kind": "text",
     "note": "Virginia Woolf called it one of the few English novels written for grown-up people, which is both compliment and warning.",
-    "family": "lit:middlemarch"
+    "family": "lit:middlemarch",
+    "subtype": "which george *"
   },
   {
     "id": "2e2d13a34f02",
@@ -15194,7 +15210,8 @@
     ],
     "kind": "text",
     "note": "Coltrane presented it as a thank-you to God after kicking heroin. The saxophone's four-note cell is as chant-like as the title.",
-    "family": "mus:love-supreme"
+    "family": "mus:love-supreme",
+    "subtype": "which john *"
   },
   {
     "id": "6e7b27b6310f",
@@ -15389,7 +15406,8 @@
     ],
     "kind": "text",
     "note": "Audiences still stand for that chorus, a habit blamed on a fidgety king. Handel wrote the whole thing in a few weeks.",
-    "family": "mus:messiah"
+    "family": "mus:messiah",
+    "subtype": "which george *"
   },
   {
     "id": "c50231eacbc2",
@@ -15541,7 +15559,8 @@
     ],
     "kind": "name",
     "note": "Open tunings and a painter's eye made the guitar a different instrument. She called herself a painter who writes songs.",
-    "family": "mus:joni-mitchell"
+    "family": "mus:joni-mitchell",
+    "subtype": "which canadian *"
   },
   {
     "id": "1ee83fee2701",
@@ -17043,7 +17062,8 @@
     ],
     "kind": "place",
     "note": "Utzon resigned amid politics and never saw it finished. The tiles are off-white, not white, so they can take the glare.",
-    "family": "art:sydney-opera-house"
+    "family": "art:sydney-opera-house",
+    "subtype": "which j *"
   },
   {
     "id": "a327f1e80f20",
@@ -17119,7 +17139,8 @@
     ],
     "kind": "name",
     "note": "She was the first woman in the Accademia di Arte del Disegno. Judith's sword-arm looks like someone who had run out of patience.",
-    "family": "art:artemisia"
+    "family": "art:artemisia",
+    "subtype": "which 17th century *"
   },
   {
     "id": "159498fea145",
@@ -19168,7 +19189,8 @@
     ],
     "kind": "name",
     "note": "He was traded to Los Angeles and took the sport with him. The league retired 99 for everybody, which is a polite way of giving up.",
-    "family": "sport:gretzky"
+    "family": "sport:gretzky",
+    "subtype": "which canadian *"
   },
   {
     "id": "ef0d1b683ccd",
@@ -23144,7 +23166,8 @@
     ],
     "kind": "text",
     "note": "The high smoke point and nutty solids make it a temple offering as well as a frying medium; clarified butter is the closer European cousin.",
-    "family": "food:ghee-clarified"
+    "family": "food:ghee-clarified",
+    "subtype": "which indian *"
   },
   {
     "id": "dd3751058a3e",
@@ -24406,7 +24429,8 @@
     ],
     "kind": "text",
     "note": "English still uses the diaeresis in naïve and coöperate, mostly in The New Yorker, as a personality test.",
-    "family": "lang:umlaut"
+    "family": "lang:umlaut",
+    "subtype": "which two *"
   },
   {
     "id": "6792e0e5f7ce",
@@ -24691,7 +24715,8 @@
     ],
     "kind": "text",
     "note": "Persian and Urdu borrow the script with extra letters; short vowels are often omitted in everyday print.",
-    "family": "lang:arabic-rtl"
+    "family": "lang:arabic-rtl",
+    "subtype": "which major *"
   },
   {
     "id": "2d245cbda2e0",
@@ -25984,7 +26009,8 @@
     ],
     "kind": "name",
     "note": "The month of January is named after him, looking back at the old year and ahead to the new one.",
-    "family": "myth:janus"
+    "family": "myth:janus",
+    "subtype": "which roman *"
   },
   {
     "id": "686b88b451a1",
@@ -29826,7 +29852,8 @@
     ],
     "kind": "name",
     "note": "British mathematician Andrew Wiles finally proved Fermat's Last Theorem in 1994 after working on it in secrecy in his attic for seven years.",
-    "family": "math:fermat"
+    "family": "math:fermat",
+    "subtype": "which 17th century *"
   },
   {
     "id": "f7b7f669893a",
@@ -31920,7 +31947,8 @@
     ],
     "kind": "text",
     "note": "It marks the exact seam where the left and right sides of your face fused together while you were developing in the womb.",
-    "family": "gk:philtrum"
+    "family": "gk:philtrum",
+    "subtype": "what is the anatomical name for *"
   },
   {
     "id": "282cd86fc2ec",
@@ -32562,7 +32590,8 @@
     ],
     "kind": "place",
     "note": "Ferdinand de Lesseps organised the cut; it has been closed by war more than once, most famously in 1956 and 1967–75.",
-    "family": "gk:suez-canal-1869"
+    "family": "gk:suez-canal-1869",
+    "subtype": "which sea *"
   },
   {
     "id": "d699abba31df",
@@ -75715,5 +75744,3898 @@
     "topic": "Languages",
     "audio": "/audio/languages/gaelic-irish.mp3",
     "imageCredit": "Spoken clip for Who’s the hoohoo?"
+  },
+  {
+    "id": "c46a5faa20b2",
+    "category": "Medicine & Human body",
+    "difficulty": 1,
+    "prompt": "Which organ is the largest in the human body, covering the surface as a waterproof barrier?",
+    "answers": [
+      "Skin",
+      "The skin"
+    ],
+    "kind": "text",
+    "note": "It is an organ, not just wrapping: it makes vitamin D, sheds continuously, and keeps microbes out if you let it.",
+    "family": "med:skin-largest",
+    "choices": [
+      "Skin",
+      "Liver",
+      "Intestine",
+      "Lungs"
+    ],
+    "subtype": "which organ *"
+  },
+  {
+    "id": "e3c45ed65a84",
+    "category": "Medicine & Human body",
+    "difficulty": 1,
+    "prompt": "How many chambers does a human heart have?",
+    "answers": [
+      "4",
+      "four"
+    ],
+    "kind": "number",
+    "note": "Two atria collect blood and two ventricles pump it; a fish heart makes do with two, a frog with three.",
+    "family": "med:heart-chambers",
+    "choices": [
+      "4",
+      "2",
+      "3",
+      "6"
+    ]
+  },
+  {
+    "id": "3e1dc896a262",
+    "category": "Medicine & Human body",
+    "difficulty": 1,
+    "prompt": "Which organ pumps blood around the body through arteries and veins?",
+    "answers": [
+      "Heart",
+      "the heart"
+    ],
+    "kind": "text",
+    "note": "It sits slightly left of centre in the chest and beats, in a resting adult, about seventy times a minute.",
+    "family": "med:heart-pump",
+    "choices": [
+      "Heart",
+      "Liver",
+      "Lungs",
+      "Brain"
+    ],
+    "subtype": "which organ *"
+  },
+  {
+    "id": "a2b65ae9dcc7",
+    "category": "Medicine & Human body",
+    "difficulty": 1,
+    "prompt": "How many teeth does a typical adult human have, wisdom teeth included?",
+    "answers": [
+      "32"
+    ],
+    "kind": "number",
+    "note": "Twenty baby teeth come first; the last four wisdom teeth, if they erupt at all, bring the adult set to thirty-two.",
+    "family": "med:adult-teeth",
+    "choices": [
+      "32",
+      "28",
+      "24",
+      "36"
+    ]
+  },
+  {
+    "id": "5bd6bfbdff15",
+    "category": "Medicine & Human body",
+    "difficulty": 1,
+    "prompt": "What is the longest bone in the human body, running from hip to knee?",
+    "answers": [
+      "Femur",
+      "Thigh bone",
+      "the femur"
+    ],
+    "kind": "text",
+    "note": "It carries your weight in a stride; a break is a serious fracture because the bone is doing so much mechanical work.",
+    "family": "med:femur",
+    "choices": [
+      "Femur",
+      "Tibia",
+      "Humerus",
+      "Fibula"
+    ]
+  },
+  {
+    "id": "d32c1b5e8c9e",
+    "category": "Medicine & Human body",
+    "difficulty": 1,
+    "prompt": "Which internal organ is the largest, sitting on the right side of the abdomen and producing bile?",
+    "answers": [
+      "Liver",
+      "the liver"
+    ],
+    "kind": "text",
+    "note": "It detoxifies, stores glycogen, and can regrow from a surprisingly small remaining piece after surgery.",
+    "family": "med:liver",
+    "choices": [
+      "Liver",
+      "Pancreas",
+      "Spleen",
+      "Kidney"
+    ]
+  },
+  {
+    "id": "f8f1ce63d067",
+    "category": "Medicine & Human body",
+    "difficulty": 1,
+    "prompt": "Which pair of organs takes oxygen from the air and passes it into the blood?",
+    "answers": [
+      "Lungs",
+      "the lungs"
+    ],
+    "kind": "text",
+    "note": "The right lung has three lobes and the left has two, making room for the heart on that side.",
+    "family": "med:lungs",
+    "choices": [
+      "Lungs",
+      "Kidneys",
+      "Gills",
+      "Liver"
+    ]
+  },
+  {
+    "id": "c9b0f7d2ffb8",
+    "category": "Medicine & Human body",
+    "difficulty": 1,
+    "prompt": "Which organ, inside the skull, is the control centre of the nervous system?",
+    "answers": [
+      "Brain",
+      "the brain"
+    ],
+    "kind": "text",
+    "note": "It uses about a fifth of the body's energy at rest, which is why thinking hard can still leave you hungry.",
+    "family": "med:brain",
+    "choices": [
+      "Brain",
+      "Heart",
+      "Liver",
+      "Spinal cord"
+    ],
+    "subtype": "which organ *"
+  },
+  {
+    "id": "2f5cc87fa32f",
+    "category": "Medicine & Human body",
+    "difficulty": 1,
+    "prompt": "How many traditional senses does a human have, in the list that starts with sight and hearing?",
+    "answers": [
+      "5",
+      "five"
+    ],
+    "kind": "number",
+    "note": "Sight, hearing, taste, smell and touch. Balance and pain are extra senses that Aristotle left off the classroom list.",
+    "family": "med:five-senses",
+    "choices": [
+      "5",
+      "4",
+      "6",
+      "3"
+    ]
+  },
+  {
+    "id": "6ac5a7890416",
+    "category": "Medicine & Human body",
+    "difficulty": 1,
+    "prompt": "Which pair of organs filter waste from the blood and produce urine?",
+    "answers": [
+      "Kidneys",
+      "the kidneys"
+    ],
+    "kind": "text",
+    "note": "Each is about the size of a fist; you can live with one, which is why living kidney donation is possible.",
+    "family": "med:kidneys",
+    "choices": [
+      "Kidneys",
+      "Lungs",
+      "Adrenals",
+      "Ovaries"
+    ]
+  },
+  {
+    "id": "f0a78d084b85",
+    "category": "Medicine & Human body",
+    "difficulty": 1,
+    "prompt": "Which ancient Greek physician is traditionally called the father of medicine, and lends his name to an oath?",
+    "answers": [
+      "Hippocrates"
+    ],
+    "kind": "name",
+    "note": "The Hippocratic corpus is a library, not one man's diary; the famous oath is later, and does not actually say 'first do no harm'.",
+    "family": "med:hippocrates",
+    "choices": [
+      "Hippocrates",
+      "Galen",
+      "Aristotle",
+      "Socrates"
+    ],
+    "subtype": "which ancient greek *"
+  },
+  {
+    "id": "e25df44b5cd8",
+    "category": "Medicine & Human body",
+    "difficulty": 1,
+    "prompt": "Which bag-like organ in the abdomen churns food with acid at the start of digestion?",
+    "answers": [
+      "Stomach",
+      "the stomach"
+    ],
+    "kind": "text",
+    "note": "Its lining has to survive hydrochloric acid; ulcers happen when that truce with the acid, or with H. pylori, breaks down.",
+    "family": "med:stomach",
+    "choices": [
+      "Stomach",
+      "Liver",
+      "Pancreas",
+      "Gallbladder"
+    ]
+  },
+  {
+    "id": "726c4cf315b0",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "Which hormone, made in the pancreas, lowers blood sugar by helping cells take up glucose?",
+    "answers": [
+      "Insulin"
+    ],
+    "kind": "text",
+    "note": "Without it, glucose stays in the blood; that is the core problem in type 1 diabetes, which used to be a death sentence.",
+    "family": "med:insulin",
+    "choices": [
+      "Insulin",
+      "Glucagon",
+      "Adrenaline",
+      "Cortisol"
+    ]
+  },
+  {
+    "id": "dfc68aafc8a1",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "Which blood group is called the universal donor for red-cell transfusions?",
+    "answers": [
+      "O negative",
+      "O-",
+      "Group O negative",
+      "Type O negative"
+    ],
+    "kind": "text",
+    "note": "O negative red cells lack A, B and Rh antigens, so more recipients can take them in an emergency. Plasma works the other way round.",
+    "family": "med:o-negative",
+    "choices": [
+      "O negative",
+      "O positive",
+      "AB positive",
+      "A negative"
+    ]
+  },
+  {
+    "id": "673fe6a7d4e0",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "How many chromosomes are in a typical human body cell?",
+    "answers": [
+      "46"
+    ],
+    "kind": "number",
+    "note": "Twenty-three pairs: twenty-two autosomes plus XX or XY. Egg and sperm cells carry twenty-three unpaired.",
+    "family": "med:chromosomes-46",
+    "choices": [
+      "46",
+      "23",
+      "48",
+      "44"
+    ]
+  },
+  {
+    "id": "1b36c100aafa",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "Which French scientist developed pasteurisation and helped prove that germs, not 'bad air', cause many diseases?",
+    "answers": [
+      "Louis Pasteur",
+      "Pasteur"
+    ],
+    "kind": "name",
+    "note": "He saved the silk industry, made a rabies vaccine, and made milk safer by heating it. Spontaneous generation never recovered.",
+    "family": "med:pasteur",
+    "choices": [
+      "Louis Pasteur",
+      "Robert Koch",
+      "Joseph Lister",
+      "Edward Jenner"
+    ],
+    "subtype": "which french *"
+  },
+  {
+    "id": "a500f9f4d8bc",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "Which common painkiller was first isolated from willow bark, whose bitter tea had been used for fever for centuries?",
+    "answers": [
+      "Aspirin",
+      "Acetylsalicylic acid",
+      "ASA"
+    ],
+    "kind": "text",
+    "note": "Felix Hoffmann at Bayer acetylated salicylic acid in 1897; the willow connection is older than the pill bottle.",
+    "family": "med:aspirin",
+    "choices": [
+      "Aspirin",
+      "Paracetamol",
+      "Ibuprofen",
+      "Morphine"
+    ]
+  },
+  {
+    "id": "ce808d599908",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "Which disease, caused by a lack of vitamin C, made sailors' gums bleed on long voyages until citrus became routine?",
+    "answers": [
+      "Scurvy"
+    ],
+    "kind": "text",
+    "note": "Limes on British ships gave rise to 'limey'. Collagen falls apart without ascorbic acid, which is why old wounds reopen.",
+    "family": "med:scurvy",
+    "choices": [
+      "Scurvy",
+      "Rickets",
+      "Beriberi",
+      "Pellagra"
+    ],
+    "subtype": "which disease *"
+  },
+  {
+    "id": "aa34f936e1f0",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "What is the name of the largest artery in the body, leaving the left ventricle in a great arch?",
+    "answers": [
+      "Aorta",
+      "the aorta"
+    ],
+    "kind": "text",
+    "note": "Its first branches are the coronary arteries that feed the heart muscle itself; a tear in the arch is a surgical emergency.",
+    "family": "med:aorta",
+    "choices": [
+      "Aorta",
+      "Vena cava",
+      "Pulmonary artery",
+      "Carotid"
+    ]
+  },
+  {
+    "id": "4b5c3858b4bf",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "What is the anatomical name for the kneecap?",
+    "answers": [
+      "Patella",
+      "the patella"
+    ],
+    "kind": "text",
+    "note": "It is a sesamoid bone, sitting in the tendon of the quadriceps and giving the knee a pulley for straighter kicking.",
+    "family": "med:patella",
+    "choices": [
+      "Patella",
+      "Scapula",
+      "Clavicle",
+      "Sternum"
+    ],
+    "subtype": "what is the anatomical name for *"
+  },
+  {
+    "id": "8aab1759a306",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "Which cells in the blood carry oxygen, using the iron-rich pigment haemoglobin?",
+    "answers": [
+      "Red blood cells",
+      "Erythrocytes",
+      "Red cells"
+    ],
+    "kind": "text",
+    "note": "They lose their nucleus as they mature, which is why they look like biconcave discs and pack more haemoglobin per cell.",
+    "family": "med:red-cells",
+    "choices": [
+      "Red blood cells",
+      "White blood cells",
+      "Platelets",
+      "Plasma cells"
+    ]
+  },
+  {
+    "id": "86f824764b30",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "Which cells in the blood are the main fighters of infection?",
+    "answers": [
+      "White blood cells",
+      "Leukocytes",
+      "White cells"
+    ],
+    "kind": "text",
+    "note": "The family includes neutrophils that eat bacteria and lymphocytes that remember vaccines. Pus is largely dead neutrophils.",
+    "family": "med:white-cells",
+    "choices": [
+      "White blood cells",
+      "Red blood cells",
+      "Platelets",
+      "Stem cells"
+    ]
+  },
+  {
+    "id": "302501139511",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "Which tiny cell fragments in blood clump together to start a clot when you cut yourself?",
+    "answers": [
+      "Platelets",
+      "Thrombocytes"
+    ],
+    "kind": "text",
+    "note": "They are shards of megakaryocytes from bone marrow. Too few and you bruise; too many and you risk a clot where you do not want one.",
+    "family": "med:platelets",
+    "choices": [
+      "Platelets",
+      "Red blood cells",
+      "White blood cells",
+      "Antibodies"
+    ],
+    "subtype": "which tiny *"
+  },
+  {
+    "id": "c8979a0115b2",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "Which hormone, also called epinephrine, is released in a fight-or-flight surge from the adrenal glands?",
+    "answers": [
+      "Adrenaline",
+      "Epinephrine"
+    ],
+    "kind": "text",
+    "note": "It raises heart rate, opens airways and dumps sugar into the blood. An EpiPen is a measured shot of the same idea.",
+    "family": "med:adrenaline",
+    "choices": [
+      "Adrenaline",
+      "Insulin",
+      "Melatonin",
+      "Oxytocin"
+    ]
+  },
+  {
+    "id": "bdfdb35e5112",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "What is the name of a nerve cell, the basic signalling unit of the brain and spinal cord?",
+    "answers": [
+      "Neuron",
+      "Neurone",
+      "Nerve cell"
+    ],
+    "kind": "text",
+    "note": "Dendrites receive, the axon sends. Humans have tens of billions of them, and they do not divide the way skin cells do.",
+    "family": "med:neuron",
+    "choices": [
+      "Neuron",
+      "Nephron",
+      "Neutron",
+      "Glial cell"
+    ]
+  },
+  {
+    "id": "0ae6fa476321",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "What tissue connects muscle to bone?",
+    "answers": [
+      "Tendon",
+      "a tendon"
+    ],
+    "kind": "text",
+    "note": "A ligament joins bone to bone; a tendon is the muscle's cable. The Achilles is the famous one you can snap on a tennis court.",
+    "family": "med:tendon",
+    "choices": [
+      "Tendon",
+      "Ligament",
+      "Cartilage",
+      "Fascia"
+    ]
+  },
+  {
+    "id": "f5b1d6ee57a3",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "What tissue connects bone to bone across a joint?",
+    "answers": [
+      "Ligament",
+      "a ligament"
+    ],
+    "kind": "text",
+    "note": "Sprains are stretched ligaments. The ACL in the knee is the one footballers dread, because it stops the tibia sliding forward.",
+    "family": "med:ligament",
+    "choices": [
+      "Ligament",
+      "Tendon",
+      "Cartilage",
+      "Meniscus"
+    ]
+  },
+  {
+    "id": "ec883b64f94f",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "Which light-sensitive layer at the back of the eye contains rods and cones?",
+    "answers": [
+      "Retina",
+      "the retina"
+    ],
+    "kind": "text",
+    "note": "Rods handle dim light; cones handle colour. The blind spot is where the optic nerve punches through on its way to the brain.",
+    "family": "med:retina",
+    "choices": [
+      "Retina",
+      "Cornea",
+      "Iris",
+      "Lens"
+    ]
+  },
+  {
+    "id": "6ba19fd03be6",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "What is the pale yellow liquid part of blood called, once the cells have been spun out?",
+    "answers": [
+      "Plasma"
+    ],
+    "kind": "text",
+    "note": "It is mostly water, with proteins, salts and clotting factors. Fresh frozen plasma is a staple of emergency transfusion.",
+    "family": "med:plasma",
+    "choices": [
+      "Plasma",
+      "Serum",
+      "Lymph",
+      "Bile"
+    ]
+  },
+  {
+    "id": "0a2638a57033",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "How many pairs of ribs does a typical human have?",
+    "answers": [
+      "12",
+      "twelve"
+    ],
+    "kind": "number",
+    "note": "The last two pairs are 'floating' because they do not meet the sternum. Twelve thoracic vertebrae match them, one each.",
+    "family": "med:rib-pairs",
+    "choices": [
+      "12",
+      "10",
+      "14",
+      "8"
+    ]
+  },
+  {
+    "id": "ff989d9231c6",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "What pigment in skin, hair and eyes darkens in sunlight and helps block ultraviolet light?",
+    "answers": [
+      "Melanin"
+    ],
+    "kind": "text",
+    "note": "More melanin means darker skin and a better built-in sunscreen; it does not make vitamin D as easily, which is the evolutionary trade.",
+    "family": "med:melanin",
+    "choices": [
+      "Melanin",
+      "Keratin",
+      "Carotene",
+      "Haemoglobin"
+    ]
+  },
+  {
+    "id": "4693045ee787",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "Which German physicist discovered X-rays in 1895, work that later let doctors see broken bones without a knife?",
+    "answers": [
+      "Wilhelm Röntgen",
+      "Wilhelm Roentgen",
+      "Röntgen",
+      "Roentgen",
+      "Wilhelm Conrad Röntgen"
+    ],
+    "kind": "name",
+    "note": "He noticed a screen glowing in a darkened lab and photographed his wife's hand, ring and all. The first Nobel in physics was his.",
+    "family": "med:roentgen",
+    "choices": [
+      "Wilhelm Röntgen",
+      "Marie Curie",
+      "Henri Becquerel",
+      "Max von Laue"
+    ],
+    "subtype": "which german *"
+  },
+  {
+    "id": "f5fcd06c28ba",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "Which American physician developed the first widely used injected polio vaccine in the 1950s?",
+    "answers": [
+      "Jonas Salk",
+      "Salk"
+    ],
+    "kind": "name",
+    "note": "He did not patent it, asking 'could you patent the sun?'. Albert Sabin's later oral drops then took over in much of the world.",
+    "family": "med:salk",
+    "choices": [
+      "Jonas Salk",
+      "Albert Sabin",
+      "Edward Jenner",
+      "Louis Pasteur"
+    ],
+    "subtype": "which american *"
+  },
+  {
+    "id": "0241fcaad0b8",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "What is the common name for the trachea, the tube that carries air from the throat to the lungs?",
+    "answers": [
+      "Windpipe",
+      "Trachea",
+      "the windpipe"
+    ],
+    "kind": "text",
+    "note": "Rings of cartilage keep it open. Food is supposed to take the oesophagus behind it; the epiglottis is the pointsman.",
+    "family": "med:windpipe",
+    "choices": [
+      "Windpipe",
+      "Oesophagus",
+      "Larynx",
+      "Bronchus"
+    ],
+    "subtype": "what is the common *"
+  },
+  {
+    "id": "a81c4760560e",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "What is the anatomical name for the collarbone?",
+    "answers": [
+      "Clavicle",
+      "the clavicle"
+    ],
+    "kind": "text",
+    "note": "It is the most commonly broken bone in the body, usually from a fall onto the shoulder, and you can feel both of them at the neckline.",
+    "family": "med:clavicle",
+    "choices": [
+      "Clavicle",
+      "Scapula",
+      "Sternum",
+      "Humerus"
+    ],
+    "subtype": "what is the anatomical name for *"
+  },
+  {
+    "id": "18323a5d62c5",
+    "category": "Medicine & Human body",
+    "difficulty": 2,
+    "prompt": "Which British surgeon pioneered antiseptic surgery in the 1860s by using carbolic acid on wounds and instruments?",
+    "answers": [
+      "Joseph Lister",
+      "Lister"
+    ],
+    "kind": "name",
+    "note": "He had read Pasteur. Listerine mouthwash later borrowed the name; operating theatres slowly stopped being a spectator bloodbath.",
+    "family": "med:lister",
+    "choices": [
+      "Joseph Lister",
+      "Louis Pasteur",
+      "Ignaz Semmelweis",
+      "John Snow"
+    ],
+    "subtype": "which british *"
+  },
+  {
+    "id": "99bf81ea7f4b",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Which four letters name the bases in DNA, pairing A with T and C with G?",
+    "answers": [
+      "ATCG",
+      "A T C G",
+      "ATGC"
+    ],
+    "kind": "text",
+    "note": "Adenine, thymine, cytosine, guanine. RNA swaps in uracil for thymine, which is how a transcription exam trips people.",
+    "family": "med:dna-bases",
+    "choices": [
+      "ATCG",
+      "AUCG",
+      "AUGC",
+      "APCG"
+    ]
+  },
+  {
+    "id": "9bba3b59ba34",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Which two Cambridge scientists published the double-helix structure of DNA in 1953, building on Rosalind Franklin's images?",
+    "answers": [
+      "Watson and Crick",
+      "James Watson and Francis Crick",
+      "Crick and Watson"
+    ],
+    "kind": "name",
+    "note": "Their one-page Nature letter is famous; Franklin's Photo 51 made the helix obvious, and Maurice Wilkins shared the Nobel with them.",
+    "family": "med:watson-crick",
+    "choices": [
+      "Watson and Crick",
+      "Darwin and Wallace",
+      "Fleming and Florey",
+      "Banting and Best"
+    ],
+    "subtype": "which two *"
+  },
+  {
+    "id": "85b3fc3446da",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Which hospital scanner uses strong magnets and radio waves, not X-rays, to image soft tissue?",
+    "answers": [
+      "MRI",
+      "Magnetic resonance imaging",
+      "NMR"
+    ],
+    "kind": "text",
+    "note": "Patients have to surrender keys and credit cards. It is noisy because gradient coils are being slammed on and off inside a giant magnet.",
+    "family": "med:mri",
+    "choices": [
+      "MRI",
+      "CT scan",
+      "PET scan",
+      "X-ray"
+    ]
+  },
+  {
+    "id": "aa33f3372c88",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "What is the name of the tracing of the heart's electrical activity, with its familiar PQRST squiggle?",
+    "answers": [
+      "ECG",
+      "EKG",
+      "Electrocardiogram"
+    ],
+    "kind": "text",
+    "note": "Dutch physiologist Willem Einthoven named the waves. EKG keeps the German K so it is not confused with an EEG of the brain.",
+    "family": "med:ecg",
+    "choices": [
+      "ECG",
+      "EEG",
+      "EMG",
+      "ECHO"
+    ]
+  },
+  {
+    "id": "209a19b99ed7",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Which seahorse-shaped part of the brain is essential for forming new memories?",
+    "answers": [
+      "Hippocampus",
+      "the hippocampus"
+    ],
+    "kind": "text",
+    "note": "Patient H.M. lost his after surgery and could not keep a new day. London taxi drivers' hippocampi thicken with The Knowledge.",
+    "family": "med:hippocampus",
+    "choices": [
+      "Hippocampus",
+      "Amygdala",
+      "Cerebellum",
+      "Thalamus"
+    ]
+  },
+  {
+    "id": "a4ece27e1fde",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Which part of the brain, tucked under the back of the cerebrum, mainly coordinates balance and fine movement?",
+    "answers": [
+      "Cerebellum",
+      "the cerebellum"
+    ],
+    "kind": "text",
+    "note": "The name means little brain. Alcohol hits it early, which is why a sobriety test asks you to walk in a straight line.",
+    "family": "med:cerebellum",
+    "choices": [
+      "Cerebellum",
+      "Cerebrum",
+      "Medulla",
+      "Pons"
+    ]
+  },
+  {
+    "id": "65cdbe4cae02",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Which pea-sized gland at the base of the brain is often called the master gland of the hormone system?",
+    "answers": [
+      "Pituitary gland",
+      "Pituitary",
+      "the pituitary"
+    ],
+    "kind": "text",
+    "note": "It hangs from the hypothalamus and orders the thyroid, adrenals and gonads about. Tumours there can press on the optic chiasm.",
+    "family": "med:pituitary",
+    "choices": [
+      "Pituitary gland",
+      "Pineal gland",
+      "Thyroid",
+      "Adrenal gland"
+    ]
+  },
+  {
+    "id": "ae4527a80a84",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "What word describes the body's habit of keeping temperature, blood sugar and other internals in a steady range?",
+    "answers": [
+      "Homeostasis"
+    ],
+    "kind": "text",
+    "note": "Walter Cannon popularised the term. Fever, shivering and thirst are the system arguing with a disturbance, not random symptoms.",
+    "family": "med:homeostasis",
+    "choices": [
+      "Homeostasis",
+      "Metabolism",
+      "Hemostasis",
+      "Hypertrophy"
+    ],
+    "subtype": "what word describes *"
+  },
+  {
+    "id": "8989cce19afe",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "What is the name of the junction where one neuron passes a chemical signal to the next?",
+    "answers": [
+      "Synapse",
+      "the synapse"
+    ],
+    "kind": "text",
+    "note": "Vesicles dump neurotransmitter into a tiny gap; the next cell either fires or stays quiet. SSRIs work in that gap, slowly.",
+    "family": "med:synapse",
+    "choices": [
+      "Synapse",
+      "Axon",
+      "Dendrite",
+      "Myelin"
+    ]
+  },
+  {
+    "id": "02fb973a0d00",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Which neurotransmitter is associated with reward and movement, and is in short supply in Parkinson's disease?",
+    "answers": [
+      "Dopamine"
+    ],
+    "kind": "text",
+    "note": "Substantia nigra cells that make it die off in Parkinson's. Too much signalling in other circuits is part of the psychosis story.",
+    "family": "med:dopamine",
+    "choices": [
+      "Dopamine",
+      "Serotonin",
+      "GABA",
+      "Acetylcholine"
+    ]
+  },
+  {
+    "id": "e61f0eb3e1d1",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "What are the tiny air sacs in the lungs called, where oxygen crosses into the blood?",
+    "answers": [
+      "Alveoli",
+      "Alveolus",
+      "pulmonary alveoli"
+    ],
+    "kind": "text",
+    "note": "Laid out they would cover a tennis court. Emphysema wrecks their walls, which is why smoking leaves people breathless.",
+    "family": "med:alveoli",
+    "choices": [
+      "Alveoli",
+      "Bronchioles",
+      "Nephrons",
+      "Villi"
+    ]
+  },
+  {
+    "id": "dafcbca71157",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Which blood group is the universal recipient, able to receive red cells from A, B, AB or O?",
+    "answers": [
+      "AB positive",
+      "AB+",
+      "Group AB positive"
+    ],
+    "kind": "text",
+    "note": "AB people already have A and B antigens, so they do not make those antibodies. AB plasma, awkwardly, is the universal plasma donor.",
+    "family": "med:ab-positive",
+    "choices": [
+      "AB positive",
+      "AB negative",
+      "O positive",
+      "O negative"
+    ]
+  },
+  {
+    "id": "e7d5232b3cbe",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Which Canadian surgeon, with Charles Best, isolated insulin in 1921 and turned type 1 diabetes from a fatal disease into a treatable one?",
+    "answers": [
+      "Frederick Banting",
+      "Banting",
+      "Sir Frederick Banting"
+    ],
+    "kind": "name",
+    "note": "They used dog pancreases in a Toronto lab. Banting shared the 1923 Nobel and gave half his prize money to Best, who had been a student.",
+    "family": "med:banting",
+    "choices": [
+      "Frederick Banting",
+      "Jonas Salk",
+      "Alexander Fleming",
+      "John Snow"
+    ],
+    "subtype": "which canadian *"
+  },
+  {
+    "id": "7502daf8fbac",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Which Austrian scientist classified the ABO blood groups in 1901, making transfusion far less of a lottery?",
+    "answers": [
+      "Karl Landsteiner",
+      "Landsteiner"
+    ],
+    "kind": "name",
+    "note": "He later helped find the Rh factor as well. The Nobel came in 1930; blood banks became possible once grouping was routine.",
+    "family": "med:landsteiner",
+    "choices": [
+      "Karl Landsteiner",
+      "Willem Einthoven",
+      "Charles Drew",
+      "Alexander Wiener"
+    ]
+  },
+  {
+    "id": "7503a34e87bf",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Which English physician mapped a Soho cholera outbreak to the Broad Street pump in 1854, a founding story of epidemiology?",
+    "answers": [
+      "John Snow"
+    ],
+    "kind": "name",
+    "note": "He had the handle removed. The germ was still invisible; the map was the argument, and miasma theory began to look parochial.",
+    "family": "med:john-snow",
+    "choices": [
+      "John Snow",
+      "Joseph Lister",
+      "Edwin Chadwick",
+      "Robert Koch"
+    ],
+    "subtype": "which english *"
+  },
+  {
+    "id": "46182f79163c",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Which 17th-century English physician first described the circulation of the blood, pumped in a loop by the heart?",
+    "answers": [
+      "William Harvey",
+      "Harvey"
+    ],
+    "kind": "name",
+    "note": "De Motu Cordis (1628) killed the idea that blood was made in the liver and consumed in the tissues. Capillaries were seen later.",
+    "family": "med:harvey",
+    "choices": [
+      "William Harvey",
+      "Andreas Vesalius",
+      "Galen",
+      "Marcello Malpighi"
+    ],
+    "subtype": "which 17th century *"
+  },
+  {
+    "id": "73ed603ca023",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "What two-word name is given to the 19th-century idea that specific microbes cause specific infectious diseases?",
+    "answers": [
+      "Germ theory",
+      "germ theory of disease"
+    ],
+    "kind": "text",
+    "note": "Pasteur and Koch made it stick. Hospitals stopped being proud of a 'good surgical stink' once the theory had instruments and stains.",
+    "family": "med:germ-theory",
+    "choices": [
+      "Germ theory",
+      "Miasma theory",
+      "Humoral theory",
+      "Cell theory"
+    ],
+    "subtype": "what two word name is given to *"
+  },
+  {
+    "id": "1bf4a4eb0ccd",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "What problem arises when bacteria evolve so that standard drugs no longer kill them?",
+    "answers": [
+      "Antibiotic resistance",
+      "Antimicrobial resistance",
+      "AMR",
+      "Drug resistance"
+    ],
+    "kind": "text",
+    "note": "Fleming warned about it in his Nobel lecture. Overuse in people and livestock is why MRSA and resistant gonorrhoea keep making headlines.",
+    "family": "med:antibiotic-resistance",
+    "choices": [
+      "Antibiotic resistance",
+      "Herd immunity",
+      "Autoimmunity",
+      "Anaphylaxis"
+    ]
+  },
+  {
+    "id": "d53cf4df375c",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Do antibiotics kill viruses, bacteria, both, or neither?",
+    "answers": [
+      "Bacteria",
+      "Only bacteria"
+    ],
+    "kind": "text",
+    "note": "Viruses have no cell wall to attack. That is why a cold does not need penicillin, and why taking it 'just in case' is how resistance spreads.",
+    "family": "med:antibiotics-bacteria",
+    "choices": [
+      "Bacteria",
+      "Viruses",
+      "Both",
+      "Neither"
+    ]
+  },
+  {
+    "id": "a8ce852c5443",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Which organ makes both digestive enzymes and the hormones insulin and glucagon?",
+    "answers": [
+      "Pancreas",
+      "the pancreas"
+    ],
+    "kind": "text",
+    "note": "The enzyme side drains into the duodenum; the islets of Langerhans leak hormones into the blood. Pancreatitis is as painful as it sounds.",
+    "family": "med:pancreas",
+    "choices": [
+      "Pancreas",
+      "Liver",
+      "Spleen",
+      "Gallbladder"
+    ],
+    "subtype": "which organ *"
+  },
+  {
+    "id": "597f00699778",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Which part of the gut does most of the absorbing of nutrients, lined with villi to increase its surface area?",
+    "answers": [
+      "Small intestine",
+      "Small bowel",
+      "the small intestine"
+    ],
+    "kind": "text",
+    "note": "Duodenum, jejunum, ileum: about six metres in an adult. The large intestine is shorter and mostly after the useful stuff is gone.",
+    "family": "med:small-intestine",
+    "choices": [
+      "Small intestine",
+      "Large intestine",
+      "Stomach",
+      "Oesophagus"
+    ]
+  },
+  {
+    "id": "59ce6a50a985",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Where in the body are new red and white blood cells made in an adult?",
+    "answers": [
+      "Bone marrow",
+      "Marrow"
+    ],
+    "kind": "text",
+    "note": "The pelvis and sternum do a lot of the work. A marrow transplant is really a stem-cell transplant, which is why the match has to be close.",
+    "family": "med:bone-marrow",
+    "choices": [
+      "Bone marrow",
+      "Spleen",
+      "Liver",
+      "Thymus"
+    ]
+  },
+  {
+    "id": "6a1dcfa141a3",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Which tendon, named for a Greek hero, joins the calf muscles to the heel bone?",
+    "answers": [
+      "Achilles tendon",
+      "Achilles",
+      "Calcaneal tendon"
+    ],
+    "kind": "text",
+    "note": "A snap feels like a kick and leaves you unable to tiptoe. The myth is the arrow in the heel; the anatomy is a thick, slightly grumpy cable.",
+    "family": "med:achilles",
+    "choices": [
+      "Achilles tendon",
+      "Patellar tendon",
+      "Hamstring",
+      "Plantaris"
+    ]
+  },
+  {
+    "id": "186f026c7d9c",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Which coloured part of the eye is a muscle that opens and closes the pupil?",
+    "answers": [
+      "Iris",
+      "the iris"
+    ],
+    "kind": "text",
+    "note": "Brown, blue or green is just how much melanin is in it. Albinism leaves the iris pale and the glare brutal.",
+    "family": "med:iris",
+    "choices": [
+      "Iris",
+      "Cornea",
+      "Retina",
+      "Sclera"
+    ]
+  },
+  {
+    "id": "705b228a1a7f",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Which spiral structure in the inner ear turns vibration into nerve signals for hearing?",
+    "answers": [
+      "Cochlea",
+      "the cochlea"
+    ],
+    "kind": "text",
+    "note": "It is a snail-shell of fluid and hair cells. Loud concerts kill those cells; they do not grow back, which is why tinnitus is a warning.",
+    "family": "med:cochlea",
+    "choices": [
+      "Cochlea",
+      "Stapes",
+      "Eustachian tube",
+      "Semicircular canal"
+    ]
+  },
+  {
+    "id": "da9c785e984c",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Which iron-containing protein in red blood cells binds oxygen in the lungs and releases it in the tissues?",
+    "answers": [
+      "Haemoglobin",
+      "Hemoglobin",
+      "Hb"
+    ],
+    "kind": "text",
+    "note": "Each molecule holds four iron atoms. Anaemia is often a shortage of this, which is why tiredness and pale eyelids go together.",
+    "family": "med:haemoglobin",
+    "choices": [
+      "Haemoglobin",
+      "Myoglobin",
+      "Melanin",
+      "Keratin"
+    ]
+  },
+  {
+    "id": "b4ccee702421",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "What is the medical name for a brain attack caused by a blocked or burst blood vessel?",
+    "answers": [
+      "Stroke",
+      "Cerebrovascular accident",
+      "CVA"
+    ],
+    "kind": "text",
+    "note": "FAST is the campaign: face, arms, speech, time. Clot-busting drugs only help the blocked kind, and only if you get there fast.",
+    "family": "med:stroke",
+    "choices": [
+      "Stroke",
+      "Heart attack",
+      "Aneurysm",
+      "Seizure"
+    ]
+  },
+  {
+    "id": "d4198aeb6380",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "What is the common name for a myocardial infarction, when a coronary artery blocks and heart muscle starts to die?",
+    "answers": [
+      "Heart attack",
+      "Myocardial infarction",
+      "MI"
+    ],
+    "kind": "text",
+    "note": "Pain can radiate to the arm or jaw. A stroke is brain; a heart attack is heart. Aspirin on the way to hospital is not an old wives' tale.",
+    "family": "med:heart-attack",
+    "choices": [
+      "Heart attack",
+      "Stroke",
+      "Cardiac arrest",
+      "Angina"
+    ],
+    "subtype": "what is the common *"
+  },
+  {
+    "id": "cbd8f93844fd",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Which disease, in its type 1 form, destroys the pancreas's insulin-making cells and needs lifelong insulin?",
+    "answers": [
+      "Diabetes",
+      "Diabetes mellitus",
+      "Type 1 diabetes"
+    ],
+    "kind": "text",
+    "note": "Type 2 is the commoner, later, insulin-resistant form. Both are about glucose, which is why urine used to be tasted by diagnosticians.",
+    "family": "med:diabetes",
+    "choices": [
+      "Diabetes",
+      "Addison's disease",
+      "Cystic fibrosis",
+      "Coeliac disease"
+    ],
+    "subtype": "which disease *"
+  },
+  {
+    "id": "181d836b47c0",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Which common lung condition makes the airways tighten and wheeze, often triggered by pollen, cold air or exercise?",
+    "answers": [
+      "Asthma"
+    ],
+    "kind": "text",
+    "note": "Inhaled steroids calm the inflammation; blue relievers open the tubes in a hurry. Night coughing in children is a classic hint.",
+    "family": "med:asthma",
+    "choices": [
+      "Asthma",
+      "Emphysema",
+      "Bronchitis",
+      "Croup"
+    ]
+  },
+  {
+    "id": "ae31f4dd1220",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "What name is given to a dummy treatment used in trials so that expectation does not fake the result?",
+    "answers": [
+      "Placebo",
+      "a placebo"
+    ],
+    "kind": "text",
+    "note": "Latin for 'I shall please'. The placebo effect is real enough that good trials keep patients, and often doctors, blind to the bottle.",
+    "family": "med:placebo",
+    "choices": [
+      "Placebo",
+      "Nocebo",
+      "Control",
+      "Sham"
+    ],
+    "subtype": "what name is given to *"
+  },
+  {
+    "id": "9a74bfa8a439",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "What word describes a disease outbreak that has spread across countries or continents, beyond a local epidemic?",
+    "answers": [
+      "Pandemic"
+    ],
+    "kind": "text",
+    "note": "WHO declares them. The 1918 influenza and HIV are the textbook cases; an epidemic can be terrible and still stay in one region.",
+    "family": "med:pandemic",
+    "choices": [
+      "Pandemic",
+      "Epidemic",
+      "Endemic",
+      "Outbreak"
+    ],
+    "subtype": "what word describes *"
+  },
+  {
+    "id": "510f04ba21b7",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "Which Geneva-based UN agency, founded in 1948, coordinates international public health and names pandemics?",
+    "answers": [
+      "World Health Organization",
+      "WHO",
+      "the WHO"
+    ],
+    "kind": "text",
+    "note": "Its headquarters sit in Geneva. Smallpox eradication is its proudest plaque; declaring COVID a pandemic took until March 2020.",
+    "family": "med:who",
+    "choices": [
+      "World Health Organization",
+      "Red Cross",
+      "Unicef",
+      "Doctors Without Borders"
+    ]
+  },
+  {
+    "id": "35fc9070c72b",
+    "category": "Medicine & Human body",
+    "difficulty": 3,
+    "prompt": "What two-number reading, written like 120/80, measures the pressure of blood in the arteries?",
+    "answers": [
+      "Blood pressure",
+      "BP"
+    ],
+    "kind": "text",
+    "note": "Systolic over diastolic, in millimetres of mercury. Hypertension is a quiet risk until a stroke or heart attack makes it loud.",
+    "family": "med:blood-pressure",
+    "choices": [
+      "Blood pressure",
+      "Pulse",
+      "Heart rate",
+      "Peak flow"
+    ],
+    "subtype": "what two *"
+  },
+  {
+    "id": "c92ed2e1e43e",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "Which region of the left frontal lobe, named after a 19th-century French surgeon, is crucial for producing speech?",
+    "answers": [
+      "Broca's area",
+      "Broca area",
+      "Broca"
+    ],
+    "kind": "text",
+    "note": "Paul Broca's patient 'Tan' could only say that word. Damage here leaves comprehension better than talking, which is the opposite of Wernicke.",
+    "family": "med:broca",
+    "choices": [
+      "Broca's area",
+      "Wernicke's area",
+      "Angular gyrus",
+      "Fusiform gyrus"
+    ]
+  },
+  {
+    "id": "d700999ed485",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "Which language area in the temporal lobe, damaged, leaves fluent but empty speech and poor understanding?",
+    "answers": [
+      "Wernicke's area",
+      "Wernicke area",
+      "Wernicke"
+    ],
+    "kind": "text",
+    "note": "Carl Wernicke described it in 1874. Patients talk at length and make little sense; they often do not notice, which is the cruel part.",
+    "family": "med:wernicke",
+    "choices": [
+      "Wernicke's area",
+      "Broca's area",
+      "Hippocampus",
+      "Insula"
+    ],
+    "subtype": "which language *"
+  },
+  {
+    "id": "8b5b3977cad9",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "What is the name of the heart's natural pacemaker, a knot of cells in the right atrium that sets the beat?",
+    "answers": [
+      "Sinoatrial node",
+      "SA node",
+      "Sinus node"
+    ],
+    "kind": "text",
+    "note": "It fires, the atria squeeze, then the signal pauses at the AV node so the ventricles fill. A fitted pacemaker replaces this when it fails.",
+    "family": "med:sa-node",
+    "choices": [
+      "Sinoatrial node",
+      "Atrioventricular node",
+      "Bundle of His",
+      "Purkinje fibres"
+    ]
+  },
+  {
+    "id": "125658152b9f",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "What is the name of the kidney's microscopic filtering unit, a glomerulus plus a twisted tubule?",
+    "answers": [
+      "Nephron",
+      "the nephron"
+    ],
+    "kind": "text",
+    "note": "Each kidney has about a million. They filter, then reclaim what you still need; urine is the remaindered catalogue.",
+    "family": "med:nephron",
+    "choices": [
+      "Nephron",
+      "Neuron",
+      "Alveolus",
+      "Lobule"
+    ]
+  },
+  {
+    "id": "5121a0006ae5",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "What fatty sheath around many axons speeds up nerve signals and looks white in 'white matter'?",
+    "answers": [
+      "Myelin",
+      "Myelin sheath"
+    ],
+    "kind": "text",
+    "note": "Multiple sclerosis is an immune attack on it in the central nervous system. Gaps called nodes of Ranvier let the impulse jump.",
+    "family": "med:myelin",
+    "choices": [
+      "Myelin",
+      "Keratin",
+      "Collagen",
+      "Elastin"
+    ]
+  },
+  {
+    "id": "ba6cdcbd5aaa",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "What name is given to the tightly joined capillaries that stop many drugs and toxins entering the brain?",
+    "answers": [
+      "Blood-brain barrier",
+      "BBB"
+    ],
+    "kind": "text",
+    "note": "It is why some antibiotics never reach meningitis well, and why antihistamines that drowse you are the ones that sneak through.",
+    "family": "med:blood-brain-barrier",
+    "choices": [
+      "Blood-brain barrier",
+      "Blood-air barrier",
+      "Placental barrier",
+      "Blood-testis barrier"
+    ],
+    "subtype": "what name is given to *"
+  },
+  {
+    "id": "4e9875baffe1",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "Which two Oxford scientists turned Fleming's penicillin mould into a usable wartime drug, sharing a 1945 Nobel with him?",
+    "answers": [
+      "Florey and Chain",
+      "Howard Florey and Ernst Chain",
+      "Chain and Florey"
+    ],
+    "kind": "name",
+    "note": "Norman Heatley is the unsung third. Bedpans and American deep-tank fermentation got enough juice to treat soldiers.",
+    "family": "med:florey-chain",
+    "choices": [
+      "Florey and Chain",
+      "Watson and Crick",
+      "Banting and Best",
+      "Koch and Pasteur"
+    ],
+    "subtype": "which two *"
+  },
+  {
+    "id": "fde5669e0765",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "Which South African surgeon performed the first human-to-human heart transplant, in Cape Town in 1967?",
+    "answers": [
+      "Christiaan Barnard",
+      "Christian Barnard",
+      "Barnard"
+    ],
+    "kind": "name",
+    "note": "Louis Washkansky lived eighteen days. The surgery was the easy part; rejection and infection were the rest of the century's work.",
+    "family": "med:barnard",
+    "choices": [
+      "Christiaan Barnard",
+      "Michael DeBakey",
+      "Denton Cooley",
+      "Norman Shumway"
+    ],
+    "subtype": "which south african *"
+  },
+  {
+    "id": "b774b13058e5",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "Which 21st chromosome condition, once called mongolism, is the most common genetic cause of intellectual disability?",
+    "answers": [
+      "Down syndrome",
+      "Down's syndrome",
+      "Trisomy 21"
+    ],
+    "kind": "text",
+    "note": "An extra chromosome 21. John Langdon Down described the pattern in 1866; the slur in the old name was a 19th-century racial theory.",
+    "family": "med:down-syndrome",
+    "choices": [
+      "Down syndrome",
+      "Turner syndrome",
+      "Klinefelter syndrome",
+      "Edwards syndrome"
+    ]
+  },
+  {
+    "id": "b11966daa95a",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "Which inherited blood disease, common where malaria is or was endemic, distorts red cells into a crescent when oxygen is low?",
+    "answers": [
+      "Sickle cell disease",
+      "Sickle cell anaemia",
+      "Sickle cell",
+      "Sickle-cell anemia"
+    ],
+    "kind": "text",
+    "note": "One copy of the gene helps against malaria; two copies cause crisis pain and organ damage. Linus Pauling called it a molecular disease.",
+    "family": "med:sickle-cell",
+    "choices": [
+      "Sickle cell disease",
+      "Thalassaemia",
+      "Haemophilia",
+      "Spherocytosis"
+    ]
+  },
+  {
+    "id": "45e404019fc3",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "Which X-linked clotting disorder, famously carried by Queen Victoria's descendants, causes prolonged bleeding?",
+    "answers": [
+      "Haemophilia",
+      "Hemophilia",
+      "Haemophilia A"
+    ],
+    "kind": "text",
+    "note": "Alexei Romanov had it, which is how Rasputin got a foot in the door. Factor VIII or IX is what is missing, depending on the type.",
+    "family": "med:haemophilia",
+    "choices": [
+      "Haemophilia",
+      "von Willebrand disease",
+      "Thrombophilia",
+      "Scurvy"
+    ]
+  },
+  {
+    "id": "47c30893f7cc",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "Which neurodegenerative disease, with tremor and stiffness, is linked to loss of dopamine cells in the substantia nigra?",
+    "answers": [
+      "Parkinson's disease",
+      "Parkinson's",
+      "Parkinsonism"
+    ],
+    "kind": "text",
+    "note": "James Parkinson wrote the 1817 essay. L-DOPA still helps; deep-brain stimulation is for when the pills start to dance.",
+    "family": "med:parkinsons",
+    "choices": [
+      "Parkinson's disease",
+      "Alzheimer's disease",
+      "Huntington's disease",
+      "Motor neurone disease"
+    ]
+  },
+  {
+    "id": "32fdb5ab84d8",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "Which disease is the most common cause of dementia, marked by plaques of amyloid and tangles of tau in the brain?",
+    "answers": [
+      "Alzheimer's disease",
+      "Alzheimer's",
+      "Alzheimer disease"
+    ],
+    "kind": "text",
+    "note": "Alois Alzheimer described Auguste Deter in 1906. Age is the big risk; the new antibody drugs are still arguing with side-effects.",
+    "family": "med:alzheimers",
+    "choices": [
+      "Alzheimer's disease",
+      "Parkinson's disease",
+      "Vascular dementia",
+      "Lewy body dementia"
+    ],
+    "subtype": "which disease *"
+  },
+  {
+    "id": "bac358645884",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "What kind of disease is it when the immune system attacks the body's own tissues, as in rheumatoid arthritis or lupus?",
+    "answers": [
+      "Autoimmune",
+      "Autoimmune disease",
+      "an autoimmune disease"
+    ],
+    "kind": "text",
+    "note": "Tolerance has failed. Women are hit more often; treatment is often about damping the immune system without inviting every infection in.",
+    "family": "med:autoimmune",
+    "choices": [
+      "Autoimmune",
+      "Allergic",
+      "Infectious",
+      "Congenital"
+    ]
+  },
+  {
+    "id": "c30d22c7b5a8",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "What word describes cancer spreading from its original site to distant organs?",
+    "answers": [
+      "Metastasis",
+      "Metastases",
+      "Metastatic spread"
+    ],
+    "kind": "text",
+    "note": "The Greek is 'beyond a standing still'. Stage IV usually means this has happened; a benign lump, by definition, does not.",
+    "family": "med:metastasis",
+    "choices": [
+      "Metastasis",
+      "Hyperplasia",
+      "Metaplasia",
+      "Necrosis"
+    ],
+    "subtype": "what word describes *"
+  },
+  {
+    "id": "937be3ec69b9",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "What treatment filters the blood when kidneys have failed, classically three times a week in hospital?",
+    "answers": [
+      "Dialysis",
+      "Haemodialysis",
+      "Hemodialysis"
+    ],
+    "kind": "text",
+    "note": "Willem Kolff built an early kidney from sausage skin and orange juice cans. Peritoneal dialysis can be done at home overnight.",
+    "family": "med:dialysis",
+    "choices": [
+      "Dialysis",
+      "Transfusion",
+      "Apheresis",
+      "ECMO"
+    ]
+  },
+  {
+    "id": "f2d6b13e3632",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "Which German doctor laid down four postulates for proving that a given microbe causes a given disease?",
+    "answers": [
+      "Robert Koch",
+      "Koch"
+    ],
+    "kind": "name",
+    "note": "Anthrax, tuberculosis and cholera were his trophies. The postulates creak with viruses and carriers, but they made microbiology a science.",
+    "family": "med:koch",
+    "choices": [
+      "Robert Koch",
+      "Louis Pasteur",
+      "Paul Ehrlich",
+      "Joseph Lister"
+    ],
+    "subtype": "which german *"
+  },
+  {
+    "id": "20aabdeb9d61",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "Which 16th-century Flemish anatomist wrote De humani corporis fabrica, based on human dissection rather than Galen's animals?",
+    "answers": [
+      "Andreas Vesalius",
+      "Vesalius"
+    ],
+    "kind": "name",
+    "note": "The 1543 woodcuts are still beautiful. He was not shy about saying Galen had been looking at apes.",
+    "family": "med:vesalius",
+    "choices": [
+      "Andreas Vesalius",
+      "William Harvey",
+      "Galen",
+      "Leonardo da Vinci"
+    ],
+    "subtype": "which 16th century *"
+  },
+  {
+    "id": "772aa4a37fee",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "Which Persian physician wrote The Canon of Medicine, a textbook used in Europe and the Islamic world for centuries?",
+    "answers": [
+      "Avicenna",
+      "Ibn Sina",
+      "Ibn Sīnā"
+    ],
+    "kind": "name",
+    "note": "Born near Bukhara around 980. The Canon organised Greek and Islamic medicine into a system medical schools could actually teach.",
+    "family": "med:avicenna",
+    "choices": [
+      "Avicenna",
+      "Rhazes",
+      "Maimonides",
+      "Galen"
+    ]
+  },
+  {
+    "id": "d122404ce41e",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "Which painkiller is derived from opium poppies and remains the template for a whole family of opioids?",
+    "answers": [
+      "Morphine"
+    ],
+    "kind": "text",
+    "note": "Friedrich Sertürner isolated it in the 1800s and named it after Morpheus. It is still unmatched for severe pain, and still addictive.",
+    "family": "med:morphine",
+    "choices": [
+      "Morphine",
+      "Aspirin",
+      "Cocaine",
+      "Heroin"
+    ]
+  },
+  {
+    "id": "dded395ed3df",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "Which heart drug, originally from foxglove leaves, was introduced by William Withering in 18th-century Birmingham?",
+    "answers": [
+      "Digitalis",
+      "Digoxin",
+      "Digitoxin"
+    ],
+    "kind": "text",
+    "note": "Withering listened to a Shropshire folk recipe. Digoxin still slows and strengthens some failing hearts, with a narrow safe dose.",
+    "family": "med:digitalis",
+    "choices": [
+      "Digitalis",
+      "Warfarin",
+      "GTN",
+      "Amiodarone"
+    ]
+  },
+  {
+    "id": "4672ab5e8d89",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "Which neck swelling is caused by iodine deficiency, once common in inland regions far from seafood?",
+    "answers": [
+      "Goitre",
+      "Goiter",
+      "Iodine goitre"
+    ],
+    "kind": "text",
+    "note": "The thyroid enlarges trying to make thyroxine without iodine. Iodised salt made it a rarity in wealthy countries; Alps and Andes still remember.",
+    "family": "med:goitre",
+    "choices": [
+      "Goitre",
+      "Graves' disease",
+      "Cystic hygroma",
+      "Hodgkin lymphoma"
+    ]
+  },
+  {
+    "id": "be76fa591711",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "Which childhood bone disease, from a lack of vitamin D, causes bowed legs and was rife in industrial smog?",
+    "answers": [
+      "Rickets"
+    ],
+    "kind": "text",
+    "note": "Without vitamin D you cannot lay calcium into bone. Cod-liver oil and clean air were the old cures; sunscreen and indoor life brought it back.",
+    "family": "med:rickets",
+    "choices": [
+      "Rickets",
+      "Scurvy",
+      "Osteoporosis",
+      "Paget's disease"
+    ]
+  },
+  {
+    "id": "e8e75ae8cbc9",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "Which band of nerve fibres joins the two cerebral hemispheres and is sometimes cut to treat severe epilepsy?",
+    "answers": [
+      "Corpus callosum",
+      "the corpus callosum"
+    ],
+    "kind": "text",
+    "note": "Split-brain patients taught Sperry and Gazzaniga that the hemispheres can keep secrets from each other. It is not 'the brain's USB cable', but close.",
+    "family": "med:corpus-callosum",
+    "choices": [
+      "Corpus callosum",
+      "Corpus luteum",
+      "Fornix",
+      "Internal capsule"
+    ]
+  },
+  {
+    "id": "509ab6c437de",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "Which almond-shaped brain structure is central to fear and emotional memory?",
+    "answers": [
+      "Amygdala",
+      "the amygdala"
+    ],
+    "kind": "text",
+    "note": "There is one on each side, in the temporal lobe. Urbache-Wiethe disease can destroy them and leave people oddly fearless of snakes.",
+    "family": "med:amygdala",
+    "choices": [
+      "Amygdala",
+      "Hippocampus",
+      "Thalamus",
+      "Hypothalamus"
+    ]
+  },
+  {
+    "id": "9f3f76f28654",
+    "category": "Medicine & Human body",
+    "difficulty": 4,
+    "prompt": "Which New Zealand-born obstetrician devised a ten-point score for newborns, taken at one and five minutes after birth?",
+    "answers": [
+      "Virginia Apgar",
+      "Apgar"
+    ],
+    "kind": "name",
+    "note": "Appearance, Pulse, Grimace, Activity, Respiration. She was an anaesthetist who wanted a quick, repeatable look at a baby in the first minutes.",
+    "family": "med:apgar",
+    "choices": [
+      "Virginia Apgar",
+      "Benjamin Spock",
+      "Ignaz Semmelweis",
+      "John Snow"
+    ],
+    "subtype": "which new zealand *"
+  },
+  {
+    "id": "caee37955e7a",
+    "category": "Medicine & Human body",
+    "difficulty": 5,
+    "prompt": "Which African-American woman, who died of cervical cancer in 1951, is the source of the immortal HeLa cell line?",
+    "answers": [
+      "Henrietta Lacks",
+      "Lacks"
+    ],
+    "kind": "name",
+    "note": "Her cells were taken at Johns Hopkins without the consent we would now demand. They went to space, to polio trials, and into a bestseller.",
+    "family": "med:hela-lacks",
+    "choices": [
+      "Henrietta Lacks",
+      "Henrietta Swan Leavitt",
+      "Rebecca Skloot",
+      "HeLa Washington"
+    ],
+    "subtype": "which african *"
+  },
+  {
+    "id": "e44ff93d141c",
+    "category": "Medicine & Human body",
+    "difficulty": 5,
+    "prompt": "Which 19th-century American railway worker survived an iron rod through his frontal lobes and became a case study in personality change?",
+    "answers": [
+      "Phineas Gage",
+      "Gage"
+    ],
+    "kind": "name",
+    "note": "The tamping iron went under the left eye and out the top of the skull. He lived twelve more years; 'no longer Gage' is the line textbooks keep.",
+    "family": "med:phineas-gage",
+    "choices": [
+      "Phineas Gage",
+      "H.M.",
+      "Tan",
+      "Louis Washkansky"
+    ],
+    "subtype": "which 19th century *"
+  },
+  {
+    "id": "e09cbbb45309",
+    "category": "Medicine & Human body",
+    "difficulty": 5,
+    "prompt": "Which U-shaped segment of the kidney tubule, named after a 19th-century German anatomist, creates the concentrating gradient of the medulla?",
+    "answers": [
+      "Loop of Henle",
+      "Henle's loop",
+      "the loop of Henle"
+    ],
+    "kind": "text",
+    "note": "Descending limb lets water out; thick ascending limb pumps salt. Desert mammals have long ones; beavers have short ones and watery urine.",
+    "family": "med:loop-of-henle",
+    "choices": [
+      "Loop of Henle",
+      "Loop of Willis",
+      "Duct of Bellini",
+      "Canal of Schlemm"
+    ]
+  },
+  {
+    "id": "8aaa00ad3015",
+    "category": "Medicine & Human body",
+    "difficulty": 5,
+    "prompt": "Which spiral organ inside the cochlea, named after an Italian anatomist, contains the hair cells that detect sound?",
+    "answers": [
+      "Organ of Corti",
+      "the organ of Corti"
+    ],
+    "kind": "text",
+    "note": "Alfonso Corti described it in 1851. Inner hair cells hear; outer hair cells amplify. Once they die, hearing aids can only shout at the silence.",
+    "family": "med:organ-of-corti",
+    "choices": [
+      "Organ of Corti",
+      "Organ of Zuckerkandl",
+      "Macula",
+      "Crista ampullaris"
+    ]
+  },
+  {
+    "id": "e578595cd13f",
+    "category": "Medicine & Human body",
+    "difficulty": 5,
+    "prompt": "Which specialised heart fibres, named after a Swiss cardiologist, carry the beat from the AV node down into the ventricles?",
+    "answers": [
+      "Bundle of His",
+      "His bundle",
+      "the bundle of His"
+    ],
+    "kind": "text",
+    "note": "Wilhelm His Jr. found them in 1893. A block here is why some people need a pacemaker; the bundle branches then feed the Purkinje network.",
+    "family": "med:bundle-of-his",
+    "choices": [
+      "Bundle of His",
+      "Bundle of Kent",
+      "Purkinje fibres",
+      "Bachmann's bundle"
+    ]
+  },
+  {
+    "id": "3a07c563d225",
+    "category": "Medicine & Human body",
+    "difficulty": 5,
+    "prompt": "What is the name of the arterial ring at the base of the brain that can keep blood flowing if one neck artery fails?",
+    "answers": [
+      "Circle of Willis",
+      "Willis' circle",
+      "cerebral arterial circle"
+    ],
+    "kind": "text",
+    "note": "Thomas Willis described it in 1664. Aneurysms love the junctions. Completeness varies; some people are born with a missing arc.",
+    "family": "med:circle-of-willis",
+    "choices": [
+      "Circle of Willis",
+      "Circle of Magendie",
+      "Cavernous sinus",
+      "Great vein of Galen"
+    ]
+  },
+  {
+    "id": "cff024a8aac9",
+    "category": "Medicine & Human body",
+    "difficulty": 5,
+    "prompt": "What name is given to the hormone-making cell clusters in the pancreas, after a 19th-century German pathologist?",
+    "answers": [
+      "Islets of Langerhans",
+      "Langerhans islets",
+      "pancreatic islets"
+    ],
+    "kind": "text",
+    "note": "Paul Langerhans saw them as a student. Beta cells make insulin; alpha cells make glucagon. Type 1 diabetes is largely a massacre of the beta cells.",
+    "family": "med:islets-langerhans",
+    "choices": [
+      "Islets of Langerhans",
+      "Crypts of Lieberkühn",
+      "Peyer's patches",
+      "Acini of the pancreas"
+    ],
+    "subtype": "what name is given to *"
+  },
+  {
+    "id": "81c750b4a90c",
+    "category": "Medicine & Human body",
+    "difficulty": 5,
+    "prompt": "Which morning-sickness drug, withdrawn in 1961, caused thousands of babies to be born with missing or shortened limbs?",
+    "answers": [
+      "Thalidomide"
+    ],
+    "kind": "text",
+    "note": "It is a teratogen that hits around day 20–36. The scandal created modern drug regulation; the molecule later returned, carefully, for myeloma and leprosy.",
+    "family": "med:thalidomide",
+    "choices": [
+      "Thalidomide",
+      "Diethylstilbestrol",
+      "Isotretinoin",
+      "Valproate"
+    ]
+  },
+  {
+    "id": "8a503564e3aa",
+    "category": "Medicine & Human body",
+    "difficulty": 5,
+    "prompt": "Which bacterium, formerly Pasteurella pestis, causes bubonic, septicaemic and pneumonic plague?",
+    "answers": [
+      "Yersinia pestis",
+      "Y. pestis"
+    ],
+    "kind": "text",
+    "note": "Alexandre Yersin isolated it in Hong Kong in 1894. Fleas on rats for bubonic; person-to-person droplets for the pneumonic form that emptied streets.",
+    "family": "med:yersinia",
+    "choices": [
+      "Yersinia pestis",
+      "Bacillus anthracis",
+      "Vibrio cholerae",
+      "Rickettsia prowazekii"
+    ]
+  },
+  {
+    "id": "a909e15056da",
+    "category": "Medicine & Human body",
+    "difficulty": 5,
+    "prompt": "Which cook, born Mary Mallon, was an asymptomatic typhoid carrier who infected dozens of New York households in the early 1900s?",
+    "answers": [
+      "Typhoid Mary",
+      "Mary Mallon"
+    ],
+    "kind": "name",
+    "note": "She kept cooking under other names. Health authorities detained her for years on North Brother Island; the nickname outlived the nuance.",
+    "family": "med:typhoid-mary",
+    "choices": [
+      "Typhoid Mary",
+      "Patient Zero",
+      "Henrietta Lacks",
+      "Phineas Gage"
+    ]
+  },
+  {
+    "id": "881bd16406c4",
+    "category": "Medicine & Human body",
+    "difficulty": 5,
+    "prompt": "What is the name of the large opening at the base of the skull through which the spinal cord meets the brain?",
+    "answers": [
+      "Foramen magnum"
+    ],
+    "kind": "text",
+    "note": "Latin for great hole. In upright humans it sits underneath; in knuckle-walking apes it sits further back, which is a favourite exam fossil clue.",
+    "family": "med:foramen-magnum",
+    "choices": [
+      "Foramen magnum",
+      "Foramen ovale",
+      "Jugular foramen",
+      "Foramen lacerum"
+    ]
+  },
+  {
+    "id": "46b7e5c630f5",
+    "category": "Medicine & Human body",
+    "difficulty": 5,
+    "prompt": "Which misfolded proteins, with no DNA of their own, cause Creutzfeldt–Jakob disease and the cattle disease BSE?",
+    "answers": [
+      "Prions",
+      "Prion",
+      "prion proteins"
+    ],
+    "kind": "text",
+    "note": "Stanley Prusiner named them and won a Nobel that many colleagues thought he should not have. Cooking does not reliably kill them.",
+    "family": "med:prions",
+    "choices": [
+      "Prions",
+      "Viruses",
+      "Viroids",
+      "Plasmids"
+    ]
+  },
+  {
+    "id": "3e0281a0903a",
+    "category": "Science & Astronomy",
+    "difficulty": 1,
+    "prompt": "At what temperature in degrees Celsius does pure water freeze at standard sea-level pressure?",
+    "answers": [
+      "0",
+      "zero"
+    ],
+    "kind": "number",
+    "note": "Ice is less dense than liquid water, which is why ponds freeze from the top and fish still have a winter.",
+    "family": "sci:freezing-celsius",
+    "choices": [
+      "0",
+      "32",
+      "100",
+      "-10"
+    ],
+    "subtype": "at what temperature in degrees *"
+  },
+  {
+    "id": "f8035c84de80",
+    "category": "Science & Astronomy",
+    "difficulty": 1,
+    "prompt": "What is the name of the smallest unit of an element that still has that element's properties, with a nucleus and orbiting electrons?",
+    "answers": [
+      "Atom",
+      "an atom"
+    ],
+    "kind": "text",
+    "note": "Democritus guessed; Dalton measured; Rutherford then showed it is mostly empty space with a dense nucleus.",
+    "family": "sci:atom",
+    "choices": [
+      "Atom",
+      "Molecule",
+      "Proton",
+      "Quark"
+    ]
+  },
+  {
+    "id": "14193d951c3d",
+    "category": "Science & Astronomy",
+    "difficulty": 2,
+    "prompt": "Which positively charged particle lives in an atom's nucleus and gives each element its atomic number?",
+    "answers": [
+      "Proton",
+      "the proton"
+    ],
+    "kind": "text",
+    "note": "Hydrogen is one proton. Add a proton and you get a different element; add a neutron and you only get an isotope.",
+    "family": "sci:proton",
+    "choices": [
+      "Proton",
+      "Electron",
+      "Neutron",
+      "Photon"
+    ]
+  },
+  {
+    "id": "3067ccf263c5",
+    "category": "Science & Astronomy",
+    "difficulty": 2,
+    "prompt": "Which negatively charged particle orbits an atom's nucleus and is the one that actually moves in an electric current?",
+    "answers": [
+      "Electron",
+      "the electron"
+    ],
+    "kind": "text",
+    "note": "J. J. Thomson found it in 1897. It is about 1,800 times lighter than a proton, which is why chemistry is an electron sport.",
+    "family": "sci:electron",
+    "choices": [
+      "Electron",
+      "Proton",
+      "Neutron",
+      "Positron"
+    ]
+  },
+  {
+    "id": "6f2258188b24",
+    "category": "Science & Astronomy",
+    "difficulty": 2,
+    "prompt": "Which uncharged particle lives in the nucleus with the proton and adds mass without changing the element?",
+    "answers": [
+      "Neutron",
+      "the neutron"
+    ],
+    "kind": "text",
+    "note": "James Chadwick found it in 1932. Too many or too few and the nucleus is radioactive; a lone neutron lasts about a quarter of an hour.",
+    "family": "sci:neutron",
+    "choices": [
+      "Neutron",
+      "Proton",
+      "Electron",
+      "Neutrino"
+    ]
+  },
+  {
+    "id": "0fd72e22431f",
+    "category": "Science & Astronomy",
+    "difficulty": 2,
+    "prompt": "What pH value is considered neutral, neither acid nor alkali?",
+    "answers": [
+      "7"
+    ],
+    "kind": "number",
+    "note": "Each step on the scale is a tenfold change in hydrogen ions. Lemon juice sits around 2; household bleach around 13.",
+    "family": "sci:ph-seven",
+    "choices": [
+      "7",
+      "0",
+      "1",
+      "10"
+    ]
+  },
+  {
+    "id": "f5dd59224183",
+    "category": "Science & Astronomy",
+    "difficulty": 2,
+    "prompt": "What is the chemical formula for common table salt?",
+    "answers": [
+      "NaCl"
+    ],
+    "kind": "formula",
+    "note": "Sodium chloride: a metal and a halogen making a cube of ions. The sea tastes of it because weathering has been at it for aeons.",
+    "family": "sci:nacl",
+    "choices": [
+      "NaCl",
+      "KCl",
+      "NaOH",
+      "Na2CO3"
+    ],
+    "subtype": "what is the chemical formula for *"
+  },
+  {
+    "id": "e73e44d0cd43",
+    "category": "Science & Astronomy",
+    "difficulty": 2,
+    "prompt": "Which 1859 book by Charles Darwin set out natural selection as the engine of evolution?",
+    "answers": [
+      "On the Origin of Species",
+      "The Origin of Species",
+      "Origin of Species"
+    ],
+    "kind": "text",
+    "note": "The full title also mentions 'favoured races'. A first print run of 1,250 sold out; the argument is still the backbone of biology.",
+    "family": "sci:origin-of-species",
+    "choices": [
+      "On the Origin of Species",
+      "The Descent of Man",
+      "The Voyage of the Beagle",
+      "Philosophie Zoologique"
+    ]
+  },
+  {
+    "id": "efdc298ad8ce",
+    "category": "Science & Astronomy",
+    "difficulty": 2,
+    "prompt": "What two-word name did Darwin give to the process by which traits that help survival become more common in a population?",
+    "answers": [
+      "Natural selection"
+    ],
+    "kind": "text",
+    "note": "Not 'survival of the fittest' in the first edition — that phrase was Herbert Spencer's. Selection needs variation, inheritance and a struggle.",
+    "family": "sci:natural-selection",
+    "choices": [
+      "Natural selection",
+      "Artificial selection",
+      "Sexual selection",
+      "Kin selection"
+    ],
+    "subtype": "what two word name *"
+  },
+  {
+    "id": "7e14b9712689",
+    "category": "Science & Astronomy",
+    "difficulty": 2,
+    "prompt": "Roughly what percentage of Earth's atmosphere is oxygen, the gas we actually use in each breath?",
+    "answers": [
+      "21",
+      "21%",
+      "twenty-one"
+    ],
+    "kind": "number",
+    "note": "Nitrogen is the rest of the bulk, about 78 percent. Oxygen was a pollutant to early anaerobic life, then a gift to everything with mitochondria.",
+    "family": "sci:oxygen-percent",
+    "choices": [
+      "21",
+      "78",
+      "50",
+      "5"
+    ]
+  },
+  {
+    "id": "7df06d703b0f",
+    "category": "Science & Astronomy",
+    "difficulty": 3,
+    "prompt": "What is Einstein's mass–energy equation, relating energy to mass and the speed of light?",
+    "answers": [
+      "E=mc²",
+      "E = mc^2",
+      "E=mc2",
+      "E = mc²"
+    ],
+    "kind": "formula",
+    "note": "It is special relativity in a nutshell: a little mass is a lot of energy because c is huge. Bombs and the Sun both cash the cheque.",
+    "family": "sci:emc2",
+    "choices": [
+      "E=mc²",
+      "F=ma",
+      "E=hf",
+      "PV=nRT"
+    ]
+  },
+  {
+    "id": "954764361d7c",
+    "category": "Science & Astronomy",
+    "difficulty": 3,
+    "prompt": "Which travels faster through air: light, or sound?",
+    "answers": [
+      "Light"
+    ],
+    "kind": "text",
+    "note": "Light is about 300,000 km/s; sound in air is about 340 m/s. Thunder is the delayed invoice for lightning.",
+    "family": "sci:sound-vs-light",
+    "choices": [
+      "Light",
+      "Sound",
+      "They are the same",
+      "It depends on pitch"
+    ]
+  },
+  {
+    "id": "c26ebbb6cc20",
+    "category": "Science & Astronomy",
+    "difficulty": 3,
+    "prompt": "What nuclear process, joining light nuclei into heavier ones, powers the Sun?",
+    "answers": [
+      "Fusion",
+      "Nuclear fusion"
+    ],
+    "kind": "text",
+    "note": "Hydrogen to helium in the core. Fission splits heavy nuclei instead; that is bombs and most of today's reactors, not stars.",
+    "family": "sci:fusion",
+    "choices": [
+      "Fusion",
+      "Fission",
+      "Decay",
+      "Ionisation"
+    ]
+  },
+  {
+    "id": "f18f1a2c68e0",
+    "category": "Science & Astronomy",
+    "difficulty": 3,
+    "prompt": "What is the name of the slow motion of Earth's outer shell that builds mountains and sets off most earthquakes?",
+    "answers": [
+      "Plate tectonics",
+      "Tectonic plates",
+      "continental drift"
+    ],
+    "kind": "text",
+    "note": "Wegener had the continents; the 1960s seafloor maps supplied the engine. The plates float on the mantle, not on a hollow Earth.",
+    "family": "sci:plate-tectonics",
+    "choices": [
+      "Plate tectonics",
+      "Continental shelf",
+      "Isostasy",
+      "Orogeny"
+    ]
+  },
+  {
+    "id": "e915a2f862e2",
+    "category": "Science & Astronomy",
+    "difficulty": 4,
+    "prompt": "What name is given to the time it takes for half the atoms in a radioactive sample to decay?",
+    "answers": [
+      "Half-life",
+      "the half-life"
+    ],
+    "kind": "text",
+    "note": "Carbon-14's is about 5,730 years, which is why it dates bones but not dinosaurs. Each half-life halves what is left, never quite to zero.",
+    "family": "sci:half-life",
+    "choices": [
+      "Half-life",
+      "Mean life",
+      "Half-time",
+      "Decay constant"
+    ],
+    "subtype": "what name is given to *"
+  },
+  {
+    "id": "6df472b5aa43",
+    "category": "Science & Astronomy",
+    "difficulty": 4,
+    "prompt": "What two-word term names gases such as carbon dioxide and methane that trap heat in Earth's atmosphere?",
+    "answers": [
+      "Greenhouse gases",
+      "Greenhouse gas",
+      "greenhouse gases"
+    ],
+    "kind": "text",
+    "note": "The greenhouse effect itself is why Earth is not a snowball. The argument is about how fast we are thickening the glass.",
+    "family": "sci:greenhouse-gases",
+    "choices": [
+      "Greenhouse gases",
+      "Noble gases",
+      "Ozone layer",
+      "Trace gases"
+    ],
+    "subtype": "what two word term *"
+  },
+  {
+    "id": "8ee80968fd91",
+    "category": "Science & Astronomy",
+    "difficulty": 4,
+    "prompt": "What is the name of a substance that speeds up a chemical reaction without being used up itself?",
+    "answers": [
+      "Catalyst",
+      "a catalyst"
+    ],
+    "kind": "text",
+    "note": "Enzymes are biological ones. Catalytic converters in cars use platinum-group metals to turn exhaust nasties into less nasty gases.",
+    "family": "sci:catalyst",
+    "choices": [
+      "Catalyst",
+      "Reagent",
+      "Solvent",
+      "Inhibitor"
+    ]
+  },
+  {
+    "id": "883df0b0fb5b",
+    "category": "History & Treaties",
+    "difficulty": 2,
+    "prompt": "Who was the British Prime Minister for most of the Second World War, famous for his cigars and radio speeches?",
+    "answers": [
+      "Winston Churchill",
+      "Churchill",
+      "Sir Winston Churchill"
+    ],
+    "kind": "name",
+    "note": "He took office in 1940 as France fell. The 'we shall fight on the beaches' speech was delivered in the Commons, not originally on the wireless.",
+    "family": "hist:churchill",
+    "choices": [
+      "Winston Churchill",
+      "Neville Chamberlain",
+      "Clement Attlee",
+      "Franklin D. Roosevelt"
+    ]
+  },
+  {
+    "id": "ce592d4d037f",
+    "category": "History & Treaties",
+    "difficulty": 2,
+    "prompt": "Which last active pharaoh of ancient Egypt, a Ptolemy, allied with Julius Caesar and Mark Antony?",
+    "answers": [
+      "Cleopatra",
+      "Cleopatra VII",
+      "Cleopatra VII Philopator"
+    ],
+    "kind": "name",
+    "note": "She spoke several languages and ran a Hellenistic court in Alexandria. Shakespeare and Hollywood supplied the asp and the eyeliner.",
+    "family": "hist:cleopatra",
+    "choices": [
+      "Cleopatra",
+      "Nefertiti",
+      "Hatshepsut",
+      "Boudica"
+    ]
+  },
+  {
+    "id": "349346d79368",
+    "category": "History & Treaties",
+    "difficulty": 2,
+    "prompt": "Who was President of the United States during the American Civil War, and was assassinated in 1865?",
+    "answers": [
+      "Abraham Lincoln",
+      "Lincoln"
+    ],
+    "kind": "name",
+    "note": "The Gettysburg Address is 272 words. John Wilkes Booth shot him at Ford's Theatre five days after Lee surrendered.",
+    "family": "hist:lincoln",
+    "choices": [
+      "Abraham Lincoln",
+      "Ulysses S. Grant",
+      "Andrew Johnson",
+      "Jefferson Davis"
+    ]
+  },
+  {
+    "id": "af9eb8e743e9",
+    "category": "History & Treaties",
+    "difficulty": 2,
+    "prompt": "What name is given to the 18th- and 19th-century shift from hand crafts to machines, mills and steam, beginning in Britain?",
+    "answers": [
+      "Industrial Revolution",
+      "the Industrial Revolution"
+    ],
+    "kind": "text",
+    "note": "Cotton, coal, canals, then railways. It made Britain rich, cities filthy, and the modern working day a thing that needed inventing.",
+    "family": "hist:industrial-revolution",
+    "choices": [
+      "Industrial Revolution",
+      "Agricultural Revolution",
+      "Scientific Revolution",
+      "Glorious Revolution"
+    ],
+    "subtype": "what name is given to *"
+  },
+  {
+    "id": "3c98bac2dc0a",
+    "category": "History & Treaties",
+    "difficulty": 2,
+    "prompt": "Which Indian independence leader, called Mahatma, used non-violent civil disobedience against British rule?",
+    "answers": [
+      "Mahatma Gandhi",
+      "Gandhi",
+      "Mohandas Gandhi",
+      "Mohandas Karamchand Gandhi"
+    ],
+    "kind": "name",
+    "note": "The salt march of 1930 was theatre with a purpose. He was shot in 1948 by a Hindu nationalist who thought him too kind to Muslims.",
+    "family": "hist:gandhi",
+    "choices": [
+      "Mahatma Gandhi",
+      "Jawaharlal Nehru",
+      "Subhas Chandra Bose",
+      "Muhammad Ali Jinnah"
+    ],
+    "subtype": "which indian *"
+  },
+  {
+    "id": "886979c42b2d",
+    "category": "History & Treaties",
+    "difficulty": 2,
+    "prompt": "Which Macedonian king, taught by Aristotle, built an empire from Greece to India before dying in Babylon at 32?",
+    "answers": [
+      "Alexander the Great",
+      "Alexander III",
+      "Alexander of Macedon"
+    ],
+    "kind": "name",
+    "note": "He never lost a pitched battle. The empire split among his generals; the Greek-speaking east is the world the New Testament walks through.",
+    "family": "hist:alexander-great",
+    "choices": [
+      "Alexander the Great",
+      "Philip II",
+      "Darius III",
+      "Julius Caesar"
+    ]
+  },
+  {
+    "id": "5f8b9e14d0f1",
+    "category": "History & Treaties",
+    "difficulty": 3,
+    "prompt": "In which year did the First World War begin?",
+    "answers": [
+      "1914"
+    ],
+    "kind": "year",
+    "note": "Franz Ferdinand was shot in June; the great powers had chosen sides by August. They said it would be over by Christmas.",
+    "family": "hist:wwi-1914",
+    "choices": [
+      "1914",
+      "1918",
+      "1939",
+      "1905"
+    ],
+    "subtype": "year"
+  },
+  {
+    "id": "f0525e8cb601",
+    "category": "History & Treaties",
+    "difficulty": 3,
+    "prompt": "In which year did the Second World War begin in Europe, with Germany's invasion of Poland?",
+    "answers": [
+      "1939"
+    ],
+    "kind": "year",
+    "note": "Britain and France declared war on 3 September. The United States did not enter until Pearl Harbor in 1941.",
+    "family": "hist:wwii-1939",
+    "choices": [
+      "1939",
+      "1941",
+      "1945",
+      "1936"
+    ],
+    "subtype": "year"
+  },
+  {
+    "id": "4ae142299cb1",
+    "category": "History & Treaties",
+    "difficulty": 3,
+    "prompt": "In which year did the Second World War end, with Germany's surrender in May and Japan's in September?",
+    "answers": [
+      "1945"
+    ],
+    "kind": "year",
+    "note": "VE Day in Europe, then Hiroshima, Nagasaki and VJ Day. The United Nations charter was signed in San Francisco the same year.",
+    "family": "hist:wwii-1945",
+    "choices": [
+      "1945",
+      "1944",
+      "1946",
+      "1939"
+    ],
+    "subtype": "year"
+  },
+  {
+    "id": "96197308d925",
+    "category": "History & Treaties",
+    "difficulty": 3,
+    "prompt": "Which US president was assassinated in Dallas in November 1963?",
+    "answers": [
+      "John F. Kennedy",
+      "JFK",
+      "John Kennedy",
+      "Kennedy"
+    ],
+    "kind": "name",
+    "note": "Lee Harvey Oswald was arrested; Jack Ruby then shot Oswald on live television. The Warren Commission did not end the arguments.",
+    "family": "hist:kennedy",
+    "choices": [
+      "John F. Kennedy",
+      "Robert F. Kennedy",
+      "Lyndon B. Johnson",
+      "Martin Luther King"
+    ]
+  },
+  {
+    "id": "4b8fe9c0f08e",
+    "category": "History & Treaties",
+    "difficulty": 3,
+    "prompt": "Which South African leader spent 27 years in prison and became the country's first Black president in 1994?",
+    "answers": [
+      "Nelson Mandela",
+      "Mandela",
+      "Madiba"
+    ],
+    "kind": "name",
+    "note": "Robben Island, then talks with de Klerk. The rugby World Cup in 1995 was the reconciliation pageant; the Truth Commission was the harder work.",
+    "family": "hist:mandela",
+    "choices": [
+      "Nelson Mandela",
+      "Desmond Tutu",
+      "Thabo Mbeki",
+      "Steve Biko"
+    ],
+    "subtype": "which south african *"
+  },
+  {
+    "id": "39e713db8fee",
+    "category": "History & Treaties",
+    "difficulty": 3,
+    "prompt": "What name is given to the European cultural rebirth of the 14th to 16th centuries, centred first on the Italian city-states?",
+    "answers": [
+      "Renaissance",
+      "the Renaissance"
+    ],
+    "kind": "text",
+    "note": "The word is 19th-century French. Florence had the bankers; Rome had the popes; Gutenberg had the press that spread it.",
+    "family": "hist:renaissance",
+    "choices": [
+      "Renaissance",
+      "Enlightenment",
+      "Reformation",
+      "Baroque"
+    ],
+    "subtype": "what name is given to *"
+  },
+  {
+    "id": "00d3fefe2c80",
+    "category": "History & Treaties",
+    "difficulty": 4,
+    "prompt": "Which American civil-rights leader delivered the 'I Have a Dream' speech at the 1963 March on Washington?",
+    "answers": [
+      "Martin Luther King Jr.",
+      "Martin Luther King",
+      "MLK",
+      "Dr. Martin Luther King Jr."
+    ],
+    "kind": "name",
+    "note": "The Lincoln Memorial steps, a quarter of a million people, and a speech that still gets quoted by people who have not read the rest.",
+    "family": "hist:mlk",
+    "choices": [
+      "Martin Luther King Jr.",
+      "Malcolm X",
+      "Jesse Jackson",
+      "Thurgood Marshall"
+    ],
+    "subtype": "which american *"
+  },
+  {
+    "id": "fe55c971ca8d",
+    "category": "History & Treaties",
+    "difficulty": 4,
+    "prompt": "What name is given to the Nazi genocide of six million Jews, along with Roma, disabled people and others, during the Second World War?",
+    "answers": [
+      "Holocaust",
+      "the Holocaust",
+      "Shoah"
+    ],
+    "kind": "text",
+    "note": "From a Greek word for burnt offering. Wannsee in 1942 made the killing a timetable; the camps were the machinery.",
+    "family": "hist:holocaust",
+    "choices": [
+      "Holocaust",
+      "Holodomor",
+      "Armenian Genocide",
+      "Great Purge"
+    ],
+    "subtype": "what name is given to *"
+  },
+  {
+    "id": "35b33e5e2e5f",
+    "category": "History & Treaties",
+    "difficulty": 4,
+    "prompt": "What name is given to the 1789 uprising in France that overthrew the Bourbon monarchy and eventually brought Napoleon to power?",
+    "answers": [
+      "French Revolution",
+      "the French Revolution"
+    ],
+    "kind": "text",
+    "note": "The Bastille, then the Terror, then a Corsican artillery officer. Its slogan — liberty, equality, fraternity — outlived the guillotine.",
+    "family": "hist:french-revolution-name",
+    "choices": [
+      "French Revolution",
+      "Glorious Revolution",
+      "July Revolution",
+      "Paris Commune"
+    ],
+    "subtype": "what name is given to *"
+  },
+  {
+    "id": "5c79f786ee72",
+    "category": "History & Treaties",
+    "difficulty": 4,
+    "prompt": "Which 16th-century religious movement, begun by Martin Luther's 95 Theses, split Western Christianity?",
+    "answers": [
+      "Reformation",
+      "Protestant Reformation",
+      "the Reformation"
+    ],
+    "kind": "text",
+    "note": "1517 in Wittenberg is the schoolbook date. Printing, German princes, and a corrupt indulgence market did as much work as theology.",
+    "family": "hist:reformation",
+    "choices": [
+      "Reformation",
+      "Counter-Reformation",
+      "Great Schism",
+      "English Civil War"
+    ],
+    "subtype": "which 16th century *"
+  },
+  {
+    "id": "aff569bf1e81",
+    "category": "Geography",
+    "difficulty": 1,
+    "prompt": "How many continents are there in the seven-continent model taught in most British and American schools?",
+    "answers": [
+      "7",
+      "seven"
+    ],
+    "kind": "number",
+    "note": "Europe, Asia, Africa, North America, South America, Australia and Antarctica. Some school systems teach six, lumping the Americas together.",
+    "family": "geo:seven-continents",
+    "choices": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ]
+  },
+  {
+    "id": "2d0f9d03c2bb",
+    "category": "Geography",
+    "difficulty": 1,
+    "prompt": "What is the capital city of the United Kingdom?",
+    "answers": [
+      "London"
+    ],
+    "kind": "place",
+    "note": "Westminster is the political core; the City is the Square Mile of money. It has been Britain's capital since the Middle Ages.",
+    "family": "geo:london",
+    "choices": [
+      "London",
+      "Manchester",
+      "Edinburgh",
+      "Birmingham"
+    ],
+    "subtype": "capital"
+  },
+  {
+    "id": "6da180fc322c",
+    "category": "Geography",
+    "difficulty": 2,
+    "prompt": "What is the capital city of the United States?",
+    "answers": [
+      "Washington, D.C.",
+      "Washington DC",
+      "Washington D.C.",
+      "Washington"
+    ],
+    "kind": "place",
+    "note": "It is a federal district, not a state, named for George Washington and Christopher Columbus. New York was the first capital under the Constitution.",
+    "family": "geo:washington-dc",
+    "choices": [
+      "Washington, D.C.",
+      "New York",
+      "Philadelphia",
+      "Boston"
+    ],
+    "subtype": "capital"
+  },
+  {
+    "id": "149abe198f0c",
+    "category": "Geography",
+    "difficulty": 2,
+    "prompt": "What is the capital city of Spain?",
+    "answers": [
+      "Madrid"
+    ],
+    "kind": "place",
+    "note": "Philip II made it the seat in the 16th century, roughly at the centre of the peninsula. Barcelona is bigger in swagger; Madrid has the Cortes.",
+    "family": "geo:madrid",
+    "choices": [
+      "Madrid",
+      "Barcelona",
+      "Seville",
+      "Valencia"
+    ],
+    "subtype": "capital"
+  },
+  {
+    "id": "6beb4750785c",
+    "category": "Geography",
+    "difficulty": 2,
+    "prompt": "What is the name of the imaginary line at 0 degrees latitude that girdles the Earth midway between the poles?",
+    "answers": [
+      "Equator",
+      "the Equator"
+    ],
+    "kind": "text",
+    "note": "Countries on it get two dry seasons or none. Ecuador is named for it; the line itself is a surveyor's idea, not a painted stripe.",
+    "family": "geo:equator",
+    "choices": [
+      "Equator",
+      "Prime Meridian",
+      "Tropic of Cancer",
+      "Arctic Circle"
+    ],
+    "subtype": "what is the name of the imaginary *"
+  },
+  {
+    "id": "2ab5945d709f",
+    "category": "Geography",
+    "difficulty": 2,
+    "prompt": "Which ocean lies between the Americas on one side and Europe and Africa on the other?",
+    "answers": [
+      "Atlantic Ocean",
+      "the Atlantic",
+      "Atlantic"
+    ],
+    "kind": "place",
+    "note": "Second largest after the Pacific. The Mid-Atlantic Ridge is the seam where the plates pull apart and Iceland sits on the weld.",
+    "family": "geo:atlantic",
+    "choices": [
+      "Atlantic Ocean",
+      "Pacific Ocean",
+      "Indian Ocean",
+      "Arctic Ocean"
+    ]
+  },
+  {
+    "id": "e9f6ba433e17",
+    "category": "Geography",
+    "difficulty": 2,
+    "prompt": "Which European mountain range stretches from France and Italy through Switzerland and Austria?",
+    "answers": [
+      "Alps",
+      "the Alps"
+    ],
+    "kind": "place",
+    "note": "Mont Blanc is the highest. Hannibal may have crossed them with elephants; ski resorts and tunnels now do the same job with less drama.",
+    "family": "geo:alps",
+    "choices": [
+      "Alps",
+      "Pyrenees",
+      "Carpathians",
+      "Apennines"
+    ],
+    "subtype": "which european *"
+  },
+  {
+    "id": "3e5a51e9fa50",
+    "category": "Geography",
+    "difficulty": 3,
+    "prompt": "Which imaginary line at 0 degrees longitude, running through Greenwich, is the starting point for the world's time zones?",
+    "answers": [
+      "Prime Meridian",
+      "Greenwich Meridian",
+      "the Prime Meridian"
+    ],
+    "kind": "text",
+    "note": "An 1884 conference in Washington picked Greenwich because British charts already dominated. France sulked with Paris for a while.",
+    "family": "geo:prime-meridian",
+    "choices": [
+      "Prime Meridian",
+      "Equator",
+      "International Date Line",
+      "Greenwich Mean Line"
+    ]
+  },
+  {
+    "id": "19c55d7189eb",
+    "category": "Geography",
+    "difficulty": 3,
+    "prompt": "Which major European river rises in the Swiss Alps and flows through Germany and the Netherlands to the North Sea?",
+    "answers": [
+      "Rhine",
+      "the Rhine",
+      "Rhein"
+    ],
+    "kind": "place",
+    "note": "It is a working river of barges, not just castles. The Lorelei rock and the 1815 border commissions both sit on its banks.",
+    "family": "geo:rhine",
+    "choices": [
+      "Rhine",
+      "Danube",
+      "Elbe",
+      "Seine"
+    ],
+    "subtype": "which major *"
+  },
+  {
+    "id": "93135b4617ff",
+    "category": "Geography",
+    "difficulty": 3,
+    "prompt": "Which sea, almost enclosed by Europe, Africa and Asia, is connected to the Atlantic only by the Strait of Gibraltar?",
+    "answers": [
+      "Mediterranean Sea",
+      "the Mediterranean",
+      "Mediterranean"
+    ],
+    "kind": "place",
+    "note": "Mare nostrum to the Romans. Evaporation exceeds the rivers, so Atlantic water pours in at Gibraltar to keep it topped up.",
+    "family": "geo:mediterranean",
+    "choices": [
+      "Mediterranean Sea",
+      "Black Sea",
+      "Red Sea",
+      "Adriatic Sea"
+    ],
+    "subtype": "which sea *"
+  },
+  {
+    "id": "01e96a5ea1a9",
+    "category": "Geography",
+    "difficulty": 3,
+    "prompt": "What is the name of Africa's highest mountain, a free-standing volcano in Tanzania?",
+    "answers": [
+      "Kilimanjaro",
+      "Mount Kilimanjaro",
+      "Kibo"
+    ],
+    "kind": "place",
+    "note": "Uhuru Peak on Kibo is 5,895 metres. The ice cap is shrinking; Hemingway's snows are now a conservation argument.",
+    "family": "geo:africa-highest",
+    "choices": [
+      "Kilimanjaro",
+      "Mount Kenya",
+      "Mount Elgon",
+      "Ras Dashen"
+    ]
+  },
+  {
+    "id": "44c17d558361",
+    "category": "Geography",
+    "difficulty": 3,
+    "prompt": "Which North American mountain range runs from Canada down the western United States, including Colorado's 14,000-foot peaks?",
+    "answers": [
+      "Rocky Mountains",
+      "the Rockies",
+      "Rockies"
+    ],
+    "kind": "place",
+    "note": "The Continental Divide sheds water to the Atlantic or the Pacific. Fur traders, then the railroad, then ski towns followed the passes.",
+    "family": "geo:rockies",
+    "choices": [
+      "Rocky Mountains",
+      "Appalachian Mountains",
+      "Sierra Nevada",
+      "Cascade Range"
+    ]
+  },
+  {
+    "id": "80b0305153a0",
+    "category": "Geography",
+    "difficulty": 4,
+    "prompt": "Which imaginary line, roughly along 180 degrees longitude, is where the calendar date jumps forward or back a day?",
+    "answers": [
+      "International Date Line",
+      "the Date Line",
+      "IDL"
+    ],
+    "kind": "text",
+    "note": "It zigzags around island groups so Samoa and Kiribati can keep the same Sunday. Cross east and you repeat a day; west and you lose one.",
+    "family": "geo:date-line",
+    "choices": [
+      "International Date Line",
+      "Prime Meridian",
+      "Equator",
+      "Antimeridian"
+    ]
+  },
+  {
+    "id": "f9d81a312d83",
+    "category": "Geography",
+    "difficulty": 4,
+    "prompt": "Which mountain range is conventionally treated as the boundary between Europe and Asia in Russia?",
+    "answers": [
+      "Ural Mountains",
+      "Urals",
+      "the Urals"
+    ],
+    "kind": "place",
+    "note": "They run north–south from the Arctic to Kazakhstan. The minerals made Magnitogorsk; the line on the map made generations of school debates.",
+    "family": "geo:urals",
+    "choices": [
+      "Ural Mountains",
+      "Caucasus",
+      "Altai",
+      "Carpathians"
+    ],
+    "subtype": "which mountain *"
+  },
+  {
+    "id": "d92dbda92cf9",
+    "category": "Sports",
+    "difficulty": 2,
+    "prompt": "Which Portuguese footballer, long a rival to Lionel Messi, has scored more international goals than any other man?",
+    "answers": [
+      "Cristiano Ronaldo",
+      "Ronaldo",
+      "CR7"
+    ],
+    "kind": "name",
+    "note": "Manchester United, Real Madrid, Juventus, then Al-Nassr. The other Ronaldo, the Brazilian, was 'O Fenômeno'; this one is the machine.",
+    "family": "sport:ronaldo",
+    "choices": [
+      "Cristiano Ronaldo",
+      "Lionel Messi",
+      "Pelé",
+      "Robert Lewandowski"
+    ]
+  },
+  {
+    "id": "a2bebc5e55f6",
+    "category": "Sports",
+    "difficulty": 2,
+    "prompt": "Which Swiss tennis player won a record eight Wimbledon men's singles titles in the Open Era?",
+    "answers": [
+      "Roger Federer",
+      "Federer"
+    ],
+    "kind": "name",
+    "note": "He made elegance look like a tactic. Nadal owned the clay, Djokovic the grind; Federer's grass record is the postcard.",
+    "family": "sport:federer",
+    "choices": [
+      "Roger Federer",
+      "Rafael Nadal",
+      "Novak Djokovic",
+      "Pete Sampras"
+    ],
+    "subtype": "which swiss *"
+  },
+  {
+    "id": "e4b48652195c",
+    "category": "Sports",
+    "difficulty": 2,
+    "prompt": "Which Spanish tennis player, nicknamed the King of Clay, has won the most French Open men's singles titles?",
+    "answers": [
+      "Rafael Nadal",
+      "Nadal",
+      "Rafa Nadal"
+    ],
+    "kind": "name",
+    "note": "Fourteen of them at Roland-Garros. The left-handed topspin and the sleeveless shirts were the same era as Federer's white cardigans.",
+    "family": "sport:nadal",
+    "choices": [
+      "Rafael Nadal",
+      "Roger Federer",
+      "Novak Djokovic",
+      "Björn Borg"
+    ],
+    "subtype": "which spanish *"
+  },
+  {
+    "id": "010de483ec21",
+    "category": "Sports",
+    "difficulty": 2,
+    "prompt": "Which annual cycling race, first run in 1903, is the most famous Grand Tour and finishes on the Champs-Élysées?",
+    "answers": [
+      "Tour de France",
+      "the Tour",
+      "Le Tour"
+    ],
+    "kind": "text",
+    "note": "Yellow jersey for the leader, mountains in July, and a history that includes both poetry and EPO. The polka-dot jersey is a side quest.",
+    "family": "sport:tour-de-france",
+    "choices": [
+      "Tour de France",
+      "Giro d'Italia",
+      "Vuelta a España",
+      "Paris–Roubaix"
+    ]
+  },
+  {
+    "id": "0a042d3f7419",
+    "category": "Sports",
+    "difficulty": 2,
+    "prompt": "What is the name of the international multi-sport event, revived in Athens in 1896, whose flag shows five interlocking rings?",
+    "answers": [
+      "Olympic Games",
+      "the Olympics",
+      "Olympics",
+      "Summer Olympics"
+    ],
+    "kind": "text",
+    "note": "Baron de Coubertin sold a classical revival to a modern world. Winter Games joined in 1924; the rings stand for the five inhabited continents.",
+    "family": "sport:olympic-games",
+    "choices": [
+      "Olympic Games",
+      "Commonwealth Games",
+      "World Athletics Championships",
+      "Pan American Games"
+    ]
+  },
+  {
+    "id": "4210043186b3",
+    "category": "Sports",
+    "difficulty": 2,
+    "prompt": "What is the name of England's top professional football division, rebranded from the First Division in 1992?",
+    "answers": [
+      "Premier League",
+      "the Premiership",
+      "English Premier League",
+      "EPL"
+    ],
+    "kind": "text",
+    "note": "Sky's money and a breakaway from the Football League. It is now a global product that still kicks off at 3pm on Saturdays, sometimes.",
+    "family": "sport:premier-league",
+    "choices": [
+      "Premier League",
+      "Championship",
+      "Serie A",
+      "La Liga"
+    ]
+  },
+  {
+    "id": "390830e30d81",
+    "category": "Sports",
+    "difficulty": 3,
+    "prompt": "What is the shortest sprint distance on the standard outdoor Olympic athletics programme, run in a straight line?",
+    "answers": [
+      "100 metres",
+      "100m",
+      "100 meters",
+      "the 100"
+    ],
+    "kind": "text",
+    "note": "Usain Bolt's 9.58 in 2009 is the world record. Indoor meetings use 60 metres because a full 100 does not fit the track.",
+    "family": "sport:100-metres",
+    "choices": [
+      "100 metres",
+      "200 metres",
+      "60 metres",
+      "110 metres"
+    ]
+  },
+  {
+    "id": "7203c3b4c76e",
+    "category": "Sports",
+    "difficulty": 3,
+    "prompt": "Which UEFA club football competition, successor to the European Cup, is the top annual championship of European teams?",
+    "answers": [
+      "UEFA Champions League",
+      "Champions League",
+      "the Champions League",
+      "European Cup"
+    ],
+    "kind": "text",
+    "note": "The anthem and the starball. English clubs were banned after Heysel; the 1992 rebrand turned a knockout of champions into a league of brands.",
+    "family": "sport:champions-league",
+    "choices": [
+      "UEFA Champions League",
+      "Europa League",
+      "Conference League",
+      "Super Cup"
+    ]
+  },
+  {
+    "id": "6b4881c5769b",
+    "category": "Sports",
+    "difficulty": 3,
+    "prompt": "In which year did England win the FIFA World Cup, beating West Germany 4-2 after extra time at Wembley?",
+    "answers": [
+      "1966"
+    ],
+    "kind": "year",
+    "note": "Geoff Hurst's hat-trick, the Russian linesman, and 'they think it's all over'. It remains England's only World Cup.",
+    "family": "sport:england-1966",
+    "choices": [
+      "1966",
+      "1962",
+      "1970",
+      "1996"
+    ],
+    "subtype": "year"
+  },
+  {
+    "id": "e2f9d1dcc166",
+    "category": "Sports",
+    "difficulty": 3,
+    "prompt": "What is the official distance of an Olympic marathon, in kilometres, set after the 1908 London race to finish in front of the royal box?",
+    "answers": [
+      "42.195",
+      "42.2",
+      "26.2 miles",
+      "42,195 metres"
+    ],
+    "kind": "text",
+    "note": "The ancient run from Marathon to Athens was shorter and less well surveyed. 26 miles 385 yards is the imperial twin of 42.195 km.",
+    "family": "sport:marathon-distance",
+    "choices": [
+      "42.195",
+      "42",
+      "40",
+      "26"
+    ],
+    "subtype": "what is the official *"
+  },
+  {
+    "id": "9217384941d1",
+    "category": "Sports",
+    "difficulty": 4,
+    "prompt": "Which 24-hour sports-car race is held each year on the Circuit de la Sarthe in the French city of Le Mans?",
+    "answers": [
+      "24 Hours of Le Mans",
+      "Le Mans",
+      "Le Mans 24 Hours",
+      "24 Heures du Mans"
+    ],
+    "kind": "text",
+    "note": "Prototype cars at night, with headlights in the trees. A 1955 disaster killed more than 80 spectators and nearly killed the sport.",
+    "family": "sport:le-mans",
+    "choices": [
+      "24 Hours of Le Mans",
+      "Monaco Grand Prix",
+      "Indianapolis 500",
+      "Daytona 500"
+    ]
+  },
+  {
+    "id": "247f5433fda9",
+    "category": "Sports",
+    "difficulty": 4,
+    "prompt": "Which international men's tennis team competition, named after an American who donated the trophy, pits countries against each other?",
+    "answers": [
+      "Davis Cup",
+      "the Davis Cup"
+    ],
+    "kind": "text",
+    "note": "Dwight Davis's bowl dates to 1900. It is the football World Cup idea applied to tennis, and it has never quite decided if it is still important.",
+    "family": "sport:davis-cup",
+    "choices": [
+      "Davis Cup",
+      "Fed Cup",
+      "ATP Cup",
+      "Laver Cup"
+    ]
+  },
+  {
+    "id": "b1cd8c417d64",
+    "category": "Sports",
+    "difficulty": 4,
+    "prompt": "Which Dutch footballer, inventor of the Cruyff turn, starred in the Total Football side that reached the 1974 World Cup final?",
+    "answers": [
+      "Johan Cruyff",
+      "Cruyff",
+      "Johan Cruijff"
+    ],
+    "kind": "name",
+    "note": "Ajax, Barcelona, and a cigarette that later killed him. He lost the final to West Germany and still became the decade's idea of a footballer.",
+    "family": "sport:cruyff",
+    "choices": [
+      "Johan Cruyff",
+      "Franz Beckenbauer",
+      "Michel Platini",
+      "Marco van Basten"
+    ],
+    "subtype": "which dutch *"
+  },
+  {
+    "id": "c37841398eab",
+    "category": "Literature",
+    "difficulty": 1,
+    "prompt": "What is the name of the Christian holy book, divided into an Old Testament and a New Testament?",
+    "answers": [
+      "The Bible",
+      "Bible",
+      "the Holy Bible"
+    ],
+    "kind": "text",
+    "note": "A library more than a book: Hebrew scripture plus Greek gospels and letters. It is the most printed work in history, and still argued over line by line.",
+    "family": "lit:bible",
+    "choices": [
+      "The Bible",
+      "The Quran",
+      "The Torah",
+      "The Book of Common Prayer"
+    ]
+  },
+  {
+    "id": "43f0d14aba48",
+    "category": "Literature",
+    "difficulty": 2,
+    "prompt": "Which Shakespeare tragedy is about two young lovers from feuding Veronese families, the Montagues and the Capulets?",
+    "answers": [
+      "Romeo and Juliet",
+      "Romeo & Juliet"
+    ],
+    "kind": "text",
+    "note": "The balcony, the poison, the dagger. It is an early play, which is why the verse still has to work so hard to keep you from laughing at the plot.",
+    "family": "lit:romeo-juliet",
+    "choices": [
+      "Romeo and Juliet",
+      "Much Ado About Nothing",
+      "West Side Story",
+      "Hamlet"
+    ]
+  },
+  {
+    "id": "19c3e4243b36",
+    "category": "Literature",
+    "difficulty": 2,
+    "prompt": "Which 1937 J.R.R. Tolkien novel follows a hobbit named Bilbo Baggins 'there and back again'?",
+    "answers": [
+      "The Hobbit",
+      "There and Back Again",
+      "The Hobbit, or There and Back Again"
+    ],
+    "kind": "text",
+    "note": "It was a children's book until the sequel ate the century. Gollum's riddles and Smaug's hoard are the set pieces; the Ring was still just a ring.",
+    "family": "lit:hobbit",
+    "choices": [
+      "The Hobbit",
+      "The Lord of the Rings",
+      "The Silmarillion",
+      "Farmer Giles of Ham"
+    ]
+  },
+  {
+    "id": "00565e75c8dc",
+    "category": "Literature",
+    "difficulty": 2,
+    "prompt": "Which George Orwell novella of 1945 is a fable about farm animals who overthrow their farmer and end up indistinguishable from him?",
+    "answers": [
+      "Animal Farm"
+    ],
+    "kind": "text",
+    "note": "Napoleon the pig is Stalin with trotters. 'All animals are equal, but some animals are more equal than others' is the line that escaped the book.",
+    "family": "lit:animal-farm",
+    "choices": [
+      "Animal Farm",
+      "1984",
+      "Brave New World",
+      "Lord of the Flies"
+    ],
+    "subtype": "which george *"
+  },
+  {
+    "id": "df4e8e1adbcc",
+    "category": "Literature",
+    "difficulty": 2,
+    "prompt": "Which F. Scott Fitzgerald novel of 1925 follows Jay Gatz's doomed pursuit of Daisy Buchanan on Long Island?",
+    "answers": [
+      "The Great Gatsby",
+      "Great Gatsby"
+    ],
+    "kind": "text",
+    "note": "Green light, yellow car, eyes of Doctor T. J. Eckleburg. It sold poorly in Fitzgerald's lifetime and then became the American high-school novel.",
+    "family": "lit:gatsby",
+    "choices": [
+      "The Great Gatsby",
+      "Tender Is the Night",
+      "This Side of Paradise",
+      "The Sun Also Rises"
+    ]
+  },
+  {
+    "id": "36c89ee76641",
+    "category": "Literature",
+    "difficulty": 3,
+    "prompt": "Which Leo Tolstoy novel of the 1860s follows Russian families through the Napoleonic Wars, and is often named as the great long novel?",
+    "answers": [
+      "War and Peace",
+      "War & Peace"
+    ],
+    "kind": "text",
+    "note": "Pierre, Natasha, Andrei, and essays on history that some readers skip. It is not actually the longest novel, but it feels like it earned the joke.",
+    "family": "lit:war-and-peace",
+    "choices": [
+      "War and Peace",
+      "Anna Karenina",
+      "The Brothers Karamazov",
+      "Les Misérables"
+    ]
+  },
+  {
+    "id": "31bebbda2453",
+    "category": "Literature",
+    "difficulty": 3,
+    "prompt": "Which Victor Hugo novel of 1862 follows the convict Jean Valjean and the relentless Inspector Javert through post-revolutionary France?",
+    "answers": [
+      "Les Misérables",
+      "Les Miserables",
+      "Les Mis"
+    ],
+    "kind": "text",
+    "note": "The barricades, the sewers, and a musical that made it a tourist industry. Hugo wrote a lot of it in exile on Guernsey.",
+    "family": "lit:les-miserables",
+    "choices": [
+      "Les Misérables",
+      "The Hunchback of Notre-Dame",
+      "The Count of Monte Cristo",
+      "Germinal"
+    ]
+  },
+  {
+    "id": "9803d948a779",
+    "category": "Literature",
+    "difficulty": 3,
+    "prompt": "Which J. D. Salinger novel of 1951 is narrated by the expelled teenager Holden Caulfield, wandering New York and calling things phony?",
+    "answers": [
+      "The Catcher in the Rye",
+      "Catcher in the Rye"
+    ],
+    "kind": "text",
+    "note": "It became a cult and a courtroom exhibit. Salinger then spent the rest of his life in New Hampshire, not answering the phone.",
+    "family": "lit:catcher-rye",
+    "choices": [
+      "The Catcher in the Rye",
+      "To Kill a Mockingbird",
+      "Of Mice and Men",
+      "The Bell Jar"
+    ],
+    "subtype": "which j *"
+  },
+  {
+    "id": "79d4c1b4902d",
+    "category": "Literature",
+    "difficulty": 3,
+    "prompt": "Which British crime writer created Hercule Poirot and Miss Marple, and is often called the Queen of Crime?",
+    "answers": [
+      "Agatha Christie",
+      "Dame Agatha Christie"
+    ],
+    "kind": "name",
+    "note": "The Mousetrap is still running. She disappeared to Harrogate in 1926, which remains the one mystery she did not tidy up in the last chapter.",
+    "family": "lit:agatha-christie",
+    "choices": [
+      "Agatha Christie",
+      "Dorothy L. Sayers",
+      "P. D. James",
+      "Arthur Conan Doyle"
+    ],
+    "subtype": "which british *"
+  },
+  {
+    "id": "63274c54c814",
+    "category": "Literature",
+    "difficulty": 4,
+    "prompt": "Which John Steinbeck novella of 1937 follows George and Lennie, two migrant workers, through a California dream that goes wrong?",
+    "answers": [
+      "Of Mice and Men"
+    ],
+    "kind": "text",
+    "note": "The title is from Burns: 'The best laid schemes o' mice an' men'. It is short enough for a school term and bleak enough to need one.",
+    "family": "lit:mice-and-men",
+    "choices": [
+      "Of Mice and Men",
+      "The Grapes of Wrath",
+      "East of Eden",
+      "Cannery Row"
+    ],
+    "subtype": "which john *"
+  },
+  {
+    "id": "7dd268a64c51",
+    "category": "Film & Television",
+    "difficulty": 2,
+    "prompt": "Which British director, the 'Master of Suspense', made Psycho, Vertigo, Rear Window and The Birds?",
+    "answers": [
+      "Alfred Hitchcock",
+      "Hitchcock",
+      "Sir Alfred Hitchcock"
+    ],
+    "kind": "name",
+    "note": "The silhouette and the cameo. He never won a competitive Oscar for directing, which is the Academy's most repeated own goal.",
+    "family": "film:hitchcock",
+    "choices": [
+      "Alfred Hitchcock",
+      "Orson Welles",
+      "Billy Wilder",
+      "David Lean"
+    ],
+    "subtype": "which british *"
+  },
+  {
+    "id": "112555a20170",
+    "category": "Film & Television",
+    "difficulty": 2,
+    "prompt": "Which American director made Jaws, E.T., Jurassic Park and the Indiana Jones films?",
+    "answers": [
+      "Steven Spielberg",
+      "Spielberg"
+    ],
+    "kind": "name",
+    "note": "He invented the modern blockbuster and then kept making serious films in the gaps. Schindler's List is the one he used the clout for.",
+    "family": "film:spielberg",
+    "choices": [
+      "Steven Spielberg",
+      "George Lucas",
+      "James Cameron",
+      "Robert Zemeckis"
+    ],
+    "subtype": "which american *"
+  },
+  {
+    "id": "f5eac4d5ac89",
+    "category": "Film & Television",
+    "difficulty": 2,
+    "prompt": "Which space-opera film franchise, created by George Lucas, began in 1977 with a farm boy, a princess and a Death Star?",
+    "answers": [
+      "Star Wars"
+    ],
+    "kind": "text",
+    "note": "A New Hope was just called Star Wars on the poster. It turned merchandising into a second movie industry and still has family arguments attached.",
+    "family": "film:star-wars",
+    "choices": [
+      "Star Wars",
+      "Star Trek",
+      "Dune",
+      "Battlestar Galactica"
+    ]
+  },
+  {
+    "id": "82a1e9f1ce1a",
+    "category": "Film & Television",
+    "difficulty": 2,
+    "prompt": "Which 1999 science-fiction film, directed by the Wachowskis, stars Keanu Reeves as Neo in a simulated reality?",
+    "answers": [
+      "The Matrix"
+    ],
+    "kind": "text",
+    "note": "Bullet time, black coats, and a red pill. It is a kung-fu Descartes, and the sequels never quite caught the first film's nerve.",
+    "family": "film:matrix",
+    "choices": [
+      "The Matrix",
+      "Inception",
+      "Dark City",
+      "eXistenZ"
+    ],
+    "subtype": "which 1999 *"
+  },
+  {
+    "id": "8fec23d1dfb2",
+    "category": "Film & Television",
+    "difficulty": 2,
+    "prompt": "Which animation studio, later bought by Disney, made Toy Story, Finding Nemo and The Incredibles?",
+    "answers": [
+      "Pixar",
+      "Pixar Animation Studios"
+    ],
+    "kind": "text",
+    "note": "Toy Story in 1995 was the first fully computer-animated feature. The lamp on the logo squashes the letter I before every film.",
+    "family": "film:pixar",
+    "choices": [
+      "Pixar",
+      "DreamWorks",
+      "Illumination",
+      "Aardman"
+    ]
+  },
+  {
+    "id": "9f3c8343732f",
+    "category": "Film & Television",
+    "difficulty": 3,
+    "prompt": "Which American director of Pulp Fiction and Reservoir Dogs is known for non-linear crime stories and needle-drop soundtracks?",
+    "answers": [
+      "Quentin Tarantino",
+      "Tarantino"
+    ],
+    "kind": "name",
+    "note": "He talks faster than his characters. Once Upon a Time in Hollywood was the one where he let the 1960s end differently.",
+    "family": "film:tarantino",
+    "choices": [
+      "Quentin Tarantino",
+      "Martin Scorsese",
+      "Guy Ritchie",
+      "The Coen Brothers"
+    ],
+    "subtype": "which american *"
+  },
+  {
+    "id": "a1482fa37b6c",
+    "category": "Film & Television",
+    "difficulty": 3,
+    "prompt": "Which American director of Goodfellas, Taxi Driver and Raging Bull often works with Robert De Niro and Leonardo DiCaprio?",
+    "answers": [
+      "Martin Scorsese",
+      "Scorsese"
+    ],
+    "kind": "name",
+    "note": "Mean Streets to Killers of the Flower Moon. He still argues that cinema is not a content pipeline, usually while promoting a film.",
+    "family": "film:scorsese",
+    "choices": [
+      "Martin Scorsese",
+      "Francis Ford Coppola",
+      "Brian De Palma",
+      "Quentin Tarantino"
+    ],
+    "subtype": "which american *"
+  },
+  {
+    "id": "84ef91ad230f",
+    "category": "Film & Television",
+    "difficulty": 3,
+    "prompt": "Which Los Angeles district, named for a sign on the hills, is shorthand for the American film industry?",
+    "answers": [
+      "Hollywood"
+    ],
+    "kind": "place",
+    "note": "The sign once sold a housing development. The studios later drifted to Burbank and Culver City; the word stayed put.",
+    "family": "film:hollywood",
+    "choices": [
+      "Hollywood",
+      "Broadway",
+      "Bollywood",
+      "Vine Street"
+    ]
+  },
+  {
+    "id": "709339ac33d9",
+    "category": "Film & Television",
+    "difficulty": 4,
+    "prompt": "Which British director of 2001: A Space Odyssey, A Clockwork Orange and The Shining was famous for obsessive control of a set?",
+    "answers": [
+      "Stanley Kubrick",
+      "Kubrick"
+    ],
+    "kind": "name",
+    "note": "He lived in Hertfordshire and invented a new way to light a scene for each film. Eyes Wide Shut was the last; he died before the arguments started.",
+    "family": "film:kubrick",
+    "choices": [
+      "Stanley Kubrick",
+      "Ridley Scott",
+      "Christopher Nolan",
+      "David Lynch"
+    ],
+    "subtype": "which british *"
+  },
+  {
+    "id": "3257df157884",
+    "category": "Film & Television",
+    "difficulty": 4,
+    "prompt": "Which French film festival, held each May on the Côte d'Azur, awards the Palme d'Or?",
+    "answers": [
+      "Cannes Film Festival",
+      "Cannes",
+      "Festival de Cannes"
+    ],
+    "kind": "text",
+    "note": "It began after the war as a rival to Venice. The red carpet is the circus; the competition is still capable of giving the prize to a three-hour Romanian film.",
+    "family": "film:cannes",
+    "choices": [
+      "Cannes Film Festival",
+      "Venice Film Festival",
+      "Berlin Film Festival",
+      "Sundance"
+    ],
+    "subtype": "which french *"
+  },
+  {
+    "id": "5036a707cb26",
+    "category": "Food & Drink",
+    "difficulty": 2,
+    "prompt": "Which Italian flatbread, baked in a wood oven and topped at its simplest with tomato and mozzarella, is said to have been born in Naples?",
+    "answers": [
+      "Pizza"
+    ],
+    "kind": "text",
+    "note": "UNESCO listed the Neapolitan tradition. The Margherita story, with the queen's colours, is better marketing than it is documentary history.",
+    "family": "food:pizza",
+    "choices": [
+      "Pizza",
+      "Focaccia",
+      "Calzone",
+      "Piadina"
+    ],
+    "subtype": "which italian *"
+  },
+  {
+    "id": "ad54a63d96e7",
+    "category": "Food & Drink",
+    "difficulty": 2,
+    "prompt": "Which confection, made from roasted cacao beans, was drunk in Mesoamerica long before it was sold in bars in Europe?",
+    "answers": [
+      "Chocolate",
+      "Cacao",
+      "Cocoa"
+    ],
+    "kind": "text",
+    "note": "The cacao tree is Theobroma, food of the gods. Spaniards added sugar; Fry and Cadbury later made it a railway-platform habit.",
+    "family": "food:chocolate",
+    "choices": [
+      "Chocolate",
+      "Vanilla",
+      "Coffee",
+      "Caramel"
+    ]
+  },
+  {
+    "id": "f72f2f60b923",
+    "category": "Food & Drink",
+    "difficulty": 2,
+    "prompt": "Which caffeinated drink is made from roasted beans of a shrub native to Ethiopia, and later spread through the Arab world?",
+    "answers": [
+      "Coffee"
+    ],
+    "kind": "text",
+    "note": "Kaldi the goat-herd is the folk origin. Yemen, then the Ottomans, then every European city with a room for argument and newspapers.",
+    "family": "food:coffee",
+    "choices": [
+      "Coffee",
+      "Tea",
+      "Cocoa",
+      "Mate"
+    ]
+  },
+  {
+    "id": "d9e22ef66212",
+    "category": "Food & Drink",
+    "difficulty": 3,
+    "prompt": "Which Roman pasta sauce is made with egg, hard cheese, guanciale and pepper — and traditionally no cream?",
+    "answers": [
+      "Carbonara"
+    ],
+    "kind": "text",
+    "note": "The name may come from charcoal burners. Guanciale is pig cheek; pancetta is the compromise; cream is the tourist interpolation.",
+    "family": "food:carbonara",
+    "choices": [
+      "Carbonara",
+      "Alfredo",
+      "Amatriciana",
+      "Cacio e pepe"
+    ],
+    "subtype": "which roman *"
+  },
+  {
+    "id": "48529a1d31e7",
+    "category": "Food & Drink",
+    "difficulty": 3,
+    "prompt": "Which French wine region, around a port on the Garonne, is famous for claret and for the 1855 classification of its châteaux?",
+    "answers": [
+      "Bordeaux"
+    ],
+    "kind": "place",
+    "note": "Left bank Cabernet, right bank Merlot, and a British nickname — claret — from centuries of export. The classification was for a Paris exhibition.",
+    "family": "food:bordeaux",
+    "choices": [
+      "Bordeaux",
+      "Burgundy",
+      "Champagne",
+      "Alsace"
+    ],
+    "subtype": "which french *"
+  },
+  {
+    "id": "ebbc259c2781",
+    "category": "Food & Drink",
+    "difficulty": 4,
+    "prompt": "Which spirit, distilled in Scotland from malted barley and aged in oak, must legally be matured for at least three years?",
+    "answers": [
+      "Whisky",
+      "Scotch",
+      "Scotch whisky",
+      "Scotch whiskey"
+    ],
+    "kind": "text",
+    "note": "The extra 'e' in whiskey is Ireland and America. A single malt is one distillery; a blend is the commercial majority.",
+    "family": "food:whisky",
+    "choices": [
+      "Whisky",
+      "Gin",
+      "Rum",
+      "Brandy"
+    ]
+  },
+  {
+    "id": "ed2ccd450e55",
+    "category": "Nature",
+    "difficulty": 2,
+    "prompt": "Which huge carnivorous dinosaur, whose name means 'tyrant lizard king', lived in western North America at the end of the Cretaceous?",
+    "answers": [
+      "Tyrannosaurus rex",
+      "T. rex",
+      "T-rex",
+      "Tyrannosaurus"
+    ],
+    "kind": "text",
+    "note": "Arms too short to touch its mouth, bite force that could crush bone. It is the dinosaur children draw even when they mean a raptor.",
+    "family": "nat:t-rex",
+    "choices": [
+      "Tyrannosaurus rex",
+      "Velociraptor",
+      "Allosaurus",
+      "Spinosaurus"
+    ]
+  },
+  {
+    "id": "32d8882754ad",
+    "category": "Nature",
+    "difficulty": 3,
+    "prompt": "Which era of geological time, after the Triassic and before the Cretaceous, is the one people loosely mean by 'the age of dinosaurs'?",
+    "answers": [
+      "Jurassic"
+    ],
+    "kind": "text",
+    "note": "Named for the Jura Mountains. The film borrowed the period; most of the famous giants on posters are actually Cretaceous.",
+    "family": "nat:jurassic",
+    "choices": [
+      "Jurassic",
+      "Triassic",
+      "Cretaceous",
+      "Devonian"
+    ]
+  },
+  {
+    "id": "fa5a08ca09c0",
+    "category": "Nature",
+    "difficulty": 3,
+    "prompt": "What is the name of the mass dying 66 million years ago that ended the non-bird dinosaurs, marked by a clay layer rich in iridium?",
+    "answers": [
+      "Cretaceous–Paleogene extinction",
+      "K–Pg extinction",
+      "K-T extinction",
+      "end-Cretaceous extinction"
+    ],
+    "kind": "text",
+    "note": "A Chicxulub-sized asteroid plus volcanic noise in India. Birds are the dinosaurs that walked out of the dust.",
+    "family": "nat:kpg-extinction",
+    "choices": [
+      "Cretaceous–Paleogene extinction",
+      "Permian–Triassic extinction",
+      "End-Ordovician extinction",
+      "Late Devonian extinction"
+    ]
   }
 ]

@@ -139,13 +139,16 @@ function parseSettings(raw: string): RoundSettings | null {
       Treaties: "History & Treaties",
       Science: "Science & Astronomy",
       Astronomy: "Science & Astronomy",
+      Medicine: "Medicine & Human body",
+      Medecine: "Medicine & Human body",
+      "Human body": "Medicine & Human body",
     };
     let categories = [
       ...new Set((value.categories ?? []).map((category) => renamed[String(category)] ?? category)),
     ].filter((category): category is Category =>
       (GENERAL_CATEGORIES as readonly string[]).includes(category),
     );
-    if (categories.length >= 14) {
+    if (categories.length >= GENERAL_CATEGORIES.length - 3) {
       categories = [...GENERAL_CATEGORIES];
     }
     let imageTopics = (value.imageTopics ?? [])

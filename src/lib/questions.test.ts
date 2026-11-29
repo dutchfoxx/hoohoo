@@ -106,6 +106,16 @@ describe("question bank", () => {
       }
     }
 
+    const medicine = questions.filter((question) => question.category === "Medicine & Human body");
+    assert.ok(medicine.length >= 80, `Medicine & Human body has only ${medicine.length}`);
+    for (const level of [2, 3, 4]) {
+      const atLevel = medicine.filter((question) => question.difficulty === level);
+      assert.ok(
+        atLevel.length >= 20,
+        `Medicine & Human body has only ${atLevel.length} questions at difficulty ${level}`,
+      );
+    }
+
     for (const topic of IMAGE_TOPICS) {
       const inTopic = images.filter((question) => question.topic === topic);
       assert.ok(inTopic.length >= 8, `Images ${topic} has only ${inTopic.length} questions`);
