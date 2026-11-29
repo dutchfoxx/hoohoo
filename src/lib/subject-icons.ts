@@ -10,7 +10,6 @@ import {
   Flag,
   Gamepad2,
   Globe,
-  Headphones,
   Landmark,
   Languages,
   MessageCircle,
@@ -60,11 +59,11 @@ export const IMAGE_TOPIC_ICONS: Record<ImageTopic, LucideIcon> = {
   Flags: Flag,
   "Art pieces": Palette,
   Brands: Tag,
-  Languages: MessageCircle,
+  Languages: Languages,
 };
 
 export const AUDIO_TOPIC_ICONS: Record<AudioTopic, LucideIcon> = {
-  Languages: Headphones,
+  Languages: MessageCircle,
 };
 
 export const MAP_TOPIC_ICONS: Record<MapTopic, LucideIcon> = {
