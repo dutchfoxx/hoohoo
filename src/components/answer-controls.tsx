@@ -1,7 +1,7 @@
 "use client";
 
 import { type FormEvent, type Ref } from "react";
-import { Keyboard, LayoutGrid, SendHorizontal, SkipForward } from "lucide-react";
+import { CircleSlash, LayoutGrid, SendHorizontal } from "lucide-react";
 import { Label } from "@/components/ui/label";
 import {
   formatPoints,
@@ -53,7 +53,6 @@ export function AnswerControls({
   answerMode,
   choiceOptions,
   onSwitchToChoices,
-  onSwitchToType,
   onType,
   onChoice,
   onPass,
@@ -67,7 +66,6 @@ export function AnswerControls({
   answerMode: "type" | "choice";
   choiceOptions: string[];
   onSwitchToChoices: () => void;
-  onSwitchToType?: () => void;
   onType: () => void;
   onChoice: (option: string) => void;
   onPass: () => void;
@@ -167,7 +165,7 @@ export function AnswerControls({
           {typed && hasDraft ? (
             <SendHorizontal aria-hidden className="size-4" strokeWidth={1.85} />
           ) : (
-            <SkipForward aria-hidden className="size-4" strokeWidth={1.85} />
+            <CircleSlash aria-hidden className="size-4" strokeWidth={1.85} />
           )}
           {typed && hasDraft ? `Answer (${ptsLabel(typedStake)})` : `Pass (${ptsLabel(0)})`}
         </button>
@@ -183,12 +181,7 @@ export function AnswerControls({
             <LayoutGrid aria-hidden className="size-4" strokeWidth={1.85} />
             Four choices ({ptsLabel(mcqStake)})
           </button>
-        ) : (
-          <button type="button" disabled={disabled || !onSwitchToType} onClick={onSwitchToType}>
-            <Keyboard aria-hidden className="size-4" strokeWidth={1.85} />
-            Type it
-          </button>
-        )}
+        ) : null}
       </div>
     </form>
   );

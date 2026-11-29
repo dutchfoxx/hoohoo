@@ -6,7 +6,7 @@ import {
   Home,
   Map as MapIcon,
   Play,
-  SkipForward,
+  CircleSlash,
   User,
   Users,
   type LucideIcon,
@@ -907,11 +907,6 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
     setDraft("");
   }
 
-  function switchToType() {
-    if (!question || revealed) return;
-    setAnswerMode("type");
-  }
-
   function grade(passed: boolean) {
     if (!question || revealed) return;
     const input = draft.trim();
@@ -1044,7 +1039,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
               </div>
               <ScoreHud key={round[0]?.id ?? "score"} score={scoreSoFar} onCard />
             </div>
-            <h2 className="font-display mt-3 text-[1.375rem] leading-snug text-ink sm:mt-3.5 sm:text-[1.5rem]">
+            <h2 className="font-display mt-1.5 text-[1.375rem] leading-snug text-ink sm:mt-2 sm:text-[1.5rem]">
               {question.prompt}
             </h2>
             {table && (playerResults?.length || roomPlayers.length > 0) ? (
@@ -1119,7 +1114,7 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
                   className="h-10 w-full gap-2 text-sm sm:h-11 sm:text-base"
                   onClick={() => grade(true)}
                 >
-                  <SkipForward className="size-4 sm:size-5" />
+                  <CircleSlash className="size-4 sm:size-5" />
                   Pass (0 pts)
                 </Button>
               </div>
@@ -1131,7 +1126,6 @@ export function Quiz({ catalog }: { catalog: PoolCard[] }) {
                 answerMode={answerMode === "choice" ? "choice" : "type"}
                 choiceOptions={choiceOptions}
                 onSwitchToChoices={switchToChoices}
-                onSwitchToType={switchToType}
                 onType={() => grade(false)}
                 onChoice={gradeChoice}
                 onPass={() => grade(true)}

@@ -236,7 +236,7 @@ export function JoinController({ code: rawCode }: { code: string }) {
         <div className="mt-2">
           <CategoryPill icon={subjectIcon(question)} label={subjectLine(question)} />
         </div>
-        <h1 className="font-display mt-3 text-2xl leading-snug text-ink">{question.prompt}</h1>
+        <h1 className="font-display mt-1.5 text-2xl leading-snug text-ink">{question.prompt}</h1>
         {question.image ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img
@@ -265,7 +265,6 @@ export function JoinController({ code: rawCode }: { code: string }) {
             answerMode={answerMode === "choice" ? "choice" : "type"}
             choiceOptions={question.choicesShuffled}
             onSwitchToChoices={() => setAnswerMode("choice")}
-            onSwitchToType={() => setAnswerMode("type")}
             onType={() => void lock(draft, "type")}
             onChoice={(option) => void lock(option, "choice")}
             onPass={() => void lock("", "type")}
